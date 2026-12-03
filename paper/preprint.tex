@@ -1,0 +1,280 @@
+\documentclass[11pt,a4paper]{article}
+\newcommand{\PaperKind}{Preprint}
+\input{shared}
+\usepackage{placeins}
+\usepackage{titling}
+\setlength{\droptitle}{-2em}
+\geometry{left=23mm,right=23mm,top=23mm,bottom=23mm}
+\setlength{\parskip}{0.39em}
+\hypersetup{pdftitle={Evaluating NVIDIA Auto Ontology: Database queries, agent memory, and the search for evidence},pdfauthor={Davut Emre Taşar}}
+\title{\color{ink}\bfseries Evaluating NVIDIA Auto Ontology\\[.27em]
+  \Large Database queries, agent memory, and the search for evidence}
+\author{\StudyAuthor}
+\date{\StudyDate}
+
+\begin{document}
+\maketitle
+\thispagestyle{plain}
+
+\begin{abstract}
+A language model can inspect a database or search a conversation and miss the record that determines the answer. NVIDIA Auto Ontology names database fields and joins and builds memory graphs with links to original passages. We measured its contribution to systems already equipped with SQL tools or passage search. Compilation changed SQL execution accuracy by $+1.80$ percentage points on English BIRD, $+0.10$ on Spanish MultiSpider and $-1.16$ on Turkish TURSpider. Graph-assisted passage selection raised a fixed reader's score by $5.97$ points out of 100 on 400 BEAM questions (95\% interval $3.43$ to $8.82$). The change on 276 software-memory questions with completed graphs was $+2.54$ percentage points ($-1.45$ to $+6.88$). On 200 BEAM questions, agents that chose how long to search scored $4.82$ points higher with graph tools ($1.09$ to $8.69$) and made 9.45 fewer tool calls per question on average. Most original passages in that arm first became available through the starting candidates or node lookup. Replaying scored queries and checking saved model inputs show how extra structure can identify the field or missing date that an answer depends on. They also reveal lost answers when retrieval displaces a firsthand account or a join changes what is counted.
+\end{abstract}
+
+\section{Introduction}
+
+A question about the busiest arrival city can sound straightforward until the database offers two airport identifiers, one for each end of a flight. A model can write valid SQL with the wrong identifier and still produce a plausible answer. Similar mistakes arise when a model searches a record of earlier conversations or software work. The initial appointment may appear in one message and the new date in another. A log may contain the command that ran a test several turns before the output shows whether it passed. In both settings, success depends on finding the record that gives the question its meaning \citep{bird,beam,amabench}.
+
+An ontology describes the concepts in a domain, their properties and the relations among them \citep{gruber1993,gruninger1995}. NVIDIA's open-source Auto Ontology library builds such descriptions from data a team already has \citep{ao}. For a database, it profiles fields, maps human-readable terms to physical columns and proposes joins. For a history, it extracts entities, statements and events, connects them in a graph and saves citations to the original text. A semantic catalog might make the distinction between an arrival airport and a departure airport easier to find. A graph can link an appointment to the message that rescheduled it. These representations give a model more ways to find evidence. Their benefit depends on which distinctions the library captures and what the answering system can retrieve.
+
+The library attracted more than 18,000 GitHub stars by December 2026. NVIDIA reported an improvement from 70.4\% to 76.5\% on BIRD Dev in a workflow that also supplied question-specific examples and value hints \citep{ao,evaluator,nvidiabirdreport}. For a team that already has an agent capable of inspecting a schema and testing a query, or a search index for earlier work, the practical question is how much the library adds to those existing tools. We hold the answering model and source data fixed within each comparison. \artifact{research/upstream-version-review.md}{NVIDIA workflows and repository record}
+
+Text-to-SQL offers the clearest initial test. The model translates a question into executable SQL, and re-running a query can identify precisely when a field, filter or join changes the result. We begin with English questions from BIRD. Spanish and English questions from MultiSpider share the same databases and reference queries, so we can examine a change in wording while holding those factors fixed. TURSpider presents a different practical setting. A Turkish-speaking user may query a database whose identifiers and values have also been localized. That comparison measures the combined setting a user would encounter \citep{bird,multispider,turspider}.
+
+Memory offers a different test of the same approach. In a long conversation, a useful relationship can connect a correction to the original statement. In software work, it can connect a command to its output, even when nearby events refer to the same files or test suite. We first test whether graph-guided passage selection helps a fixed reader answer questions about these two kinds of history. We then let agents choose each new search and decide when they have enough evidence. The traces show which passages the agent found and which were still visible at the stop. Each representation also makes claims we can check directly. A proposed join can be checked against the intended relationship in the database, and a graph link against the passages it cites. We measure what it takes to build and use each representation, in time and model usage, alongside its effect on answer quality.
+
+\section{Experimental design}\label{sec:methods}
+
+Within each paired comparison, we keep the questions, source records, answering model and scoring rule fixed. The intervention changes the catalog an SQL agent sees, the original passages a fixed reader sees, or the operations an agent can use in its own search (Figure~\ref{fig:design}). Each primary comparison was documented in an internal study journal before its corresponding outcomes were examined. The public release was assembled after the experiments. The protocols distinguish the original comparisons, later grading plans and exploratory analyses. The tests use Auto Ontology at \texttt{e83ea37c}, from the November 25 conversation merge. It follows the November 24 v1.3.0 release. \artifact{research/questions.md}{Research questions and protocols}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/study-paired-design.pdf}
+\caption{Three controlled comparisons. A adds a semantic catalog to an agent that can already inspect and execute queries against the physical database. B holds the reader and evidence budget constant while varying the way original passages reach it. C gives both agents the same four unopened passage candidates, then varies how they can search for additional evidence. Each agent decides when to answer or abstain.}
+\label{fig:design}
+\end{figure}
+
+
+\subsection{What compilation stores}
+
+In SQL, a term points to physical columns or a stored query. For example, the library labels \texttt{cards.isTextless} as \emph{Is Textless}, with a description and a sampled value. Its compiled catalog preserves the original tables, values and declared keys. Automatic joins add proposed routes through them. A catalog lookup can therefore offer both the source field and an interpretation of its role (Figure~\ref{fig:compiled-artifacts}A).
+
+In memory, the builder extracts statements and entities from successive windows of original text. It consolidates corresponding records within each history and adds directed links such as \emph{precedes} or \emph{supersedes}. The stored links retain coordinates into the passages they cite. Some relations are inferred by a model. Others follow rules, such as connecting dated events. The two examples in Figure~\ref{fig:compiled-artifacts}B show why a source citation and a valid interpretation require separate checks. The fixed-reader comparison uses the graph to choose original passages. It then grades answers based on what those readers say.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/ontology-construction.pdf}
+\caption{Examples of what compilation records. A maps a semantic name back to a real column and its profile. B shows two directed relations stored by the native history builder and the original passages behind them. Agreement about two dates supports the first relation. The second requires evidence that a later suggestion revoked an earlier one, which the cited passages leave open.}
+\label{fig:compiled-artifacts}
+\end{figure}
+
+\subsection{Text-to-SQL}
+
+We assigned 500 BIRD Mini-Dev questions on 11 databases to the raw and compiled catalog arms. The raw catalog exposes tables, columns and declared keys. The compiled arm starts from a clone to which the NVIDIA library adds field profiles, terms and candidate joins. The compiler sees the tables and sample values. Questions, reference SQL and question-specific evidence are held outside compilation. Both GPT-6.1 Sol agents receive the same question evidence and can use ten tool calls, including up to four SQL executions. We also run a one-call baseline with the physical schema and question evidence to measure the change associated with the whole agent workflow.
+
+The multilingual comparisons use 1,034 Spanish MultiSpider questions and 1,034 Turkish TURSpider questions. The Spanish MultiSpider examples have English counterparts with the same databases and reference SQL. We sampled 156 of these pairs and ran the English questions with the corresponding evidence. TURSpider uses localized identifiers and differs in some stored values and declared keys. Both multilingual arms use the same local Qwen3.8 27B profile. All three primary outcomes compare the unordered sets of row tuples returned by the submitted and reference queries on the same SQLite instance. An absent query, execution error, timeout or different result receives zero. The Spanish and Turkish studies retain the benchmark authors' structural and ordered execution metrics as secondary outcomes.
+
+\subsection{Memory for conversations and software work}
+
+BEAM provides 400 questions on 20 long synthetic conversations. AMA-Bench asks about previous actions and observations in software work. We enrolled 288 questions from 24 histories and completed graphs for 23. The paired answer comparison covers their 276 questions. Both tasks use a vector index, which ranks original passages by similarity to the question. Both routes require an initial search hit. One selects by similarity throughout. The other gives priority to graph-cited passages from up to six distinct source turns and fills remaining space by similarity. Both present the original text in chronological order, up to 12 turns and 16,000 characters. BEAM uses GPT-6.1 Sol for construction and answering. AMA-Bench uses one fixed local GPT-OSS 20B profile.
+
+Each memory benchmark uses one fixed GPT-6.1 Terra grading procedure on the saved answers, with retrieval labels hidden. The grading plans were recorded after the answers had been frozen and before the resulting scores were examined. On BEAM, each published criterion receives zero, half or full credit. The grader checks individual requirements in a compound criterion, then gives the original criterion its original weight. On AMA-Bench, the grader compares each answer with the authors' reference and assigns a binary score. Supplementary Sections~S9--S10 and~S15 document the earlier incomplete BEAM grading run, the qualification of its replacement and agreement checks. \artifact{paper/supplement.pdf}{Supplementary methods}
+
+\subsection{Search chosen by the agent}
+
+The navigation experiment covers 200 of the same BEAM questions, balanced across histories and question abilities. Both arms use GPT-6.1 Terra and begin with the same four unopened passages ranked by exact vector search. One agent can reformulate or expand searches over passage vectors. The other can search graph nodes, follow directed links and find nodes that cite a known source. Both have the same limits on source pages and rolling context. They can continue without a preset decision count. We record rubric score, search effort and source evidence separately. A blind audit of 40 pairs asks what evidence would have supported an answer, when it first appeared and whether it remained visible at the stop. \artifact{research/agentic-beam-protocol.md}{Registered design}
+
+\subsection{Paired estimates and evidence audits}
+
+For item $i$ and arm $a$, the score $S_{ia}$ is binary for SQL and AMA-Bench. For BEAM it averages $m_i$ published criterion grades $g_{iaj}$. The comparison averages within-question changes across the $N$ assigned questions.
+\begin{equation}
+S^{\mathrm{BEAM}}_{ia}=\frac{1}{m_i}\sum_{j=1}^{m_i}g_{iaj},
+\qquad
+\widehat{\Delta}=\frac{100}{N}\sum_{i=1}^{N}(S_{i,\mathrm{ontology}}-S_{i,\mathrm{control}}).
+\label{eq:estimand}
+\end{equation}
+The computational workflow and manuscript preparation used generative language tools, including OpenAI Codex. We resample whole databases or histories 10,000 times and report percentile intervals. The intervals condition on the saved outputs and grades. The AMA-Bench estimate conditions on completed graphs. We use query replays to isolate changes to returned rows, inspect saved memory inputs to establish which source passages reached each reader, and ask independent reviewers to judge whether sampled graph relationships follow from their original sources. The supplement records case selection, coverage and sensitivity analyses. \artifact{research/audit-rules.md}{Audit rules}
+
+\FloatBarrier
+
+\section{Results}
+
+The size of the change varied across tasks (Table~\ref{tab:overall-results}). BIRD was already close to 90\% with the raw catalog. Both conversation experiments produced positive estimates. In the two multilingual SQL cohorts, improvements and regressions largely offset one another.
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Primary paired outcomes. SQL and AMA-Bench give counts of correct results. BEAM gives mean rubric scores on a 100-point scale. Changes and 95\% intervals use percentage points for the binary outcomes and rubric points for BEAM. Intervals resample complete databases or histories.}
+\label{tab:overall-results}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Benchmark & Questions & Control $\to$ ontology & Change [95\% interval] \\
+\midrule
+BIRD & 500 & $437 \to 446$ & $+1.80$ [$0.00,\ 3.07$] \\
+BEAM, fixed reader & 400 & $57.47 \to 63.44$ & $+5.97$ [$3.43,\ 8.82$] \\
+AMA-Bench, completed graphs & 276 & $53 \to 60$ & $+2.54$ [$-1.45,\ 6.88$] \\
+MultiSpider, Spanish & 1,034 & $739 \to 740$ & $+0.10$ [$-4.52,\ 3.33$] \\
+TURSpider, Turkish & 1,034 & $719 \to 707$ & $-1.16$ [$-4.07,\ 1.80$] \\
+BEAM, agent-led search & 200 & $53.11 \to 57.94$ & $+4.82$ [$1.09,\ 8.69$] \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{BIRD}
+
+Allowing the SQL agent to inspect the raw catalog and test queries lifted the score from 393 to 437 out of 500 compared with the one-call schema prompt. Compilation added nine more correct results to that stronger control. Thirteen of its 22 gains were questions the one-call prompt also got right. It recovered 22 of 63 misses (35\%) and lost 13 of 437 successes (3\%) (Figure~\ref{fig:bird-repairs}). Seven databases gained, two tied and two declined. Equal weighting across databases gave a gain of $1.07$ points. Three gains involved an unanswered raw episode. Among the 497 pairs with a query from both arms, the difference was $+1.21$ points ($-0.51$ to $+2.49$). \artifact{results/bird/paired-native.json}{Paired results}\artifactsep \artifact{results/bird/paired-schema.json}{Schema-prompt comparison}
+
+In Card Games, the question asks how many distinct card names have a text box. The raw agent inferred the property from the description and returned a count of 11,410. The compiled catalog exposes the database's own flag under the label \emph{Is Textless}, with a stored example of zero. Replacing the description condition with the flag recovered all 148 omitted names while keeping the frame filter. A different case in Financial shows the limits of field discovery. The compiled query ranked clients in the wrong direction. It returned 21 rows, of which one matched the reference. Reversing the ordering clause recovered all 21. These replays establish which SQL choices changed the results. The one-call prompt also answered the card question correctly. The historical catalog requests do not identify which clue led to each choice. \artifact{results/structure/paired-mechanism-witnesses.json}{Query and source evidence}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/bird-paired-execution.pdf}
+\caption{BIRD paired outcomes and query replays. A counts gains and losses against the raw catalog. B substitutes the stored Boolean for a description-based proxy. C reverses one ordering clause. Each edit is run on the original SQLite database, with the other query clauses held fixed.}
+\label{fig:bird-repairs}
+\end{figure}
+
+Compilation also added relationships of uneven value. It preserved the original 104 declared foreign-key endpoint pairs and proposed nine additional physical joins. Eight showed full overlap on the sample used for checking. Four did so across the complete source domains. One proposed default joined \texttt{cards.multiverseId} to \texttt{foreign\_data.id}. The two columns contained overlapping identifier values from different numbering systems. The join returned 19,568 pairs with zero matching card UUIDs. The benchmark queries avoided that equality, so its effect on final accuracy was unmeasured. \artifact{results/bird/inferred-join-census.json}{Full-domain and identity checks}
+
+A shared failure illustrates that profiling can expose relevant information without settling how to interpret it. Both agents used a text maximum on \texttt{frameVersion} and counted the 93 cards labeled \texttt{future}. The reference counts 25,500 associated with the highest numeric year. The compiled profile showed years and the exceptional label from two sampling steps. Casting both the maximum and the outer comparison to numbers recovered the expected count. Four compiled losses also timed out when the raw query succeeded. All four compiled plans used correlated subqueries. A grouped rewrite repaired one of them in 0.104 seconds. \artifact{results/bird/shared-failures.json}{Joint failures}\artifactsep \artifact{results/bird/timeout-60s-audit.json}{Execution plan replays}
+
+\subsection{Conversational memory}
+
+The fixed-reader BEAM gain involved 100 better answers and 58 worse ones. Sixteen of 20 histories improved. Questions about time and knowledge updates showed the clearest difference. In an exploratory grouping after scoring, the 80 questions in those two abilities contributed 3.94 of the overall 5.97 rubric points. The other 320 improved by $2.55$ points ($0.36$ to $4.96$). Figure~\ref{fig:abilities} shows the change across abilities and complete conversations. \artifact{results/beam/terra-full/summary.json}{Scores by ability and history}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/beam-score-distribution.pdf}
+\caption{Changes in the mean rubric score when graph-assisted selection replaces vector-only selection. Each 40-question ability contributes one tenth of its difference to the mean. At right, each point represents 20 questions from one conversation. Dates and updates were grouped after scoring.}
+\label{fig:abilities}
+\end{figure}
+
+In one conversation, both readers saw the original webinar date, March 20. The graph-assisted input also contained the user's March 1 lunch date. That reader calculated the 19-day interval, while the other stopped short of giving a number (Figure~\ref{fig:beam-passage-comparison}A). On a question about a probability the user had calculated, the graph-assisted context instead lost the user's own passage. Both readers saw an assistant tutorial with the correct fraction of $4/52$. The graph-assisted reader saw another example with a different event, used its $7/13$ and lost credit (Figure~\ref{fig:beam-passage-comparison}B). The retrieval method changed the evidence available to make the answer. The saved inputs do not identify which graph edge nominated an individual excerpt.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/beam-evidence-displacement.pdf}
+\caption{Original passages in two saved BEAM input pairs. A supplies the missing date needed to calculate an interval. B omits the user's own calculation and supplies another example. The score grades the corresponding full answer. Passage numbers locate paraphrased source excerpts within each history.}
+\label{fig:beam-passage-comparison}
+\end{figure}
+
+A repair report shows how a useful source can be lost even when the graph stores it. The vector reader saw an early firsthand account of a fix and a later denial. It reported the apparent conflict and earned $0.875$. The graph-assisted reader saw the denial alone and earned $0.25$, though six nodes and eight links already cited the missing account. Adding that report would have exceeded the common reader limit. Replacing one other turn made the report fit without removing any other identified witness. This replay locates the missed opportunity at source selection and packing. The study did not generate another answer with the replacement.
+
+The graph-assisted route still depended on similarity search. Of 5,035 passage exposures, 1,001 lacked a graph node citation and entered through vector fill. Eleven questions reached neither reader because the initial search returned no candidate. Exact ranking within each relevant history returned 12 passages apiece on replay. The observed mean gain survives removing the qualification questions, restricting to histories without whole-message quarantine or changing how half credits count. Supplementary Sections~S11--S13 give the coverage bounds and examples where the grader's preferred wording matters. \artifact{results/structure/beam-fixed-reader-source-routes.json}{Source exposures}
+
+\subsection{Memory for software work}
+
+Graph-assisted selection supplied seven additional correct answers across the 276 questions with complete graphs, with 24 gains offset by 17 losses. Its interval includes a decline. One gain came when the question asked for the output of a symbolic test. Both readers saw the implementation it exercised. The vector reader saw the invocation and warnings before the result, and abstained. The graph-assisted reader saw the next output fragment and gave the printed expression. In a loss, the vector reader saw progress marks for 26 successful cases of the requested delta test. The graph-assisted reader saw a different suite and lost the count (Figure~\ref{fig:ama-test-outputs}). Their contexts verify which test each reader had access to.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/ama-test-evidence.pdf}
+\caption{Software-memory source selection on AMA-Bench. In A, the graph-assisted reader sees the output fragment for the requested symbolic test. In B, it sees the output of a different test suite. A blinded binary grade compares each saved answer with the benchmark reference.}
+\label{fig:ama-test-outputs}
+\end{figure}
+
+Two design limits were especially important. A shared search gate stopped both arms before the reader on 46 questions. An exact ranking within the relevant history recovered 12 candidates for every one. An approximate-index replay reproduced the zero-candidate outcome, implicating candidate filtering. The original query plan is unavailable. Also, a number shown to the reader to locate an excerpt could differ from the benchmark's original step number. Graph assistance found the output at original step 77 in one case. Its reader reported displayed source 156 and received zero. Relabeling the passages would have fit the original budgets in all ten contexts that reached a requested step. The scores under corrected labels remain unknown. \artifact{results/ama/retrieval-replay.json}{Search gate replay}\artifactsep \artifact{results/ama/step-labels.json}{Step-number audit}
+
+\subsection{SQL in Spanish and Turkish}
+
+Spanish MultiSpider had 51 gains and 50 losses on 1,034 questions. That near tie persisted on the primary SQLite metric even though the benchmark's structural grader recorded 41 more matches. A table prefix explains 25 of those. In 49 raw/compiled pairs, only the \texttt{main.} prefix differed. SQLite returned the same ordered rows in every pair. The structural grader rejected the prefixed form. Switching to the inner join described by the compiled singer-to-concert attribute changed the answer itself. It excluded a singer with no concert and recovered the reference set of five. The prefix comparison and the singer replay separate a change in representation of the query from a change in its answer. \artifact{results/multispider/author-parser-diagnostics.json}{Structural-score replay}\artifactsep \artifact{results/multispider/selected-case-replays.json}{Join replays}
+
+On the 156 questions selected for paired English and Spanish execution, compilation added six correct English outputs and three Spanish ones. The difference in the two effects was $-1.92$ points ($-4.61$ to $+0.66$) on the same local model. The observed direction is consistent with a smaller Spanish effect, with sampling uncertainty of several points. \artifact{results/multispider/matched-language.json}{Matched-language comparison}
+
+The Turkish result concentrates in one flight database, where matches fell from 59 to 47 on 80 questions. Across the other 19 databases, 41 gains offset 41 losses. A source spelling explains two different outcomes. Matching a trailing space in \texttt{Anthony} recovered the expected airport. Matching the same kind of space in \texttt{Aberdeen} yielded 21 arrivals while the unpadded reference expected zero. A catalog profile contains the padded Aberdeen value, though historical exposure is unknown. A convention that improves fidelity to the stored values can reduce fidelity to a benchmark query. In other flight cases, the saved SQL chose the wrong city predicate, a different projection or one row from a 12-way carrier tie. An isolated edit repaired all 15 submitted-pair mismatches, and three compiled episodes ran out of tool calls before submitting SQL. \artifact{results/turspider/flight-discordance.json}{All 18 disagreements}
+
+The two airport identifiers from the opening example also expose a limit of the execution score. The compiled lookup suggested the departure join. On the original database, arrivals and departures had the same counts in all 85 cities, and either join put Albany first. On a temporary copy, redirecting 11 arrivals to Anchorage while keeping departures fixed separated the answers. The benchmark scores still use the original database. The replay shows how a plausible join and a correct result can coexist on that data. \artifact{results/structure/turspider-flight-role-observability.json}{Arrival and departure replay}
+
+Localization also tests which entity a catalog names for an average. For injuries, both queries found 14 injured people, but the raw answer divided by six attacking ships and the compiled answer by 13 incident rows. Its field definition describes counts per incident. In a dog-age question, joining treatments gave six additional observations for previously counted dogs. A deduplicated replay recovered the average over dogs (Figure~\ref{fig:tr-grain}). An accurate physical join can still change the statistical unit. \artifact{results/turspider/case-grain.json}{Observation counts and query replays}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/turspider-observation-grain.pdf}
+\caption{Two TURSpider queries in which an SQL choice changes the observation counted. A replay of the frozen catalog exposed a compatible field definition or join. A uses the same 14 injuries but averages over ships or incidents. B averages the ages of nine dogs or of 15 treatment rows. The edit deduplicates dog IDs; the source database is unchanged.}
+\label{fig:tr-grain}
+\end{figure}
+
+\subsection{What the generated structures preserve}
+
+We audited the catalog and graph as artifacts in their own right. Ontology and knowledge-graph evaluation distinguishes structural conformance, source fidelity and coverage \citep{zaveri2016,kontokostas2014}. We applied SHACL constraints to a record-preserving RDF projection of the two memory graphs \citep{shacl2017}. All 15,638 BEAM and 2,908 AMA-Bench edges referenced valid endpoints and source coordinates. Among 3,293 BEAM time-order links, 127 lacked an event tag on at least one endpoint. Subject links covered 7,351 of 8,004 BEAM statements and 190 of 913 AMA-Bench statements. These checks describe what has been represented in each graph. They leave the source meaning to a separate test.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/ontology-quality-checks.pdf}
+\caption{Structural and semantic quality checks. A tests the identity of joined cards against the declared UUID relationship. B verifies source coordinates on every stored graph link, then checks whether the cited text supports the proposed relation on a selected BEAM sample. Each count has its own unit and denominator.}
+\label{fig:quality}
+\end{figure}
+
+Two independent model reviewers found full direct support for 17 of 36 sampled BEAM links, rising to 27 with the endpoints' sources (Figure~\ref{fig:quality}). The reviewers assigned the same direct-support category to 26 of the 36 links (unweighted Cohen’s $\kappa=0.50$). Two dated statements put Pilates before summer camp. Separate suggestions for writing breaks did not show that one had replaced the other. The 2,710 rule-derived time-order links each pointed from an earlier date to a later one, yet over half the comparable dated pairs lacked a directed path. A compiler rule used in eight large histories linked only the end of one date group to the beginning of the next. A replay that added 315 arrows across adjacent dates made all 12,457 date-ordered pairs reachable, including 7,177 previously unreachable pairs. Graph correctness and the ability to reach a related fact can diverge even on well-formed edges. \artifact{paper/supplement.pdf}{Structural checks and source examples}
+
+\subsection{When agents choose the search}\label{sec:agent-led-results}
+
+The graph-search agent scored $57.94$ out of 100 against $53.11$ for passage vectors on 200 BEAM questions. The paired difference was $+4.82$ rubric points ($1.09$ to $8.69$). Scores rose on 54 questions and fell on 36. The graph agent answered 182 questions, abstained on 15 and stopped with an operational error on three. The corresponding passage search counts were 160, 35 and five. Both answers and explicit abstentions could earn rubric credit. An operational error without a reply scored zero. The 23 pairs in which one agent answered and the other abstained accounted for 2.65 of the 4.82 points overall. When both agents answered, the observed difference was $+2.42$ points across 159 pairs ($-1.09$ to $5.74$). These groups describe the agents' observed stopping choices. \artifact{results/beam/agentic/answers-and-abstentions.json}{Answer and abstention breakdown}\artifactsep \artifact{results/beam/agentic/summary.json}{Paired grades}
+
+The graph arm averaged 18.86 tool attempts per question, compared with 28.31 for passage vectors. The difference was $-9.45$ attempts ($-16.32$ to $-0.39$). The registered efficiency criterion required fewer tools and a lower score bound above $-2$ points. Both conditions held. The gap was larger in the upper part of the decision distributions than between the medians (Figure~\ref{fig:agentic-quality}). The longest observed graph search reached 410 decisions. The longest passage search reached 227. \artifact{results/beam/agentic/effort.json}{Full effort distributions}
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth]{figures/agentic-beam-quality-effort.pdf}
+\captionof{figure}{Paired answer quality and the lengths of 400 searches. The curves show the share of assigned episodes that had ended by each decision count. They include eight operational endings. Score uncertainty is expressed in rubric points and resamples whole histories.}
+\label{fig:agentic-quality}
+\end{minipage}\par\medskip
+
+The graph arm had several ways to find a passage. Across the 200 graph searches, 1,393 original passage exposures reached a confirmed model input, counting each passage once per search. The common starting candidates and node lookups first listed 1,312 of these exposures. Link lookups first listed 81. Forty-one graph searches made a link request that returned a relation. Seventeen opened original text first listed by a link lookup, and four reused a node first encountered as a link endpoint. The first listing came from the relationship's own citations for one passage exposure, its endpoints' citations for 58, and both for 22. All 103 link calls left the relation filter unset. The grade difference measures the joint set of graph tools and node descriptions. \artifact{results/beam/agentic/operations.json}{Observed routes to passages}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/agentic-beam-source-routes.pdf}
+\caption{How passage text entered the agents' inputs. The totals count each passage once per search and sum across 200 searches in each arm. Both arms began with the same four candidates. A graph link call could list citations from the relationship or its endpoints.}
+\label{fig:agentic-routes}
+\end{figure}
+
+The graph advantage accumulated chiefly among searches with no returned relationship. Those 159 pairs contributed $+5.15$ points to the 200-question mean difference. The 17 pairs in which link-listed original text reached the model contributed $+0.60$. The 24 with a returned relationship and no such text contributed $-0.93$. The groups reflect actions chosen during search. They locate where the observed difference arose. Measuring the contribution of an individual link would require intervening on that link. \artifact{media/figures/agentic-beam-link-gains.pdf}{How the contributions add up}\artifactsep \artifact{results/beam/agentic/operations-score-strata.json}{All groups and paired scores}
+
+In the 40-pair source audit, both reviewers found enough original evidence visible at 24 graph stops and 21 passage stops. Four questions had sufficient evidence at the graph stop alone, one at the passage stop alone, and two graph stops remained disputed. In the 31 questions independently judged answerable from their full histories, the counts were 18 and 17. This audit asks what a reader could establish from the visible pages. The original rubric separately scores what the agent actually answered. \artifact{results/beam/agentic/source-stop-audit.json}{Blinded source results}\artifactsep \artifact{media/figures/agentic-beam-stop-traces.pdf}{The 80 audited search traces}
+
+The two assessments meet in a question about a pilot project. One conversation participant described a colleague's reservations on March 10 and the managers' positive feedback on April 28. After two node searches, the graph agent had opened both reports and calculated the 49 days between them by decision six. The passage agent opened 39 distinct passages and abstained at decision 143. Neither date report entered its recorded input. Searching the graph's nodes provided a short route to two reports buried in a long conversation (Figure~\ref{fig:agentic-cases}).
+
+A cover-letter question shows why reaching a closely related passage can still produce a worse answer. The plan scheduled final review through April 5 and put final edits and submission at April 6--10. Its prose also mentioned refining the letter by April 10. The rubric uses April 5 and April 21, the original Zoom appointment. Both agents used April 10. The passage agent saw the original appointment, and the graph agent found a later scheduling discussion that mentioned a call on April 22. The respective answers earned 25 and zero rubric points. The stored discussion gives both dates a plausible context. \artifact{results/beam/agentic/source-stop-cases.json}{Dates, routes and rubric conditions}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/agentic-beam-search-cases.pdf}
+\caption{A graph gain and a graph loss from the blinded source panel. In the pilot-project case, node queries led to both dated reports. In the cover-letter case, the passage agent saw the April 21 appointment. The graph agent saw a later discussion of an April 22 call. Scores are rubric points out of 100.}
+\label{fig:agentic-cases}
+\end{figure}
+
+Some links give the reader a route unavailable from their endpoints alone. In the frozen graph, 201 of 10,107 knowledge edges cite an additional original passage. In a separate scripted replay, the endpoint sources described July 16--18 as an editing window. Opening the relationship citation exposed the July 20 submission deadline. This read-only replay shows where the source lived. \artifact{media/figures/beam-citation-routing.pdf}{The deadline and its citation routes}
+
+\FloatBarrier
+\section{Discussion}
+
+\subsection{Why the effects differ across tasks}
+
+The most direct way for an ontology to help an SQL agent is to resolve ambiguity about a field or a relationship. Our BIRD control already had schema inspection, metadata, query execution and feedback. That entire workflow contributed a larger observed change than compilation, which often described fields the agent could already find. Recovering 22 misses added 4.40 points, while losing 13 successes subtracted 2.60. Spanish MultiSpider gained 4.93 points on 51 questions and lost 4.84 on 50, leaving almost the same number of correct results. Those cases offer room for improvement alongside an equal need to preserve the answers that already work. A catalog can also make the wrong choice easier to find. The incorrect card identity proposal looked plausible under value overlap. The dog-treatment join was physically valid, but the average counted treatment records. Teams using compiled catalogs can test candidate joins for entity identity and verify that an analysis still counts the intended unit.
+
+In fixed-reader BEAM, one missing detail could complete an answer. In the webinar case, the added date was visible to the same reader without reconstructing the whole conversation. The saved context leaves the route to that passage open. In a separate case, the graph stored a firsthand report and the selected input omitted it. A closely related tutorial could also displace an observation from the person the question asked about. Those outcomes came from the same reader and passage budget. Tracing edges to original passages and following those passages into the model input helps distinguish where the evidence was lost.
+
+The agent-led comparison gives that distinction a second test. Graph search raised the mean by 4.82 points and used fewer tool calls overall. Starting candidates and node queries supplied most of its original passage exposures. In 17 of 200 graph searches, a link call was the recorded first route to original text. The experiment estimates the effect of the search policy and tracks where each source entered the model's view. On these same 200 questions, the fixed reader scored 65.02 with graph-guided selection and 58.40 with passage vectors. The self-directed agents scored 57.94 and 53.11, respectively. The fixed reader used GPT-6.1 Sol and the agents used GPT-6.1 Terra. Both the answering model and the available tools changed, so the scores cannot isolate the effect of self-directed search. \artifact{results/beam/terra-full/navigation-matched-context.json}{Fixed-reader scores on the same questions}
+
+For software memory, even small differences in event identity matter. A neighboring log fragment can report a passing run for a different test suite. A numbered locator can make the right fact hard to align with the user's question. The shared vector gate also stopped both arms on many questions before graph guidance could help. The resulting confidence interval still includes both loss and modest benefit. Together, the two memory tests suggest that a team's choice of source boundaries and retrieval policy may matter as much as the decision to build a graph.
+
+\subsection{Comparison with published systems}
+
+NVIDIA's BIRD Dev result measures a broader workflow. In addition to compiled catalog access, it supplied question-specific examples on all 1,534 assignments and value anchors on 1,401. The reported accuracy used 1,533 scorable questions. The models and evaluation cohort also differ from this study. Our one-call and native-agent comparison likewise changes multiple capabilities. The raw-to-compiled comparison measures the incremental contribution to an agent that already has them. A later NVIDIA ReAct comparison on 200 questions reported lower or flat accuracy, depending on the model. The historical evaluation substituted executable SQL returning one for missing predictions, which could match three references. We score an absent query as zero \citep{nvidiabirdreport,nvidiareactreport,nvidiamissingsql}. NVIDIA's broader query guide also addresses routing business terms across sources and reconciling definitions. Our agents start with the correct database, leaving those advertised capabilities outside the test. \artifact{media/figures/bird-workflow-comparison.pdf}{BIRD workflow comparison}
+
+The library also changed after the pinned run. Its nonempty-join test was already present in the version evaluated here. The December snapshot strengthens value confirmation and adds a model check for some cases of coincidental key overlap. In Card Games, the older wrong equality passes the nonempty test. Its source bounds arrive as text, outside the new integer-density check. Earlier candidate checks may also change, so the recorded row-identity failure describes one proposed relationship in the tested catalog. \artifact{research/upstream-version-review.md}{Version comparison and source replay}
+
+Our BEAM build kept two optional downstream passes off. NVIDIA's December BEAM study enabled verification, which can revise citations and selected relations, and a subject agent, which can search for evidence outside the first batch. In NVIDIA's paired turn-display experiment, showing the three most relevant turns in full raised the reported mean by 0.54 points. The named-read variant scored 0.60 points below the original. Two runs of unchanged code differed by 2.60 points. Those runs use a different reading policy and an event-ordering metric based on rank correlation, so they provide context for the sensitivity of the workflow \citep{nvidiabeamrunner,nvidiabeamturns}. \artifact{research/upstream-version-review.md}{Version and configuration comparisons}
+
+Long-horizon memory evaluations isolate time, updates and multi-session reasoning \citep{locomo,longmemeval,beam}. Explicit memory on the same BEAM tier has been sensitive to the question type and amount of raw history made available \citep{zhouexplicitmemory}. GraphRAG and Zep organize evidence for retrieval, while GraphReader, AutoMEM and MemDreamer expose graph operations across multiple search decisions \citep{graphrag,zep,graphreader,automem,memdreamer}. MoNaCo reported improvements with graph tools under a ten-round limit. Its agents mostly followed document sections and made zero shortest-path calls \citep{wedgemonaco}. The present agent-led comparison records the evidence available when each agent decides that it is done. AMA-Bench reports results for its own causality graph and tool-assisted reader \citep{amabench}; a direct system comparison would need identical histories, event labels and grading.
+
+\subsection{Operational cost and validity}
+
+The catalog can reduce tool traffic while making individual calls more expensive. BIRD compilation took 711 seconds. Successful calls declined from 2,279 to 1,809 while total input rose from 3.43 to 4.78 million tokens. In local TURSpider, calls fell from 3,443 to 2,710, but the median call rose from 10.43 to 16.75 seconds. The answer stage took 71 minutes longer. The BEAM build and index took 5,795 seconds and can be reused across searches. These time and usage estimates describe the recorded profiles and hardware. Reuse will depend on the update cadence and the number of questions served. \artifact{results/bird/receipt-summary.json}{Usage evidence}\artifactsep \artifact{results/turspider/local-workload.json}{Local workload}
+
+Each comparison uses one realized build and saved answers. Correct execution on one SQLite database can hide faults on other instances \citep{testsuite}. BEAM uses synthetic conversations and includes a sensitivity analysis excluding histories with whole-message quarantine. AMA-Bench conditions on completed graphs, and its bounds over the full planned cohort include a loss. The memory grading procedures were fixed after generation and applied uniformly to frozen outputs. Intervals reflect variation across sampled histories or databases. They exclude the variation that would arise from rebuilding the ontology, generating new answers or resampling the graders. In agent-led BEAM, both the answering agent and its primary blind grader used GPT-6.1 Terra. A second model from the same provider graded a targeted 40-question subset. The study did not measure agreement with human graders.
+
+The paired studies establish how queries changed, which original passages reached each reader or agent and what the resulting answers earned. The selected examples support those mechanisms on the audited inputs. Estimating how often a specific edge makes an agent answer correctly would require changing that edge or its cited passage and generating new answers under a controlled intervention.
+
+\section{Conclusion}
+
+The addition of a textless flag's definition could change a SQL count. A missing lunch date could change a conversational answer. The compiled catalog helped modestly against an SQL agent that already inspected the schema and ran queries. In fixed-reader BEAM, dates and updates accounted for much of the gain. When a separate pair of agents chose its own search, the graph policy also improved scores and used fewer tools on average. The graph's node descriptions and citations gave the agent ways to find original evidence even without following a link. Across the studies, the gain depended on which useful fact the new representation exposed and which part of the existing workflow it changed. Following a fact from the source record to the model's input is a practical way to assess what the library contributes.
+
+\paragraph{Materials.}
+The repository provides the SQL outcome ledgers, memory-score summaries, study protocols, source audits and a reproducible local pilot. The original memory answers, item-level BEAM grades and frozen conversation graph snapshots remain private. Public summaries reproduce the mean differences; access to the private records is necessary to repeat the historical question-level adjudication. \artifact{paper/supplement.pdf}{Supplementary material}\artifactsep \href{https://github.com/detasar/autoontology-replication}{Study repository}
+
+\begingroup
+\small
+\setlength{\bibsep}{3pt plus 1pt minus 1pt}
+\bibliography{references}
+\endgroup
+\end{document}

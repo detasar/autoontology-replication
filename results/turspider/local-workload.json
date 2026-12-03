@@ -1,0 +1,307 @@
+{
+  "answer_arms": {
+    "ontology": {
+      "all_attempt_seconds_sum": 54093.61679059692,
+      "evidence_files": {
+        "events.jsonl": "3479bec5d57fb734caf8f85c23bdfc6760009f740c19a469e9d26d1f02b378ac",
+        "manifest.json": "4548014b50ac5bcd38ca18ec45d341e3e7593c8e4087e91c43ed2ab753ac761a",
+        "receipts.jsonl": "03f6da40e1cc206ca4a050d62a3271e99efde70d10228c7d73d5d6f5e167a7d0"
+      },
+      "result": {
+        "item_events_available": true,
+        "items_by_status": {
+          "budget_exhausted": 11,
+          "ok": 1023
+        },
+        "judge_usage": {
+          "calls": 0,
+          "cost_estimable_calls": 0,
+          "estimate_note": "Standard rates; absent cache detail gets no discount. Estimates exclude unreported cache writes; final billing is unknown.",
+          "metered_calls": 0,
+          "unknown_cost_calls": 0,
+          "unknown_usage_calls": 0,
+          "unresolved_call_ids": [],
+          "unresolved_start_count": 0,
+          "usage_by_model": {}
+        },
+        "model_receipts_with_unresolved_start": 0,
+        "model_usage": {},
+        "receipts_available": true,
+        "receipts_by_kind_and_status": [
+          {
+            "kind": "embedding",
+            "n": 12940,
+            "status": "ok"
+          },
+          {
+            "kind": "embedding",
+            "n": 6470,
+            "status": "started"
+          },
+          {
+            "kind": "model",
+            "n": 2710,
+            "status": "ok"
+          },
+          {
+            "kind": "model",
+            "n": 2710,
+            "status": "started"
+          }
+        ],
+        "stage": "tr-ontology-answer",
+        "stage_available": true,
+        "successful_item_seconds": {
+          "n": 1023,
+          "p50": 43.2038,
+          "p95_nearest_rank": 98.7743
+        }
+      },
+      "stage_wall_seconds": 54106.33077654202,
+      "successful_requests_elapsed_by_layer": {
+        "embedding_transport": {
+          "n": 6470,
+          "p50_seconds": 0.011239249492064118,
+          "p95_nearest_rank_seconds": 0.05254800000693649,
+          "sum_seconds": 128.82088447763817
+        },
+        "embedding_wrapper": {
+          "n": 6470,
+          "p50_seconds": 0.04514160400140099,
+          "p95_nearest_rank_seconds": 0.1123784160008654,
+          "sum_seconds": 393.09154128219234
+        },
+        "model": {
+          "n": 2710,
+          "p50_seconds": 16.753006542043295,
+          "p95_nearest_rank_seconds": 44.39570254198043,
+          "sum_seconds": 52886.436055701924
+        }
+      },
+      "tool_sums": {
+        "native_tool_attempts": 2731,
+        "sql_runs": 1531,
+        "tool_calls": 2675
+      },
+      "validated_receipts": {
+        "embedding_transport": {
+          "ok": 6470,
+          "started": 6470
+        },
+        "embedding_wrapper": {
+          "ok": 6470
+        },
+        "model": {
+          "ok": 2710,
+          "started": 2710
+        }
+      }
+    },
+    "raw": {
+      "all_attempt_seconds_sum": 49811.09313326585,
+      "evidence_files": {
+        "events.jsonl": "6b1d006f892f031b2660bd2e277635ed19382d0694d379629f4ebdb2c5b05c74",
+        "manifest.json": "00f56d9cfe066eadb56c1e76bb2240f887c1be36982a2238494abfaad4b7704c",
+        "receipts.jsonl": "9a8db2b0c8755b1a54bc297969c2223a7261346ad455c97fee056916c8014fa8"
+      },
+      "result": {
+        "item_events_available": true,
+        "items_by_status": {
+          "budget_exhausted": 15,
+          "ok": 1019
+        },
+        "judge_usage": {
+          "calls": 0,
+          "cost_estimable_calls": 0,
+          "estimate_note": "Standard rates; absent cache detail gets no discount. Estimates exclude unreported cache writes; final billing is unknown.",
+          "metered_calls": 0,
+          "unknown_cost_calls": 0,
+          "unknown_usage_calls": 0,
+          "unresolved_call_ids": [],
+          "unresolved_start_count": 0,
+          "usage_by_model": {}
+        },
+        "model_receipts_with_unresolved_start": 0,
+        "model_usage": {},
+        "receipts_available": true,
+        "receipts_by_kind_and_status": [
+          {
+            "kind": "embedding",
+            "n": 13960,
+            "status": "ok"
+          },
+          {
+            "kind": "embedding",
+            "n": 6980,
+            "status": "started"
+          },
+          {
+            "kind": "model",
+            "n": 3443,
+            "status": "ok"
+          },
+          {
+            "kind": "model",
+            "n": 3443,
+            "status": "started"
+          }
+        ],
+        "stage": "tr-raw-answer",
+        "stage_available": true,
+        "successful_item_seconds": {
+          "n": 1019,
+          "p50": 38.9594,
+          "p95_nearest_rank": 97.344
+        }
+      },
+      "stage_wall_seconds": 49820.53492758304,
+      "successful_requests_elapsed_by_layer": {
+        "embedding_transport": {
+          "n": 6980,
+          "p50_seconds": 0.011218729487154633,
+          "p95_nearest_rank_seconds": 0.03692008403595537,
+          "sum_seconds": 111.20607911146362
+        },
+        "embedding_wrapper": {
+          "n": 6980,
+          "p50_seconds": 0.0448930834827479,
+          "p95_nearest_rank_seconds": 0.08120325003983453,
+          "sum_seconds": 354.3993543203105
+        },
+        "model": {
+          "n": 3443,
+          "p50_seconds": 10.430526082986034,
+          "p95_nearest_rank_seconds": 35.84831879200647,
+          "sum_seconds": 48904.007572654926
+        }
+      },
+      "tool_sums": {
+        "native_tool_attempts": 3521,
+        "sql_runs": 2158,
+        "tool_calls": 3475
+      },
+      "validated_receipts": {
+        "embedding_transport": {
+          "ok": 6980,
+          "started": 6980
+        },
+        "embedding_wrapper": {
+          "ok": 6980
+        },
+        "model": {
+          "ok": 3443,
+          "started": 3443
+        }
+      }
+    }
+  },
+  "cohort_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+  "compilation": {
+    "finished_receipt_sha256": "f6b03e4782eb868d930df947e7cd89280a93f8c2022841fc0283133cc66096b4",
+    "recorded_result": {
+      "item_events_available": true,
+      "items_by_status": {
+        "ok": 20
+      },
+      "judge_usage": {
+        "calls": 0,
+        "cost_estimable_calls": 0,
+        "estimate_note": "Standard rates; absent cache detail gets no discount. Estimates exclude unreported cache writes; final billing is unknown.",
+        "metered_calls": 0,
+        "unknown_cost_calls": 0,
+        "unknown_usage_calls": 0,
+        "unresolved_call_ids": [],
+        "unresolved_start_count": 0,
+        "usage_by_model": {}
+      },
+      "model_receipts_with_unresolved_start": 0,
+      "model_usage": {},
+      "receipts_available": true,
+      "receipts_by_kind_and_status": [
+        {
+          "kind": "embedding",
+          "n": 358,
+          "status": "ok"
+        },
+        {
+          "kind": "embedding",
+          "n": 180,
+          "status": "started"
+        },
+        {
+          "kind": "model",
+          "n": 326,
+          "status": "ok"
+        },
+        {
+          "kind": "model",
+          "n": 326,
+          "status": "started"
+        },
+        {
+          "kind": "rerank",
+          "n": 2,
+          "status": "ok"
+        }
+      ],
+      "stage": "tr-compile",
+      "stage_available": true,
+      "successful_item_seconds": {
+        "n": 20,
+        "p50": 476.7966,
+        "p95_nearest_rank": 1231.5748
+      }
+    },
+    "stage_wall_seconds": 11286.68390129201,
+    "successful_requests_elapsed_by_layer": {
+      "embedding_transport": {
+        "n": 180,
+        "p50_seconds": 0.0862605000147596,
+        "p95_nearest_rank_seconds": 0.548670874995878,
+        "sum_seconds": 34.34515695317532
+      },
+      "embedding_wrapper": {
+        "n": 178,
+        "p50_seconds": 0.1351122710184427,
+        "p95_nearest_rank_seconds": 0.6641181670129299,
+        "sum_seconds": 42.79146116808988
+      },
+      "model": {
+        "n": 326,
+        "p50_seconds": 29.300714479002636,
+        "p95_nearest_rank_seconds": 74.19401666600606,
+        "sum_seconds": 11232.017172239692
+      },
+      "rerank": {
+        "n": 2,
+        "p50_seconds": 0.18734977098938543,
+        "p95_nearest_rank_seconds": 0.227063874976011,
+        "sum_seconds": 0.37469954197877087
+      }
+    }
+  },
+  "compiled_minus_raw_paired_median_seconds_both_submitted": 4.314669728977606,
+  "full_coverage_sha256": {
+    "ontology": "45b6f55d45271ae4198903b4217831ca613a48b65598650c5000e0a37d4fbe07",
+    "raw": "f7ddc981b00c5bb148f308a00163fbd8212f91e49c9dca0788940eee0327b70c"
+  },
+  "metered_model_transport": false,
+  "model_digests": {
+    "embedding": "sha256:85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "generation": "sha256:e659f6ae5a1027f672bdf549b00260aad68c44863192a4a10aea1542e2c52a1b"
+  },
+  "pair_generation_coverage": {
+    "no_sql_to_no_sql": 6,
+    "no_sql_to_sql": 9,
+    "sql_to_no_sql": 5,
+    "sql_to_sql": 1014
+  },
+  "received_sql_by_arm": {
+    "ontology": 1023,
+    "raw": 1019
+  },
+  "schema": "aobench.turspider-local-workload.v1",
+  "scope": "Two accepted Turkish SQL generation arms and the intervening registered catalog compilation. All 1,034 assignments kept. Timings are observed sequential runtimes on one Mac.",
+  "shared_flight_prefix_verified": true,
+  "timing_interpretation": "HTTP embedding timing is separate from its round-trip wrapper and must not be added to it. Component time counts describe recorded elapsed work. Model inputs do not have complete token counters, and the records cannot isolate context length from host load or request variability."
+}

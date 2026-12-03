@@ -1,0 +1,207 @@
+{
+  "upstream_commit": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7",
+  "database": "card_games",
+  "sqlite_sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+  "method": "Read-only local replay with both Card Games tables in view. Pinned NVIDIA functions load and render tables, and choose join paths. An empty set of matched columns simulates a broad first table observation. No search ranking, model, or answer is replayed. The marked intervention removes exactly the multiverseId-to-id relationship from the in-memory join-path projection; it never alters either database or other catalog lookups.",
+  "column_limit": 25,
+  "observation_character_limit": 8000,
+  "raw": {
+    "cards_columns": 74,
+    "primary_keys": {
+      "cards": [
+        "id"
+      ],
+      "foreign_data": [
+        "id"
+      ]
+    },
+    "declared_foreign_data_to_cards": [
+      {
+        "source": "uuid",
+        "target": "uuid"
+      }
+    ],
+    "stored_cross_table_semantic_edges": [],
+    "unmatched_cards_full_block_targets": {},
+    "unmatched_cards_short_block_targets": {},
+    "unmatched_foreign_data_full_block_targets": {},
+    "direct_paths_from_foreign_data_in_native_iteration_order": [],
+    "context_replays": [
+      {
+        "suppress_only_multiverseId_default_in_memory": false,
+        "table_order": [
+          "cards",
+          "foreign_data"
+        ],
+        "rendered_lines": [],
+        "paths": []
+      },
+      {
+        "suppress_only_multiverseId_default_in_memory": false,
+        "table_order": [
+          "foreign_data",
+          "cards"
+        ],
+        "rendered_lines": [],
+        "paths": []
+      }
+    ],
+    "successful_read_only_queries": 14
+  },
+  "compiled": {
+    "cards_columns": 74,
+    "primary_keys": {
+      "cards": [
+        "id"
+      ],
+      "foreign_data": [
+        "id"
+      ]
+    },
+    "declared_foreign_data_to_cards": [
+      {
+        "source": "uuid",
+        "target": "uuid"
+      }
+    ],
+    "stored_cross_table_semantic_edges": [
+      {
+        "source_table": "cards",
+        "name": "mcmId",
+        "use_in_join_paths": false,
+        "target": "main.foreign_data.id"
+      },
+      {
+        "source_table": "cards",
+        "name": "mcmMetaId",
+        "use_in_join_paths": false,
+        "target": "main.foreign_data.id"
+      },
+      {
+        "source_table": "cards",
+        "name": "multiverseId",
+        "use_in_join_paths": true,
+        "target": "main.foreign_data.id"
+      },
+      {
+        "source_table": "foreign_data",
+        "name": "uuid",
+        "use_in_join_paths": true,
+        "target": "main.cards.uuid"
+      }
+    ],
+    "unmatched_cards_full_block_targets": {
+      "mcmId": "main.foreign_data.id",
+      "mcmMetaId": "main.foreign_data.id",
+      "multiverseId": "main.foreign_data.id"
+    },
+    "unmatched_cards_short_block_targets": {
+      "mcmId": "main.foreign_data.id",
+      "mcmMetaId": "main.foreign_data.id",
+      "multiverseId": "main.foreign_data.id"
+    },
+    "unmatched_foreign_data_full_block_targets": {
+      "uuid": "main.cards.uuid"
+    },
+    "direct_paths_from_foreign_data_in_native_iteration_order": [
+      [
+        "foreign_data.id",
+        "cards.multiverseId"
+      ],
+      [
+        "foreign_data.uuid",
+        "cards.uuid"
+      ]
+    ],
+    "context_replays": [
+      {
+        "suppress_only_multiverseId_default_in_memory": false,
+        "table_order": [
+          "cards",
+          "foreign_data"
+        ],
+        "rendered_lines": [
+          "JOIN main.cards ↔ main.foreign_data: main.cards.multiverseId = main.foreign_data.id"
+        ],
+        "paths": [
+          {
+            "path": [
+              {
+                "source_database": "card_games",
+                "source_schema": "main",
+                "source_table": "cards",
+                "source_column": "multiverseId",
+                "target_database": "card_games",
+                "target_schema": "main",
+                "target_table": "foreign_data",
+                "target_column": "id"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "suppress_only_multiverseId_default_in_memory": false,
+        "table_order": [
+          "foreign_data",
+          "cards"
+        ],
+        "rendered_lines": [
+          "JOIN main.foreign_data ↔ main.cards: main.foreign_data.id = main.cards.multiverseId"
+        ],
+        "paths": [
+          {
+            "path": [
+              {
+                "source_database": "card_games",
+                "source_schema": "main",
+                "source_table": "foreign_data",
+                "source_column": "id",
+                "target_database": "card_games",
+                "target_schema": "main",
+                "target_table": "cards",
+                "target_column": "multiverseId"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "suppress_only_multiverseId_default_in_memory": true,
+        "table_order": [
+          "cards",
+          "foreign_data"
+        ],
+        "rendered_lines": [],
+        "paths": []
+      },
+      {
+        "suppress_only_multiverseId_default_in_memory": true,
+        "table_order": [
+          "foreign_data",
+          "cards"
+        ],
+        "rendered_lines": [
+          "JOIN main.foreign_data ↔ main.cards: main.foreign_data.uuid = main.cards.uuid"
+        ],
+        "paths": [
+          {
+            "path": [
+              {
+                "source_database": "card_games",
+                "source_schema": "main",
+                "source_table": "foreign_data",
+                "source_column": "uuid",
+                "target_database": "card_games",
+                "target_schema": "main",
+                "target_table": "cards",
+                "target_column": "uuid"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "successful_read_only_queries": 28
+  }
+}

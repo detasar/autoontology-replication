@@ -1,0 +1,51 @@
+{
+  "study_stage": "preflight",
+  "benchmark_scores_observed": 0,
+  "instrument_candidate_sha256": "a5c0c04a53f69221f4a1e661be96efbd698eb27ddf92df794f2394acaab4f87f",
+  "offline_checks": {
+    "unit_tests": 33,
+    "exit_code": 0,
+    "diff_check_exit_code": 0
+  },
+  "independent_review": {
+    "model": "OpenAI GPT-6.2 Astra",
+    "session": "sql_escalation_review",
+    "scope": "dedicated PostgreSQL with identical host and listener port, separate physical catalogs",
+    "assessment": "conditional pass, live conditions verified",
+    "primary_route": "Sonnet unavailable at existing OpenRouter credit"
+  },
+  "runtime": {
+    "direct_loopback_host_port": 64327,
+    "observed_server_port": 64327,
+    "postgresql": "17.11",
+    "pgvector": "0.8.7",
+    "embedding": "EmbeddingGemma 768D",
+    "primary_generation": "gpt-6.1-sol low",
+    "api_model_listing_http": 200
+  },
+  "synthetic_sql": {
+    "raw": {
+      "planned": 2,
+      "correct": 2,
+      "status": "COMPLETE",
+      "predictions_sha256": "7cb99baf2c2292e01171fe0277785f8cc587f9b4bb5011194922442109882bbd"
+    },
+    "ontology": {
+      "planned": 2,
+      "correct": 2,
+      "status": "COMPLETE",
+      "predictions_sha256": "a38cc5dc49a4e2f14a5a8ef96f179eece3c75ea259f97b4009c2be7c843a1133"
+    }
+  },
+  "bird_source_catalog": {
+    "completed_databases": 11,
+    "planned_databases": 11,
+    "condition": "raw catalog setup"
+  },
+  "bird_reference_replay": {
+    "queries": 500,
+    "nonempty": 500,
+    "errors": 0,
+    "edition": "Harbor Mini-Dev 1024"
+  }
+}

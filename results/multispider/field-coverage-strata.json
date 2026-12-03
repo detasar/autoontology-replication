@@ -1,0 +1,226 @@
+{
+  "analysis_scope": "These are strata defined from author reference inputs and the frozen compiled catalog. Their accuracy differences are descriptive and include schema and question mix.",
+  "field_reference_sha256": "1577f997251c8650dd7d0d6fb6188b2b40c3a38d7d793c98c5ada2062d8c9576",
+  "groups": {
+    "all_named_fields_have_direct_labels": {
+      "assigned": 466,
+      "assigned_pair": {
+        "bootstrap_95": [
+          0.0021320827473574376,
+          0.03969788375314775
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 19,
+        "control": 0.7618025751072961,
+        "delta": 0.02145922746781116,
+        "leave_one_cluster_out": [
+          0.017412935323383085,
+          0.02830188679245283
+        ],
+        "n": 466,
+        "seed": 20261127,
+        "treatment": 0.7832618025751072
+      },
+      "common_evaluation_pair": {
+        "bootstrap_95": [
+          0.0021320827473574376,
+          0.03969788375314775
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 19,
+        "control": 0.7618025751072961,
+        "delta": 0.02145922746781116,
+        "leave_one_cluster_out": [
+          0.017412935323383085,
+          0.02830188679245283
+        ],
+        "n": 466,
+        "seed": 20261127,
+        "treatment": 0.7832618025751072
+      },
+      "common_evaluation_transitions": {
+        "gain": 18,
+        "loss": 8,
+        "tie": 440
+      },
+      "status_counts": {
+        "control": {
+          "correct": 355,
+          "result_mismatch": 111
+        },
+        "treatment": {
+          "correct": 365,
+          "result_mismatch": 101
+        }
+      },
+      "valid_reference": 466
+    },
+    "named_field_on_table_without_own_term": {
+      "assigned": 74,
+      "assigned_pair": {
+        "bootstrap_95": [
+          -0.047619047619047616,
+          0.08333333333333333
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 4,
+        "control": 0.6891891891891891,
+        "delta": -0.013513513513513514,
+        "leave_one_cluster_out": [
+          -0.029411764705882353,
+          0.02631578947368421
+        ],
+        "n": 74,
+        "seed": 20261127,
+        "treatment": 0.6756756756756757
+      },
+      "common_evaluation_pair": {
+        "bootstrap_95": [
+          -0.047619047619047616,
+          0.08333333333333333
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 4,
+        "control": 0.6891891891891891,
+        "delta": -0.013513513513513514,
+        "leave_one_cluster_out": [
+          -0.029411764705882353,
+          0.02631578947368421
+        ],
+        "n": 74,
+        "seed": 20261127,
+        "treatment": 0.6756756756756757
+      },
+      "common_evaluation_transitions": {
+        "gain": 6,
+        "loss": 7,
+        "tie": 61
+      },
+      "status_counts": {
+        "control": {
+          "correct": 51,
+          "result_mismatch": 23
+        },
+        "treatment": {
+          "correct": 50,
+          "result_mismatch": 24
+        }
+      },
+      "valid_reference": 74
+    },
+    "only_empty_column_table_reads": {
+      "assigned": 40,
+      "assigned_pair": {
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 14,
+        "control": 0.975,
+        "delta": 0.0,
+        "leave_one_cluster_out": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "seed": 20261127,
+        "treatment": 0.975
+      },
+      "common_evaluation_pair": {
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 14,
+        "control": 0.975,
+        "delta": 0.0,
+        "leave_one_cluster_out": [
+          0.0,
+          0.0
+        ],
+        "n": 40,
+        "seed": 20261127,
+        "treatment": 0.975
+      },
+      "common_evaluation_transitions": {
+        "gain": 0,
+        "loss": 0,
+        "tie": 40
+      },
+      "status_counts": {
+        "control": {
+          "correct": 39,
+          "result_mismatch": 1
+        },
+        "treatment": {
+          "correct": 39,
+          "result_mismatch": 1
+        }
+      },
+      "valid_reference": 40
+    },
+    "unnamed_field_on_mapped_table": {
+      "assigned": 454,
+      "assigned_pair": {
+        "bootstrap_95": [
+          -0.12409386706831962,
+          0.04987531172069826
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 18,
+        "control": 0.6475770925110133,
+        "delta": -0.01762114537444934,
+        "leave_one_cluster_out": [
+          -0.03571428571428571,
+          0.026829268292682926
+        ],
+        "n": 454,
+        "seed": 20261127,
+        "treatment": 0.6299559471365639
+      },
+      "common_evaluation_pair": {
+        "bootstrap_95": [
+          -0.12409386706831962,
+          0.04987531172069826
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 18,
+        "control": 0.6475770925110133,
+        "delta": -0.01762114537444934,
+        "leave_one_cluster_out": [
+          -0.03571428571428571,
+          0.026829268292682926
+        ],
+        "n": 454,
+        "seed": 20261127,
+        "treatment": 0.6299559471365639
+      },
+      "common_evaluation_transitions": {
+        "gain": 27,
+        "loss": 35,
+        "tie": 392
+      },
+      "status_counts": {
+        "control": {
+          "correct": 294,
+          "invalid_sql": 1,
+          "result_mismatch": 159
+        },
+        "treatment": {
+          "correct": 286,
+          "result_mismatch": 168
+        }
+      },
+      "valid_reference": 454
+    }
+  },
+  "metric": "single_DB_unordered_set_execution_match",
+  "paired_sha256": "80592b61687c779b8700fbf0eb3feb25fd72bad17fde779f3a58f14af3492983",
+  "schema": "multispider-score-by-reference-field-coverage-v1",
+  "score_sha256": {
+    "ontology": "ff900198aa93403786aabec10f6d365ad5cdcd8bd9915a422d874a7a71dc08c9",
+    "raw": "2f7d4a42b8407174998afaf673a61d5a32bf869a5df0b85b4b6add22679235b3"
+  }
+}

@@ -1,0 +1,1789 @@
+{
+  "aligned_catalog_and_reference_field_coverage": {
+    "aligned_fields": 439,
+    "catalog_endpoints_sha256": {
+      "es": "5600365e85e7c22345875d96c051fa99e57ba86875a87a287c5978505ca03a22",
+      "tr": "4330ac9faa933858f16f16aa518f7820b4d971aa985fe966f578a9039531b87c"
+    },
+    "examples_on_fields_declared_as_sources_in_only_the_other_edition": {
+      "es": [],
+      "tr": [
+        {
+          "column_label": "Course Number",
+          "db": "ders_öğret",
+          "field_name": "Ders_No",
+          "table_name": "ders_düzenlemesi"
+        },
+        {
+          "column_label": "Teacher Number",
+          "db": "ders_öğret",
+          "field_name": "Öğretmen_No",
+          "table_name": "ders_düzenlemesi"
+        },
+        {
+          "column_label": "Treatment Type Code",
+          "db": "köpek_kulübeleri",
+          "field_name": "tedavi_tipi_kodu",
+          "table_name": "Tedaviler"
+        },
+        {
+          "column_label": "Friend Number",
+          "db": "ağ_1",
+          "field_name": "arkadaş_no",
+          "table_name": "Arkadaş"
+        },
+        {
+          "column_label": "Student Number",
+          "db": "ağ_1",
+          "field_name": "öğrenci_no",
+          "table_name": "Arkadaş"
+        },
+        {
+          "column_label": "Like Number",
+          "db": "ağ_1",
+          "field_name": "beğeni_no",
+          "table_name": "Beğeniler"
+        },
+        {
+          "column_label": "Student Number",
+          "db": "ağ_1",
+          "field_name": "öğrenci_no",
+          "table_name": "Beğeniler"
+        },
+        {
+          "column_label": "Country Code",
+          "db": "dünya_1",
+          "field_name": "ÜlkeKodu",
+          "table_name": "ülkedili"
+        },
+        {
+          "column_label": "Loser Player Number",
+          "db": "ktb_1",
+          "field_name": "kaybeden_no",
+          "table_name": "maçlar"
+        },
+        {
+          "column_label": "Winner Player Number",
+          "db": "ktb_1",
+          "field_name": "kazanan_no",
+          "table_name": "maçlar"
+        }
+      ]
+    },
+    "frozen_catalogs_sha256": {
+      "es": "60593867166e2feb7c6137e51a61c34abe2c113992299ce70189bb7eb4473520",
+      "tr": "a0f9f4e0c2208bf46389a4bded67c8a426cca234882f3972f93d2f4ec4b9ba06"
+    },
+    "language_only_labels_by_declared_fk_source": {
+      "es": {},
+      "tr": {
+        "declared_source_spanish=no__turkish=no": 1,
+        "declared_source_spanish=yes__turkish=no": 10,
+        "declared_source_spanish=yes__turkish=yes": 1
+      }
+    },
+    "other_two_additional_turkish_label_fields": [
+      {
+        "field": {
+          "column_label": "Capital City",
+          "db": "dünya_1",
+          "field_name": "Başkent",
+          "table_name": "ülke"
+        },
+        "original_spanish_ordinal_field": [
+          "world_1",
+          "COUNTRY",
+          "CAPITAL"
+        ]
+      },
+      {
+        "field": {
+          "column_label": "Concert Number",
+          "db": "konser_şarkıcı",
+          "field_name": "konser_no",
+          "table_name": "konserdeki_şarkıcı"
+        },
+        "original_spanish_ordinal_field": [
+          "concert_singer",
+          "SINGER_IN_CONCERT",
+          "CONCERT_ID"
+        ]
+      }
+    ],
+    "physical_alignment_sha256": "326a13beac284fd7fc8e78b19546a0ab65226b69ebc59bf229565b84a88e0c41",
+    "reference_label_coverage_if_only_shared_labels_are_available": {
+      "counts": {
+        "all_named_fields_have_direct_labels_with_shared_labels_only": 466,
+        "all_named_fields_have_direct_labels_with_turkish_labels": 572,
+        "all_named_fields_labeled_and_reads_any_of_the_ten_lost_declared_sources": 104,
+        "reads_a_labeled_source_with_one_of_ten_removed_declarations": 112,
+        "reads_any_additional_turkish_label": 116,
+        "reads_any_additional_turkish_label_and_all_fields_labeled": 106
+      },
+      "scope": "Read the same 1,034 unmodified Turkish reference queries and compare their field reads against both label sets. Held catalog coverage check only."
+    },
+    "scope": "Catalog direct labels and preserved source foreign-key roles aligned by physical field ordinal; no model answers used.",
+    "summary": {
+      "es_only_labels": 0,
+      "label_in_neither_edition": 52,
+      "labels": {
+        "es": 375,
+        "tr": 387
+      },
+      "labels_at_declared_source_fields": {
+        "es": 0,
+        "tr": 1
+      },
+      "labels_at_semantic_relationship_source_fields": {
+        "es": 0,
+        "tr": 0
+      },
+      "overlap": 375,
+      "tr_only_labels": 12
+    },
+    "turkish_reference_field_census": {
+      "catalog_profiles_sha256": "e3be12dc9f821af4e809a73cbf4e2e2bd50cb7f783d1dfc684b2362711e775b5",
+      "cohort_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+      "exact_reference_read_audit_sha256": [
+        "3ddbb5764958c254f595989cf097242ffd299dd9a140f0ba40736ad72917dc1d",
+        "edf0d6441cc0e5e82affefdbe80112986218ff9b3417237a1ff36a35167ce3ee"
+      ],
+      "gold_sql_sha256": "2d1889c3f193debc121cea08244ad502e4ed1dbfd3cccb380207a1ead29d1e2d",
+      "helpers_sha256": {
+        "fk_addresses": "132cd2adfe415abe2a447698dd63bcc21b5ed1a22304d58410fe7b3fd0551e22",
+        "planner": "633b062f77855d603d5720214a29af29b34d4723005c7d95e56c6e4be3b3b8ed"
+      },
+      "labeled_fields": 387,
+      "per_database_counts": {
+        "araba_1": {
+          "all_named_fields_have_direct_labels": 26,
+          "only_empty_column_table_reads": 4,
+          "questions_with_only_declared_fk_gaps": 62,
+          "unnamed_field_on_mapped_table": 62
+        },
+        "ağ_1": {
+          "all_named_fields_have_direct_labels": 54,
+          "only_empty_column_table_reads": 2,
+          "questions_with_only_declared_fk_gaps": 0
+        },
+        "cre_Doküman_Şablon_İşletme": {
+          "all_named_fields_have_direct_labels": 10,
+          "only_empty_column_table_reads": 6,
+          "questions_with_only_declared_fk_gaps": 68,
+          "unnamed_field_on_mapped_table": 68
+        },
+        "ders_öğret": {
+          "all_named_fields_have_direct_labels": 28,
+          "only_empty_column_table_reads": 2,
+          "questions_with_only_declared_fk_gaps": 0
+        },
+        "dünya_1": {
+          "all_named_fields_have_direct_labels": 112,
+          "questions_with_only_declared_fk_gaps": 0,
+          "unnamed_field_on_mapped_table": 8
+        },
+        "eleman_işe_alım_değerlendirme": {
+          "all_named_fields_have_direct_labels": 22,
+          "only_empty_column_table_reads": 2,
+          "questions_with_only_declared_fk_gaps": 14,
+          "unnamed_field_on_mapped_table": 14
+        },
+        "evcil_hayvanlar_1": {
+          "all_named_fields_have_direct_labels": 16,
+          "named_field_on_table_without_own_term": 26,
+          "questions_with_only_declared_fk_gaps": 26
+        },
+        "gayrimenkuller": {
+          "only_empty_column_table_reads": 1,
+          "questions_with_only_declared_fk_gaps": 3,
+          "unnamed_field_on_mapped_table": 3
+        },
+        "konser_şarkıcı": {
+          "all_named_fields_have_direct_labels": 27,
+          "only_empty_column_table_reads": 2,
+          "questions_with_only_declared_fk_gaps": 16,
+          "unnamed_field_on_mapped_table": 16
+        },
+        "ktb_1": {
+          "all_named_fields_have_direct_labels": 52,
+          "only_empty_column_table_reads": 4,
+          "questions_with_only_declared_fk_gaps": 0,
+          "unnamed_field_on_mapped_table": 6
+        },
+        "köpek_kulübeleri": {
+          "all_named_fields_have_direct_labels": 34,
+          "questions_with_only_declared_fk_gaps": 16,
+          "unnamed_field_on_mapped_table": 48
+        },
+        "muharebe_ölüm": {
+          "all_named_fields_have_direct_labels": 9,
+          "questions_with_only_declared_fk_gaps": 7,
+          "unnamed_field_on_mapped_table": 7
+        },
+        "müze_ziyareti": {
+          "all_named_fields_have_direct_labels": 10,
+          "questions_with_only_declared_fk_gaps": 8,
+          "unnamed_field_on_mapped_table": 8
+        },
+        "orkestra": {
+          "all_named_fields_have_direct_labels": 26,
+          "only_empty_column_table_reads": 2,
+          "questions_with_only_declared_fk_gaps": 12,
+          "unnamed_field_on_mapped_table": 12
+        },
+        "poker_oyuncusu": {
+          "all_named_fields_have_direct_labels": 22,
+          "only_empty_column_table_reads": 2,
+          "questions_with_only_declared_fk_gaps": 16,
+          "unnamed_field_on_mapped_table": 16
+        },
+        "seçmen_1": {
+          "all_named_fields_have_direct_labels": 4,
+          "only_empty_column_table_reads": 1,
+          "questions_with_only_declared_fk_gaps": 10,
+          "unnamed_field_on_mapped_table": 10
+        },
+        "tvprogramı": {
+          "all_named_fields_have_direct_labels": 42,
+          "questions_with_only_declared_fk_gaps": 20,
+          "unnamed_field_on_mapped_table": 20
+        },
+        "uçuş_2": {
+          "all_named_fields_have_direct_labels": 30,
+          "only_empty_column_table_reads": 6,
+          "questions_with_only_declared_fk_gaps": 44,
+          "unnamed_field_on_mapped_table": 44
+        },
+        "öğrenci_transkript_takip": {
+          "all_named_fields_have_direct_labels": 30,
+          "named_field_on_table_without_own_term": 6,
+          "only_empty_column_table_reads": 4,
+          "questions_with_only_declared_fk_gaps": 44,
+          "unnamed_field_on_mapped_table": 38
+        },
+        "şarkıcı": {
+          "all_named_fields_have_direct_labels": 18,
+          "only_empty_column_table_reads": 2,
+          "questions_with_only_declared_fk_gaps": 10,
+          "unnamed_field_on_mapped_table": 10
+        }
+      },
+      "physical_fields": 439,
+      "reference_group_counts": {
+        "all_named_fields_have_direct_labels": 572,
+        "named_field_on_table_without_own_term": 32,
+        "only_empty_column_table_reads": 40,
+        "questions_with_only_declared_fk_gaps": 376,
+        "unnamed_field_on_mapped_table": 390
+      },
+      "scope": "Published Turkish reference SQL and frozen catalog fields. Query preparation records which physical names are read. It does not record what an agent saw.",
+      "source_database_hashes": {
+        "araba_1": "cd84c45e0101bcd0eccc1acaddb9ebe6be2896499c647bc6f1e7e43c8b965e16",
+        "ağ_1": "c1249bafd587d5aac5629009c82b05094ef1137aceb064fb11d7593cb532f4a3",
+        "cre_Doküman_Şablon_İşletme": "eeed761822796bb66d85470e30132f57c9ddd9dccf69cbd15143f68dd7cf125e",
+        "ders_öğret": "3c9866fab80072b3d25c0608cabcb18cac27afe6987f803a32cbeb2eb0dd3ca2",
+        "dünya_1": "59f058013535690e4d5f8313ef3f1c23025f0026d03efe3a791575257c20897e",
+        "eleman_işe_alım_değerlendirme": "09cc1e48c70b089db0b992c7241fcbb1b9ec4461b8423976a8e95b46ccd57074",
+        "evcil_hayvanlar_1": "ae22eb93717e20c153db2365bd0332af92f009159d1f7f5fcde177b2a095d2d0",
+        "gayrimenkuller": "ff526a52151aef46ae4bca05f0a4470d529a052ccf0dbb857265389dbbe6855d",
+        "konser_şarkıcı": "06eb0e77d2d6721423cdaa898a714f3dd852d13f394087665e79cfa34dece072",
+        "ktb_1": "e0361e930180fe86811e5e984bff967602d2a8b6e666583bb7ac86a82eb600c8",
+        "köpek_kulübeleri": "2dddb2cf4ca0479002517f8a1d00ab4281349196734432ac4fa5f556aaa330e9",
+        "muharebe_ölüm": "e4db1950e72b782ff3e77d6d077a6e70cd0cab455d4afd6a8b6373089072c5bf",
+        "müze_ziyareti": "9b4acf8e37cd540b9d7e163efa1a4088696ea3ab7b1d237c2fb58004d164c9f3",
+        "orkestra": "6403812ff6aace1a2751ffde0c2a03ad0811cde73a06ae8a73aa7fb7242693c0",
+        "poker_oyuncusu": "72d1c7a5646c03179f7dec37515a50ddb17277bb5a1a9f10ee4f20494d0c81ee",
+        "seçmen_1": "daecbd4fb78cf919363f4e35280e7db6c45710848ee54fb352d1fbeea0ae4baf",
+        "tvprogramı": "3e4a8ca324560bab6d07f50dc27a839ceaf33a50f6d086ccccb7cfcb65d4d3fa",
+        "uçuş_2": "48074c278f0888cc60ba1ccfde796040d8eb9cbbbba2c0794882478adcd3f200",
+        "öğrenci_transkript_takip": "6889f071a6553b88b7aa726e2fb052392cf1664dbbfcffc3376ca81849c4ec67",
+        "şarkıcı": "77e50b02b1087fd95605a2910ecf777b891d42235c812b5324f4e1d888891185"
+      },
+      "sqlite_versions_matching_all_preparation_reads": [
+        "3.53.1",
+        "3.51.0"
+      ],
+      "tables_with_terms": 78,
+      "unlabeled_on_term_tables": 48,
+      "unlabeled_on_termless_tables": 4
+    }
+  },
+  "default_role_native_replays": {
+    "field_alignment_sha256": "326a13beac284fd7fc8e78b19546a0ab65226b69ebc59bf229565b84a88e0c41",
+    "live_compiled_source_relationship_contrast_sha256": "a0a40105762cfb5c326e3aeee795936b5c25a276f228fb6e6ed9d90393624a67",
+    "pinned_upstream_commit": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7",
+    "reports": {
+      "flight_2": {
+        "es": {
+          "SQLite_joins": {
+            "DestAirport": {
+              "exact_default_join_rows_named_ASY": 0,
+              "exact_join_rows": 0,
+              "source_rows_named_ASY_after_trim": 19,
+              "source_rows_with_one_exact_target": 0,
+              "trim_both_join_rows": 1200,
+              "trimmed_join_rows_named_ASY": 19
+            },
+            "SourceAirport": {
+              "exact_default_join_rows_named_ASY": 0,
+              "exact_join_rows": 0,
+              "source_rows_named_ASY_after_trim": 19,
+              "source_rows_with_one_exact_target": 0,
+              "trim_both_join_rows": 1200,
+              "trimmed_join_rows_named_ASY": 19
+            }
+          },
+          "distinct_rows_in_child_table": 1200,
+          "function_exposure": "Native two-table renderer was given the same exact table pair in both orders.",
+          "native_join_lines": [
+            {
+              "join_line": "JOIN main.flights ↔ main.airports: main.flights.DestAirport = main.airports.AirportCode",
+              "table_order": [
+                "flights",
+                "airports"
+              ]
+            },
+            {
+              "join_line": "JOIN main.airports ↔ main.flights: main.airports.AirportCode = main.flights.DestAirport",
+              "table_order": [
+                "airports",
+                "flights"
+              ]
+            }
+          ],
+          "read_only_catalog_calls": 14,
+          "selected_default_role_physical_column": "DestAirport",
+          "source_db": "flight_2",
+          "source_sha256": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af",
+          "target_references": {
+            "DestAirport": {
+              "description_exact": "Provides the unique three-letter identifier for the airport, used to identify source and destination airports in flight records.",
+              "target": "main.airports.AirportCode"
+            },
+            "SourceAirport": {
+              "description_exact": "Provides the unique three-letter identifier for the airport, used to identify source and destination airports in flight records.",
+              "target": "main.airports.AirportCode"
+            }
+          },
+          "two_nonnull_role_keys_differ_on_source_rows": 1200
+        },
+        "tr": {
+          "SQLite_joins": {
+            "kalkış_limanı": {
+              "exact_default_join_rows_named_ASY": 19,
+              "exact_join_rows": 1200,
+              "source_rows_named_ASY_after_trim": 19,
+              "source_rows_with_one_exact_target": 1200,
+              "trim_both_join_rows": 1200,
+              "trimmed_join_rows_named_ASY": 19
+            },
+            "varış_limanı": {
+              "exact_default_join_rows_named_ASY": 19,
+              "exact_join_rows": 1200,
+              "source_rows_named_ASY_after_trim": 19,
+              "source_rows_with_one_exact_target": 1200,
+              "trim_both_join_rows": 1200,
+              "trimmed_join_rows_named_ASY": 19
+            }
+          },
+          "distinct_rows_in_child_table": 1200,
+          "function_exposure": "Native two-table renderer was given the same exact table pair in both orders.",
+          "native_join_lines": [
+            {
+              "join_line": "JOIN main.uçuşlar ↔ main.havaalanları: main.uçuşlar.kalkış_limanı = main.havaalanları.havaalanı_kodu",
+              "table_order": [
+                "uçuşlar",
+                "havaalanları"
+              ]
+            },
+            {
+              "join_line": "JOIN main.havaalanları ↔ main.uçuşlar: main.havaalanları.havaalanı_kodu = main.uçuşlar.kalkış_limanı",
+              "table_order": [
+                "havaalanları",
+                "uçuşlar"
+              ]
+            }
+          ],
+          "read_only_catalog_calls": 14,
+          "selected_default_role_physical_column": "kalkış_limanı",
+          "source_db": "uçuş_2",
+          "source_sha256": "48074c278f0888cc60ba1ccfde796040d8eb9cbbbba2c0794882478adcd3f200",
+          "target_references": {
+            "kalkış_limanı": {
+              "description_exact": "Identifies the specific airport using its IATA or ICAO code, which is referenced by flight departure and arrival locations.",
+              "target": "main.havaalanları.havaalanı_kodu"
+            },
+            "varış_limanı": {
+              "description_exact": "Identifies the specific airport using its IATA or ICAO code, which is referenced by flight departure and arrival locations.",
+              "target": "main.havaalanları.havaalanı_kodu"
+            }
+          },
+          "two_nonnull_role_keys_differ_on_source_rows": 1200
+        }
+      },
+      "student_transcripts_tracking": {
+        "es": {
+          "SQLite_joins": {
+            "current_address_id": {
+              "exact_join_rows": 15,
+              "source_rows_with_one_exact_target": 15,
+              "trim_both_join_rows": 15
+            },
+            "permanent_address_id": {
+              "exact_join_rows": 15,
+              "source_rows_with_one_exact_target": 15,
+              "trim_both_join_rows": 15
+            }
+          },
+          "distinct_rows_in_child_table": 15,
+          "function_exposure": "Native two-table renderer was given the same exact table pair in both orders.",
+          "native_join_lines": [
+            {
+              "join_line": "JOIN main.Students ↔ main.Addresses: main.Students.current_address_id = main.Addresses.address_id",
+              "table_order": [
+                "Students",
+                "Addresses"
+              ]
+            },
+            {
+              "join_line": "JOIN main.Addresses ↔ main.Students: main.Addresses.address_id = main.Students.current_address_id",
+              "table_order": [
+                "Addresses",
+                "Students"
+              ]
+            }
+          ],
+          "read_only_catalog_calls": 14,
+          "selected_default_role_physical_column": "current_address_id",
+          "source_db": "student_transcripts_tracking",
+          "source_sha256": "5a1f4928a1fd36f6edb31c4f054203b2e2fab6b18e5951c4f5633628f82a8e56",
+          "target_references": {
+            "current_address_id": {
+              "description_exact": "Uniquely identifies a physical mailing or shipping location, serving as the reference for student current and permanent addresses.",
+              "target": "main.Addresses.address_id"
+            },
+            "permanent_address_id": {
+              "description_exact": "Uniquely identifies a physical mailing or shipping location, serving as the reference for student current and permanent addresses.",
+              "target": "main.Addresses.address_id"
+            }
+          },
+          "two_nonnull_role_keys_differ_on_source_rows": 14
+        },
+        "tr": {
+          "SQLite_joins": {
+            "ikametgah_no": {
+              "exact_join_rows": 15,
+              "source_rows_with_one_exact_target": 15,
+              "trim_both_join_rows": 15
+            },
+            "oturma_yeri_no": {
+              "exact_join_rows": 15,
+              "source_rows_with_one_exact_target": 15,
+              "trim_both_join_rows": 15
+            }
+          },
+          "distinct_rows_in_child_table": 15,
+          "function_exposure": "Native two-table renderer was given the same exact table pair in both orders.",
+          "native_join_lines": [
+            {
+              "join_line": "JOIN main.öğrenciler ↔ main.Adresler: main.öğrenciler.ikametgah_no = main.Adresler.adres_no",
+              "table_order": [
+                "öğrenciler",
+                "Adresler"
+              ]
+            },
+            {
+              "join_line": "JOIN main.Adresler ↔ main.öğrenciler: main.Adresler.adres_no = main.öğrenciler.ikametgah_no",
+              "table_order": [
+                "Adresler",
+                "öğrenciler"
+              ]
+            }
+          ],
+          "read_only_catalog_calls": 14,
+          "selected_default_role_physical_column": "ikametgah_no",
+          "source_db": "öğrenci_transkript_takip",
+          "source_sha256": "6889f071a6553b88b7aa726e2fb052392cf1664dbbfcffc3376ca81849c4ec67",
+          "target_references": {
+            "ikametgah_no": {
+              "description_exact": "Uniquely identifies a physical mailing or shipping location, serving as the reference for student residence and domicile records.",
+              "target": "main.Adresler.adres_no"
+            },
+            "oturma_yeri_no": {
+              "description_exact": "Uniquely identifies a physical mailing or shipping location, serving as the reference for student residence and domicile records.",
+              "target": "main.Adresler.adres_no"
+            }
+          },
+          "two_nonnull_role_keys_differ_on_source_rows": 14
+        }
+      }
+    },
+    "scope": "Actual native join presentations on four accepted SQL catalogs and corresponding reads on two pairs of pinned SQLite files. Does not read historical model prompts or search trajectories.",
+    "sqlite_version": "3.53.1"
+  },
+  "flight_code_source_replay": {
+    "airport_code_multisets_match": true,
+    "database_alignments_sha256": "326a13beac284fd7fc8e78b19546a0ab65226b69ebc59bf229565b84a88e0c41",
+    "editions": {
+      "es": {
+        "airport_code_rows": 100,
+        "database": "flight_2",
+        "official_question_id": "MultiSpider:216:es",
+        "reference_scalar": 0,
+        "reference_sql_sha256": "0624d6dfdefd05bafe64826dee94b56ee5c6e7688536044b08e5fc135ac4f575",
+        "rows_with_leading_space_by_role": {
+          "arrival": 1200,
+          "departure": 1200
+        },
+        "source_sha256": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af"
+      },
+      "tr": {
+        "airport_code_rows": 100,
+        "database": "uçuş_2",
+        "official_question_id": "TURSpider:216:tr",
+        "reference_scalar": 1,
+        "reference_sql_sha256": "4d52a010b41ea43f8e97ffb4828d5cc08219f54996b8684ae872cde7bf300520",
+        "rows_with_leading_space_by_role": {
+          "arrival": 0,
+          "departure": 0
+        },
+        "source_sha256": "48074c278f0888cc60ba1ccfde796040d8eb9cbbbba2c0794882478adcd3f200"
+      }
+    },
+    "flight_rows_each": 1200,
+    "flight_rows_match_after_trimming_spanish_codes": true,
+    "flight_rows_match_before_trim": false,
+    "scope": "Two exact language-edition SQLite files, ordered benchmark position 216, original references. Complete (carrier key, flight number, departure code, arrival code) typed row multisets compared before and after trimming spaces in the Spanish flight codes. No model episode inspected.",
+    "sqlite_version": "3.53.1"
+  },
+  "independent_bridge_validation": {
+    "react_retrieval": {
+      "condition": "The meaning search returned an empty list in place of embedding inference. The actual catalog name search, candidate expansion, rendering and table-visibility bookkeeping ran.",
+      "kinds": [
+        "definition"
+      ],
+      "observation_characters": 2702,
+      "original_sql_visible_verbatim": true,
+      "purpose": "sql",
+      "query": "Transcript Course Enrollments",
+      "sql_characters": 336,
+      "tables_marked_shown": [
+        [
+          "main",
+          "transkript_içeriği"
+        ],
+        [
+          "main",
+          "transkriptler"
+        ],
+        [
+          "main",
+          "öğrenci_kayıt_dersler"
+        ]
+      ],
+      "tool": "_dispatch(retrieve)"
+    },
+    "react_submission": {
+      "controls": [
+        {
+          "additional_sql_runs": 1,
+          "message": "Not accepted. The database returned an error: near \"*\": syntax error",
+          "prior_sql_runs": 0,
+          "query": "original",
+          "static_problems": [],
+          "submitted": false
+        },
+        {
+          "additional_sql_runs": 1,
+          "message": "Accepted.",
+          "prior_sql_runs": 0,
+          "query": "minimal_wildcard_repair",
+          "static_problems": [],
+          "submitted_exact_text": true
+        },
+        {
+          "additional_sql_runs": 0,
+          "message": "Accepted without running it: no budget left for a query.",
+          "prior_sql_runs": 4,
+          "query": "original",
+          "static_problems": [],
+          "submitted_exact_text": true
+        }
+      ],
+      "registered_sql_cap": 4,
+      "sqlite_dialect_sanitizer_preserved_original": true,
+      "tool": "_dispatch(submit)"
+    },
+    "receipt": "Independent read-only Turkish bridge validator and ReAct tool replay",
+    "recorded_at_utc": "2026-12-01T17:53:17+00:00",
+    "route": "Separate GPT-6.2 Astra max session through existing Codex subscription",
+    "scope": {
+      "actual_item_exposure_or_score_effect_estimated": false,
+      "benchmark_answers_generated": 0,
+      "benchmark_answers_scored": 0,
+      "benchmark_questions_used": 0,
+      "database_access": "Read-only PostgreSQL session and immutable read-only SQLite connection.",
+      "model_inference_calls": 0,
+      "semantic_ranking_observed": false,
+      "units": "One accepted compiled catalog definition, one registered source database, controlled function replays."
+    },
+    "source": {
+      "catalog_fingerprint_as_registered": "f806bffd7dbf675a4ac542b0d650caf40db6a1e84e7f802b7369887f9887d8a5",
+      "cohort_manifest_file_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+      "db_id": "öğrenci_transkript_takip",
+      "native_replay_reference_file_sha256": "aec808aff4a341be3c7c302b798ea3a80274e4a71d5171730d4f061b1365fbc3",
+      "python": "3.12.13 (main, Aug  7 2026, 02:15:23) [Clang 22.1.3 ]",
+      "sqlglot": "30.17.0",
+      "sqlite": "3.53.1",
+      "sqlite_sha256": "6889f071a6553b88b7aa726e2fb052392cf1664dbbfcffc3376ca81849c4ec67",
+      "upstream_commit": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7"
+    },
+    "source_locations": {
+      "relative_to_benchmark_root": [
+        "aobench/native.py:230-248",
+        "aobench/native.py:274-284",
+        "aobench/sqlite.py:38-51",
+        "aobench/sqlite.py:96-107"
+      ],
+      "relative_to_pinned_upstream": {
+        "catalog_validation_and_original_storage": [
+          "auto_ontology/server/sql_attributes/service.py:189-195",
+          "auto_ontology/server/sql_attributes/service.py:258-281",
+          "auto_ontology/server/sql_attributes/service.py:109-120",
+          "auto_ontology/server/sql_utils.py:68-87",
+          "auto_ontology/catalog/sql_parse.py:170-200",
+          "auto_ontology/catalog/model/query.py:29-40"
+        ],
+        "proposal_to_create": [
+          "auto_ontology/semantic/bridge_tables.py:264-272"
+        ],
+        "qualification_and_data_order": [
+          "auto_ontology/catalog/parsers/sqlglot_extractor.py:605-609",
+          "auto_ontology/catalog/parsers/sqlglot_extractor.py:736-748",
+          "auto_ontology/catalog/parsers/sqlglot_extractor.py:211-220",
+          "auto_ontology/dal/datasources.py:239-252"
+        ],
+        "retrieval": [
+          "auto_ontology/dal/candidates.py:135-147",
+          "auto_ontology/dal/candidates.py:205-225",
+          "auto_ontology/retrieval/text_to_sql/react/catalog.py:237-248",
+          "auto_ontology/retrieval/text_to_sql/react/catalog.py:468-481",
+          "auto_ontology/retrieval/text_to_sql/react/catalog.py:669-681",
+          "auto_ontology/retrieval/text_to_sql/react/catalog.py:725-730",
+          "auto_ontology/retrieval/text_to_sql/react/catalog.py:748-764"
+        ],
+        "static_checks_and_submission": [
+          "auto_ontology/retrieval/text_to_sql/react/run_sql.py:213-216",
+          "auto_ontology/retrieval/text_to_sql/react/run_sql.py:269-283",
+          "auto_ontology/retrieval/text_to_sql/react/run_sql.py:374-383",
+          "auto_ontology/retrieval/text_to_sql/agents/sql_execution.py:50-54",
+          "auto_ontology/retrieval/text_to_sql/agents/sql_execution.py:130-148",
+          "auto_ontology/retrieval/text_to_sql/react/loop.py:127-154",
+          "auto_ontology/retrieval/text_to_sql/react/loop.py:244-261"
+        ]
+      }
+    },
+    "sqlite_execution": {
+      "comparison": {
+        "distinct_typed_tuples_each": 15,
+        "labels_equal_after_permutation": true,
+        "ordered_column_typed_row_multisets_equal": false,
+        "qualified_columns_in_repair_order_one_based": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          6
+        ],
+        "typed_row_multisets_equal_after_permutation": true
+      },
+      "minimal_wildcard_repair": {
+        "columns": 8,
+        "ordered_labels": [
+          "öğrenci_ders_no",
+          "transkript_no",
+          "transkript_no",
+          "transkript_tarihi",
+          "diğer_detaylar",
+          "öğrenci_dersler_no",
+          "ders_no",
+          "öğrenci_kayıt_no"
+        ],
+        "rows": 15,
+        "sql": "SELECT Transkript_içeriği.*, Transkriptler.*, öğrenci_Kayıt_Dersler.* FROM main.Transkript_içeriği JOIN main.Transkriptler ON main.Transkript_içeriği.transkript_no = main.Transkriptler.transkript_no JOIN main.öğrenci_Kayıt_Dersler ON main.Transkript_içeriği.öğrenci_ders_no = main.öğrenci_Kayıt_Dersler.öğrenci_dersler_no",
+        "utf8_sha256": "04d788061e4a6a915e14e6b821169531849dd05015a67cf3e610f84ee1419557"
+      },
+      "original": {
+        "error": "near \"*\": syntax error"
+      },
+      "plain_sqlglot_parse_and_serialize": {
+        "error": "near \"*\": syntax error",
+        "text_equals_original": true
+      },
+      "validator_qualified_ast": {
+        "capture_method": "Captured the result of the actual qualifier invoked by validate_sql and serialized that AST using its SQLite dialect.",
+        "columns": 8,
+        "ordered_labels": [
+          "öğrenci_ders_no",
+          "transkript_no",
+          "transkript_no",
+          "transkript_tarihi",
+          "diğer_detaylar",
+          "öğrenci_kayıt_no",
+          "öğrenci_dersler_no",
+          "ders_no"
+        ],
+        "rows": 15,
+        "sql": "SELECT \"transkript_içeriği\".\"öğrenci_ders_no\" AS \"öğrenci_ders_no\", \"transkript_içeriği\".\"transkript_no\" AS \"transkript_no\", \"transkriptler\".\"transkript_no\" AS \"transkript_no\", \"transkriptler\".\"transkript_tarihi\" AS \"transkript_tarihi\", \"transkriptler\".\"diğer_detaylar\" AS \"diğer_detaylar\", \"öğrenci_kayıt_dersler\".\"öğrenci_kayıt_no\" AS \"öğrenci_kayıt_no\", \"öğrenci_kayıt_dersler\".\"öğrenci_dersler_no\" AS \"öğrenci_dersler_no\", \"öğrenci_kayıt_dersler\".\"ders_no\" AS \"ders_no\" FROM \"main\".\"transkript_içeriği\" AS \"transkript_içeriği\" JOIN \"main\".\"transkriptler\" AS \"transkriptler\" ON \"transkript_içeriği\".\"transkript_no\" = \"transkriptler\".\"transkript_no\" JOIN \"main\".\"öğrenci_kayıt_dersler\" AS \"öğrenci_kayıt_dersler\" ON \"transkript_içeriği\".\"öğrenci_ders_no\" = \"öğrenci_kayıt_dersler\".\"öğrenci_dersler_no\"",
+        "utf8_sha256": "45944a65964ef3684cba1418d13f5a45bf838134188f0637685397843788171d"
+      }
+    },
+    "stored_definition": {
+      "characters": 336,
+      "expression": "SELECT main.Transkript_içeriği.*, main.Transkriptler.*, main.öğrenci_Kayıt_Dersler.* FROM main.Transkript_içeriği JOIN main.Transkriptler ON main.Transkript_içeriği.transkript_no = main.Transkriptler.transkript_no JOIN main.öğrenci_Kayıt_Dersler ON main.Transkript_içeriği.öğrenci_ders_no = main.öğrenci_Kayıt_Dersler.öğrenci_dersler_no",
+      "linked_sql_full_query_equals_expression": true,
+      "name": "Transcript Course Enrollments",
+      "owner": "Student Course Enrollment",
+      "source": "bridgeTable",
+      "stored_join_count": 2,
+      "utf8_sha256": "f1fd1736ce9e172aed594f03bea8938d18b67120c19ff57de043bdc76f091e6b"
+    },
+    "validator": {
+      "control_without_qualification": {
+        "joins": 2,
+        "linked_column_ids": 4,
+        "method": "Forced qualify to raise, invoking the pinned extractor's unqualified-AST fallback.",
+        "original_query_sql_preserved": true,
+        "tables": 3,
+        "validated": true
+      },
+      "joins": 2,
+      "linked_column_ids": 8,
+      "returned_expression_equals_original": true,
+      "source_sqlite_execution_in_validator": false,
+      "tables": 3,
+      "validate_sql_attribute_returned_valid": true,
+      "validate_sql_returned_query_sql_equals_original": true
+    }
+  },
+  "native_english_label_search": {
+    "arms": {
+      "compiled": {
+        "accepted_receipt_sha256": "f6b03e4782eb868d930df947e7cd89280a93f8c2022841fc0283133cc66096b4",
+        "disabled_embedding_branches_reached_each": 4,
+        "exact_attribute_bindings": [
+          {
+            "db": "konser_şarkıcı",
+            "field": "şarkı_ismi",
+            "schema": "main",
+            "table": "şarkıcı"
+          },
+          {
+            "db": "şarkıcı",
+            "field": "şarkı_isim",
+            "schema": "main",
+            "table": "şarkı"
+          }
+        ],
+        "look_at_dispatch_with_empty_args": "Unknown tool 'look_at'. Use retrieve, run_sql, submit.",
+        "probes": {
+          "concert_label": {
+            "args": {
+              "purpose": "sql",
+              "query": "Song Title"
+            },
+            "db_scope": "konser_şarkıcı",
+            "full_observation_chars": 2004,
+            "full_observation_sha256": "60b7549d26f5aeff80a7e6458d606b970de727668a6bf33c9d89292f5282c872",
+            "full_tables_rendered": [
+              [
+                "konser_şarkıcı",
+                "main",
+                "konser"
+              ],
+              [
+                "konser_şarkıcı",
+                "main",
+                "şarkıcı"
+              ]
+            ],
+            "literal_English_label_in_rendered_column_lines": false,
+            "matched_field_paths_in_rendered_tables": [
+              [
+                "konser_şarkıcı",
+                "main",
+                "konser",
+                "tema"
+              ],
+              [
+                "konser_şarkıcı",
+                "main",
+                "şarkıcı",
+                "şarkı_ismi"
+              ]
+            ],
+            "no_match_message": null,
+            "status": "found",
+            "target_field_display": {
+              "path": [
+                "konser_şarkıcı",
+                "main",
+                "şarkıcı",
+                "şarkı_ismi"
+              ],
+              "renderer_marks_query_match": true,
+              "visible_full_line_sha256": "3cafa6891bfd053caa2fa9a77350cfb222b4e9cd565b8ed35239be21744af6ae",
+              "visible_line_prefix_before_details": "şarkı_ismi TEXT ← matches the query"
+            }
+          },
+          "concert_literal_qualified": {
+            "args": {
+              "purpose": "sql",
+              "query": "şarkıcı.şarkı_ismi"
+            },
+            "db_scope": "konser_şarkıcı",
+            "full_observation_chars": 104,
+            "full_observation_sha256": "742951930471b3bd62133a3de3d32ed0fa189dc00b3432fa3b407fe169c3cc40",
+            "full_tables_rendered": [],
+            "literal_English_label_in_rendered_column_lines": false,
+            "matched_field_paths_in_rendered_tables": [],
+            "no_match_message": "No matches for 'şarkıcı.şarkı_ismi'. Try other words, an exact column or table name, or a broader query.",
+            "status": "no_matches",
+            "target_field_display": null
+          },
+          "concert_physical_name": {
+            "args": {
+              "purpose": "sql",
+              "query": "şarkı_ismi"
+            },
+            "db_scope": "konser_şarkıcı",
+            "full_observation_chars": 1058,
+            "full_observation_sha256": "cf2911e85900a9453de8055b9350a8a194e266af17392dc18f64502712e9e58e",
+            "full_tables_rendered": [
+              [
+                "konser_şarkıcı",
+                "main",
+                "şarkıcı"
+              ]
+            ],
+            "literal_English_label_in_rendered_column_lines": false,
+            "matched_field_paths_in_rendered_tables": [
+              [
+                "konser_şarkıcı",
+                "main",
+                "şarkıcı",
+                "şarkı_ismi"
+              ]
+            ],
+            "no_match_message": null,
+            "status": "found",
+            "target_field_display": {
+              "path": [
+                "konser_şarkıcı",
+                "main",
+                "şarkıcı",
+                "şarkı_ismi"
+              ],
+              "renderer_marks_query_match": true,
+              "visible_full_line_sha256": "3cafa6891bfd053caa2fa9a77350cfb222b4e9cd565b8ed35239be21744af6ae",
+              "visible_line_prefix_before_details": "şarkı_ismi TEXT ← matches the query"
+            }
+          },
+          "separate_database_label": {
+            "args": {
+              "purpose": "sql",
+              "query": "Song Title"
+            },
+            "db_scope": "şarkıcı",
+            "full_observation_chars": 928,
+            "full_observation_sha256": "1583425d3bd654b40969a99666e5b90de582aaebbbf5f0af1fad9cbd0d2e4083",
+            "full_tables_rendered": [
+              [
+                "şarkıcı",
+                "main",
+                "şarkı"
+              ]
+            ],
+            "literal_English_label_in_rendered_column_lines": false,
+            "matched_field_paths_in_rendered_tables": [
+              [
+                "şarkıcı",
+                "main",
+                "şarkı",
+                "şarkı_isim"
+              ]
+            ],
+            "no_match_message": null,
+            "status": "found",
+            "target_field_display": {
+              "path": [
+                "şarkıcı",
+                "main",
+                "şarkı",
+                "şarkı_isim"
+              ],
+              "renderer_marks_query_match": true,
+              "visible_full_line_sha256": "364bc96ab6713374263b696c1b141a65433b92f15cb85589012f21cdda1d9ea7",
+              "visible_line_prefix_before_details": "şarkı_isim TEXT ← matches the query"
+            }
+          }
+        },
+        "sql_mode_offered_tools": [
+          "retrieve",
+          "run_sql",
+          "submit"
+        ]
+      },
+      "raw": {
+        "accepted_receipt_sha256": "e83df6ef034e5c02c14decf424c2c2c2b0e7a4244998b4433217d14db83449f2",
+        "disabled_embedding_branches_reached_each": 4,
+        "exact_attribute_bindings": [],
+        "look_at_dispatch_with_empty_args": "Unknown tool 'look_at'. Use retrieve, run_sql, submit.",
+        "probes": {
+          "concert_label": {
+            "args": {
+              "purpose": "sql",
+              "query": "Song Title"
+            },
+            "db_scope": "konser_şarkıcı",
+            "full_observation_chars": 96,
+            "full_observation_sha256": "3c6355a3bd8bd9053e0cd6d0a71ccbb85932a80997e9b3b8b18745ba5034a598",
+            "full_tables_rendered": [],
+            "literal_English_label_in_rendered_column_lines": false,
+            "matched_field_paths_in_rendered_tables": [],
+            "no_match_message": "No matches for 'Song Title'. Try other words, an exact column or table name, or a broader query.",
+            "status": "no_matches",
+            "target_field_display": null
+          },
+          "concert_literal_qualified": {
+            "args": {
+              "purpose": "sql",
+              "query": "şarkıcı.şarkı_ismi"
+            },
+            "db_scope": "konser_şarkıcı",
+            "full_observation_chars": 104,
+            "full_observation_sha256": "742951930471b3bd62133a3de3d32ed0fa189dc00b3432fa3b407fe169c3cc40",
+            "full_tables_rendered": [],
+            "literal_English_label_in_rendered_column_lines": false,
+            "matched_field_paths_in_rendered_tables": [],
+            "no_match_message": "No matches for 'şarkıcı.şarkı_ismi'. Try other words, an exact column or table name, or a broader query.",
+            "status": "no_matches",
+            "target_field_display": null
+          },
+          "concert_physical_name": {
+            "args": {
+              "purpose": "sql",
+              "query": "şarkı_ismi"
+            },
+            "db_scope": "konser_şarkıcı",
+            "full_observation_chars": 146,
+            "full_observation_sha256": "d6b8b8f80243c66b9bd8b614ff71f0ecdcb505357ddc7ec1528089f67b0e47b5",
+            "full_tables_rendered": [
+              [
+                "konser_şarkıcı",
+                "main",
+                "şarkıcı"
+              ]
+            ],
+            "literal_English_label_in_rendered_column_lines": false,
+            "matched_field_paths_in_rendered_tables": [
+              [
+                "konser_şarkıcı",
+                "main",
+                "şarkıcı",
+                "şarkı_ismi"
+              ]
+            ],
+            "no_match_message": null,
+            "status": "found",
+            "target_field_display": {
+              "path": [
+                "konser_şarkıcı",
+                "main",
+                "şarkıcı",
+                "şarkı_ismi"
+              ],
+              "renderer_marks_query_match": true,
+              "visible_full_line_sha256": "58d8dccb184ea6ef18dd0037e97de6229ecf07b6f938bcee16d89319e27853a1",
+              "visible_line_prefix_before_details": "şarkı_ismi TEXT ← matches the query"
+            }
+          },
+          "separate_database_label": {
+            "args": {
+              "purpose": "sql",
+              "query": "Song Title"
+            },
+            "db_scope": "şarkıcı",
+            "full_observation_chars": 96,
+            "full_observation_sha256": "3c6355a3bd8bd9053e0cd6d0a71ccbb85932a80997e9b3b8b18745ba5034a598",
+            "full_tables_rendered": [],
+            "literal_English_label_in_rendered_column_lines": false,
+            "matched_field_paths_in_rendered_tables": [],
+            "no_match_message": "No matches for 'Song Title'. Try other words, an exact column or table name, or a broader query.",
+            "status": "no_matches",
+            "target_field_display": null
+          }
+        },
+        "sql_mode_offered_tools": [
+          "retrieve",
+          "run_sql",
+          "submit"
+        ]
+      }
+    },
+    "cohort_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+    "commandbook_sha256": "7fdb22c06bfa8666d92fd996fe6c8bb3b74037a3fc7bc987375facf7042869b2",
+    "config": {
+      "max_columns_per_table": 25,
+      "max_observation_chars": 8000,
+      "max_tables_per_retrieve": 6,
+      "siblings_enabled": true
+    },
+    "lookup_label": "Song Title",
+    "method": "Each query is dispatched via the pinned SQL-mode tool registry with a fresh ToolContext and the same arguments per arm. All upstream DAL, substring search, physical expansion, term/attribute resolution, sibling checks and rendering ran as shipped. Read-only transactions use the real upstream PostgreSQL Store. Scope connectors are native SQLite connectors to private byte-identical read-only copies; they retain normal sibling behavior. No observation values are persisted beyond hashes and public field identifiers.",
+    "model_inference_calls": 0,
+    "only_search_controls": [
+      "catalog._meaning_hits -> []",
+      "catalog._uncovered_physical_hits -> []"
+    ],
+    "prior_control_sha256": "91105ab135d8cc6c586f4cad8f2e05314ee608e0039692487df51d2aefbfa28a",
+    "probe_script_sha256": "c5ceeedb9b0f77e5e956f4f5c1c8202b944fb3a26464b0393077a058b4cd843a",
+    "review_route": "Separate GPT-6.2 Astra max session through existing Codex subscription",
+    "runtime_revision": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7",
+    "scope": "A paired hand-supplied SQL-purpose lexical retrieval probe on accepted catalogs. Both embedding branches returned empty. No model episode, complete hybrid search, historical tool call, answer or score was inspected.",
+    "source_file_sha256": {
+      "auto_ontology/connectors/sqlite.py": "2bb36ba30a6a9ba43084d2e18261e8a55da0aff5c18f73a6d6399f1ea0f5f4b2",
+      "auto_ontology/dal/attributes.py": "b7a138d2893b4a1a1f852aa5a680a8f01c0e4446986bc56ea35d54dd3a88bdbd",
+      "auto_ontology/dal/candidates.py": "740375225f897ebe9a63a8d563a6ab5dfed0bbbfa2ba5b23bdaab2da20bb532c",
+      "auto_ontology/dal/datasources.py": "4c823e1fafcb1ec9dec9c5dda1c9576c620eb913cf41b1e40c7a38f7b44fd014",
+      "auto_ontology/dal/schema.py": "667cb4005aa831548e4ae1ccd293da32bbd71cb1dcaa816bc88247d44acc7052",
+      "auto_ontology/dal/search.py": "bb189aff9cf06b4b0160a181510a81cb0079d68bd066db963bf7d32cda9f8ba9",
+      "auto_ontology/dal/session.py": "e7f69bcacf67b507f988014d54662c3758aef278532d69efc02ebe1633dbfe47",
+      "auto_ontology/dal/terms.py": "d07727927d6f6a6fcb097b49d451fd6e4c53b055a2037578e28a78b8853bb82c",
+      "auto_ontology/retrieval/text_to_sql/react/catalog.py": "1fca6b42a79584ac7cdc0e1425bd74a55797bd9d6585740c5a4eae79d72c812c",
+      "auto_ontology/retrieval/text_to_sql/react/config.py": "fbb93787a81c21c77e7092a66ad9580d929c65dbc216beed923a7ebdbe314bde",
+      "auto_ontology/retrieval/text_to_sql/react/context.py": "dbe5aa5f3beeedfb33ccbf768cdeb680b856779f30ba6f65c3524abd233fdff5",
+      "auto_ontology/retrieval/text_to_sql/react/loop.py": "5e5dc55d8f877f7c8920946dfe32943db8b12e9a80a228079c0113dd4c109ae7",
+      "auto_ontology/retrieval/text_to_sql/react/mode.py": "7a0355e0d944b16e58b8a5b8fd52ace6c800036742f269f590eea3a48af4db0b",
+      "auto_ontology/retrieval/text_to_sql/react/prompts.py": "86e558700ef9cd2a4f5ea8559966691a3bb275edc8f1c87a9fd1554fbf616340",
+      "auto_ontology/retrieval/text_to_sql/react/siblings.py": "12025c3e5801c4208d97382f73f1427c382a455676fb6fcf99c26aa619e4c818"
+    },
+    "source_sqlite_sha256": {
+      "konser_şarkıcı": "06eb0e77d2d6721423cdaa898a714f3dd852d13f394087665e79cfa34dece072",
+      "şarkıcı": "77e50b02b1087fd95605a2910ecf777b891d42235c812b5324f4e1d888891185"
+    },
+    "tool_enum": [
+      "retrieve",
+      "run_sql",
+      "submit",
+      "predict",
+      "grep"
+    ]
+  },
+  "physical_profiles_and_direct_labels": {
+    "compiled_direct_label_count": 387,
+    "compiled_table_term_links": 78,
+    "description_origin": {
+      "compiled": {
+        "absent": 2,
+        "own": 386,
+        "semantic_fk": 51
+      },
+      "raw": {
+        "absent": 439
+      }
+    },
+    "label_text_groups": {
+      "case_or_selected_separators": 24,
+      "different_normalized_text": 363
+    },
+    "physical_fields_each": 439,
+    "physical_foreign_key_pairs_each": 49,
+    "physical_profiles": {
+      "distinct_ratio": {
+        "compiled_populated": 414,
+        "newly_populated": 414,
+        "raw_populated": 0
+      },
+      "distinct_values": {
+        "compiled_populated": 135,
+        "newly_populated": 135,
+        "raw_populated": 0
+      },
+      "format": {
+        "compiled_populated": 21,
+        "newly_populated": 21,
+        "raw_populated": 0
+      },
+      "is_unique": {
+        "compiled_populated": 439,
+        "newly_populated": 439,
+        "raw_populated": 0
+      },
+      "physical_description": {
+        "compiled_populated": 386,
+        "newly_populated": 386,
+        "raw_populated": 0
+      },
+      "sample_values": {
+        "compiled_populated": 396,
+        "newly_populated": 396,
+        "raw_populated": 0
+      }
+    },
+    "physical_tables_each": 80,
+    "primary_key_columns_each": 83,
+    "scope": "Two accepted Turkish catalogs. Physical fields and keys preserved. Label text comparison uses NFC and casefold, ignoring whitespace, underscore and hyphen. The comparison records available catalog properties.",
+    "selected_localized_field_examples": [
+      {
+        "cached_examples_available": true,
+        "database": "ağ_1",
+        "direct_label": "Friend Number",
+        "field": "arkadaş_no",
+        "table": "Arkadaş"
+      },
+      {
+        "cached_examples_available": true,
+        "database": "ağ_1",
+        "direct_label": "Student Number",
+        "field": "öğrenci_no",
+        "table": "Arkadaş"
+      },
+      {
+        "cached_examples_available": true,
+        "database": "konser_şarkıcı",
+        "direct_label": "Name",
+        "field": "isim",
+        "table": "şarkıcı"
+      },
+      {
+        "cached_examples_available": true,
+        "database": "konser_şarkıcı",
+        "direct_label": "Country",
+        "field": "ülke",
+        "table": "şarkıcı"
+      },
+      {
+        "cached_examples_available": true,
+        "database": "konser_şarkıcı",
+        "direct_label": "Song Title",
+        "field": "şarkı_ismi",
+        "table": "şarkıcı"
+      },
+      {
+        "cached_examples_available": true,
+        "database": "şarkıcı",
+        "direct_label": "Name",
+        "field": "isim",
+        "table": "şarkıcı"
+      }
+    ],
+    "source_bindings": {
+      "catalogs": {
+        "compiled": {
+          "catalog_receipt_sha256": "f6b03e4782eb868d930df947e7cd89280a93f8c2022841fc0283133cc66096b4",
+          "projections_sha256": {
+            "sql-catalog-description-fallback.sql": "8191ec154352551d0064ba89be1d580f1b0406becabb7c54fbcb6c899f240de7",
+            "sql-catalog-profile.sql": "a0f9f4e0c2208bf46389a4bded67c8a426cca234882f3972f93d2f4ec4b9ba06"
+          }
+        },
+        "raw": {
+          "catalog_receipt_sha256": "e83df6ef034e5c02c14decf424c2c2c2b0e7a4244998b4433217d14db83449f2",
+          "projections_sha256": {
+            "sql-catalog-description-fallback.sql": "bafd5ca2bcdeaff3b8f38cd5bfabea4592c3a0d6433a27d08a0705119daa8ba5",
+            "sql-catalog-profile.sql": "e804859757704d06abc1d3751344cbf78ce5858807fdb2d92401f2256032ac33"
+          }
+        }
+      },
+      "commandbook_sha256": "7fdb22c06bfa8666d92fd996fe6c8bb3b74037a3fc7bc987375facf7042869b2",
+      "queries_sha256": {
+        "sql-catalog-description-fallback.sql": "679eadf2b508fab568fc52f1464ecbbf45f1dc171f2f2519895f5a05326da646",
+        "sql-catalog-profile.sql": "974ba71194345b8d3e61872d99a55c3d8c81e99369544ca3afdc60aec598c746"
+      }
+    }
+  },
+  "same_column_declaration_native_fallback": {
+    "arms": {
+      "compiled": {
+        "accepted_stage_receipt_sha256": "f6b03e4782eb868d930df947e7cd89280a93f8c2022841fc0283133cc66096b4",
+        "context_columns": [
+          {
+            "declared_target_flag": true,
+            "name": "konser_no",
+            "ordinal": 1
+          },
+          {
+            "declared_target_flag": false,
+            "name": "şarkıcı_no",
+            "ordinal": 2
+          }
+        ],
+        "context_declared_FK_targets": {
+          "konser_no": [
+            "konserdeki_şarkıcı",
+            "konser_no"
+          ],
+          "şarkıcı_no": [
+            "şarkıcı",
+            "şarkıcı_no"
+          ]
+        },
+        "initial_attribute_specs_with_no_additional_suggestions": [],
+        "persisted_links": [
+          {
+            "default_enabled": null,
+            "field": "konser_no",
+            "own_label": "Concert Number",
+            "owning_term": "Concert (konser_şarkıcı.main.konserdeki_şarkıcı)",
+            "semantic_target_column": null,
+            "semantic_target_table": null
+          },
+          {
+            "default_enabled": true,
+            "field": "şarkıcı_no",
+            "own_label": null,
+            "owning_term": null,
+            "semantic_target_column": "şarkıcı_no",
+            "semantic_target_table": "şarkıcı"
+          }
+        ],
+        "unlinked_fields_in_native_reader": []
+      },
+      "raw": {
+        "accepted_stage_receipt_sha256": "e83df6ef034e5c02c14decf424c2c2c2b0e7a4244998b4433217d14db83449f2",
+        "context_columns": [
+          {
+            "declared_target_flag": true,
+            "name": "konser_no",
+            "ordinal": 1
+          },
+          {
+            "declared_target_flag": false,
+            "name": "şarkıcı_no",
+            "ordinal": 2
+          }
+        ],
+        "context_declared_FK_targets": {
+          "konser_no": [
+            "konserdeki_şarkıcı",
+            "konser_no"
+          ],
+          "şarkıcı_no": [
+            "şarkıcı",
+            "şarkıcı_no"
+          ]
+        },
+        "initial_attribute_specs_with_no_additional_suggestions": [],
+        "isolated_unmatched_pass_pre_display_name_spec": {
+          "assumption": "Only the self field remains unlinked after FK resolution; reproduces the pure spec calculation used after the work-list filter.",
+          "initial_name": "konserNo",
+          "source": "konser_no"
+        },
+        "persisted_links": [
+          {
+            "default_enabled": null,
+            "field": "konser_no",
+            "own_label": null,
+            "owning_term": null,
+            "semantic_target_column": null,
+            "semantic_target_table": null
+          },
+          {
+            "default_enabled": null,
+            "field": "şarkıcı_no",
+            "own_label": null,
+            "owning_term": null,
+            "semantic_target_column": null,
+            "semantic_target_table": null
+          }
+        ],
+        "self_guard_replay": {
+          "candidate_source": "Only the actual raw work-list row for the self field was supplied to the unchanged _resolve_semantic_fks body. No model or learned values were supplied.",
+          "created_edges_returned": 0,
+          "retriever_factory_calls": 0,
+          "source_equals_declared_target_by_column_id": {
+            "konser_no": true,
+            "şarkıcı_no": false
+          },
+          "target_attribute_lookup_calls": 0,
+          "write_calls": 0
+        },
+        "unlinked_fields_in_native_reader": [
+          "konser_no",
+          "şarkıcı_no"
+        ]
+      }
+    },
+    "clone_acceptance_sha256": "cd453200b8f74db81abd524e85827bb28a4a5f2c5021be105fb8673aa917e04c",
+    "commandbook_sha256": "7fdb22c06bfa8666d92fd996fe6c8bb3b74037a3fc7bc987375facf7042869b2",
+    "database_scope": "konser_şarkıcı",
+    "historical_evidence": {
+      "accepted_database_event_fields": [
+        [
+          "explicit_retry",
+          "id",
+          "status"
+        ],
+        [
+          "coverage",
+          "id",
+          "seconds",
+          "status",
+          "table_visits"
+        ]
+      ],
+      "accepted_database_statuses": [
+        "started",
+        "ok"
+      ],
+      "interpretation": "The initial and exact-ID FK decisions are deterministic and reproduced from the raw catalog. The later unmatched-field pass permits a directly owned attribute and, when this table has no term, requests display names. The compiled label is observed. These receipts provide no historical intermediate state or model transcript that assigns its exact English wording to a specific call.",
+      "per_column_trace_in_accepted_database_events_or_supervisor_segment": false,
+      "retained_supervisor_stage_lines": 2,
+      "retained_supervisor_stage_segment_sha256": "8c0499aac8d55edaeac49128dffbcad8be8dd7d3938071dd2546d23bbfe03a0e",
+      "table_visits_reported": 4
+    },
+    "native_revision": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7",
+    "physical_ids_match_across_clone": true,
+    "physical_table": "konserdeki_şarkıcı",
+    "pin_evidence": {
+      "auto_ontology/dal/attributes.py": {
+        "relevant_lines": [
+          444,
+          458,
+          474
+        ],
+        "sha256": "b7a138d2893b4a1a1f852aa5a680a8f01c0e4446986bc56ea35d54dd3a88bdbd"
+      },
+      "auto_ontology/dal/datasources.py": {
+        "relevant_lines": [
+          1230,
+          1240,
+          1278,
+          1295
+        ],
+        "sha256": "4c823e1fafcb1ec9dec9c5dda1c9576c620eb913cf41b1e40c7a38f7b44fd014"
+      },
+      "auto_ontology/semantic/compile.py": {
+        "relevant_lines": [
+          67,
+          103,
+          109
+        ],
+        "sha256": "374899e09b52e280d32d2f07ed47c95e558656504fd4e636367e45f1d446b7fb"
+      },
+      "auto_ontology/semantic/deterministic.py": {
+        "relevant_lines": [
+          87,
+          265,
+          275,
+          288
+        ],
+        "sha256": "468eff4fee997df79bcbad310cfcf93ad859be9c0828cf1025b7a9284a903ed7"
+      },
+      "auto_ontology/semantic/pipeline.py": {
+        "relevant_lines": [
+          193,
+          205
+        ],
+        "sha256": "8258250856d5756df5559a2e6495eaa0e40f67f82df01337efa7d7076e3a7402"
+      },
+      "auto_ontology/semantic/semantic_fk.py": {
+        "relevant_lines": [
+          152,
+          177,
+          179,
+          187,
+          188,
+          196
+        ],
+        "sha256": "6bb0fdc315577bd266c2ff101518f35a2fd9be222465602a3b360861dd633326"
+      },
+      "auto_ontology/semantic/unmatched_fks.py": {
+        "relevant_lines": [
+          66,
+          98,
+          105,
+          109,
+          114,
+          158,
+          159,
+          163
+        ],
+        "sha256": "ff291fe2498cf3f3f1f22a7f11c1b2c736f632de647d0b31dcd0aa3642870917"
+      },
+      "auto_ontology/semantic/visit_enter.py": {
+        "relevant_lines": [
+          965,
+          971,
+          1019,
+          1024,
+          1026
+        ],
+        "sha256": "b7b564e94afb11b17cf59b5c987a2bc7e3ba679ce0bd301947660bc7e93e502e"
+      }
+    },
+    "probe_script_sha256": "514b36893b180666db4848a51c32cbd37c9568b69829bfa7aed4bcf175ba78af",
+    "raw_acceptance_sha256": "7409850dc3d0c07bae4410ec1f17e012bd4041d8fe04661721299018cbe22b33",
+    "review_route": "Separate GPT-6.2 Astra max session through existing Codex subscription",
+    "scope": "Two columns on one source table of the accepted Turkish catalogs. Native readers, deterministic initial attribute eligibility, an isolated exact-ID rejection and persisted outcomes. No model, source connector, sampling, compilation or writes executed."
+  },
+  "scope": "Frozen Turkish raw and compiled catalog snapshots, aligned Spanish semantic endpoints, and controlled native tool and SQLite source replays. No generated Turkish answer or paired score was accessed.",
+  "semantic_mapping_intersection": {
+    "compiled_default_eligible_counts": {
+      "both": 48,
+      "multispider": 59,
+      "turspider": 50
+    },
+    "compiled_semantic_counts": {
+      "both": 52,
+      "multispider": 64,
+      "turspider": 52
+    },
+    "default_routes_spanish_only_under_field_alignment": [
+      [
+        "concert_singer",
+        "singer_in_concert",
+        "concert_ID",
+        "concert",
+        "concert_ID"
+      ],
+      [
+        "course_teach",
+        "course_arrange",
+        "Course_ID",
+        "course",
+        "Course_ID"
+      ],
+      [
+        "course_teach",
+        "course_arrange",
+        "Teacher_ID",
+        "teacher",
+        "Teacher_ID"
+      ],
+      [
+        "dog_kennels",
+        "Treatments",
+        "treatment_type_code",
+        "Treatment_Types",
+        "treatment_type_code"
+      ],
+      [
+        "flight_2",
+        "flights",
+        "DestAirport",
+        "airports",
+        "AirportCode"
+      ],
+      [
+        "network_1",
+        "Friend",
+        "student_id",
+        "Highschooler",
+        "ID"
+      ],
+      [
+        "network_1",
+        "Likes",
+        "liked_id",
+        "Highschooler",
+        "ID"
+      ],
+      [
+        "student_transcripts_tracking",
+        "Students",
+        "current_address_id",
+        "Addresses",
+        "address_id"
+      ],
+      [
+        "world_1",
+        "country",
+        "Capital",
+        "city",
+        "ID"
+      ],
+      [
+        "world_1",
+        "countrylanguage",
+        "CountryCode",
+        "country",
+        "Code"
+      ],
+      [
+        "wta_1",
+        "matches",
+        "winner_id",
+        "players",
+        "player_id"
+      ]
+    ],
+    "default_routes_turkish_only_under_field_alignment": [
+      [
+        "flight_2",
+        "flights",
+        "SourceAirport",
+        "airports",
+        "AirportCode"
+      ],
+      [
+        "student_transcripts_tracking",
+        "Students",
+        "permanent_address_id",
+        "Addresses",
+        "address_id"
+      ]
+    ],
+    "endpoint_records_sha256": {
+      "es": "5600365e85e7c22345875d96c051fa99e57ba86875a87a287c5978505ca03a22",
+      "tr": "4330ac9faa933858f16f16aa518f7820b4d971aa985fe966f578a9039531b87c"
+    },
+    "lost_pairs_recovered_as_semantic": 4,
+    "missing_original_pairs_in_turkish_schema": 15,
+    "not_restored_original_pairs": [
+      [
+        "concert_singer",
+        "singer_in_concert",
+        "concert_ID",
+        "concert",
+        "concert_ID"
+      ],
+      [
+        "course_teach",
+        "course_arrange",
+        "Course_ID",
+        "course",
+        "Course_ID"
+      ],
+      [
+        "course_teach",
+        "course_arrange",
+        "Teacher_ID",
+        "teacher",
+        "Teacher_ID"
+      ],
+      [
+        "dog_kennels",
+        "Treatments",
+        "treatment_type_code",
+        "Treatment_Types",
+        "treatment_type_code"
+      ],
+      [
+        "network_1",
+        "Friend",
+        "friend_id",
+        "Highschooler",
+        "ID"
+      ],
+      [
+        "network_1",
+        "Friend",
+        "student_id",
+        "Highschooler",
+        "ID"
+      ],
+      [
+        "network_1",
+        "Likes",
+        "liked_id",
+        "Highschooler",
+        "ID"
+      ],
+      [
+        "network_1",
+        "Likes",
+        "student_id",
+        "Highschooler",
+        "ID"
+      ],
+      [
+        "world_1",
+        "countrylanguage",
+        "CountryCode",
+        "country",
+        "Code"
+      ],
+      [
+        "wta_1",
+        "matches",
+        "loser_id",
+        "players",
+        "player_id"
+      ],
+      [
+        "wta_1",
+        "matches",
+        "winner_id",
+        "players",
+        "player_id"
+      ]
+    ],
+    "raw_sqlite_declared_physical_pairs": {
+      "multispider": 63,
+      "turspider": 49
+    },
+    "remaining_original_pairs_outside_compiled_turkish_semantic_layer": 11,
+    "restored_original_pairs": [
+      [
+        "dog_kennels",
+        "Treatments",
+        "dog_id",
+        "Dogs",
+        "dog_id"
+      ],
+      [
+        "dog_kennels",
+        "Treatments",
+        "professional_id",
+        "Professionals",
+        "professional_id"
+      ],
+      [
+        "world_1",
+        "city",
+        "CountryCode",
+        "country",
+        "Code"
+      ],
+      [
+        "wta_1",
+        "rankings",
+        "player_id",
+        "players",
+        "player_id"
+      ]
+    ],
+    "scope": "Compiled semantic endpoint identities aligned to original MultiSpider physical field coordinates. The flags describe stored default eligibility.",
+    "shared_original_physical_pairs": 48,
+    "source_alignment_sha256": "326a13beac284fd7fc8e78b19546a0ab65226b69ebc59bf229565b84a88e0c41",
+    "turkish_only_physical_endpoint": [
+      [
+        "concert_singer",
+        "singer_in_concert",
+        "concert_ID",
+        "singer_in_concert",
+        "concert_ID"
+      ]
+    ]
+  },
+  "source_evidence_sha256": {
+    "aligned_reference_label_coverage": "2bda5bd72b0734b6f46ba0d6b2d36cbd62bb998e4fca3096fce40faea939ba55",
+    "flight_references": "82158ec3d0c378814fff75b792d59d3d238100e74cf69e60f1ce01f96ed64555",
+    "independent_bridge_replay": "4610edc086fe0c5bf0beb559cb26e4c83db900dcd8cc43fae7ea719a207e6865",
+    "independent_self_key_fallback": "1701c6143ead9e118ec0e4b38caef6e182edf74904912999623a19173dfb4810",
+    "native_bridges": "aec808aff4a341be3c7c302b798ea3a80274e4a71d5171730d4f061b1365fbc3",
+    "native_joins": "a7767fc9d07fdd31c9d1ae2461cc3cdbbdc0572e7adb5496b2051dbb1bb5ad50",
+    "native_label_lookup": "9c43a94d3ed2f5679fcfae6a0fcaa9fb895b7993feb88cd3c3ed162ecb2971c4",
+    "profiles": "e3be12dc9f821af4e809a73cbf4e2e2bd50cb7f783d1dfc684b2362711e775b5",
+    "semantic_relationships": "a0a40105762cfb5c326e3aeee795936b5c25a276f228fb6e6ed9d90393624a67"
+  },
+  "source_sqlite_version": "3.53.1",
+  "stored_bridge_native_replays": [
+    {
+      "attribute": "Student Owned Pets",
+      "bridge_rows": 3,
+      "database": "evcil_hayvanlar_1",
+      "duplicate_output_labels": [
+        {
+          "multiplicity": 2,
+          "name": "EvcilHayvanNO",
+          "projected_subquery_names": [
+            "EvcilHayvanNO",
+            "EvcilHayvanNO:1"
+          ]
+        },
+        {
+          "multiplicity": 2,
+          "name": "ÖğrenciNO",
+          "projected_subquery_names": [
+            "ÖğrenciNO",
+            "ÖğrenciNO:1"
+          ]
+        }
+      ],
+      "executed_expression": "SELECT * FROM main.Evcil_Hayvana_Sahip JOIN main.Evcil_hayvanlar ON main.Evcil_Hayvana_Sahip.EvcilHayvanNO = main.Evcil_hayvanlar.EvcilHayvanNO JOIN main.öğrenci ON main.Evcil_Hayvana_Sahip.ÖğrenciNO = main.öğrenci.ÖğrenciNO",
+      "expression": "SELECT * FROM main.Evcil_Hayvana_Sahip JOIN main.Evcil_hayvanlar ON main.Evcil_Hayvana_Sahip.EvcilHayvanNO = main.Evcil_hayvanlar.EvcilHayvanNO JOIN main.öğrenci ON main.Evcil_Hayvana_Sahip.ÖğrenciNO = main.öğrenci.ÖğrenciNO",
+      "joins": [
+        {
+          "bridge_rows_with_exactly_one_target": 3,
+          "endpoints": [
+            "Evcil_Hayvana_Sahip",
+            "EvcilHayvanNO",
+            "Evcil_hayvanlar",
+            "EvcilHayvanNO"
+          ],
+          "is_a_declared_source_pair": true
+        },
+        {
+          "bridge_rows_with_exactly_one_target": 3,
+          "endpoints": [
+            "Evcil_Hayvana_Sahip",
+            "ÖğrenciNO",
+            "öğrenci",
+            "ÖğrenciNO"
+          ],
+          "is_a_declared_source_pair": true
+        }
+      ],
+      "original_sqlite_error": null,
+      "output_column_count": 14,
+      "physical_bridge": "Evcil_Hayvana_Sahip",
+      "returned_rows": 3,
+      "source_sqlite_sha256": "ae22eb93717e20c153db2365bd0332af92f009159d1f7f5fcde177b2a095d2d0",
+      "table": "öğrenci",
+      "term": "Student (evcil_hayvanlar_1.main.öğrenci)",
+      "typed_bridge_multiset_equal": true
+    },
+    {
+      "attribute": "Transcript Course Enrollments",
+      "bridge_rows": 15,
+      "database": "öğrenci_transkript_takip",
+      "duplicate_output_labels": [
+        {
+          "multiplicity": 2,
+          "name": "transkript_no",
+          "projected_subquery_names": [
+            "transkript_no",
+            "transkript_no:1"
+          ]
+        }
+      ],
+      "executed_expression": "SELECT Transkript_içeriği.*, Transkriptler.*, öğrenci_Kayıt_Dersler.* FROM main.Transkript_içeriği JOIN main.Transkriptler ON main.Transkript_içeriği.transkript_no = main.Transkriptler.transkript_no JOIN main.öğrenci_Kayıt_Dersler ON main.Transkript_içeriği.öğrenci_ders_no = main.öğrenci_Kayıt_Dersler.öğrenci_dersler_no",
+      "expression": "SELECT main.Transkript_içeriği.*, main.Transkriptler.*, main.öğrenci_Kayıt_Dersler.* FROM main.Transkript_içeriği JOIN main.Transkriptler ON main.Transkript_içeriği.transkript_no = main.Transkriptler.transkript_no JOIN main.öğrenci_Kayıt_Dersler ON main.Transkript_içeriği.öğrenci_ders_no = main.öğrenci_Kayıt_Dersler.öğrenci_dersler_no",
+      "joins": [
+        {
+          "bridge_rows_with_exactly_one_target": 15,
+          "endpoints": [
+            "Transkript_içeriği",
+            "transkript_no",
+            "Transkriptler",
+            "transkript_no"
+          ],
+          "is_a_declared_source_pair": true
+        },
+        {
+          "bridge_rows_with_exactly_one_target": 15,
+          "endpoints": [
+            "Transkript_içeriği",
+            "öğrenci_ders_no",
+            "öğrenci_Kayıt_Dersler",
+            "öğrenci_dersler_no"
+          ],
+          "is_a_declared_source_pair": true
+        }
+      ],
+      "original_sqlite_error": "near \"*\": syntax error",
+      "output_column_count": 8,
+      "physical_bridge": "Transkript_içeriği",
+      "returned_rows": 15,
+      "source_sqlite_sha256": "6889f071a6553b88b7aa726e2fb052392cf1664dbbfcffc3376ca81849c4ec67",
+      "table": "öğrenci_Kayıt_Dersler",
+      "term": "Student Course Enrollment",
+      "typed_bridge_multiset_equal": true
+    }
+  ]
+}

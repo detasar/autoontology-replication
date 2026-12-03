@@ -1,0 +1,42 @@
+{
+  "protocol": "BEAM source-verified-condition local adjudication, prospective fresh pilot",
+  "source_shortlist_sha256": "c8ccc47547101a1c8ba2f305f3bc84b4d5461d0053c81b36c1f2251c353a837a",
+  "candidate_panel": "30 previously unused questions with both existing answers, one original rubric per question; choose using source and question context alone",
+  "source_verification": {
+    "before_answer_review": true,
+    "check": "For each condition show that the source requires it. Check the reverse implication for the conjunction. Preserve qualifiers, intention versus result, alternatives, negation, actor identities and numerical and temporal scopes.",
+    "unresolved_source_policy": "Resolve to an equivalent conjunction or retain the unchanged original as one indivisible condition under its ternary rule.",
+    "full_run_requirement": "Source verification for each of 1,051 original rubric atoms and identical verified parts in both arms."
+  },
+  "frozen_models": {
+    "grader": "gemma4:12b",
+    "model_digest": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+    "ollama_version": "0.40.18",
+    "endpoint": "127.0.0.1:11439",
+    "cloud_disabled": true
+  },
+  "payload_granularity": "One saved response and one original rubric with all its verified conditions per request, identical for pilot and any full run.",
+  "score_rules": {
+    "conjunction": "Gemma marks each verified condition separately as met or unmet. Within the original atom all gives 1, some gives 0.5 and none gives 0.",
+    "retained": "The original requirement is evaluated as one condition on the benchmark's 0, 0.5, 1 scale. Internal relations, disjunctions, qualifiers and negative constraints remain inside that condition.",
+    "weights": "Equal weight for original rubric atoms within a question. Condition counts do not change weights."
+  },
+  "reference": "Arm-blind direct source-evidence review of frozen original responses. Freeze references and ambiguity exclusions before inference. Keep per-condition reference decisions private.",
+  "balance": "Among determinate records, first eight of each grade by a hash of the opaque answer ID. Pick at most one half-credit record per original question. Report all eligible natural decisions also.",
+  "natural_checks": {
+    "minimum_balanced_per_grade": 8,
+    "minimum_agreements_at_each_grade_on_balanced_panel": 6,
+    "maximum_endpoint_incorrect_half_on_balanced_panel": 2,
+    "minimum_source_condition_vector_matches_at_balanced_half_grade": 6,
+    "minimum_determinate_pairs": 12,
+    "minimum_determinate_non_tied_reference_pairs": 4,
+    "minimum_correct_pair_directions_fraction": "5/6",
+    "minimum_correct_non_tied_pair_directions_fraction": "3/4",
+    "missing_reference_label_policy": "Prespecified indeterminate cases do not enter the reference comparison. All selected assignments require well-formed and traceable local response records."
+  },
+  "reference_panel_scope": "Purposively enriched for interpretable conditions. No estimate of population grader accuracy or confidence interval based on the balanced subsample.",
+  "retained_smoke_control": "Fabricated examples will verify ternary partial, negative responsiveness, an intention versus outcome, and a jointly required pair. Keep the prompt fixed before the real pilot.",
+  "pilot_admission": "Conjunction semantics and artifact identity must pass for all selected records. The frozen natural thresholds must pass before scoring the cohort.",
+  "full_reporting_if_admitted": "A secondary local evaluation of the same 400 assigned questions. Preserve 23 missing answers as zero and compute paired per-question differences with history-cluster intervals. Keep the incomplete registered GPT-5 run separate.",
+  "incremental_metered_model_api_budget_usd": 0
+}

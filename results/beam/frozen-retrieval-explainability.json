@@ -1,0 +1,238 @@
+{
+  "assigned_questions": 400,
+  "by_ability": {
+    "abstention": {
+      "assigned": 40,
+      "changed_packet_lists": 36,
+      "graph_only_in_treatment_shortlist": 36,
+      "paired_generated": 37,
+      "turn_added": 36,
+      "turn_added_and_removed": 22,
+      "turn_removed": 22
+    },
+    "contradiction_resolution": {
+      "assigned": 40,
+      "changed_packet_lists": 38,
+      "graph_only_in_treatment_shortlist": 38,
+      "paired_generated": 39,
+      "turn_added": 38,
+      "turn_added_and_removed": 25,
+      "turn_removed": 25
+    },
+    "event_ordering": {
+      "assigned": 40,
+      "changed_packet_lists": 38,
+      "graph_only_in_treatment_shortlist": 38,
+      "paired_generated": 38,
+      "turn_added": 38,
+      "turn_added_and_removed": 30,
+      "turn_removed": 30
+    },
+    "information_extraction": {
+      "assigned": 40,
+      "changed_packet_lists": 38,
+      "graph_only_in_treatment_shortlist": 38,
+      "paired_generated": 38,
+      "turn_added": 38,
+      "turn_added_and_removed": 24,
+      "turn_removed": 24
+    },
+    "instruction_following": {
+      "assigned": 40,
+      "changed_packet_lists": 38,
+      "graph_only_in_treatment_shortlist": 38,
+      "paired_generated": 38,
+      "turn_added": 38,
+      "turn_added_and_removed": 26,
+      "turn_removed": 26
+    },
+    "knowledge_update": {
+      "assigned": 40,
+      "changed_packet_lists": 38,
+      "graph_only_in_treatment_shortlist": 38,
+      "paired_generated": 39,
+      "turn_added": 38,
+      "turn_added_and_removed": 19,
+      "turn_removed": 19
+    },
+    "multi_session_reasoning": {
+      "assigned": 40,
+      "changed_packet_lists": 40,
+      "graph_only_in_treatment_shortlist": 40,
+      "paired_generated": 40,
+      "turn_added": 40,
+      "turn_added_and_removed": 30,
+      "turn_removed": 30
+    },
+    "preference_following": {
+      "assigned": 40,
+      "changed_packet_lists": 40,
+      "graph_only_in_treatment_shortlist": 40,
+      "paired_generated": 40,
+      "turn_added": 40,
+      "turn_added_and_removed": 35,
+      "turn_removed": 35
+    },
+    "summarization": {
+      "assigned": 40,
+      "changed_packet_lists": 39,
+      "graph_only_in_treatment_shortlist": 39,
+      "paired_generated": 39,
+      "turn_added": 39,
+      "turn_added_and_removed": 34,
+      "turn_removed": 34
+    },
+    "temporal_reasoning": {
+      "assigned": 40,
+      "changed_packet_lists": 39,
+      "graph_only_in_treatment_shortlist": 38,
+      "paired_generated": 40,
+      "turn_added": 38,
+      "turn_added_and_removed": 27,
+      "turn_removed": 27
+    }
+  },
+  "counts": {
+    "equal_context_chars": 7,
+    "graph_context_longer": 251,
+    "graph_context_shorter": 130,
+    "graph_near_budget": 152,
+    "graph_only_in_treatment_shortlist": 383,
+    "identical_packets": 4,
+    "identical_source_turns": 5,
+    "paired_generated": 388,
+    "raw_near_budget": 99,
+    "same_context_char_count_with_identical_packet_ids": 4,
+    "textual_answer_difference_with_identical_packet_ids": 4,
+    "turn_added": 383,
+    "turn_added_and_removed": 272,
+    "turn_removed": 272
+  },
+  "definitions": {
+    "graph_only_in_treatment_shortlist": "Native graph-selected source turn absent from that arm's vector candidate turns, as defined by the frozen run",
+    "jaccard": "Size of intersection divided by size of union for each question",
+    "near_budget": "At least 95% of the 16000-character context budget",
+    "normalized_source_span": "Range from earliest to latest selected source turn divided by the range of source turns in that history",
+    "turn_difference": "Set difference across arms after packet IDs map to original source turns"
+  },
+  "histories": 20,
+  "measures": {
+    "added_original_turns": {
+      "mean": 3.971649,
+      "median": 4.0,
+      "p10": 2.0,
+      "p90": 6.0
+    },
+    "graph_context_chars": {
+      "mean": 13588.061856,
+      "median": 14800.0,
+      "p10": 9791.3,
+      "p90": 15882.3
+    },
+    "graph_minus_raw_context_chars": {
+      "mean": 522.992268,
+      "median": 554.5,
+      "p10": -2047.3,
+      "p90": 2659.0
+    },
+    "graph_normalized_source_span": {
+      "mean": 0.671563,
+      "median": 0.717326,
+      "p10": 0.344112,
+      "p90": 0.912333
+    },
+    "paired_original_turn_jaccard": {
+      "mean": 0.549035,
+      "median": 0.538462,
+      "p10": 0.361688,
+      "p90": 0.769231
+    },
+    "paired_packet_jaccard": {
+      "mean": 0.56467,
+      "median": 0.5625,
+      "p10": 0.368382,
+      "p90": 0.8
+    },
+    "raw_context_chars": {
+      "mean": 13065.069588,
+      "median": 14407.5,
+      "p10": 8701.2,
+      "p90": 15644.8
+    },
+    "raw_normalized_source_span": {
+      "mean": 0.590597,
+      "median": 0.65471,
+      "p10": 0.210118,
+      "p90": 0.887585
+    },
+    "removed_original_turns": {
+      "mean": 1.744845,
+      "median": 2.0,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "treatment_graph_only_original_turns": {
+      "mean": 3.966495,
+      "median": 4.0,
+      "p10": 2.0,
+      "p90": 6.0
+    }
+  },
+  "posthoc_packet_traces": {
+    "cases": [
+      {
+        "ability": "contradiction_resolution",
+        "atom_hash_prefix": "09a506700f15",
+        "fact_packet_bucket": "shared",
+        "graph_answer_reports_the_contradiction": true,
+        "graph_only_packets": 3,
+        "legacy_atomic_grade_graph": 1.0,
+        "legacy_atomic_grade_raw": 0.0,
+        "question_topic": "Prior form submission testing",
+        "raw_answer_reports_the_contradiction": false,
+        "raw_only_packets": 2,
+        "shared_packets": 10,
+        "traced_fact": "The transcript contains both a test report and a claim that the integration had never been tested."
+      },
+      {
+        "ability": "event_ordering",
+        "atom_hash_prefix": "fee597ba66af",
+        "fact_packet_bucket": "graph_only",
+        "graph_answer_mentions_the_300ms_delay": true,
+        "graph_only_packets": 6,
+        "legacy_atomic_grade_graph": 0.5,
+        "legacy_atomic_grade_raw": 1.0,
+        "question_topic": "City autocomplete implementation sequence",
+        "raw_answer_mentions_the_300ms_delay": false,
+        "raw_only_packets": 0,
+        "shared_packets": 1,
+        "traced_fact": "A 300-ms debounce appears verbatim in two graph-only packets."
+      }
+    ],
+    "independent_of_legacy_scoring": false,
+    "method": "Reconstructed frozen source packets, verified their mapping against the accepted graph build, and traced distinct rubric-relevant details into the frozen answers.",
+    "selection": "Two illustrative cases selected after inspecting legacy atomic grade disagreements"
+  },
+  "provenance": {
+    "a-ontology": {
+      "predictions_bytes": 496947,
+      "predictions_sha256": "3ea350b661ed5799c155a4122b80b7938085dea719821cadd9a7a7b750ff33a9",
+      "run_manifest_sha256": "38df1c4aced48e0853a5ec8f1a08c4ad87db38c41a2ae2549680e6aa127e1513"
+    },
+    "a-raw": {
+      "predictions_bytes": 495003,
+      "predictions_sha256": "b95f60d4bb5b7fc602a35df0c1f4f6594934d17b6546deaa6d6b8fb56dd3102f",
+      "run_manifest_sha256": "c3e78767bfc973932977c373b1e8d90ae0f492a04d55ed2e7f7fca1a8e7c96a0"
+    },
+    "build": {
+      "predictions_bytes": 876288,
+      "predictions_sha256": "1d24d65c98aa83a94684ac56308df3dba487e8e9d87672e48bcf71244d0e437c",
+      "run_manifest_sha256": "92cc4c6d3e4201a8a6deaf6be7d9e8f98ffd2c01037b3e5073db18549c7deb1f"
+    },
+    "outcomes_sha256": {
+      "ontology": "8fe45f4ed857f2d373da101e4ae94ad3220a8e9bbd147044cb5a2cafccd3dd66",
+      "raw": "51994fe7ca09b66b6998a2a2a2bb780db8295cf431dbdf9483f79fd7de509af9"
+    }
+  },
+  "scope": "Frozen BEAM paired retrieval records for questions with a generated answer in both arms"
+}

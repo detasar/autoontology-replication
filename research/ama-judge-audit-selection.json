@@ -1,0 +1,151 @@
+{
+  "cohort_binding_sha256": "f20601ec00896bb7191b90d4a434f19fdfa65890f288c18528cacf7b1801502a",
+  "question_selection": [
+    {
+      "conditional_cohort": true,
+      "history": "ama-0141",
+      "question": "ama-0141:q01",
+      "ranking_sha256": "0da796514ff891c09c602ad60fa655d60460057da1499f92d9ef58ebf43335c7"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0145",
+      "question": "ama-0145:q03",
+      "ranking_sha256": "0487b7b5dc344b24012b074c77412a3d8d7066957f4decfe879e4bc12208d8f8"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0146",
+      "question": "ama-0146:q11",
+      "ranking_sha256": "06393192d0719fd4ae5754c1c56330b789f66ea473238efd9ee9b0294396978a"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0148",
+      "question": "ama-0148:q01",
+      "ranking_sha256": "11a22eb1b0734fd189945e3c96204032e8122a595871e1331f7222bc3abccf8e"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0151",
+      "question": "ama-0151:q06",
+      "ranking_sha256": "0baf97beed114a0cba791faebf07d22eb98657861c5d3296a95fcabc28d6ccdf"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0152",
+      "question": "ama-0152:q05",
+      "ranking_sha256": "01e7411ac0ec72671327f223e1319ef64f4e3d061deedee1806dc0be3d3d2f46"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0157",
+      "question": "ama-0157:q00",
+      "ranking_sha256": "00ed122a48e6ecb9173db3e7a29780958c7d08707b84302a4b7d0539a55576f2"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0158",
+      "question": "ama-0158:q05",
+      "ranking_sha256": "03e2e5309ce33aa2601e1dab61dc278a57277f7435e4ca1d65fd612871461cac"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0159",
+      "question": "ama-0159:q08",
+      "ranking_sha256": "077c81abe72c15ca1455b0bbd436b670cb1ba7b4112d968ea37222be539b14cf"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0160",
+      "question": "ama-0160:q05",
+      "ranking_sha256": "1a6bbd2efd7d7aff306fd62506f4a1065432adf39025fd5d97cb6bf3b7d727ed"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0161",
+      "question": "ama-0161:q07",
+      "ranking_sha256": "26e56550731abdff4f2b293b14fe6e9424a766088cb823be75c453edd32e3150"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0162",
+      "question": "ama-0162:q03",
+      "ranking_sha256": "0043b16c880322df5e8a021b799aae84a8c830a015ea0f743413bd775c38afe2"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0163",
+      "question": "ama-0163:q04",
+      "ranking_sha256": "02c5aa35cee53f359d33e40e119a5e16ad1bf56e4848a748d96aba91b6939c50"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0164",
+      "question": "ama-0164:q00",
+      "ranking_sha256": "08f32cb079297414d6c339162be45475c3ffd94de19d65f54ccfe2fba5b2f40b"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0165",
+      "question": "ama-0165:q04",
+      "ranking_sha256": "1e51732733978a431b15c5f7f11495d67fd31bb87398b2a11347697a34e39468"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0167",
+      "question": "ama-0167:q02",
+      "ranking_sha256": "064a1ff778f10b38b24b43a534246533b01c102ae544a18e40d9374a4e1f59e7"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0168",
+      "question": "ama-0168:q03",
+      "ranking_sha256": "0f05807fbb2fe7886d9ded1d336b24e30fc3ff3ba5e169db2ca6f3cee5a1840f"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0169",
+      "question": "ama-0169:q11",
+      "ranking_sha256": "0c7e040dae79bffb7da7cd8fa4e9b9c0704a6696416843cdcd7e909a6d276c5f"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0170",
+      "question": "ama-0170:q04",
+      "ranking_sha256": "283efae39fa2846a8558375379846e6673dc1fe0dda498cfb82ee4d4509ce913"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0171",
+      "question": "ama-0171:q07",
+      "ranking_sha256": "0459d41514b7480b15f8b5eb5d7d5228afdc922f33847954ce9a6f5164400293"
+    },
+    {
+      "conditional_cohort": false,
+      "history": "ama-0172",
+      "question": "ama-0172:q09",
+      "ranking_sha256": "0dcd16f5d3064e961e32ce0fbdbd8e336a8b25510ff3f7e83232b61ef7b4b043"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0173",
+      "question": "ama-0173:q10",
+      "ranking_sha256": "18f3ec9852d436d054269012278f53ee0bada7ba23db6b05fa746559cf0d6956"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0175",
+      "question": "ama-0175:q10",
+      "ranking_sha256": "000bb0a35592451468e23a8b3552fa434e8a294f1c73041436735f9abc273bc9"
+    },
+    {
+      "conditional_cohort": true,
+      "history": "ama-0176",
+      "question": "ama-0176:q03",
+      "ranking_sha256": "0e78fe52372eeb1766219d9bb5f590b179ad2586ef293e620b4436880c83ccdf"
+    }
+  ],
+  "selection_basis": "Question IDs and accepted build status only. No predictions, reference answers or grades were opened.",
+  "selection_rule": "One question per enrolled history minimizing SHA-256 of 20261129-ama-judge:<question-id>."
+}

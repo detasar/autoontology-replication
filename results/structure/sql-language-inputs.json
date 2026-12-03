@@ -1,0 +1,124 @@
+{
+  "count_unit": "Table and column occurrences in the physical schemas of the assigned databases.",
+  "editions": {
+    "es": {
+      "cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+      "counts": {
+        "columns": 439,
+        "columns_with_local_letters": 0,
+        "databases": 20,
+        "tables": 80,
+        "tables_with_local_letters": 0
+      },
+      "example": {
+        "database": "concert_singer",
+        "name_resolution": {
+          "source_table_name": "table resolved",
+          "uppercase_ASCII_name": "table resolved"
+        },
+        "sqlite_sha256": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d",
+        "table_and_column_names": {
+          "concert": [
+            "concert_ID",
+            "concert_Name",
+            "Theme",
+            "Stadium_ID",
+            "Year"
+          ],
+          "singer": [
+            "Singer_ID",
+            "Name",
+            "Country",
+            "Song_Name",
+            "Song_release_year",
+            "Age",
+            "Is_male"
+          ],
+          "singer_in_concert": [
+            "concert_ID",
+            "Singer_ID"
+          ],
+          "stadium": [
+            "Stadium_ID",
+            "Location",
+            "Name",
+            "Capacity",
+            "Highest",
+            "Lowest",
+            "Average"
+          ]
+        }
+      },
+      "source_revision": "8e159f59bf5ba1f4e89977cece36402f84925405"
+    },
+    "tr": {
+      "cohort_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+      "counts": {
+        "columns": 439,
+        "columns_with_local_letters": 260,
+        "databases": 20,
+        "tables": 80,
+        "tables_with_local_letters": 49
+      },
+      "example": {
+        "database": "konser_şarkıcı",
+        "name_resolution": {
+          "ASCII_simplification": "no such table",
+          "source_table_name": "table resolved",
+          "uppercase_local_name": "no such table"
+        },
+        "sqlite_sha256": "06eb0e77d2d6721423cdaa898a714f3dd852d13f394087665e79cfa34dece072",
+        "table_and_column_names": {
+          "konser": [
+            "konser_no",
+            "isim",
+            "tema",
+            "stadyum_no",
+            "yıl"
+          ],
+          "konserdeki_şarkıcı": [
+            "konser_no",
+            "şarkıcı_no"
+          ],
+          "stadyum": [
+            "stadyum_no",
+            "konum",
+            "isim",
+            "kapasite",
+            "en_yüksek",
+            "en_düşük",
+            "ortalama"
+          ],
+          "şarkıcı": [
+            "şarkıcı_no",
+            "isim",
+            "ülke",
+            "şarkı_ismi",
+            "şarkı_çıkış_tarihi",
+            "yaş",
+            "erkek"
+          ]
+        }
+      },
+      "source_revision": "b01f5fc8608604aa2f96c1332110b7217bebe7ac"
+    }
+  },
+  "interpretation": "This establishes the identifier surface of the native SQL agent and one local name-resolution behavior. The paired outcomes will determine whether a catalog cue changes identifier use in an observed answer.",
+  "method": "Verified all assigned SQLite input files by hash. Read table and column metadata in immutable, query-only connections. Ran five LIMIT 0 table name resolution probes on two example databases.",
+  "selection": "Source-only examples from the concert and singer schemas. No generated answers, reference SQL or base table rows were examined.",
+  "sqlite_version": "3.53.1",
+  "turkish_letter_set": [
+    "Ç",
+    "Ö",
+    "Ü",
+    "ç",
+    "ö",
+    "ü",
+    "Ğ",
+    "ğ",
+    "İ",
+    "ı",
+    "Ş",
+    "ş"
+  ]
+}

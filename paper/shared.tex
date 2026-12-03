@@ -1,0 +1,45 @@
+\usepackage[margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{natbib}
+\definecolor{ink}{HTML}{162A3F}
+\definecolor{accent}{HTML}{166B8D}
+\definecolor{muted}{HTML}{52687A}
+\usepackage[breaklinks=true,colorlinks=true,linkcolor=ink,citecolor=accent,urlcolor=accent]{hyperref}
+\urlstyle{same}
+\newcommand{\StudyAuthor}{Davut Emre Ta\c{s}ar}
+\newcommand{\StudyDate}{3 December 2026}
+\newcommand{\artifact}[2]{\href{https://github.com/detasar/autoontology-replication/blob/main/#1}{#2}}
+\newcommand{\artifactsep}{\unskip\nobreak\hspace{0.35em}\textperiodcentered\hspace{0.35em}\ignorespaces}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\setlength{\headheight}{15pt}
+\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{0.86}
+\renewcommand{\bottomfraction}{0.78}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.77}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ink} NVIDIA Auto Ontology evaluation}
+\fancyhead[R]{\small\color{muted}\PaperKind}
+\fancyfoot[R]{\small\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setcitestyle{authoryear,round}
+\bibliographystyle{abbrvnat}

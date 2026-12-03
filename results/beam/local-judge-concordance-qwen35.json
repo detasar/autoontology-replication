@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-27",
+  "external_api_model_calls": 0,
+  "interpretation": "Performance of one local judge configuration on the interruption prefix. This pilot contributes no scores to the primary BEAM estimate.",
+  "local_event_ledger_sha256": "f1ce16b8a278e2105c13384125fc4d9644254c593e4ae1a30071675188eb30af",
+  "observed": {
+    "attempted": 60,
+    "by_arm": {
+      "ontology": {
+        "exact": 24,
+        "valid": 30
+      },
+      "raw": {
+        "exact": 21,
+        "valid": 30
+      }
+    },
+    "confusion_rows_legacy_cols_local": {
+      "0": {
+        "0": 17,
+        "0.5": 0,
+        "1": 5
+      },
+      "0.5": {
+        "0": 1,
+        "0.5": 0,
+        "1": 7
+      },
+      "1": {
+        "0": 2,
+        "0.5": 0,
+        "1": 28
+      }
+    },
+    "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+    "direction_agreement_count": 24,
+    "exact_agreement_count": 45,
+    "exact_agreement_fraction": 0.75,
+    "mean_paired_grade_shift_relative_to_legacy": 0.066667,
+    "missing": {},
+    "model": "qwen3.5:9b",
+    "paired_atoms_with_complete_local_grades": 30,
+    "purpose": "matched legacy concordance pilot, initial adjudication prefix",
+    "runtime_seconds_p50": 9.993,
+    "valid": 60
+  },
+  "plan": {
+    "dataset": "BEAM",
+    "decode": {
+      "num_ctx": 8192,
+      "num_predict": 256,
+      "presence_penalty": 0,
+      "seed": 20261127,
+      "temperature": 0
+    },
+    "endpoint_scope": "loopback",
+    "llm": "qwen3.5:9b",
+    "llm_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+    "matched_atoms": 30,
+    "ollama": "0.40.18",
+    "plan_order_sha256": "0d3f5662cee841ee9c75bf3d79c3e63596229526146b256c46dd31572e8ef5d8",
+    "planned_atom_arm_grades": 60,
+    "rendered_messages": "Vendor system and user rubric message with scorer JSON schema. Arm, old grade, and pair identity excluded.",
+    "scope": "All atom IDs with accepted legacy verdicts in both arms",
+    "source_artifacts": {
+      "a-ontology": {
+        "predictions_bytes": 496947,
+        "predictions_sha256": "3ea350b661ed5799c155a4122b80b7938085dea719821cadd9a7a7b750ff33a9",
+        "run_manifest_sha256": "38df1c4aced48e0853a5ec8f1a08c4ad87db38c41a2ae2549680e6aa127e1513"
+      },
+      "a-raw": {
+        "predictions_bytes": 495003,
+        "predictions_sha256": "b95f60d4bb5b7fc602a35df0c1f4f6594934d17b6546deaa6d6b8fb56dd3102f",
+        "run_manifest_sha256": "c3e78767bfc973932977c373b1e8d90ae0f492a04d55ed2e7f7fca1a8e7c96a0"
+      },
+      "j-ontology": {
+        "predictions_bytes": 192309,
+        "predictions_sha256": "087cd54377b409707432aac58e88f89a053228f831370bce6bc434ef2ae8a3ed",
+        "run_manifest_sha256": "123095ff4c4da0b6262bb4177489ffbe3bfc0d3e0ec881a919114a8db1b83c10"
+      },
+      "j-raw": {
+        "predictions_bytes": 192304,
+        "predictions_sha256": "50c2f82085eecdffffa9adb6b3f75f5bac507be972f41308757a1c2a28283f02",
+        "run_manifest_sha256": "ee43a30e3ae683707d2677529e40e53e51f7c1e50b059f3d1faaf8398013452a"
+      }
+    },
+    "status": "pilot_only",
+    "thinking": false,
+    "vendor_prompt_reference": "871bb9244ae8efc57a950721e4496dbb4c3adbb5"
+  },
+  "sampling": {
+    "abilities": 8,
+    "questions": 14,
+    "reference": "gpt-5-2025-08-07 under the pinned NVIDIA atomic rubric",
+    "reference_is_independent_human_consensus": false,
+    "selection": "All atomic rubric IDs with a recorded GPT-5 score in both arms of the interrupted run"
+  },
+  "schema_version": 1,
+  "status": "concordance_pilot"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "autoontology-replication",
+  "version": "0.1.1",
+  "description": "Run a frozen, paired local Auto Ontology evaluability pilot with inspectable private evidence.",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

@@ -1,0 +1,1059 @@
+{
+  "additional_turkish_pairs": 1,
+  "by_database": [
+    {
+      "added": [
+        {
+          "spanish_equivalent": [
+            "singer_in_concert",
+            "concert_ID",
+            "singer_in_concert",
+            "concert_ID"
+          ],
+          "turkish": [
+            "konserdeki_şarkıcı",
+            "konser_no",
+            "konserdeki_şarkıcı",
+            "konser_no"
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "spanish": [
+            "singer_in_concert",
+            "concert_ID",
+            "concert",
+            "concert_ID"
+          ],
+          "turkish": [
+            "konserdeki_şarkıcı",
+            "konser_no",
+            "konser",
+            "konser_no"
+          ]
+        }
+      ],
+      "position_aligned_columns": 21,
+      "retargets": [
+        {
+          "actual_turkish_endpoint": [
+            "konserdeki_şarkıcı",
+            "konser_no",
+            "konserdeki_şarkıcı",
+            "konser_no"
+          ],
+          "expected_turkish_endpoint": [
+            "konserdeki_şarkıcı",
+            "konser_no",
+            "konser",
+            "konser_no"
+          ],
+          "old_spanish_endpoint": [
+            "singer_in_concert",
+            "concert_ID",
+            "concert",
+            "concert_ID"
+          ]
+        }
+      ],
+      "spanish_database": "concert_singer",
+      "spanish_fks": 3,
+      "strict_signature_tables": 3,
+      "tables": 4,
+      "turkish_database": "konser_şarkıcı",
+      "turkish_fks": 3,
+      "unchanged": 2
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 14,
+      "retargets": [],
+      "spanish_database": "pets_1",
+      "spanish_fks": 2,
+      "strict_signature_tables": 3,
+      "tables": 3,
+      "turkish_database": "evcil_hayvanlar_1",
+      "turkish_fks": 2,
+      "unchanged": 2
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 23,
+      "retargets": [],
+      "spanish_database": "car_1",
+      "spanish_fks": 5,
+      "strict_signature_tables": 6,
+      "tables": 6,
+      "turkish_database": "araba_1",
+      "turkish_fks": 5,
+      "unchanged": 5
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 13,
+      "retargets": [],
+      "spanish_database": "flight_2",
+      "spanish_fks": 2,
+      "strict_signature_tables": 3,
+      "tables": 3,
+      "turkish_database": "uçuş_2",
+      "turkish_fks": 2,
+      "unchanged": 2
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 17,
+      "retargets": [],
+      "spanish_database": "employee_hire_evaluation",
+      "spanish_fks": 3,
+      "strict_signature_tables": 4,
+      "tables": 4,
+      "turkish_database": "eleman_işe_alım_değerlendirme",
+      "turkish_fks": 3,
+      "unchanged": 3
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 17,
+      "retargets": [],
+      "spanish_database": "cre_Doc_Template_Mgt",
+      "spanish_fks": 3,
+      "strict_signature_tables": 4,
+      "tables": 4,
+      "turkish_database": "cre_Doküman_Şablon_İşletme",
+      "turkish_fks": 3,
+      "unchanged": 3
+    },
+    {
+      "added": [],
+      "missing": [
+        {
+          "spanish": [
+            "course_arrange",
+            "Course_ID",
+            "course",
+            "Course_ID"
+          ],
+          "turkish": [
+            "ders_düzenlemesi",
+            "Ders_No",
+            "ders",
+            "Ders_No"
+          ]
+        },
+        {
+          "spanish": [
+            "course_arrange",
+            "Teacher_ID",
+            "teacher",
+            "Teacher_ID"
+          ],
+          "turkish": [
+            "ders_düzenlemesi",
+            "Öğretmen_No",
+            "öğretmen",
+            "Öğretmen_No"
+          ]
+        }
+      ],
+      "position_aligned_columns": 10,
+      "retargets": [],
+      "spanish_database": "course_teach",
+      "spanish_fks": 2,
+      "strict_signature_tables": 3,
+      "tables": 3,
+      "turkish_database": "ders_öğret",
+      "turkish_fks": 0,
+      "unchanged": 0
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 12,
+      "retargets": [],
+      "spanish_database": "museum_visit",
+      "spanish_fks": 2,
+      "strict_signature_tables": 3,
+      "tables": 3,
+      "turkish_database": "müze_ziyareti",
+      "turkish_fks": 2,
+      "unchanged": 2
+    },
+    {
+      "added": [],
+      "missing": [
+        {
+          "spanish": [
+            "matches",
+            "loser_id",
+            "players",
+            "player_id"
+          ],
+          "turkish": [
+            "maçlar",
+            "kaybeden_no",
+            "oyuncular",
+            "oyuncu_no"
+          ]
+        },
+        {
+          "spanish": [
+            "matches",
+            "winner_id",
+            "players",
+            "player_id"
+          ],
+          "turkish": [
+            "maçlar",
+            "kazanan_no",
+            "oyuncular",
+            "oyuncu_no"
+          ]
+        },
+        {
+          "spanish": [
+            "rankings",
+            "player_id",
+            "players",
+            "player_id"
+          ],
+          "turkish": [
+            "sıralamalar",
+            "oyuncu_no",
+            "oyuncular",
+            "oyuncu_no"
+          ]
+        }
+      ],
+      "position_aligned_columns": 43,
+      "retargets": [],
+      "spanish_database": "wta_1",
+      "spanish_fks": 3,
+      "strict_signature_tables": 2,
+      "tables": 3,
+      "turkish_database": "ktb_1",
+      "turkish_fks": 0,
+      "unchanged": 0
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 18,
+      "retargets": [],
+      "spanish_database": "battle_death",
+      "spanish_fks": 2,
+      "strict_signature_tables": 3,
+      "tables": 3,
+      "turkish_database": "muharebe_ölüm",
+      "turkish_fks": 2,
+      "unchanged": 2
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 56,
+      "retargets": [],
+      "spanish_database": "student_transcripts_tracking",
+      "spanish_fks": 11,
+      "strict_signature_tables": 6,
+      "tables": 11,
+      "turkish_database": "öğrenci_transkript_takip",
+      "turkish_fks": 11,
+      "unchanged": 11
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 25,
+      "retargets": [],
+      "spanish_database": "tvshow",
+      "spanish_fks": 2,
+      "strict_signature_tables": 3,
+      "tables": 3,
+      "turkish_database": "tvprogramı",
+      "turkish_fks": 2,
+      "unchanged": 2
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 11,
+      "retargets": [],
+      "spanish_database": "poker_player",
+      "spanish_fks": 1,
+      "strict_signature_tables": 2,
+      "tables": 2,
+      "turkish_database": "poker_oyuncusu",
+      "turkish_fks": 1,
+      "unchanged": 1
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 9,
+      "retargets": [],
+      "spanish_database": "voter_1",
+      "spanish_fks": 2,
+      "strict_signature_tables": 3,
+      "tables": 3,
+      "turkish_database": "seçmen_1",
+      "turkish_fks": 2,
+      "unchanged": 2
+    },
+    {
+      "added": [],
+      "missing": [
+        {
+          "spanish": [
+            "city",
+            "CountryCode",
+            "country",
+            "Code"
+          ],
+          "turkish": [
+            "şehir",
+            "ÜlkeKodu",
+            "ülke",
+            "Kod"
+          ]
+        },
+        {
+          "spanish": [
+            "countrylanguage",
+            "CountryCode",
+            "country",
+            "Code"
+          ],
+          "turkish": [
+            "ülkedili",
+            "ÜlkeKodu",
+            "ülke",
+            "Kod"
+          ]
+        }
+      ],
+      "position_aligned_columns": 24,
+      "retargets": [],
+      "spanish_database": "world_1",
+      "spanish_fks": 2,
+      "strict_signature_tables": 1,
+      "tables": 3,
+      "turkish_database": "dünya_1",
+      "turkish_fks": 0,
+      "unchanged": 0
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 23,
+      "retargets": [],
+      "spanish_database": "orchestra",
+      "spanish_fks": 3,
+      "strict_signature_tables": 4,
+      "tables": 4,
+      "turkish_database": "orkestra",
+      "turkish_fks": 3,
+      "unchanged": 3
+    },
+    {
+      "added": [],
+      "missing": [
+        {
+          "spanish": [
+            "Friend",
+            "friend_id",
+            "Highschooler",
+            "ID"
+          ],
+          "turkish": [
+            "Arkadaş",
+            "arkadaş_no",
+            "Lise_öğrencisi",
+            "no"
+          ]
+        },
+        {
+          "spanish": [
+            "Friend",
+            "student_id",
+            "Highschooler",
+            "ID"
+          ],
+          "turkish": [
+            "Arkadaş",
+            "öğrenci_no",
+            "Lise_öğrencisi",
+            "no"
+          ]
+        },
+        {
+          "spanish": [
+            "Likes",
+            "liked_id",
+            "Highschooler",
+            "ID"
+          ],
+          "turkish": [
+            "Beğeniler",
+            "beğeni_no",
+            "Lise_öğrencisi",
+            "no"
+          ]
+        },
+        {
+          "spanish": [
+            "Likes",
+            "student_id",
+            "Highschooler",
+            "ID"
+          ],
+          "turkish": [
+            "Beğeniler",
+            "öğrenci_no",
+            "Lise_öğrencisi",
+            "no"
+          ]
+        }
+      ],
+      "position_aligned_columns": 7,
+      "retargets": [],
+      "spanish_database": "network_1",
+      "spanish_fks": 4,
+      "strict_signature_tables": 3,
+      "tables": 3,
+      "turkish_database": "ağ_1",
+      "turkish_fks": 0,
+      "unchanged": 0
+    },
+    {
+      "added": [],
+      "missing": [
+        {
+          "spanish": [
+            "Treatments",
+            "dog_id",
+            "Dogs",
+            "dog_id"
+          ],
+          "turkish": [
+            "Tedaviler",
+            "köpek_no",
+            "Köpekler",
+            "köpek_no"
+          ]
+        },
+        {
+          "spanish": [
+            "Treatments",
+            "professional_id",
+            "Professionals",
+            "professional_id"
+          ],
+          "turkish": [
+            "Tedaviler",
+            "profesyonel_no",
+            "Profesyoneller",
+            "profesyonel_no"
+          ]
+        },
+        {
+          "spanish": [
+            "Treatments",
+            "treatment_type_code",
+            "Treatment_Types",
+            "treatment_type_code"
+          ],
+          "turkish": [
+            "Tedaviler",
+            "tedavi_tipi_kodu",
+            "Tedavi_Türleri",
+            "tedavi_türü_kodu"
+          ]
+        }
+      ],
+      "position_aligned_columns": 49,
+      "retargets": [],
+      "spanish_database": "dog_kennels",
+      "spanish_fks": 6,
+      "strict_signature_tables": 3,
+      "tables": 8,
+      "turkish_database": "köpek_kulübeleri",
+      "turkish_fks": 3,
+      "unchanged": 3
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 10,
+      "retargets": [],
+      "spanish_database": "singer",
+      "spanish_fks": 1,
+      "strict_signature_tables": 2,
+      "tables": 2,
+      "turkish_database": "şarkıcı",
+      "turkish_fks": 1,
+      "unchanged": 1
+    },
+    {
+      "added": [],
+      "missing": [],
+      "position_aligned_columns": 37,
+      "retargets": [],
+      "spanish_database": "real_estate_properties",
+      "spanish_fks": 4,
+      "strict_signature_tables": 4,
+      "tables": 5,
+      "turkish_database": "gayrimenkuller",
+      "turkish_fks": 4,
+      "unchanged": 4
+    }
+  ],
+  "concert_typed_source_key_replay": {
+    "es": {
+      "declared_concert_endpoint": {
+        "source_field": "concert_ID",
+        "target_field": "concert_ID",
+        "target_table": "concert"
+      },
+      "matched_concert_ids": 6,
+      "nb_bridge_rows": 10,
+      "nb_replayed_matches": 10,
+      "source_db": "concert_singer",
+      "source_sqlite_sha256": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d",
+      "sqlite_foreign_key_check": [
+        "returned_rows",
+        0
+      ],
+      "verified_concert_join": "SELECT s.\"concert_ID\",s.\"Singer_ID\",t.\"concert_ID\" FROM \"singer_in_concert\" s JOIN \"concert\" t ON s.\"concert_ID\"=t.\"concert_ID\""
+    },
+    "tr": {
+      "declared_concert_endpoint": {
+        "source_field": "konser_no",
+        "target_field": "konser_no",
+        "target_table": "konserdeki_şarkıcı"
+      },
+      "matched_concert_ids": 6,
+      "nb_bridge_rows": 10,
+      "nb_replayed_matches": 10,
+      "source_db": "konser_şarkıcı",
+      "source_sqlite_sha256": "06eb0e77d2d6721423cdaa898a714f3dd852d13f394087665e79cfa34dece072",
+      "sqlite_foreign_key_check": [
+        "foreign_key_check_error",
+        "foreign key mismatch - \"konserdeki_şarkıcı\" referencing \"konserdeki_şarkıcı\""
+      ],
+      "verified_concert_join": "SELECT s.\"konser_no\",s.\"şarkıcı_no\",t.\"konser_no\" FROM \"konserdeki_şarkıcı\" s JOIN \"konser\" t ON s.\"konser_no\"=t.\"konser_no\""
+    },
+    "typed_pair_multisets_match": true
+  },
+  "database_pairs": 20,
+  "independent_validation": {
+    "route": "Separate GPT-6.2 Astra max session through existing Codex subscription",
+    "same_directed_pair_counts": true,
+    "scope": "Rechecked all 40 file identities, all 20 aligned databases and 439 ordinal columns, and direct endpoint differences. Reference SQL distinguished 14 of the 15 tables resolved by translation; a typed code multiset resolved the remaining table."
+  },
+  "matched_field_ordinals": 439,
+  "matched_tables": {
+    "explicit_name_alignment": 15,
+    "unique_signature": 65
+  },
+  "missing_original_pairs": 15,
+  "reference_equality_census": {
+    "alignment_sha256": "326a13beac284fd7fc8e78b19546a0ab65226b69ebc59bf229565b84a88e0c41",
+    "assignment_position_group_disagreements": [],
+    "by_language": {
+      "es": {
+        "affected_databases": {
+          "concert_singer": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "konserdeki_şarkıcı",
+                  "konser_no",
+                  "konser",
+                  "konser_no"
+                ],
+                "queries": 4,
+                "recovered_as_default": false
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 41,
+              "uses_still_absent_only": 4
+            },
+            "official_questions": 45
+          },
+          "course_teach": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "ders_düzenlemesi",
+                  "Ders_No",
+                  "ders",
+                  "Ders_No"
+                ],
+                "queries": 6,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "ders_düzenlemesi",
+                  "Öğretmen_No",
+                  "öğretmen",
+                  "Öğretmen_No"
+                ],
+                "queries": 10,
+                "recovered_as_default": false
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 20,
+              "uses_still_absent_only": 10
+            },
+            "official_questions": 30
+          },
+          "dog_kennels": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "Tedaviler",
+                  "köpek_no",
+                  "Köpekler",
+                  "köpek_no"
+                ],
+                "queries": 8,
+                "recovered_as_default": true
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "Tedaviler",
+                  "profesyonel_no",
+                  "Profesyoneller",
+                  "profesyonel_no"
+                ],
+                "queries": 12,
+                "recovered_as_default": true
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "Tedaviler",
+                  "tedavi_tipi_kodu",
+                  "Tedavi_Türleri",
+                  "tedavi_türü_kodu"
+                ],
+                "queries": 6,
+                "recovered_as_default": false
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 58,
+              "uses_recovered_and_still_absent": 2,
+              "uses_recovered_only": 18,
+              "uses_still_absent_only": 4
+            },
+            "official_questions": 82
+          },
+          "network_1": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "Arkadaş",
+                  "arkadaş_no",
+                  "Lise_öğrencisi",
+                  "no"
+                ],
+                "queries": 2,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "Arkadaş",
+                  "öğrenci_no",
+                  "Lise_öğrencisi",
+                  "no"
+                ],
+                "queries": 20,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "Beğeniler",
+                  "beğeni_no",
+                  "Lise_öğrencisi",
+                  "no"
+                ],
+                "queries": 2,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "Beğeniler",
+                  "öğrenci_no",
+                  "Lise_öğrencisi",
+                  "no"
+                ],
+                "queries": 8,
+                "recovered_as_default": false
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 28,
+              "uses_still_absent_only": 28
+            },
+            "official_questions": 56
+          },
+          "world_1": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "ülkedili",
+                  "ÜlkeKodu",
+                  "ülke",
+                  "Kod"
+                ],
+                "queries": 40,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "şehir",
+                  "ÜlkeKodu",
+                  "ülke",
+                  "Kod"
+                ],
+                "queries": 6,
+                "recovered_as_default": true
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 78,
+              "uses_recovered_and_still_absent": 4,
+              "uses_recovered_only": 2,
+              "uses_still_absent_only": 36
+            },
+            "official_questions": 120
+          },
+          "wta_1": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "maçlar",
+                  "kaybeden_no",
+                  "oyuncular",
+                  "oyuncu_no"
+                ],
+                "queries": 0,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "maçlar",
+                  "kazanan_no",
+                  "oyuncular",
+                  "oyuncu_no"
+                ],
+                "queries": 4,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "sıralamalar",
+                  "oyuncu_no",
+                  "oyuncular",
+                  "oyuncu_no"
+                ],
+                "queries": 6,
+                "recovered_as_default": true
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 52,
+              "uses_recovered_only": 6,
+              "uses_still_absent_only": 4
+            },
+            "official_questions": 62
+          }
+        },
+        "groups": {
+          "no_direct_equality_for_omitted_source_key": 916,
+          "uses_recovered_and_still_absent": 6,
+          "uses_recovered_only": 26,
+          "uses_still_absent_only": 86
+        },
+        "previous_five_block_queries_with_an_endpoint": 114,
+        "previous_five_blocks_assignments": 350,
+        "retargeted_concert_relation_queries": 4,
+        "total": 1034
+      },
+      "tr": {
+        "affected_databases": {
+          "ağ_1": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "Arkadaş",
+                  "arkadaş_no",
+                  "Lise_öğrencisi",
+                  "no"
+                ],
+                "queries": 2,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "Arkadaş",
+                  "öğrenci_no",
+                  "Lise_öğrencisi",
+                  "no"
+                ],
+                "queries": 20,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "Beğeniler",
+                  "beğeni_no",
+                  "Lise_öğrencisi",
+                  "no"
+                ],
+                "queries": 2,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "Beğeniler",
+                  "öğrenci_no",
+                  "Lise_öğrencisi",
+                  "no"
+                ],
+                "queries": 8,
+                "recovered_as_default": false
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 28,
+              "uses_still_absent_only": 28
+            },
+            "official_questions": 56
+          },
+          "ders_öğret": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "ders_düzenlemesi",
+                  "Ders_No",
+                  "ders",
+                  "Ders_No"
+                ],
+                "queries": 6,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "ders_düzenlemesi",
+                  "Öğretmen_No",
+                  "öğretmen",
+                  "Öğretmen_No"
+                ],
+                "queries": 10,
+                "recovered_as_default": false
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 20,
+              "uses_still_absent_only": 10
+            },
+            "official_questions": 30
+          },
+          "dünya_1": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "ülkedili",
+                  "ÜlkeKodu",
+                  "ülke",
+                  "Kod"
+                ],
+                "queries": 40,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "şehir",
+                  "ÜlkeKodu",
+                  "ülke",
+                  "Kod"
+                ],
+                "queries": 6,
+                "recovered_as_default": true
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 78,
+              "uses_recovered_and_still_absent": 4,
+              "uses_recovered_only": 2,
+              "uses_still_absent_only": 36
+            },
+            "official_questions": 120
+          },
+          "konser_şarkıcı": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "konserdeki_şarkıcı",
+                  "konser_no",
+                  "konser",
+                  "konser_no"
+                ],
+                "queries": 4,
+                "recovered_as_default": false
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 41,
+              "uses_still_absent_only": 4
+            },
+            "official_questions": 45
+          },
+          "ktb_1": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "maçlar",
+                  "kaybeden_no",
+                  "oyuncular",
+                  "oyuncu_no"
+                ],
+                "queries": 0,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "maçlar",
+                  "kazanan_no",
+                  "oyuncular",
+                  "oyuncu_no"
+                ],
+                "queries": 4,
+                "recovered_as_default": false
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "sıralamalar",
+                  "oyuncu_no",
+                  "oyuncular",
+                  "oyuncu_no"
+                ],
+                "queries": 6,
+                "recovered_as_default": true
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 52,
+              "uses_recovered_only": 6,
+              "uses_still_absent_only": 4
+            },
+            "official_questions": 62
+          },
+          "köpek_kulübeleri": {
+            "direct_equality_queries_by_source_endpoint": [
+              {
+                "canonical_turkish_endpoint": [
+                  "Tedaviler",
+                  "köpek_no",
+                  "Köpekler",
+                  "köpek_no"
+                ],
+                "queries": 8,
+                "recovered_as_default": true
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "Tedaviler",
+                  "profesyonel_no",
+                  "Profesyoneller",
+                  "profesyonel_no"
+                ],
+                "queries": 12,
+                "recovered_as_default": true
+              },
+              {
+                "canonical_turkish_endpoint": [
+                  "Tedaviler",
+                  "tedavi_tipi_kodu",
+                  "Tedavi_Türleri",
+                  "tedavi_türü_kodu"
+                ],
+                "queries": 6,
+                "recovered_as_default": false
+              }
+            ],
+            "groups": {
+              "no_direct_equality_for_omitted_source_key": 58,
+              "uses_recovered_and_still_absent": 2,
+              "uses_recovered_only": 18,
+              "uses_still_absent_only": 4
+            },
+            "official_questions": 82
+          }
+        },
+        "groups": {
+          "no_direct_equality_for_omitted_source_key": 916,
+          "uses_recovered_and_still_absent": 6,
+          "uses_recovered_only": 26,
+          "uses_still_absent_only": 86
+        },
+        "previous_five_block_queries_with_an_endpoint": 114,
+        "previous_five_blocks_assignments": 350,
+        "retargeted_concert_relation_queries": 4,
+        "total": 1034
+      }
+    },
+    "compiler_endpoint_audit_sha256": "4330ac9faa933858f16f16aa518f7820b4d971aa985fe966f578a9039531b87c",
+    "concert_retarget_reference_overlap": 4,
+    "original_key_absence_count": 15,
+    "original_reference_equality_helper_sha256": "757066ae09d265ee9c507a475907dd31a3f4214dab59091112839a85e3dc6bb5",
+    "recorded_utc": "2026-12-01T17:41:48.198986+00:00",
+    "restored_as_default_count": 4,
+    "scope": "Before settled Turkish scoring. Exact published reference SQL, direct equality between two source columns with resolvable local aliases; unbound, correlated and indirect tests fall outside the rule. Source pattern grouping describes possible requirement for a join.",
+    "source_references_sha256": {
+      "es": "53e0c45e398be0f6120b32f7b7781b01acc2e062494b976780f340035d35e640",
+      "tr": "ef2f35958e6fda764ae14cc9dd7032ff94b0945b82e6f38fb88880625ede8329"
+    },
+    "sqlglot_version": "30.17.0"
+  },
+  "same_source_field_retargetings": 1,
+  "scope": "Source schemas and published reference SQL in all 20 corresponding MultiSpider Spanish and TURSpider database blocks, evaluated before the Turkish score. The audit identifies directed source and target columns.",
+  "source_binding": {
+    "accepted_raw_endpoint_audit_sha256": {
+      "es": "5600365e85e7c22345875d96c051fa99e57ba86875a87a287c5978505ca03a22",
+      "tr": "4330ac9faa933858f16f16aa518f7820b4d971aa985fe966f578a9039531b87c"
+    },
+    "cohort_sha256": {
+      "es": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+      "tr": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d"
+    },
+    "edition_alignment_sha256": "9b16e7065cc437bc9565f9e5192fee003baf4cd563a514f6c0eca23ef60af1bc"
+  },
+  "source_counts": {
+    "es": {
+      "distinct_pairs": 63,
+      "physical_rows": 64
+    },
+    "tr": {
+      "distinct_pairs": 49,
+      "physical_rows": 49
+    }
+  },
+  "source_evidence_sha256": {
+    "reference_groups": "d0f654a5332c189e75cde81434875f6cb856c91b980c3436abff08fddadd62c7",
+    "source_alignment": "326a13beac284fd7fc8e78b19546a0ab65226b69ebc59bf229565b84a88e0c41"
+  },
+  "sqlite_version": "3.53.1",
+  "unchanged_directed_pairs": 48
+}

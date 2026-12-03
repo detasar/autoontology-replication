@@ -1,0 +1,241 @@
+{
+  "first_cycle_orientation": {
+    "basis": "Read-only match of all three stored node citation lists and all three ordered edge citation unions to the frozen cycle and its registered scope.",
+    "bound_method": "Each of 24 vertex-disjoint cyclic refinement components needs at least one non-fallback edge. The one cyclic component in the first graph has two such edges in this three-node example.",
+    "cycle": [
+      {
+        "explicit_source_required": true,
+        "latest_packet": 249,
+        "node_citations": [
+          249
+        ],
+        "node_label": "match in case 55",
+        "outgoing_edge_citations": [
+          190,
+          191,
+          249
+        ],
+        "target_latest_packet": 191
+      },
+      {
+        "explicit_source_required": true,
+        "latest_packet": 191,
+        "node_citations": [
+          190,
+          191
+        ],
+        "node_label": "match after patch",
+        "outgoing_edge_citations": [
+          123,
+          125,
+          190,
+          191
+        ],
+        "target_latest_packet": 125
+      },
+      {
+        "explicit_source_required": false,
+        "latest_packet": 125,
+        "node_citations": [
+          123,
+          125
+        ],
+        "node_label": "parse failure in case 78",
+        "outgoing_edge_citations": [
+          123,
+          125,
+          249
+        ],
+        "target_latest_packet": 249
+      }
+    ],
+    "lower_bound_explicit_directions_in_cyclic_components": 25,
+    "method": "For refines, missing direction points from the earlier last citation to the later one. A strict decrease between the two nodes requires an explicit source choice under the pinned native rule.",
+    "source_summary_sha256": "ed53f5b1d80124f506e5fb9afa605a2e8a6c1b6f6d38528bbb4a07d3263d1b57"
+  },
+  "fixture": {
+    "result": {
+      "refines_with_json_null": {
+        "active_relations": 1,
+        "generated_insert_rows": [
+          {
+            "derived": false,
+            "role": "refines",
+            "source_id": "A",
+            "target_id": "B",
+            "type": "semantic"
+          }
+        ],
+        "indexed_paths": 1,
+        "native_ledger": "1 pair(s) ruled on",
+        "receipt_statuses": [
+          "started",
+          "ok"
+        ],
+        "response_schema": {
+          "roles": [
+            "supersedes",
+            "contradicts",
+            "precedes",
+            "refines",
+            "unrelated"
+          ],
+          "source": [
+            {
+              "enum": [
+                "A",
+                "B"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "refines_with_source_b": {
+        "active_relations": 1,
+        "generated_insert_rows": [
+          {
+            "derived": false,
+            "role": "refines",
+            "source_id": "B",
+            "target_id": "A",
+            "type": "semantic"
+          }
+        ],
+        "indexed_paths": 1,
+        "native_ledger": "1 pair(s) ruled on",
+        "receipt_statuses": [
+          "started",
+          "ok"
+        ],
+        "response_schema": {
+          "roles": [
+            "supersedes",
+            "contradicts",
+            "precedes",
+            "refines",
+            "unrelated"
+          ],
+          "source": [
+            {
+              "enum": [
+                "A",
+                "B"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "unrelated_with_json_null": {
+        "active_relations": 0,
+        "generated_insert_rows": [
+          {
+            "derived": false,
+            "role": "unrelated",
+            "source_id": "A",
+            "target_id": "B",
+            "type": "semantic"
+          }
+        ],
+        "indexed_paths": 0,
+        "native_ledger": "1 pair(s) ruled on, 1 of them unrelated",
+        "receipt_statuses": [
+          "started",
+          "ok"
+        ],
+        "response_schema": {
+          "roles": [
+            "supersedes",
+            "contradicts",
+            "precedes",
+            "refines",
+            "unrelated"
+          ],
+          "source": [
+            {
+              "enum": [
+                "A",
+                "B"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "unrelated_with_string_null": {
+        "active_relations": 0,
+        "generated_insert_rows": [],
+        "indexed_paths": 0,
+        "native_ledger": "0 pair(s) ruled on",
+        "receipt_statuses": [
+          "started",
+          "failed"
+        ],
+        "response_schema": {
+          "roles": [
+            "supersedes",
+            "contradicts",
+            "precedes",
+            "refines",
+            "unrelated"
+          ],
+          "source": [
+            {
+              "enum": [
+                "A",
+                "B"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "scope": "Synthetic response substitution with real SDK parsing and native command generation. Mock SQL handle and socket guard. No serving model, live catalog, or historical provider response was used.",
+    "script": "analysis/check-native-relation-verdict.py",
+    "script_sha256": "c75ab9538be83eff4e14793909906ba5a5d126c626f9b87f7bf4d9ad4bb1b37a"
+  },
+  "frozen_ama_graph_census_sha256": "261e683993798ea6e52a364a734d120bb56f9a12a859083737d587fbe4398d11",
+  "n_accepted_histories": 23,
+  "recorded_unrelated_verdicts": 0,
+  "refinement_cycles": {
+    "components": 24,
+    "histories": 17,
+    "largest": 42,
+    "smallest": 3,
+    "vertices_in_components": 349
+  },
+  "relations_by_origin": {
+    "field_rule": {
+      "contradicts": 18,
+      "supersedes": 41
+    },
+    "knowledge": {
+      "about": 190,
+      "builds": 1,
+      "built_with": 2,
+      "causes": 2,
+      "targets": 2,
+      "uses": 14
+    },
+    "model": {
+      "contradicts": 1,
+      "refines": 2251,
+      "supersedes": 386
+    }
+  },
+  "scope": "Stored rows in the 23 accepted, frozen AMA graphs. Decided pairs, omitted calls, and raw model responses are unavailable in this census."
+}

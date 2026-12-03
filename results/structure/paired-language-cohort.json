@@ -1,0 +1,327 @@
+{
+  "all_spanish_hardness": {
+    "easy": 248,
+    "extra": 166,
+    "hard": 174,
+    "medium": 446
+  },
+  "all_versions_identical_db_and_sql_at_each_position": 1034,
+  "by_database": {
+    "battle_death": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 16,
+      "paired_hardness": {
+        "easy": 1,
+        "extra": 1,
+        "hard": 1,
+        "medium": 5
+      },
+      "spanish_hardness": {
+        "easy": 3,
+        "extra": 4,
+        "hard": 1,
+        "medium": 8
+      }
+    },
+    "car_1": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 92,
+      "paired_hardness": {
+        "easy": 1,
+        "extra": 3,
+        "hard": 3,
+        "medium": 1
+      },
+      "spanish_hardness": {
+        "easy": 18,
+        "extra": 26,
+        "hard": 16,
+        "medium": 32
+      }
+    },
+    "concert_singer": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 45,
+      "paired_hardness": {
+        "easy": 1,
+        "extra": 2,
+        "hard": 1,
+        "medium": 4
+      },
+      "spanish_hardness": {
+        "easy": 4,
+        "extra": 4,
+        "hard": 13,
+        "medium": 24
+      }
+    },
+    "course_teach": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 30,
+      "paired_hardness": {
+        "easy": 2,
+        "hard": 4,
+        "medium": 2
+      },
+      "spanish_hardness": {
+        "easy": 8,
+        "hard": 8,
+        "medium": 14
+      }
+    },
+    "cre_Doc_Template_Mgt": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 84,
+      "paired_hardness": {
+        "easy": 1,
+        "medium": 7
+      },
+      "spanish_hardness": {
+        "easy": 24,
+        "extra": 6,
+        "hard": 10,
+        "medium": 44
+      }
+    },
+    "dog_kennels": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 82,
+      "paired_hardness": {
+        "easy": 1,
+        "hard": 2,
+        "medium": 5
+      },
+      "spanish_hardness": {
+        "easy": 10,
+        "extra": 26,
+        "hard": 10,
+        "medium": 36
+      }
+    },
+    "employee_hire_evaluation": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 38,
+      "paired_hardness": {
+        "easy": 2,
+        "extra": 1,
+        "hard": 2,
+        "medium": 3
+      },
+      "spanish_hardness": {
+        "easy": 10,
+        "extra": 4,
+        "hard": 10,
+        "medium": 14
+      }
+    },
+    "flight_2": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 80,
+      "paired_hardness": {
+        "easy": 3,
+        "extra": 1,
+        "hard": 1,
+        "medium": 3
+      },
+      "spanish_hardness": {
+        "easy": 26,
+        "extra": 16,
+        "hard": 8,
+        "medium": 30
+      }
+    },
+    "museum_visit": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 18,
+      "paired_hardness": {
+        "easy": 1,
+        "extra": 3,
+        "hard": 1,
+        "medium": 3
+      },
+      "spanish_hardness": {
+        "easy": 3,
+        "extra": 4,
+        "hard": 3,
+        "medium": 8
+      }
+    },
+    "network_1": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 56,
+      "paired_hardness": {
+        "easy": 3,
+        "extra": 1,
+        "hard": 2,
+        "medium": 2
+      },
+      "spanish_hardness": {
+        "easy": 12,
+        "extra": 6,
+        "hard": 16,
+        "medium": 22
+      }
+    },
+    "orchestra": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 40,
+      "paired_hardness": {
+        "easy": 3,
+        "extra": 1,
+        "hard": 1,
+        "medium": 3
+      },
+      "spanish_hardness": {
+        "easy": 14,
+        "extra": 2,
+        "hard": 6,
+        "medium": 18
+      }
+    },
+    "pets_1": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 42,
+      "paired_hardness": {
+        "extra": 2,
+        "hard": 1,
+        "medium": 5
+      },
+      "spanish_hardness": {
+        "easy": 4,
+        "extra": 10,
+        "hard": 6,
+        "medium": 22
+      }
+    },
+    "poker_player": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 40,
+      "paired_hardness": {
+        "easy": 2,
+        "hard": 3,
+        "medium": 3
+      },
+      "spanish_hardness": {
+        "easy": 16,
+        "hard": 8,
+        "medium": 16
+      }
+    },
+    "real_estate_properties": {
+      "assigned_paired_english": 4,
+      "assigned_spanish": 4,
+      "paired_hardness": {
+        "easy": 1,
+        "hard": 1,
+        "medium": 2
+      },
+      "spanish_hardness": {
+        "easy": 1,
+        "hard": 1,
+        "medium": 2
+      }
+    },
+    "singer": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 30,
+      "paired_hardness": {
+        "easy": 1,
+        "hard": 2,
+        "medium": 5
+      },
+      "spanish_hardness": {
+        "easy": 6,
+        "hard": 6,
+        "medium": 18
+      }
+    },
+    "student_transcripts_tracking": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 78,
+      "paired_hardness": {
+        "easy": 2,
+        "extra": 2,
+        "hard": 1,
+        "medium": 3
+      },
+      "spanish_hardness": {
+        "easy": 26,
+        "extra": 20,
+        "hard": 8,
+        "medium": 24
+      }
+    },
+    "tvshow": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 62,
+      "paired_hardness": {
+        "easy": 3,
+        "hard": 1,
+        "medium": 4
+      },
+      "spanish_hardness": {
+        "easy": 20,
+        "extra": 2,
+        "hard": 10,
+        "medium": 30
+      }
+    },
+    "voter_1": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 15,
+      "paired_hardness": {
+        "easy": 2,
+        "extra": 1,
+        "medium": 5
+      },
+      "spanish_hardness": {
+        "easy": 3,
+        "extra": 4,
+        "medium": 8
+      }
+    },
+    "world_1": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 120,
+      "paired_hardness": {
+        "easy": 1,
+        "extra": 3,
+        "hard": 1,
+        "medium": 3
+      },
+      "spanish_hardness": {
+        "easy": 24,
+        "extra": 30,
+        "hard": 20,
+        "medium": 46
+      }
+    },
+    "wta_1": {
+      "assigned_paired_english": 8,
+      "assigned_spanish": 62,
+      "paired_hardness": {
+        "easy": 2,
+        "extra": 1,
+        "hard": 1,
+        "medium": 4
+      },
+      "spanish_hardness": {
+        "easy": 16,
+        "extra": 2,
+        "hard": 14,
+        "medium": 30
+      }
+    }
+  },
+  "english_reference_sha256": "e0362e61db13bbd35297b8791f3db5a15535ef3fa2f24ffa17ad01261a9583e1",
+  "matched_subset_hardness": {
+    "easy": 33,
+    "extra": 22,
+    "hard": 29,
+    "medium": 72
+  },
+  "official_hardness_evaluator_revision": "312228b68ae6b35a033b5ffc967e3022b6076d16",
+  "registered_cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+  "scope": "The registered English anchors and the same SQL source positions in Spanish. The counts describe the source design before scoring.",
+  "spanish_reference_sha256": "53e0c45e398be0f6120b32f7b7781b01acc2e062494b976780f340035d35e640"
+}

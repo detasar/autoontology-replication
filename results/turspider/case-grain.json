@@ -1,0 +1,136 @@
+{
+  "bindings": {
+    "case_replays": "0b6a2a0c8cf8cdca396da4dcb5c38fdc1991ea5ac7815958c81d452982677d30",
+    "frozen_catalog_surfaces": "f2e3849e6365f0bd717b2c0abbd8dbb3d89e1ce47fa5a49819a697a5a3ee2e80"
+  },
+  "cases": {
+    "dog_treatment": {
+      "database": "köpek_kulübeleri",
+      "database_sha256": "2dddb2cf4ca0479002517f8a1d00ab4281349196734432ac4fa5f556aaa330e9",
+      "id": "TURSpider:921:tr",
+      "reference": 5.111111111111111,
+      "saved_scores": {
+        "ontology": {
+          "matches": false,
+          "output": 5.466666666666667
+        },
+        "raw": {
+          "matches": true,
+          "output": 5.111111111111111
+        }
+      },
+      "source_probes": {
+        "age_multiplicity": {
+          "ordered_rows": [
+            [
+              1.0,
+              1,
+              2
+            ],
+            [
+              2.0,
+              2,
+              2
+            ],
+            [
+              4.0,
+              1,
+              3
+            ],
+            [
+              5.0,
+              1,
+              1
+            ],
+            [
+              6.0,
+              1,
+              1
+            ],
+            [
+              8.0,
+              1,
+              1
+            ],
+            [
+              9.0,
+              2,
+              5
+            ]
+          ],
+          "sql": "SELECT CAST(k.yaş AS REAL) AS age, COUNT(DISTINCT k.köpek_no) AS dogs, COUNT(*) AS joined_rows FROM Köpekler k JOIN Tedaviler t ON t.köpek_no = k.köpek_no GROUP BY age ORDER BY age"
+        },
+        "deduplicate_treatment_keys": {
+          "ordered_rows": [
+            [
+              9,
+              46.0,
+              5.111111111111111
+            ]
+          ],
+          "sql": "SELECT COUNT(CAST(k.yaş AS REAL)), SUM(CAST(k.yaş AS REAL)), AVG(CAST(k.yaş AS REAL)) FROM Köpekler k JOIN (SELECT DISTINCT köpek_no FROM Tedaviler) t ON t.köpek_no = k.köpek_no"
+        },
+        "one_row_per_treated_dog": {
+          "ordered_rows": [
+            [
+              9,
+              46.0,
+              5.111111111111111
+            ]
+          ],
+          "sql": "SELECT COUNT(CAST(k.yaş AS REAL)), SUM(CAST(k.yaş AS REAL)), AVG(CAST(k.yaş AS REAL)) FROM Köpekler k WHERE EXISTS (SELECT 1 FROM Tedaviler t WHERE t.köpek_no = k.köpek_no)"
+        },
+        "one_row_per_treatment": {
+          "ordered_rows": [
+            [
+              15,
+              82.0,
+              5.466666666666667
+            ]
+          ],
+          "sql": "SELECT COUNT(CAST(k.yaş AS REAL)), SUM(CAST(k.yaş AS REAL)), AVG(CAST(k.yaş AS REAL)) FROM Köpekler k JOIN Tedaviler t ON t.köpek_no = k.köpek_no"
+        }
+      }
+    },
+    "injury": {
+      "database": "muharebe_ölüm",
+      "database_sha256": "e4db1950e72b782ff3e77d6d077a6e70cd0cab455d4afd6a8b6373089072c5bf",
+      "id": "TURSpider:495:tr",
+      "reference": 1.0769230769230769,
+      "saved_scores": {
+        "ontology": {
+          "matches": true,
+          "output": 1.0769230769230769
+        },
+        "raw": {
+          "matches": false,
+          "output": 2.3333333333333335
+        }
+      },
+      "source_probes": {
+        "attacking_ship_groups": {
+          "ordered_rows": [
+            [
+              6,
+              14,
+              2.3333333333333335
+            ]
+          ],
+          "sql": "SELECT COUNT(injuries), SUM(injuries), AVG(injuries) FROM (SELECT öldüren_gemi_no, SUM(yaralı) AS injuries FROM ölüm GROUP BY öldüren_gemi_no)"
+        },
+        "incident_rows": {
+          "ordered_rows": [
+            [
+              13,
+              14,
+              1.0769230769230769
+            ]
+          ],
+          "sql": "SELECT COUNT(yaralı), SUM(yaralı), AVG(yaralı) FROM ölüm"
+        }
+      }
+    }
+  },
+  "scope": "Two held TURSpider cases on the original immutable SQLite databases. Aggregate probes reproduce the outputs and expose the observation count. Catalog surfaces were obtained independently from the frozen catalogs. Exposure to these lookups on the original model runs remains unresolved.",
+  "sqlite_version": "3.53.1"
+}

@@ -1,0 +1,316 @@
+{
+  "additional_metered_model_api_usd": 0,
+  "balanced_half_by_source_mode": {
+    "conjunction": {
+      "all_condition_vectors_exact": 2,
+      "confusion_reference_rows_gemma_columns": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "endpoint_mistaken_for_half": 0,
+      "exact": 2,
+      "half_condition_vector_exact": 2,
+      "half_grade_exact": 2,
+      "half_reference": 6,
+      "n": 6
+    },
+    "retained": {
+      "all_condition_vectors_exact": 0,
+      "confusion_reference_rows_gemma_columns": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "endpoint_mistaken_for_half": 0,
+      "exact": 0,
+      "half_condition_vector_exact": 0,
+      "half_grade_exact": 0,
+      "half_reference": 2,
+      "n": 2
+    }
+  },
+  "balanced_natural": {
+    "all_condition_vectors_exact": 16,
+    "confusion_reference_rows_gemma_columns": [
+      [
+        6,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        4
+      ],
+      [
+        0,
+        0,
+        8
+      ]
+    ],
+    "endpoint_mistaken_for_half": 1,
+    "exact": 16,
+    "half_condition_vector_exact": 2,
+    "half_grade_exact": 2,
+    "half_reference": 8,
+    "n": 24
+  },
+  "controls": {
+    "exact_condition_vector": 8,
+    "failed_outcome_case": "One proposal mistaken for a completed meeting. An expected zero was graded as half.",
+    "n": 9,
+    "plan_sha256": "cabe4fddc559cc249af006940a8bf8022d4da16bde477dea25f8480456c4be6f",
+    "report_sha256": "6a5f25a7c4c56e6942fec1e4031b67f51b62091cffd94b6be1767386e672859e"
+  },
+  "determinate_by_source_mode": {
+    "conjunction": {
+      "all_condition_vectors_exact": 25,
+      "confusion_reference_rows_gemma_columns": [
+        [
+          12,
+          3,
+          1
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          0,
+          1,
+          8
+        ]
+      ],
+      "endpoint_mistaken_for_half": 4,
+      "exact": 25,
+      "half_condition_vector_exact": 5,
+      "half_grade_exact": 5,
+      "half_reference": 10,
+      "n": 35
+    },
+    "retained": {
+      "all_condition_vectors_exact": 15,
+      "confusion_reference_rows_gemma_columns": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          11
+        ]
+      ],
+      "endpoint_mistaken_for_half": 0,
+      "exact": 15,
+      "half_condition_vector_exact": 0,
+      "half_grade_exact": 0,
+      "half_reference": 5,
+      "n": 20
+    }
+  },
+  "grade_order": [
+    0,
+    0.5,
+    1
+  ],
+  "natural_determinate": {
+    "all_condition_vectors_exact": 40,
+    "confusion_reference_rows_gemma_columns": [
+      [
+        16,
+        3,
+        1
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        0,
+        1,
+        19
+      ]
+    ],
+    "endpoint_mistaken_for_half": 4,
+    "exact": 40,
+    "half_condition_vector_exact": 5,
+    "half_grade_exact": 5,
+    "half_reference": 15,
+    "n": 55
+  },
+  "natural_records": {
+    "ambiguous_reference": 5,
+    "assigned": 60,
+    "independent_reference_review": {
+      "matched_exact_without_uncertainty": 45,
+      "reconciled_or_indeterminate": 15,
+      "records": 60
+    },
+    "median_local_seconds_per_record": 2.2314137294888496,
+    "valid": 60
+  },
+  "paired_directions": {
+    "agree_including_ties": 21,
+    "agree_non_tied_reference": 5,
+    "direction_order": [
+      "negative",
+      "tie",
+      "positive"
+    ],
+    "evaluable": 26,
+    "mean_ontology_minus_raw_gemma": 0.019230769230769232,
+    "mean_ontology_minus_raw_reference": 0.038461538461538464,
+    "non_tied_reference": 6,
+    "reference_rows_gemma_columns": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        16,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ]
+  },
+  "preregistered_gate_checks": {
+    "determinate_pairs": true,
+    "endpoint_errors": true,
+    "exact_at_every_grade": false,
+    "half_condition_vector": false,
+    "non_tied_pairs": true,
+    "paired_direction": false,
+    "paired_direction_excluding_reference_ties": true
+  },
+  "provenance": {
+    "cohort_sha256": "1adb5286e012dd4424eea038638e4c195468e7f539aea0426be2a2378be5e0be",
+    "independent_openai_review_candidate_sha256": "ee4c95a698c343107e71391af745383fc626f29b286bf6ec4eea9e61594ad6bf",
+    "judge_source_sha256": "23ec9bce1f486af74e61019a621993f040f1545364b5ccfb11546e67a1270b7f",
+    "model": "gemma4:12b",
+    "model_digest": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+    "natural_run_report_sha256": "f641275e4479b06e4f8263b3d6f4780f6e763db431953cef67d11d3830d1c083",
+    "ollama_version": "0.40.18",
+    "prospective_protocol_sha256": "fa13c658197918a129a2209929d9fe2754ef99aa41f78b769b3364582c91c3e2",
+    "sealed_natural_plan_sha256": "a323c6d2eb0b501863e43f136e59abd3f1d7228e5544b350b0312d6971b6b2bd",
+    "sealed_reference_sha256": "d6e3c18cd9734bfc4c90d856d84d3325b8d3a4cd7d6d55166bcead77fdf85868",
+    "verified_source_map_sha256": "41367a8816efa2c4f81b3564ed20109887613b0864d2ebec07d26ee64395e677"
+  },
+  "references": "Two arm-blind OpenAI subscription investigators. Condition judgments reconciled against supplied source criteria, question and answer before Gemma inference. Research reference.",
+  "registered_gpt5_adjudication_status": "INCOMPLETE",
+  "scope": "Prospective source-verified pilot on frozen, previously ungraded BEAM 100K answer pairs",
+  "source_semantic_audit": {
+    "abilities": 10,
+    "accepted_proposals": 23,
+    "additional_verbatim_retention_after_audit": 3,
+    "conditions": 59,
+    "histories": 14,
+    "repaired_proposals": 4,
+    "rubrics": 30,
+    "rubrics_conjunction": 19,
+    "rubrics_retained_verbatim": 11
+  },
+  "status": "NOT_QUALIFIED_FOR_SECONDARY_COHORT",
+  "post_hoc_reference_agreement_check": {
+    "initial_exact_marks_and_no_uncertainty": 45,
+    "all_determinate_halves": {
+      "initially_unanimous": {
+        "n": 7,
+        "graded_zero": 1,
+        "graded_half": 5,
+        "graded_full": 1
+      },
+      "reconciled": {
+        "n": 8,
+        "graded_zero": 3,
+        "graded_half": 0,
+        "graded_full": 5
+      }
+    },
+    "balanced_halves": {
+      "initially_unanimous": {
+        "n": 4,
+        "graded_zero": 1,
+        "graded_half": 2,
+        "graded_full": 1
+      },
+      "reconciled": {
+        "n": 4,
+        "graded_zero": 1,
+        "graded_half": 0,
+        "graded_full": 3
+      }
+    }
+  },
+  "natural_disagreement_audit": {
+    "scope": "Independent arm-blind review against the saved answer and supplied criterion after the locked scores.",
+    "answer_records": 15,
+    "distinct_questions": 12,
+    "differing_condition_marks": 17,
+    "gemma_grades_higher": 10,
+    "gemma_grades_lower": 5,
+    "condition_transitions_reference_to_gemma": {
+      "P->F": 2,
+      "N->F": 10,
+      "F->N": 2,
+      "P->N": 3
+    },
+    "primary_pattern_counts_answer_records": {
+      "Scope or absent relationship": 5,
+      "Proposed or adjacent action versus action established": 2,
+      "Chronology of reported focus or plan": 2,
+      "Numerical precision": 2,
+      "Confirmed contents versus suggested topics": 2,
+      "Tool capability versus comparison operation": 1,
+      "Correct endpoint of an incomplete interval": 1
+    },
+    "interpretation": "The categories describe evidence and recorded verdicts. The precision and abstention cases admit plausible alternate readings. Multiple answer records share the same question."
+  },
+  "execution_verification": {
+    "judge_code_review": "Independent GPT-6.2 Astra through the OpenAI subscription",
+    "fixed_suite_collected": 147,
+    "fixed_suite_skipped": 3,
+    "fixed_suite_failed": 0,
+    "fixed_suite_exit_code": 0,
+    "full_cohort_locally_scored": false
+  }
+}

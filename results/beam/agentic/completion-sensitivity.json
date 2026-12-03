@@ -1,0 +1,44 @@
+{
+  "both_arms_submitted_non_abstention_answers": {
+    "better": 37,
+    "bootstrap_95": [
+      -0.01091430784020508,
+      0.05739299226261592
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.5741464510332435,
+    "delta": 0.02419886193471099,
+    "leave_one_cluster_out": [
+      0.01654052349416588,
+      0.034085213032581455
+    ],
+    "n": 159,
+    "seed": 20261127,
+    "ties": 90,
+    "treatment": 0.5983453129679545,
+    "worse": 32
+  },
+  "both_arms_voluntarily_stopped": {
+    "better": 53,
+    "bootstrap_95": [
+      0.00797488573186543,
+      0.087365907519802
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.5447619047619048,
+    "delta": 0.04688034188034188,
+    "leave_one_cluster_out": [
+      0.0368018018018018,
+      0.055302445302445304
+    ],
+    "n": 195,
+    "seed": 20261127,
+    "ties": 106,
+    "treatment": 0.5916422466422466,
+    "worse": 36
+  },
+  "primary_grading_sha256": "fa570db8a33122d46c78707e1e3f247d592c11a755f82031119c0d0d1a426150",
+  "scope": "separate from the 40-question different-judge sensitivity"
+}

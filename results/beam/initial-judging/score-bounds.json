@@ -1,0 +1,19 @@
+{
+  "arms": {
+    "ontology": {
+      "lower": 0.0288125,
+      "unknown_atoms": 968,
+      "upper": 0.9544791666666667
+    },
+    "raw": {
+      "lower": 0.0409375,
+      "unknown_atoms": 969,
+      "upper": 0.9543541666666666
+    }
+  },
+  "definition": "Identification bounds on assigned scores with each unreceived atom ranging from 0 to 1 independently, previously graded atoms fixed, and pre-judge generation failures assigned zero. Each arm's mean is over 400 questions.",
+  "ontology_minus_raw_bound": [
+    -0.9255416666666666,
+    0.9135416666666667
+  ]
+}

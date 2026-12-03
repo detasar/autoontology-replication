@@ -1,0 +1,59 @@
+{
+  "decision_model": "gpt-6.1-terra",
+  "decision_route": "Codex using existing ChatGPT subscription, private clean ephemeral decision turns",
+  "extra_metered_generation_api_usd": 0,
+  "gate": "Independently verify the exact client route and a fresh complete synthetic control using real pinned local embeddings and unchanged native core. Run no real episode without that acceptance.",
+  "gpt_oss_diagnostics_sha256": {
+    "probe-text-channel-exact.json": "1e18b056918bbb45cd47502b6fa63fd2f2c1143031aa6383f892b6c38e31e2df",
+    "probe.json": "900fffd61c152659c7e5fcc75b6f4a496bb3bb7cd6ce7a5178a771c198ab35d8",
+    "raw-indexed-single-action-qualification/summary.json": "837e28871eee064f994a9c7b99856d28c0c73ddd5b325e7644808bcb982d6cff"
+  },
+  "historical_qualification": [
+    {
+      "stage": "waiting_for_registered_languages"
+    },
+    {
+      "partial_stages": [
+        "tr-ontology-answer",
+        "tr-ontology-author",
+        "tr-ontology-score",
+        "tr-paired",
+        "tr-raw-answer",
+        "tr-raw-author",
+        "tr-raw-score"
+      ],
+      "stage": "registered_language_sequence_exited"
+    },
+    {
+      "stage": "local_synthetic_qualification_running"
+    },
+    {
+      "evidence_sha256": "3ed26241864b5a9f57309056ed2fe588b935e0dd515d21f238a3a849b87dc0a0",
+      "scheduled": 4,
+      "stage": "qualification_evidence_verified",
+      "statuses": {
+        "decision_error": 2,
+        "insufficient": 2
+      }
+    },
+    {
+      "reason": "Qualification contains an operational failure",
+      "stage": "sequence_needs_review"
+    }
+  ],
+  "no_real_benchmark_episode_attempted": true,
+  "original_plan_sha256": "cbc35c08a65a1d49f4c81623119c1dce65d76b6ecf852b83317051d3f694be0e",
+  "reason": "The original local decision route emitted native tool-call completions on the answerable synthetic examples. JSON mode did not resolve this, explicit text wording succeeded once of twice, and preserving the raw action still failed to qualify the two grounded paths. Both arms will use Terra beginning with the first real question.",
+  "reasoning_effort": "low",
+  "recorded_utc": "2026-12-02T22:43:09.074374+00:00",
+  "registered_invariants": {
+    "before_and_after": "same input histories, storage, local EmbeddingGemma, retrieval tools, context, paired order, natural stops and blinded outcome checks",
+    "browser_shell_and_remote_tools": false,
+    "common_seed_candidates": 4,
+    "episodes": 400,
+    "frozen_graph_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c",
+    "selection_sha256": "335c7d401648c357c80e5aefd118c2e1ed19cbefa82ea88578fd8be9b2224600"
+  },
+  "schema": "aobench.agentic-beam.prospective-decision-route-amendment.v1",
+  "terra_fictional_constant_vector_qualification_sha256": "034420f9494eb52054ea156a160355a988c36a49cee2fc3d8709c6ee51311a77"
+}

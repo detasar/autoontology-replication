@@ -1,0 +1,458 @@
+--- a/aobench/memory.py
++++ b/aobench/memory.py
+@@ -1,5 +1,6 @@
+ """Literature memory instrument: python -m aobench.memory --help."""
+ import argparse
++from datetime import datetime, timedelta
+ from collections import Counter
+ from concurrent.futures import ThreadPoolExecutor
+ import hashlib
+@@ -74,6 +75,91 @@
+     return {'status':'COMPLETE' if done == len(jobs) else 'PARTIAL',
+             'assigned':len(jobs), 'attempted':sum(statuses.values()),
+             'completed':done, 'failures':dict(statuses - Counter(ok=done))}
++
++
++def ama_continuation(args, meta, jobs, profile, identity, build, events, snapshot):
++    """Bind this explicit continuation to the complete frozen AMA enrollment."""
++    path = Path(args.continuation_manifest)
++    manifest_hash = digest(path)
++    value = read_json(path)
++    fields = {'kind', 'version', 'cohort_sha256', 'instrument_sha256',
++              'build_manifest_sha256', 'build_events_sha256', 'build_accepted_sha256',
++              'build_receipts_sha256', 'enrolled_histories', 'accepted_histories',
++              'unavailable_histories', 'enrolled_question_count', 'executed_question_ids',
++              'unexecuted_question_ids', 'recorded_utc'}
++    if (not isinstance(value, dict) or set(value) != fields or
++            value['kind'] != 'aobench-ama-successful-build-continuation' or
++            type(value['version']) is not int or value['version'] != 1):
++        raise ValueError('invalid AMA continuation schema')
++    try:
++        recorded = datetime.fromisoformat(value['recorded_utc'].replace('Z', '+00:00'))
++        if recorded.utcoffset() != timedelta(0):
++            raise ValueError()
++    except (TypeError, AttributeError, ValueError):
++        raise ValueError('invalid continuation timestamp') from None
++    root = Path(args.build_run)
++    hashes = {name: digest(root / filename) for name, filename in (
++        ('build_manifest_sha256', 'manifest.json'), ('build_events_sha256', 'events.jsonl'),
++        ('build_accepted_sha256', 'accepted.json'), ('build_receipts_sha256', 'receipts.jsonl'))}
++    if (any(value[key] != actual for key, actual in hashes.items()) or
++            hashes['build_manifest_sha256'] != snapshot['run_manifest_sha256'] or
++            hashes['build_events_sha256'] != snapshot['predictions_sha256'] or
++            digest(path) != manifest_hash):
++        raise ValueError('stale AMA continuation evidence')
++    cohort_hash = digest(Path(args.cohort) / 'cohort.json')
++    scopes = meta['scopes']
++    ids = [job['id'] for job in jobs]
++    terminal = {'ok', 'parse_error', 'deadline', 'transport_error', 'infrastructure_error'}
++    if (args.operation != 'answer' or profile is None or meta['dataset'] != 'ama' or
++            len(scopes) != 24 or len(set(scopes)) != 24 or len(ids) != 288 or ids != meta['ids'] or
++            build.get('operation') != 'build' or build.get('dataset') != 'ama' or
++            build.get('cohort_sha256') != cohort_hash or value['cohort_sha256'] != cohort_hash or
++            not isinstance(value['instrument_sha256'], str) or len(value['instrument_sha256']) != 64 or
++            any(c not in '0123456789abcdef' for c in value['instrument_sha256']) or
++            value['instrument_sha256'] != build.get('instrument_sha256') or
++            build.get('catalog') != identity or build.get('ids') != scopes or
++            value['enrolled_histories'] != scopes or set(events) != set(scopes) or
++            any(event.get('status') not in terminal for event in events.values()) or
++            build.get('scope_names') != {s: scope_name(cohort_hash, s) for s in scopes} or
++            build.get('embedding_digest') != args.embedding_digest or
++            build.get('database_image_attested') != args.database_image or
++            build.get('known_cap') != KNOWN_CAP or build.get('window_chars') != 12000):
++        raise ValueError('AMA continuation parent/enrollment mismatch')
++    require_same_profile(build, profile)
++    acceptance = read_json(root / 'accepted.json')
++    require_same_profile(acceptance, profile)
++    require_same_profile(acceptance.get('runtime', {}), profile)
++    if acceptance.get('manifest_sha256') != hashes['build_manifest_sha256']:
++        raise ValueError('AMA continuation acceptance mismatch')
++    accepted = [s for s in scopes if events[s]['status'] == 'ok']
++    unavailable = [s for s in scopes if events[s]['status'] != 'ok']
++    executed = [j['id'] for j in jobs if j['scope'] in accepted]
++    unexecuted = [j['id'] for j in jobs if j['scope'] in unavailable]
++    if (not accepted or not unavailable or value['accepted_histories'] != accepted or
++            value['unavailable_histories'] != unavailable or
++            type(value['enrolled_question_count']) is not int or value['enrolled_question_count'] != len(ids) or
++            len(executed) + len(unexecuted) != len(ids) or
++            value['executed_question_ids'] != executed or value['unexecuted_question_ids'] != unexecuted):
++        raise ValueError('AMA continuation partition mismatch')
++    for history in accepted:
++        event = events[history]
++        mapping = event.get('mapping')
++        if (not isinstance(mapping, list) or not mapping or
++                not isinstance(event.get('coverage'), dict) or
++                event['coverage'].get('physical_turns') != len(mapping)):
++            raise ValueError('unusable native packet mapping')
++        for index, packet in enumerate(mapping):
++            if (not isinstance(packet, dict) or
++                    set(packet) != {'index', 'source_turn', 'part', 'role', 'session'} or
++                    any(type(packet[k]) is not int or packet[k] < 0
++                        for k in ('index', 'source_turn', 'part', 'session')) or
++                    packet['index'] != index or
++                    packet['role'] not in {'user', 'assistant', 'system', 'action', 'observation'}):
++                raise ValueError('unusable native packet mapping')
++    return {'continuation_manifest_sha256': manifest_hash,
++            'build_instrument_sha256': value['instrument_sha256'],
++            **hashes, 'accepted_histories': accepted, 'unavailable_histories': unavailable,
++            'attempted_question_ids': executed, 'unattempted_question_ids': unexecuted}
+ 
+ 
+ def run_native(args):
+@@ -95,9 +181,15 @@
+         manifest['local_profile'] = profile.metadata()
+         manifest['reader_model'] = profile.model
+     build_meta = build_events = None
++    continuation = None
++    if getattr(args, 'continuation_manifest', None) and (args.operation != 'answer' or profile is None or meta['dataset'] != 'ama'):
++        raise ValueError('continuation requires a local AMA answer')
+     if args.operation == 'answer':
+         build_meta, build_events, snapshot = prediction_snapshot(args.build_run)
+-        if (build_meta.get('operation') != 'build' or build_meta['cohort_sha256'] != cohort_hash or
++        if getattr(args, 'continuation_manifest', None):
++            continuation = ama_continuation(args, meta, jobs, profile, identity, build_meta, build_events, snapshot)
++            manifest.update(continuation)
++        elif (build_meta.get('operation') != 'build' or build_meta['cohort_sha256'] != cohort_hash or
+                 build_meta['instrument_sha256'] != code_hash() or build_meta['catalog'] != identity or
+                 build_meta['ids'] != meta['scopes'] or set(build_events) != set(meta['scopes']) or
+                 any(r['status'] != 'ok' for r in build_events.values())):
+@@ -106,7 +198,10 @@
+         manifest['build_snapshot'] = snapshot
+     with checked_journal(args.output,manifest,args) as journal:
+         latest = journal.snapshot()
+-        pending = [job for job in jobs if job['id'] not in latest or
++        dispatch = jobs if continuation is None else [j for j in jobs if j['scope'] in continuation['accepted_histories']]
++        if continuation and set(latest) - {j['id'] for j in dispatch}:
++            raise ValueError('continuation contains excluded attempts')
++        pending = [job for job in dispatch if job['id'] not in latest or
+                    (args.retry_failed and latest[job['id']]['status'] != 'ok')]
+         if not pending:
+             return native_summary(journal, jobs)
+@@ -130,6 +225,8 @@
+                 raise ValueError('build/answer effective local model mismatch')
+         acceptance = {'manifest_sha256':digest(Path(args.output)/'manifest.json'),
+                       'physical_catalog':physical, 'runtime':config}
++        if continuation:
++            acceptance.update(continuation)
+         if profile:
+             acceptance['local_profile'] = profile.metadata()
+         marker = Path(args.output)/'accepted.json'
+@@ -147,7 +244,7 @@
+         native.initialize_storage()
+         if args.operation == 'answer':
+             # Verify every history snapshot before constructing a reader or generating.
+-            for history in meta['scopes']:
++            for history in (meta['scopes'] if continuation is None else continuation['accepted_histories']):
+                 if native.coverage(manifest['scope_names'][history]) != build_events[history]['coverage']:
+                     raise ValueError('memory catalog changed after build')
+             from auto_ontology.utils.llm_invoke import get_llm_client
+@@ -276,6 +373,7 @@
+             cmd.add_argument('--database-image',required=True)
+         if name == 'answer':
+             cmd.add_argument('--build-run',required=True)
++            cmd.add_argument('--continuation-manifest', help='explicit frozen local AMA continuation JSON')
+             cmd.add_argument('--arm',choices=['raw','ontology'],required=True)
+     return p
+ 
+--- /dev/null
++++ b/tests/test_memory_continuation.py
+@@ -0,0 +1,299 @@
++"""Synthetic, offline continuation lineage and dispatch contracts."""
++from contextlib import ExitStack, redirect_stdout
++import io
++from pathlib import Path
++import sys
++import tempfile
++from types import ModuleType, SimpleNamespace as NS
++import unittest
++from unittest.mock import Mock, patch
++
++from aobench.artifacts import digest, encoded, read_json, read_lines, write_new
++from aobench.local_inference import LocalProfile
++from aobench.memory import main, parser, run_native
++from aobench.memory_data import REVISIONS
++from aobench.memory_native import KNOWN_CAP, scope_name
++from aobench.runtime import EMBED_DIGEST
++from aobench.scoring import prediction_snapshot
++
++
++class ContinuationTests(unittest.TestCase):
++    def setUp(self):
++        self.temporary = tempfile.TemporaryDirectory()
++        self.addCleanup(self.temporary.cleanup)
++        self.root = Path(self.temporary.name)
++        self.cohort = self.root / 'cohort'
++        self.cohort.mkdir()
++        self.scopes = [f'ama-{i:04d}' for i in range(24)]
++        self.queries = [{'id': f'{s}:q{i:02d}', 'scope': s, 'question': 'Synthetic question?'}
++                        for s in self.scopes for i in range(12)]
++        self.ids = [q['id'] for q in self.queries]
++        (self.cohort / 'queries.jsonl').write_bytes(b''.join(encoded(q) for q in self.queries))
++        write_new(self.cohort / 'cohort.json', {
++            'dataset': 'ama', 'revision': REVISIONS['ama'], 'scopes': self.scopes,
++            'ids': self.ids, 'hashes': {'queries': digest(self.cohort / 'queries.jsonl')}})
++        self.cohort_hash = digest(self.cohort / 'cohort.json')
++        self.profile = LocalProfile('synthetic:local', 'sha256:' + 'b' * 64, 'qwen35')
++        self.identity = {'database': 'aobench_synthetic'}
++        self.physical = {'database_oid': 123}
++        self.config = {'local_profile': self.profile.metadata(),
++                       'local_embedding_profile': {'model': 'synthetic-embed:local', 'digest': 'c' * 64}}
++        self.parent = self.root / 'build'
++        self.parent.mkdir()
++        self.build = {
++            'version': 1, 'operation': 'build', 'dataset': 'ama', 'ids': self.scopes,
++            'cohort_sha256': self.cohort_hash, 'instrument_sha256': 'a' * 64,
++            'catalog': self.identity, 'local_profile': self.profile.metadata(),
++            'embedding_digest': EMBED_DIGEST, 'database_image_attested': 'synthetic-image',
++            'known_cap': KNOWN_CAP, 'window_chars': 12000,
++            'scope_names': {s: scope_name(self.cohort_hash, s) for s in self.scopes}}
++        write_new(self.parent / 'manifest.json', self.build)
++        self.coverage = {'physical_turns': 1, 'sha256': 'synthetic-coverage'}
++        self.mapping = [{'index': 0, 'source_turn': 0, 'part': 0, 'role': 'user', 'session': 0}]
++        self.events = []
++        for scope in self.scopes:
++            self.events.append({'id': scope, 'status': 'started', 'explicit_retry': False})
++            if scope == self.scopes[-1]:
++                self.events.extend([
++                    {'id': scope, 'status': 'infrastructure_error'},
++                    {'id': scope, 'status': 'started', 'explicit_retry': True},
++                    {'id': scope, 'status': 'deadline'}])
++            else:
++                self.events.append({'id': scope, 'status': 'ok',
++                                    'coverage': self.coverage, 'mapping': self.mapping})
++        self.save_events()
++        write_new(self.parent / 'accepted.json', {
++            'manifest_sha256': digest(self.parent / 'manifest.json'),
++            'physical_catalog': self.physical, 'local_profile': self.profile.metadata(),
++            'runtime': self.config})
++        (self.parent / 'receipts.jsonl').write_bytes(b'')
++        self.continuation = {
++            'kind': 'aobench-ama-successful-build-continuation', 'version': 1,
++            'cohort_sha256': self.cohort_hash, 'instrument_sha256': self.build['instrument_sha256'],
++            'enrolled_histories': self.scopes, 'accepted_histories': self.scopes[:-1],
++            'unavailable_histories': self.scopes[-1:], 'enrolled_question_count': 288,
++            'executed_question_ids': self.ids[:-12], 'unexecuted_question_ids': self.ids[-12:],
++            'recorded_utc': '2026-11-29T12:00:00Z'}
++        self.continuation_path = self.root / 'continuation.json'
++        self.bind()
++        self.args = NS(operation='answer', cohort=self.cohort, output=self.root / 'raw',
++                       workers=1, resume=False, retry_failed=False, embedding_digest=EMBED_DIGEST,
++                       database_image='synthetic-image', upstream='synthetic', arm='raw',
++                       build_run=self.parent, continuation_manifest=self.continuation_path)
++
++    def save_events(self):
++        (self.parent / 'events.jsonl').write_bytes(b''.join(encoded(e) for e in self.events))
++
++    def bind(self):
++        for field, filename in (('build_manifest_sha256', 'manifest.json'),
++                                ('build_events_sha256', 'events.jsonl'),
++                                ('build_accepted_sha256', 'accepted.json'),
++                                ('build_receipts_sha256', 'receipts.jsonl')):
++            self.continuation[field] = digest(self.parent / filename)
++        self.save_continuation()
++
++    def save_continuation(self):
++        self.continuation_path.write_bytes(encoded(self.continuation))
++
++    def offline(self):
++        stack = ExitStack()
++        self.addCleanup(stack.close)
++        self.reader = Mock(return_value=object())
++        module = ModuleType('auto_ontology.utils.llm_invoke')
++        module.get_llm_client = self.reader
++        stack.enter_context(patch.dict(sys.modules, {'auto_ontology.utils.llm_invoke': module}))
++        stack.enter_context(patch('aobench.memory.selected_profile', return_value=self.profile))
++        stack.enter_context(patch('aobench.native.catalog_identity', return_value=self.identity))
++        stack.enter_context(patch('aobench.native.physical_catalog_identity', return_value=self.physical))
++        stack.enter_context(patch('aobench.runtime.resolve_upstream', return_value='synthetic'))
++        self.install = stack.enter_context(patch('aobench.runtime.install', return_value=self.config))
++        stack.enter_context(patch('aobench.memory_native.initialize_storage'))
++        self.cover = stack.enter_context(patch('aobench.memory_native.coverage', return_value=self.coverage))
++        self.answer = stack.enter_context(patch('aobench.memory_native.answer', return_value={'answer': 'Synthetic.'}))
++        self.build_call = stack.enter_context(patch('aobench.memory_native.build', side_effect=AssertionError('no rebuild')))
++
++    def assert_refused(self):
++        self.offline()
++        with self.assertRaises((ValueError, FileNotFoundError)):
++            run_native(self.args)
++        self.reader.assert_not_called()
++        self.answer.assert_not_called()
++        self.build_call.assert_not_called()
++
++    def test_both_arms_keep_full_lineage_and_only_dispatch_accepted_queries(self):
++        self.offline()
++        original = {p.name: p.read_bytes() for p in self.parent.iterdir()}
++        bindings = []
++        for arm in ('raw', 'ontology'):
++            self.args.arm = arm
++            self.args.output = self.root / arm
++            self.answer.reset_mock()
++            self.cover.reset_mock()
++            self.reader.reset_mock()
++            result = run_native(self.args)
++            self.assertEqual(result, {'status': 'PARTIAL', 'assigned': 288, 'attempted': 276,
++                                      'completed': 276, 'failures': {}})
++            manifest, answers, snapshot = prediction_snapshot(self.args.output)
++            self.assertEqual(manifest['ids'], self.ids)
++            self.assertEqual(manifest['cohort_sha256'], self.cohort_hash)
++            self.assertEqual(manifest['scope_names'], self.build['scope_names'])
++            self.assertEqual(manifest['build_snapshot'], prediction_snapshot(self.parent)[2])
++            self.assertEqual(list(answers), self.ids[:-12])
++            self.assertEqual(len(read_lines(self.args.output / 'events.jsonl')), 552)
++            self.assertEqual([c.args[0]['id'] for c in self.answer.call_args_list], self.ids[:-12])
++            self.assertEqual([c.args[0] for c in self.cover.call_args_list],
++                             [self.build['scope_names'][s] for s in self.scopes[:-1]])
++            self.reader.assert_called_once_with(model=self.profile.model, temperature=0, max_tokens=8192)
++            for call in self.answer.call_args_list:
++                query, scope, mapping, actual_arm, reader = call.args
++                self.assertEqual(scope, self.build['scope_names'][query['scope']])
++                self.assertEqual(mapping, self.mapping)
++                self.assertEqual(actual_arm, arm)
++                self.assertIs(reader, self.reader.return_value)
++            accepted = read_json(self.args.output / 'accepted.json')
++            self.assertEqual(accepted['physical_catalog'], self.physical)
++            keys = ['continuation_manifest_sha256', 'accepted_histories', 'unavailable_histories',
++                    'attempted_question_ids', 'unattempted_question_ids', 'build_instrument_sha256']
++            binding = {k: manifest[k] for k in keys}
++            self.assertEqual({k: accepted[k] for k in keys}, binding)
++            bindings.append(binding)
++            self.args.resume = True
++            self.install.reset_mock()
++            self.assertEqual(run_native(self.args), result)
++            self.install.assert_not_called()
++            self.args.resume = False
++        self.assertEqual(bindings[0], bindings[1])
++        self.assertEqual({p.name: p.read_bytes() for p in self.parent.iterdir()}, original)
++        self.build_call.assert_not_called()
++
++    def test_omitting_a_successful_history_is_rejected(self):
++        self.continuation['accepted_histories'] = self.scopes[1:-1]
++        self.continuation['unavailable_histories'] = [self.scopes[0], self.scopes[-1]]
++        self.continuation['executed_question_ids'] = self.ids[12:-12]
++        self.continuation['unexecuted_question_ids'] = self.ids[:12] + self.ids[-12:]
++        self.save_continuation()
++        self.assert_refused()
++
++    def test_stale_each_parent_file_is_rejected(self):
++        for filename in ('manifest.json', 'events.jsonl', 'accepted.json', 'receipts.jsonl'):
++            with self.subTest(filename=filename):
++                path = self.parent / filename
++                original = path.read_bytes()
++                path.write_bytes(original + b'\n')
++                self.assert_refused()
++                path.write_bytes(original)
++
++    def test_nonterminal_and_unknown_build_states_are_rejected(self):
++        for status in ('started', 'unknown'):
++            with self.subTest(status=status):
++                original = self.events[-1]
++                if status == 'started':
++                    self.events.pop()
++                else:
++                    self.events[-1] = {**original, 'status': status}
++                self.save_events()
++                self.bind()
++                self.assert_refused()
++                if status == 'started':
++                    self.events.append(original)
++                else:
++                    self.events[-1] = original
++
++    def test_invalid_partitions_and_schema_are_rejected(self):
++        cases = [('executed_question_ids', self.ids),
++                 ('unexecuted_question_ids', []), ('enrolled_question_count', 276),
++                 ('enrolled_histories', list(reversed(self.scopes))),
++                 ('cohort_sha256', 'd' * 64), ('instrument_sha256', 'e' * 64),
++                 ('recorded_utc', 'not-a-date'), ('version', True)]
++        for field, value in cases:
++            with self.subTest(field=field):
++                original = self.continuation[field]
++                self.continuation[field] = value
++                self.save_continuation()
++                self.assert_refused()
++                self.continuation[field] = original
++
++    def test_wrong_scope_root_catalog_profile_or_dataset_is_rejected(self):
++        cases = [('scope_names', {s: 'other-root' for s in self.scopes}),
++                 ('catalog', {'database': 'aobench_other'}), ('local_profile', {}),
++                 ('dataset', 'beam'), ('operation', 'answer')]
++        for field, value in cases:
++            with self.subTest(field=field):
++                changed = {**self.build, field: value}
++                (self.parent / 'manifest.json').write_bytes(encoded(changed))
++                acceptance = read_json(self.parent / 'accepted.json')
++                acceptance['manifest_sha256'] = digest(self.parent / 'manifest.json')
++                (self.parent / 'accepted.json').write_bytes(encoded(acceptance))
++                self.bind()
++                self.assert_refused()
++
++    def test_mapping_and_live_coverage_must_pass_before_reader(self):
++        self.events[1]['mapping'] = []
++        self.save_events()
++        self.bind()
++        self.assert_refused()
++        self.events[1]['mapping'] = self.mapping
++        self.save_events()
++        self.bind()
++        self.cover.return_value = {'physical_turns': 2}
++        with self.assertRaisesRegex(ValueError, 'catalog changed'):
++            run_native(self.args)
++        self.reader.assert_not_called()
++
++    def test_wrong_physical_catalog_or_effective_embedding_is_rejected(self):
++        self.offline()
++        for field, value in [('physical_catalog', {}), ('runtime', {
++                **self.config, 'local_embedding_profile': {'model': 'different'}})]:
++            with self.subTest(field=field):
++                original = read_json(self.parent / 'accepted.json')
++                (self.parent / 'accepted.json').write_bytes(encoded({**original, field: value}))
++                self.bind()
++                with self.assertRaises(ValueError):
++                    run_native(self.args)
++                self.reader.assert_not_called()
++                self.answer.assert_not_called()
++                (self.parent / 'accepted.json').write_bytes(encoded(original))
++                self.args.output = self.root / 'next-output'
++
++    def test_changed_continuation_manifest_cannot_resume(self):
++        self.offline()
++        run_native(self.args)
++        self.answer.reset_mock()
++        self.args.resume = True
++        self.continuation['recorded_utc'] = '2026-11-29T12:01:00Z'
++        self.save_continuation()
++        with self.assertRaisesRegex(ValueError, 'resume manifest mismatch'):
++            run_native(self.args)
++        self.answer.assert_not_called()
++
++    def test_default_strict_path_rejects_partial_or_old_instrument(self):
++        self.args.continuation_manifest = None
++        self.assert_refused()
++        # Matching current code still cannot admit the failed history.
++        from aobench.memory import code_hash
++        (self.parent / 'manifest.json').write_bytes(encoded({**self.build, 'instrument_sha256': code_hash()}))
++        self.assert_refused()
++
++    def test_cli_continuation_returns_partial_exit_two(self):
++        self.offline()
++        with redirect_stdout(io.StringIO()) as output:
++            exit_code = main(['answer', '--cohort', str(self.cohort), '--output', str(self.args.output),
++                              '--build-run', str(self.parent), '--continuation-manifest', str(self.continuation_path),
++                              '--arm', 'raw', '--embedding-digest', EMBED_DIGEST,
++                              '--database-image', 'synthetic-image'])
++        self.assertEqual(exit_code, 2)
++        self.assertIn('"assigned":288', output.getvalue())
++
++    def test_continuation_requires_local_ama_and_answer_only_flag(self):
++        self.offline()
++        with patch('aobench.memory.selected_profile', return_value=None):
++            with self.assertRaisesRegex(ValueError, 'local AMA answer'):
++                run_native(self.args)
++        for operation in ('build', 'judge', 'prepare'):
++            with redirect_stdout(io.StringIO()), patch('sys.stderr', new=io.StringIO()):
++                with self.assertRaises(SystemExit):
++                    parser().parse_args([operation, '--continuation-manifest', str(self.continuation_path)])
++
++
++if __name__ == '__main__':
++    unittest.main()

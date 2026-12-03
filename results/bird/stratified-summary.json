@@ -1,0 +1,177 @@
+{
+  "dataset": "BIRD SQLite Mini-Dev 1024",
+  "assigned_primary": 500,
+  "independent_databases": 11,
+  "by_arm": {
+    "raw": {
+      "status": "PARTIAL",
+      "arm": "raw",
+      "planned": 500,
+      "attempted": 500,
+      "generated": 497,
+      "valid_gold": 500,
+      "correct": 437,
+      "counts": {
+        "correct": 437,
+        "generation_budget_exhausted": 2,
+        "generation_model_error": 1,
+        "result_mismatch": 51,
+        "timeout": 9
+      },
+      "execution_accuracy": 0.874
+    },
+    "ontology": {
+      "status": "COMPLETE",
+      "arm": "ontology",
+      "planned": 500,
+      "attempted": 500,
+      "generated": 500,
+      "valid_gold": 500,
+      "correct": 446,
+      "counts": {
+        "correct": 446,
+        "result_mismatch": 43,
+        "timeout": 11
+      },
+      "execution_accuracy": 0.892
+    },
+    "schema": {
+      "status": "COMPLETE",
+      "arm": "schema",
+      "planned": 500,
+      "attempted": 500,
+      "generated": 500,
+      "valid_gold": 500,
+      "correct": 393,
+      "counts": {
+        "correct": 393,
+        "invalid_sql": 3,
+        "result_mismatch": 95,
+        "timeout": 9
+      },
+      "execution_accuracy": 0.786
+    }
+  },
+  "by_database": {
+    "california_schools": {
+      "assigned": 49,
+      "raw": 39,
+      "ontology": 41,
+      "schema": 24,
+      "native_gains": 5,
+      "native_losses": 3
+    },
+    "card_games": {
+      "assigned": 69,
+      "raw": 61,
+      "ontology": 63,
+      "schema": 56,
+      "native_gains": 3,
+      "native_losses": 1
+    },
+    "codebase_community": {
+      "assigned": 31,
+      "raw": 26,
+      "ontology": 26,
+      "schema": 27,
+      "native_gains": 2,
+      "native_losses": 2
+    },
+    "debit_card_specializing": {
+      "assigned": 14,
+      "raw": 13,
+      "ontology": 12,
+      "schema": 11,
+      "native_gains": 0,
+      "native_losses": 1
+    },
+    "european_football_2": {
+      "assigned": 31,
+      "raw": 26,
+      "ontology": 27,
+      "schema": 27,
+      "native_gains": 1,
+      "native_losses": 0
+    },
+    "financial": {
+      "assigned": 46,
+      "raw": 41,
+      "ontology": 39,
+      "schema": 38,
+      "native_gains": 1,
+      "native_losses": 3
+    },
+    "formula_1": {
+      "assigned": 55,
+      "raw": 50,
+      "ontology": 52,
+      "schema": 49,
+      "native_gains": 2,
+      "native_losses": 0
+    },
+    "student_club": {
+      "assigned": 37,
+      "raw": 30,
+      "ontology": 30,
+      "schema": 26,
+      "native_gains": 1,
+      "native_losses": 1
+    },
+    "superhero": {
+      "assigned": 50,
+      "raw": 45,
+      "ontology": 47,
+      "schema": 44,
+      "native_gains": 3,
+      "native_losses": 1
+    },
+    "thrombosis_prediction": {
+      "assigned": 86,
+      "raw": 76,
+      "ontology": 78,
+      "schema": 76,
+      "native_gains": 3,
+      "native_losses": 1
+    },
+    "toxicology": {
+      "assigned": 32,
+      "raw": 30,
+      "ontology": 31,
+      "schema": 15,
+      "native_gains": 1,
+      "native_losses": 0
+    }
+  },
+  "by_official_difficulty": {
+    "challenging": {
+      "assigned": 460,
+      "raw": 406,
+      "ontology": 416,
+      "schema": 368,
+      "native_gains": 21,
+      "native_losses": 11
+    },
+    "moderate": {
+      "assigned": 32,
+      "raw": 23,
+      "ontology": 23,
+      "schema": 19,
+      "native_gains": 1,
+      "native_losses": 1
+    },
+    "simple": {
+      "assigned": 8,
+      "raw": 8,
+      "ontology": 7,
+      "schema": 6,
+      "native_gains": 0,
+      "native_losses": 1
+    }
+  },
+  "common_generated_native_sensitivity": {
+    "assigned": 497,
+    "raw_correct": 437,
+    "ontology_correct": 443
+  },
+  "score_end_utc": "2026-11-27T00:52:53Z"
+}

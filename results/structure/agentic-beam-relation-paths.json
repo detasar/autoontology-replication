@@ -1,0 +1,3717 @@
+{
+  "denominator": "Per anchor, the denominator is all passages cited by the original unmasked graph in its history. Global counts sum the within-history unique source records across all 20 histories.",
+  "histories": {
+    "beam-0001": {
+      "nodes": 511,
+      "original_graph_cited_passages": 270,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.44444
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 81.11111
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 98.88889
+          },
+          "graph_cited_passages": 270,
+          "largest_component_cited_passages": 219,
+          "largest_component_nodes": 331,
+          "stored_links": 484,
+          "weakly_connected_components": 111
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 410,
+            "median_paired_loss_percentage_points": 3.7037,
+            "median_percent_of_original_graph_cited_passages": 0.37037
+          },
+          "any_links": {
+            "anchors_with_any_loss": 415,
+            "median_paired_loss_percentage_points": 80.37037,
+            "median_percent_of_original_graph_cited_passages": 0.37037
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 492,
+            "median_paired_loss_percentage_points": 55.18519,
+            "median_percent_of_original_graph_cited_passages": 43.7037
+          },
+          "graph_cited_passages": 270,
+          "largest_component_cited_passages": 14,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 511
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 395,
+            "median_paired_loss_percentage_points": 2.96296,
+            "median_percent_of_original_graph_cited_passages": 0.74074
+          },
+          "any_links": {
+            "anchors_with_any_loss": 411,
+            "median_paired_loss_percentage_points": 78.14815,
+            "median_percent_of_original_graph_cited_passages": 0.74074
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 492,
+            "median_paired_loss_percentage_points": 22.22222,
+            "median_percent_of_original_graph_cited_passages": 76.66667
+          },
+          "graph_cited_passages": 270,
+          "largest_component_cited_passages": 112,
+          "largest_component_nodes": 59,
+          "stored_links": 162,
+          "weakly_connected_components": 374
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 399,
+            "median_paired_loss_percentage_points": 2.96296,
+            "median_percent_of_original_graph_cited_passages": 0.37037
+          },
+          "any_links": {
+            "anchors_with_any_loss": 413,
+            "median_paired_loss_percentage_points": 80.0,
+            "median_percent_of_original_graph_cited_passages": 0.37037
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 492,
+            "median_paired_loss_percentage_points": 38.51852,
+            "median_percent_of_original_graph_cited_passages": 60.37037
+          },
+          "graph_cited_passages": 270,
+          "largest_component_cited_passages": 111,
+          "largest_component_nodes": 58,
+          "stored_links": 87,
+          "weakly_connected_components": 434
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 8,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.44444
+          },
+          "any_links": {
+            "anchors_with_any_loss": 4,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 81.11111
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 98.88889
+          },
+          "graph_cited_passages": 270,
+          "largest_component_cited_passages": 219,
+          "largest_component_nodes": 327,
+          "stored_links": 478,
+          "weakly_connected_components": 112
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 23,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.44444
+          },
+          "any_links": {
+            "anchors_with_any_loss": 335,
+            "median_paired_loss_percentage_points": 1.11111,
+            "median_percent_of_original_graph_cited_passages": 80.0
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 98.88889
+          },
+          "graph_cited_passages": 270,
+          "largest_component_cited_passages": 216,
+          "largest_component_nodes": 319,
+          "stored_links": 432,
+          "weakly_connected_components": 114
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 5,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.44444
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 81.11111
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 98.88889
+          },
+          "graph_cited_passages": 270,
+          "largest_component_cited_passages": 219,
+          "largest_component_nodes": 331,
+          "stored_links": 467,
+          "weakly_connected_components": 111
+        }
+      }
+    },
+    "beam-0002": {
+      "nodes": 470,
+      "original_graph_cited_passages": 350,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 14.85714
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 91.42857
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.42857
+          },
+          "graph_cited_passages": 350,
+          "largest_component_cited_passages": 320,
+          "largest_component_nodes": 366,
+          "stored_links": 634,
+          "weakly_connected_components": 59
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 419,
+            "median_paired_loss_percentage_points": 14.28571,
+            "median_percent_of_original_graph_cited_passages": 0.28571
+          },
+          "any_links": {
+            "anchors_with_any_loss": 419,
+            "median_paired_loss_percentage_points": 90.85714,
+            "median_percent_of_original_graph_cited_passages": 0.28571
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 462,
+            "median_paired_loss_percentage_points": 49.14286,
+            "median_percent_of_original_graph_cited_passages": 48.28571
+          },
+          "graph_cited_passages": 350,
+          "largest_component_cited_passages": 23,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 470
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 415,
+            "median_paired_loss_percentage_points": 9.42857,
+            "median_percent_of_original_graph_cited_passages": 0.57143
+          },
+          "any_links": {
+            "anchors_with_any_loss": 415,
+            "median_paired_loss_percentage_points": 87.14286,
+            "median_percent_of_original_graph_cited_passages": 0.57143
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 447,
+            "median_paired_loss_percentage_points": 13.71429,
+            "median_percent_of_original_graph_cited_passages": 83.71429
+          },
+          "graph_cited_passages": 350,
+          "largest_component_cited_passages": 62,
+          "largest_component_nodes": 49,
+          "stored_links": 281,
+          "weakly_connected_components": 284
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 417,
+            "median_paired_loss_percentage_points": 12.71429,
+            "median_percent_of_original_graph_cited_passages": 0.28571
+          },
+          "any_links": {
+            "anchors_with_any_loss": 417,
+            "median_paired_loss_percentage_points": 90.85714,
+            "median_percent_of_original_graph_cited_passages": 0.28571
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 462,
+            "median_paired_loss_percentage_points": 36.28571,
+            "median_percent_of_original_graph_cited_passages": 61.14286
+          },
+          "graph_cited_passages": 350,
+          "largest_component_cited_passages": 143,
+          "largest_component_nodes": 42,
+          "stored_links": 73,
+          "weakly_connected_components": 410
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 28,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 14.85714
+          },
+          "any_links": {
+            "anchors_with_any_loss": 366,
+            "median_paired_loss_percentage_points": 0.85714,
+            "median_percent_of_original_graph_cited_passages": 90.57143
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.42857
+          },
+          "graph_cited_passages": 350,
+          "largest_component_cited_passages": 317,
+          "largest_component_nodes": 351,
+          "stored_links": 601,
+          "weakly_connected_components": 61
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 63,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 14.0
+          },
+          "any_links": {
+            "anchors_with_any_loss": 366,
+            "median_paired_loss_percentage_points": 2.57143,
+            "median_percent_of_original_graph_cited_passages": 88.85714
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.42857
+          },
+          "graph_cited_passages": 350,
+          "largest_component_cited_passages": 311,
+          "largest_component_nodes": 354,
+          "stored_links": 483,
+          "weakly_connected_components": 61
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 15,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 14.85714
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 91.42857
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.42857
+          },
+          "graph_cited_passages": 350,
+          "largest_component_cited_passages": 320,
+          "largest_component_nodes": 366,
+          "stored_links": 610,
+          "weakly_connected_components": 59
+        }
+      }
+    },
+    "beam-0003": {
+      "nodes": 501,
+      "original_graph_cited_passages": 368,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.53261
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 74.18478
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 95.65217
+          },
+          "graph_cited_passages": 368,
+          "largest_component_cited_passages": 273,
+          "largest_component_nodes": 328,
+          "stored_links": 587,
+          "weakly_connected_components": 79
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 434,
+            "median_paired_loss_percentage_points": 3.26087,
+            "median_percent_of_original_graph_cited_passages": 0.27174
+          },
+          "any_links": {
+            "anchors_with_any_loss": 435,
+            "median_paired_loss_percentage_points": 73.6413,
+            "median_percent_of_original_graph_cited_passages": 0.27174
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 496,
+            "median_paired_loss_percentage_points": 94.56522,
+            "median_percent_of_original_graph_cited_passages": 1.08696
+          },
+          "graph_cited_passages": 367,
+          "largest_component_cited_passages": 11,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 501
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 425,
+            "median_paired_loss_percentage_points": 2.71739,
+            "median_percent_of_original_graph_cited_passages": 0.54348
+          },
+          "any_links": {
+            "anchors_with_any_loss": 432,
+            "median_paired_loss_percentage_points": 68.47826,
+            "median_percent_of_original_graph_cited_passages": 0.54348
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 496,
+            "median_paired_loss_percentage_points": 27.17391,
+            "median_percent_of_original_graph_cited_passages": 68.47826
+          },
+          "graph_cited_passages": 368,
+          "largest_component_cited_passages": 82,
+          "largest_component_nodes": 31,
+          "stored_links": 228,
+          "weakly_connected_components": 320
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 432,
+            "median_paired_loss_percentage_points": 3.26087,
+            "median_percent_of_original_graph_cited_passages": 0.27174
+          },
+          "any_links": {
+            "anchors_with_any_loss": 435,
+            "median_paired_loss_percentage_points": 73.6413,
+            "median_percent_of_original_graph_cited_passages": 0.27174
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 496,
+            "median_paired_loss_percentage_points": 92.93478,
+            "median_percent_of_original_graph_cited_passages": 2.17391
+          },
+          "graph_cited_passages": 368,
+          "largest_component_cited_passages": 82,
+          "largest_component_nodes": 31,
+          "stored_links": 79,
+          "weakly_connected_components": 437
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 12,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.53261
+          },
+          "any_links": {
+            "anchors_with_any_loss": 3,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 74.18478
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 95.65217
+          },
+          "graph_cited_passages": 368,
+          "largest_component_cited_passages": 273,
+          "largest_component_nodes": 325,
+          "stored_links": 580,
+          "weakly_connected_components": 80
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 72,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.53261
+          },
+          "any_links": {
+            "anchors_with_any_loss": 328,
+            "median_paired_loss_percentage_points": 23.6413,
+            "median_percent_of_original_graph_cited_passages": 13.04348
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 95.65217
+          },
+          "graph_cited_passages": 368,
+          "largest_component_cited_passages": 186,
+          "largest_component_nodes": 210,
+          "stored_links": 465,
+          "weakly_connected_components": 86
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.53261
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 74.18478
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 95.65217
+          },
+          "graph_cited_passages": 368,
+          "largest_component_cited_passages": 273,
+          "largest_component_nodes": 328,
+          "stored_links": 567,
+          "weakly_connected_components": 79
+        }
+      }
+    },
+    "beam-0004": {
+      "nodes": 307,
+      "original_graph_cited_passages": 279,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.30108
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 18.63799
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 89.24731
+          },
+          "graph_cited_passages": 279,
+          "largest_component_cited_passages": 141,
+          "largest_component_nodes": 137,
+          "stored_links": 331,
+          "weakly_connected_components": 59
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 259,
+            "median_paired_loss_percentage_points": 3.58423,
+            "median_percent_of_original_graph_cited_passages": 0.35842
+          },
+          "any_links": {
+            "anchors_with_any_loss": 259,
+            "median_paired_loss_percentage_points": 18.27957,
+            "median_percent_of_original_graph_cited_passages": 0.35842
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 281,
+            "median_paired_loss_percentage_points": 86.37993,
+            "median_percent_of_original_graph_cited_passages": 1.79211
+          },
+          "graph_cited_passages": 279,
+          "largest_component_cited_passages": 17,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 307
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 230,
+            "median_paired_loss_percentage_points": 2.86738,
+            "median_percent_of_original_graph_cited_passages": 0.71685
+          },
+          "any_links": {
+            "anchors_with_any_loss": 244,
+            "median_paired_loss_percentage_points": 17.92115,
+            "median_percent_of_original_graph_cited_passages": 0.71685
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 281,
+            "median_paired_loss_percentage_points": 26.88172,
+            "median_percent_of_original_graph_cited_passages": 62.36559
+          },
+          "graph_cited_passages": 279,
+          "largest_component_cited_passages": 36,
+          "largest_component_nodes": 19,
+          "stored_links": 133,
+          "weakly_connected_components": 194
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 247,
+            "median_paired_loss_percentage_points": 3.58423,
+            "median_percent_of_original_graph_cited_passages": 0.71685
+          },
+          "any_links": {
+            "anchors_with_any_loss": 255,
+            "median_paired_loss_percentage_points": 18.27957,
+            "median_percent_of_original_graph_cited_passages": 0.71685
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 281,
+            "median_paired_loss_percentage_points": 81.00358,
+            "median_percent_of_original_graph_cited_passages": 2.86738
+          },
+          "graph_cited_passages": 279,
+          "largest_component_cited_passages": 36,
+          "largest_component_nodes": 19,
+          "stored_links": 38,
+          "weakly_connected_components": 269
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.30108
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 18.63799
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 89.24731
+          },
+          "graph_cited_passages": 279,
+          "largest_component_cited_passages": 141,
+          "largest_component_nodes": 137,
+          "stored_links": 331,
+          "weakly_connected_components": 59
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 56,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.94265
+          },
+          "any_links": {
+            "anchors_with_any_loss": 203,
+            "median_paired_loss_percentage_points": 14.69534,
+            "median_percent_of_original_graph_cited_passages": 6.09319
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 269,
+            "median_paired_loss_percentage_points": 1.79211,
+            "median_percent_of_original_graph_cited_passages": 87.4552
+          },
+          "graph_cited_passages": 279,
+          "largest_component_cited_passages": 38,
+          "largest_component_nodes": 52,
+          "stored_links": 261,
+          "weakly_connected_components": 77
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 19,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.30108
+          },
+          "any_links": {
+            "anchors_with_any_loss": 60,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 12.90323
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 269,
+            "median_paired_loss_percentage_points": 2.50896,
+            "median_percent_of_original_graph_cited_passages": 86.73835
+          },
+          "graph_cited_passages": 279,
+          "largest_component_cited_passages": 141,
+          "largest_component_nodes": 137,
+          "stored_links": 306,
+          "weakly_connected_components": 65
+        }
+      }
+    },
+    "beam-0005": {
+      "nodes": 361,
+      "original_graph_cited_passages": 306,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 9.80392
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 18.62745
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 91.50327
+          },
+          "graph_cited_passages": 306,
+          "largest_component_cited_passages": 71,
+          "largest_component_nodes": 103,
+          "stored_links": 288,
+          "weakly_connected_components": 128
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 252,
+            "median_paired_loss_percentage_points": 8.16993,
+            "median_percent_of_original_graph_cited_passages": 0.3268
+          },
+          "any_links": {
+            "anchors_with_any_loss": 252,
+            "median_paired_loss_percentage_points": 16.99346,
+            "median_percent_of_original_graph_cited_passages": 0.3268
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 319,
+            "median_paired_loss_percentage_points": 86.9281,
+            "median_percent_of_original_graph_cited_passages": 2.61438
+          },
+          "graph_cited_passages": 306,
+          "largest_component_cited_passages": 17,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 361
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 233,
+            "median_paired_loss_percentage_points": 7.18954,
+            "median_percent_of_original_graph_cited_passages": 0.65359
+          },
+          "any_links": {
+            "anchors_with_any_loss": 233,
+            "median_paired_loss_percentage_points": 15.35948,
+            "median_percent_of_original_graph_cited_passages": 0.65359
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 319,
+            "median_paired_loss_percentage_points": 16.33987,
+            "median_percent_of_original_graph_cited_passages": 75.1634
+          },
+          "graph_cited_passages": 306,
+          "largest_component_cited_passages": 12,
+          "largest_component_nodes": 10,
+          "stored_links": 76,
+          "weakly_connected_components": 294
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 252,
+            "median_paired_loss_percentage_points": 7.84314,
+            "median_percent_of_original_graph_cited_passages": 0.3268
+          },
+          "any_links": {
+            "anchors_with_any_loss": 252,
+            "median_paired_loss_percentage_points": 16.33987,
+            "median_percent_of_original_graph_cited_passages": 0.3268
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 319,
+            "median_paired_loss_percentage_points": 43.79085,
+            "median_percent_of_original_graph_cited_passages": 2.61438
+          },
+          "graph_cited_passages": 306,
+          "largest_component_cited_passages": 7,
+          "largest_component_nodes": 5,
+          "stored_links": 16,
+          "weakly_connected_components": 346
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 9.80392
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 18.62745
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 91.50327
+          },
+          "graph_cited_passages": 306,
+          "largest_component_cited_passages": 71,
+          "largest_component_nodes": 103,
+          "stored_links": 288,
+          "weakly_connected_components": 128
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 26,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 7.84314
+          },
+          "any_links": {
+            "anchors_with_any_loss": 61,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 7.84314
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 319,
+            "median_paired_loss_percentage_points": 3.59477,
+            "median_percent_of_original_graph_cited_passages": 87.9085
+          },
+          "graph_cited_passages": 306,
+          "largest_component_cited_passages": 71,
+          "largest_component_nodes": 103,
+          "stored_links": 255,
+          "weakly_connected_components": 139
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 8,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 9.15033
+          },
+          "any_links": {
+            "anchors_with_any_loss": 6,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 18.62745
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 91.50327
+          },
+          "graph_cited_passages": 306,
+          "largest_component_cited_passages": 71,
+          "largest_component_nodes": 103,
+          "stored_links": 261,
+          "weakly_connected_components": 131
+        }
+      }
+    },
+    "beam-0006": {
+      "nodes": 565,
+      "original_graph_cited_passages": 398,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.26633
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 81.65829
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 93.46734
+          },
+          "graph_cited_passages": 398,
+          "largest_component_cited_passages": 325,
+          "largest_component_nodes": 370,
+          "stored_links": 830,
+          "weakly_connected_components": 154
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 401,
+            "median_paired_loss_percentage_points": 2.76382,
+            "median_percent_of_original_graph_cited_passages": 0.25126
+          },
+          "any_links": {
+            "anchors_with_any_loss": 407,
+            "median_paired_loss_percentage_points": 81.15578,
+            "median_percent_of_original_graph_cited_passages": 0.25126
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 518,
+            "median_paired_loss_percentage_points": 91.9598,
+            "median_percent_of_original_graph_cited_passages": 1.25628
+          },
+          "graph_cited_passages": 398,
+          "largest_component_cited_passages": 15,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 565
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 366,
+            "median_paired_loss_percentage_points": 1.25628,
+            "median_percent_of_original_graph_cited_passages": 0.50251
+          },
+          "any_links": {
+            "anchors_with_any_loss": 390,
+            "median_paired_loss_percentage_points": 55.52764,
+            "median_percent_of_original_graph_cited_passages": 0.50251
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 518,
+            "median_paired_loss_percentage_points": 25.62814,
+            "median_percent_of_original_graph_cited_passages": 67.8392
+          },
+          "graph_cited_passages": 398,
+          "largest_component_cited_passages": 104,
+          "largest_component_nodes": 109,
+          "stored_links": 539,
+          "weakly_connected_components": 360
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 384,
+            "median_paired_loss_percentage_points": 2.51256,
+            "median_percent_of_original_graph_cited_passages": 0.25126
+          },
+          "any_links": {
+            "anchors_with_any_loss": 402,
+            "median_paired_loss_percentage_points": 80.90452,
+            "median_percent_of_original_graph_cited_passages": 0.25126
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 518,
+            "median_paired_loss_percentage_points": 50.25126,
+            "median_percent_of_original_graph_cited_passages": 2.01005
+          },
+          "graph_cited_passages": 398,
+          "largest_component_cited_passages": 66,
+          "largest_component_nodes": 35,
+          "stored_links": 115,
+          "weakly_connected_components": 456
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 73,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 2.26131
+          },
+          "any_links": {
+            "anchors_with_any_loss": 370,
+            "median_paired_loss_percentage_points": 3.01508,
+            "median_percent_of_original_graph_cited_passages": 78.64322
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 93.46734
+          },
+          "graph_cited_passages": 398,
+          "largest_component_cited_passages": 313,
+          "largest_component_nodes": 332,
+          "stored_links": 507,
+          "weakly_connected_components": 160
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 51,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.26633
+          },
+          "any_links": {
+            "anchors_with_any_loss": 376,
+            "median_paired_loss_percentage_points": 4.0201,
+            "median_percent_of_original_graph_cited_passages": 77.63819
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 514,
+            "median_paired_loss_percentage_points": 1.00503,
+            "median_percent_of_original_graph_cited_passages": 92.46231
+          },
+          "graph_cited_passages": 398,
+          "largest_component_cited_passages": 309,
+          "largest_component_nodes": 354,
+          "stored_links": 754,
+          "weakly_connected_components": 160
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 35,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.26633
+          },
+          "any_links": {
+            "anchors_with_any_loss": 376,
+            "median_paired_loss_percentage_points": 3.51759,
+            "median_percent_of_original_graph_cited_passages": 78.1407
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 514,
+            "median_paired_loss_percentage_points": 2.76382,
+            "median_percent_of_original_graph_cited_passages": 90.70352
+          },
+          "graph_cited_passages": 398,
+          "largest_component_cited_passages": 311,
+          "largest_component_nodes": 363,
+          "stored_links": 805,
+          "weakly_connected_components": 162
+        }
+      }
+    },
+    "beam-0007": {
+      "nodes": 468,
+      "original_graph_cited_passages": 371,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 11.72507
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 92.99191
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.84367
+          },
+          "graph_cited_passages": 371,
+          "largest_component_cited_passages": 345,
+          "largest_component_nodes": 407,
+          "stored_links": 703,
+          "weakly_connected_components": 44
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 421,
+            "median_paired_loss_percentage_points": 11.32075,
+            "median_percent_of_original_graph_cited_passages": 0.26954
+          },
+          "any_links": {
+            "anchors_with_any_loss": 422,
+            "median_paired_loss_percentage_points": 92.72237,
+            "median_percent_of_original_graph_cited_passages": 0.26954
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 456,
+            "median_paired_loss_percentage_points": 93.26146,
+            "median_percent_of_original_graph_cited_passages": 4.58221
+          },
+          "graph_cited_passages": 369,
+          "largest_component_cited_passages": 28,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 468
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 390,
+            "median_paired_loss_percentage_points": 8.08625,
+            "median_percent_of_original_graph_cited_passages": 0.80863
+          },
+          "any_links": {
+            "anchors_with_any_loss": 418,
+            "median_paired_loss_percentage_points": 88.94879,
+            "median_percent_of_original_graph_cited_passages": 0.80863
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 456,
+            "median_paired_loss_percentage_points": 19.67655,
+            "median_percent_of_original_graph_cited_passages": 78.16712
+          },
+          "graph_cited_passages": 371,
+          "largest_component_cited_passages": 186,
+          "largest_component_nodes": 170,
+          "stored_links": 401,
+          "weakly_connected_components": 235
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 393,
+            "median_paired_loss_percentage_points": 9.16442,
+            "median_percent_of_original_graph_cited_passages": 0.53908
+          },
+          "any_links": {
+            "anchors_with_any_loss": 418,
+            "median_paired_loss_percentage_points": 92.45283,
+            "median_percent_of_original_graph_cited_passages": 0.53908
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 456,
+            "median_paired_loss_percentage_points": 31.53639,
+            "median_percent_of_original_graph_cited_passages": 66.30728
+          },
+          "graph_cited_passages": 371,
+          "largest_component_cited_passages": 135,
+          "largest_component_nodes": 64,
+          "stored_links": 156,
+          "weakly_connected_components": 319
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 119,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 9.43396
+          },
+          "any_links": {
+            "anchors_with_any_loss": 407,
+            "median_paired_loss_percentage_points": 2.96496,
+            "median_percent_of_original_graph_cited_passages": 90.02695
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.84367
+          },
+          "graph_cited_passages": 371,
+          "largest_component_cited_passages": 334,
+          "largest_component_nodes": 399,
+          "stored_links": 506,
+          "weakly_connected_components": 45
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 15,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 11.72507
+          },
+          "any_links": {
+            "anchors_with_any_loss": 1,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 92.99191
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.84367
+          },
+          "graph_cited_passages": 371,
+          "largest_component_cited_passages": 345,
+          "largest_component_nodes": 406,
+          "stored_links": 669,
+          "weakly_connected_components": 45
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 16,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 11.72507
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 92.99191
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.84367
+          },
+          "graph_cited_passages": 371,
+          "largest_component_cited_passages": 345,
+          "largest_component_nodes": 407,
+          "stored_links": 689,
+          "weakly_connected_components": 44
+        }
+      }
+    },
+    "beam-0008": {
+      "nodes": 491,
+      "original_graph_cited_passages": 311,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 7.3955
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 75.88424
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 92.92605
+          },
+          "graph_cited_passages": 311,
+          "largest_component_cited_passages": 236,
+          "largest_component_nodes": 365,
+          "stored_links": 824,
+          "weakly_connected_components": 63
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 427,
+            "median_paired_loss_percentage_points": 6.43087,
+            "median_percent_of_original_graph_cited_passages": 0.32154
+          },
+          "any_links": {
+            "anchors_with_any_loss": 434,
+            "median_paired_loss_percentage_points": 75.5627,
+            "median_percent_of_original_graph_cited_passages": 0.32154
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 469,
+            "median_paired_loss_percentage_points": 91.31833,
+            "median_percent_of_original_graph_cited_passages": 1.60772
+          },
+          "graph_cited_passages": 310,
+          "largest_component_cited_passages": 18,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 491
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 372,
+            "median_paired_loss_percentage_points": 2.89389,
+            "median_percent_of_original_graph_cited_passages": 0.64309
+          },
+          "any_links": {
+            "anchors_with_any_loss": 428,
+            "median_paired_loss_percentage_points": 36.65595,
+            "median_percent_of_original_graph_cited_passages": 0.64309
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 469,
+            "median_paired_loss_percentage_points": 29.58199,
+            "median_percent_of_original_graph_cited_passages": 63.34405
+          },
+          "graph_cited_passages": 311,
+          "largest_component_cited_passages": 122,
+          "largest_component_nodes": 120,
+          "stored_links": 530,
+          "weakly_connected_components": 291
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 383,
+            "median_paired_loss_percentage_points": 5.78778,
+            "median_percent_of_original_graph_cited_passages": 0.32154
+          },
+          "any_links": {
+            "anchors_with_any_loss": 430,
+            "median_paired_loss_percentage_points": 74.91961,
+            "median_percent_of_original_graph_cited_passages": 0.32154
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 469,
+            "median_paired_loss_percentage_points": 37.94212,
+            "median_percent_of_original_graph_cited_passages": 54.98392
+          },
+          "graph_cited_passages": 311,
+          "largest_component_cited_passages": 92,
+          "largest_component_nodes": 62,
+          "stored_links": 154,
+          "weakly_connected_components": 352
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 83,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.53698
+          },
+          "any_links": {
+            "anchors_with_any_loss": 365,
+            "median_paired_loss_percentage_points": 3.53698,
+            "median_percent_of_original_graph_cited_passages": 72.34727
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 469,
+            "median_paired_loss_percentage_points": 1.60772,
+            "median_percent_of_original_graph_cited_passages": 91.31833
+          },
+          "graph_cited_passages": 311,
+          "largest_component_cited_passages": 225,
+          "largest_component_nodes": 330,
+          "stored_links": 486,
+          "weakly_connected_components": 70
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 60,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 5.46624
+          },
+          "any_links": {
+            "anchors_with_any_loss": 365,
+            "median_paired_loss_percentage_points": 2.2508,
+            "median_percent_of_original_graph_cited_passages": 73.63344
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 92.92605
+          },
+          "graph_cited_passages": 311,
+          "largest_component_cited_passages": 229,
+          "largest_component_nodes": 349,
+          "stored_links": 799,
+          "weakly_connected_components": 64
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 5,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 7.3955
+          },
+          "any_links": {
+            "anchors_with_any_loss": 2,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 75.88424
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 92.92605
+          },
+          "graph_cited_passages": 311,
+          "largest_component_cited_passages": 236,
+          "largest_component_nodes": 365,
+          "stored_links": 811,
+          "weakly_connected_components": 64
+        }
+      }
+    },
+    "beam-0009": {
+      "nodes": 474,
+      "original_graph_cited_passages": 340,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 22.94118
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 91.17647
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 98.23529
+          },
+          "graph_cited_passages": 340,
+          "largest_component_cited_passages": 310,
+          "largest_component_nodes": 375,
+          "stored_links": 1194,
+          "weakly_connected_components": 44
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 421,
+            "median_paired_loss_percentage_points": 22.64706,
+            "median_percent_of_original_graph_cited_passages": 0.29412
+          },
+          "any_links": {
+            "anchors_with_any_loss": 424,
+            "median_paired_loss_percentage_points": 90.88235,
+            "median_percent_of_original_graph_cited_passages": 0.29412
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 468,
+            "median_paired_loss_percentage_points": 96.76471,
+            "median_percent_of_original_graph_cited_passages": 1.47059
+          },
+          "graph_cited_passages": 339,
+          "largest_component_cited_passages": 16,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 474
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 391,
+            "median_paired_loss_percentage_points": 7.64706,
+            "median_percent_of_original_graph_cited_passages": 0.58824
+          },
+          "any_links": {
+            "anchors_with_any_loss": 416,
+            "median_paired_loss_percentage_points": 82.64706,
+            "median_percent_of_original_graph_cited_passages": 0.58824
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 464,
+            "median_paired_loss_percentage_points": 31.47059,
+            "median_percent_of_original_graph_cited_passages": 66.76471
+          },
+          "graph_cited_passages": 340,
+          "largest_component_cited_passages": 114,
+          "largest_component_nodes": 134,
+          "stored_links": 870,
+          "weakly_connected_components": 253
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 402,
+            "median_paired_loss_percentage_points": 22.64706,
+            "median_percent_of_original_graph_cited_passages": 0.29412
+          },
+          "any_links": {
+            "anchors_with_any_loss": 421,
+            "median_paired_loss_percentage_points": 90.58824,
+            "median_percent_of_original_graph_cited_passages": 0.29412
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 468,
+            "median_paired_loss_percentage_points": 57.05882,
+            "median_percent_of_original_graph_cited_passages": 41.17647
+          },
+          "graph_cited_passages": 340,
+          "largest_component_cited_passages": 85,
+          "largest_component_nodes": 47,
+          "stored_links": 127,
+          "weakly_connected_components": 356
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 98,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 6.47059
+          },
+          "any_links": {
+            "anchors_with_any_loss": 375,
+            "median_paired_loss_percentage_points": 1.76471,
+            "median_percent_of_original_graph_cited_passages": 89.41176
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 464,
+            "median_paired_loss_percentage_points": 0.58824,
+            "median_percent_of_original_graph_cited_passages": 97.64706
+          },
+          "graph_cited_passages": 340,
+          "largest_component_cited_passages": 304,
+          "largest_component_nodes": 355,
+          "stored_links": 551,
+          "weakly_connected_components": 47
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 68,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 22.64706
+          },
+          "any_links": {
+            "anchors_with_any_loss": 375,
+            "median_paired_loss_percentage_points": 0.58824,
+            "median_percent_of_original_graph_cited_passages": 90.58824
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 464,
+            "median_paired_loss_percentage_points": 0.58824,
+            "median_percent_of_original_graph_cited_passages": 97.64706
+          },
+          "graph_cited_passages": 340,
+          "largest_component_cited_passages": 308,
+          "largest_component_nodes": 367,
+          "stored_links": 1135,
+          "weakly_connected_components": 45
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 41,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 22.35294
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 91.17647
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 98.23529
+          },
+          "graph_cited_passages": 340,
+          "largest_component_cited_passages": 310,
+          "largest_component_nodes": 375,
+          "stored_links": 1153,
+          "weakly_connected_components": 44
+        }
+      }
+    },
+    "beam-0010": {
+      "nodes": 611,
+      "original_graph_cited_passages": 471,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 8.9172
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 90.23355
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.23992
+          },
+          "graph_cited_passages": 471,
+          "largest_component_cited_passages": 425,
+          "largest_component_nodes": 489,
+          "stored_links": 730,
+          "weakly_connected_components": 87
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 522,
+            "median_paired_loss_percentage_points": 8.70488,
+            "median_percent_of_original_graph_cited_passages": 0.21231
+          },
+          "any_links": {
+            "anchors_with_any_loss": 523,
+            "median_paired_loss_percentage_points": 90.02123,
+            "median_percent_of_original_graph_cited_passages": 0.21231
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 594,
+            "median_paired_loss_percentage_points": 33.12102,
+            "median_percent_of_original_graph_cited_passages": 64.1189
+          },
+          "graph_cited_passages": 471,
+          "largest_component_cited_passages": 65,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 611
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 495,
+            "median_paired_loss_percentage_points": 6.15711,
+            "median_percent_of_original_graph_cited_passages": 0.63694
+          },
+          "any_links": {
+            "anchors_with_any_loss": 518,
+            "median_paired_loss_percentage_points": 85.138,
+            "median_percent_of_original_graph_cited_passages": 0.63694
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 594,
+            "median_paired_loss_percentage_points": 17.19745,
+            "median_percent_of_original_graph_cited_passages": 80.04246
+          },
+          "graph_cited_passages": 471,
+          "largest_component_cited_passages": 227,
+          "largest_component_nodes": 156,
+          "stored_links": 337,
+          "weakly_connected_components": 341
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 499,
+            "median_paired_loss_percentage_points": 8.49257,
+            "median_percent_of_original_graph_cited_passages": 0.21231
+          },
+          "any_links": {
+            "anchors_with_any_loss": 518,
+            "median_paired_loss_percentage_points": 89.80892,
+            "median_percent_of_original_graph_cited_passages": 0.21231
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 594,
+            "median_paired_loss_percentage_points": 27.17622,
+            "median_percent_of_original_graph_cited_passages": 70.06369
+          },
+          "graph_cited_passages": 471,
+          "largest_component_cited_passages": 167,
+          "largest_component_nodes": 35,
+          "stored_links": 161,
+          "weakly_connected_components": 456
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 118,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 8.9172
+          },
+          "any_links": {
+            "anchors_with_any_loss": 489,
+            "median_paired_loss_percentage_points": 5.30786,
+            "median_percent_of_original_graph_cited_passages": 84.92569
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.23992
+          },
+          "graph_cited_passages": 471,
+          "largest_component_cited_passages": 400,
+          "largest_component_nodes": 427,
+          "stored_links": 681,
+          "weakly_connected_components": 94
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 18,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 8.9172
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 90.23355
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.23992
+          },
+          "graph_cited_passages": 471,
+          "largest_component_cited_passages": 425,
+          "largest_component_nodes": 489,
+          "stored_links": 686,
+          "weakly_connected_components": 87
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 19,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 8.9172
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 90.23355
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.23992
+          },
+          "graph_cited_passages": 471,
+          "largest_component_cited_passages": 425,
+          "largest_component_nodes": 489,
+          "stored_links": 647,
+          "weakly_connected_components": 87
+        }
+      }
+    },
+    "beam-0011": {
+      "nodes": 911,
+      "original_graph_cited_passages": 626,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.47284
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 87.53994
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 96.80511
+          },
+          "graph_cited_passages": 626,
+          "largest_component_cited_passages": 548,
+          "largest_component_nodes": 713,
+          "stored_links": 1049,
+          "weakly_connected_components": 104
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 819,
+            "median_paired_loss_percentage_points": 4.15335,
+            "median_percent_of_original_graph_cited_passages": 0.15974
+          },
+          "any_links": {
+            "anchors_with_any_loss": 819,
+            "median_paired_loss_percentage_points": 87.22045,
+            "median_percent_of_original_graph_cited_passages": 0.15974
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 893,
+            "median_paired_loss_percentage_points": 50.15974,
+            "median_percent_of_original_graph_cited_passages": 5.43131
+          },
+          "graph_cited_passages": 626,
+          "largest_component_cited_passages": 34,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 911
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 786,
+            "median_paired_loss_percentage_points": 3.03514,
+            "median_percent_of_original_graph_cited_passages": 0.31949
+          },
+          "any_links": {
+            "anchors_with_any_loss": 809,
+            "median_paired_loss_percentage_points": 86.58147,
+            "median_percent_of_original_graph_cited_passages": 0.31949
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 887,
+            "median_paired_loss_percentage_points": 23.48243,
+            "median_percent_of_original_graph_cited_passages": 73.32268
+          },
+          "graph_cited_passages": 626,
+          "largest_component_cited_passages": 208,
+          "largest_component_nodes": 164,
+          "stored_links": 407,
+          "weakly_connected_components": 567
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 797,
+            "median_paired_loss_percentage_points": 3.51438,
+            "median_percent_of_original_graph_cited_passages": 0.15974
+          },
+          "any_links": {
+            "anchors_with_any_loss": 812,
+            "median_paired_loss_percentage_points": 87.22045,
+            "median_percent_of_original_graph_cited_passages": 0.15974
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 893,
+            "median_paired_loss_percentage_points": 36.90096,
+            "median_percent_of_original_graph_cited_passages": 59.90415
+          },
+          "graph_cited_passages": 626,
+          "largest_component_cited_passages": 137,
+          "largest_component_nodes": 59,
+          "stored_links": 181,
+          "weakly_connected_components": 739
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 119,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.3131
+          },
+          "any_links": {
+            "anchors_with_any_loss": 713,
+            "median_paired_loss_percentage_points": 2.71565,
+            "median_percent_of_original_graph_cited_passages": 84.82428
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 96.80511
+          },
+          "graph_cited_passages": 626,
+          "largest_component_cited_passages": 531,
+          "largest_component_nodes": 682,
+          "stored_links": 1001,
+          "weakly_connected_components": 108
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 100,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.3131
+          },
+          "any_links": {
+            "anchors_with_any_loss": 744,
+            "median_paired_loss_percentage_points": 2.07668,
+            "median_percent_of_original_graph_cited_passages": 85.46326
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 893,
+            "median_paired_loss_percentage_points": 0.47923,
+            "median_percent_of_original_graph_cited_passages": 96.32588
+          },
+          "graph_cited_passages": 626,
+          "largest_component_cited_passages": 535,
+          "largest_component_nodes": 680,
+          "stored_links": 881,
+          "weakly_connected_components": 114
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 3,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.47284
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 87.53994
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 96.80511
+          },
+          "graph_cited_passages": 626,
+          "largest_component_cited_passages": 548,
+          "largest_component_nodes": 713,
+          "stored_links": 1039,
+          "weakly_connected_components": 104
+        }
+      }
+    },
+    "beam-0012": {
+      "nodes": 566,
+      "original_graph_cited_passages": 440,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 8.86364
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 86.59091
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 94.09091
+          },
+          "graph_cited_passages": 440,
+          "largest_component_cited_passages": 381,
+          "largest_component_nodes": 449,
+          "stored_links": 787,
+          "weakly_connected_components": 57
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 508,
+            "median_paired_loss_percentage_points": 8.40909,
+            "median_percent_of_original_graph_cited_passages": 0.22727
+          },
+          "any_links": {
+            "anchors_with_any_loss": 514,
+            "median_paired_loss_percentage_points": 86.36364,
+            "median_percent_of_original_graph_cited_passages": 0.22727
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 562,
+            "median_paired_loss_percentage_points": 92.72727,
+            "median_percent_of_original_graph_cited_passages": 0.90909
+          },
+          "graph_cited_passages": 440,
+          "largest_component_cited_passages": 55,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 566
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 468,
+            "median_paired_loss_percentage_points": 3.97727,
+            "median_percent_of_original_graph_cited_passages": 0.45455
+          },
+          "any_links": {
+            "anchors_with_any_loss": 502,
+            "median_paired_loss_percentage_points": 36.81818,
+            "median_percent_of_original_graph_cited_passages": 0.68182
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 562,
+            "median_paired_loss_percentage_points": 22.5,
+            "median_percent_of_original_graph_cited_passages": 71.59091
+          },
+          "graph_cited_passages": 440,
+          "largest_component_cited_passages": 219,
+          "largest_component_nodes": 189,
+          "stored_links": 421,
+          "weakly_connected_components": 292
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 474,
+            "median_paired_loss_percentage_points": 5.45455,
+            "median_percent_of_original_graph_cited_passages": 0.22727
+          },
+          "any_links": {
+            "anchors_with_any_loss": 502,
+            "median_paired_loss_percentage_points": 86.13636,
+            "median_percent_of_original_graph_cited_passages": 0.22727
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 562,
+            "median_paired_loss_percentage_points": 38.40909,
+            "median_percent_of_original_graph_cited_passages": 55.68182
+          },
+          "graph_cited_passages": 440,
+          "largest_component_cited_passages": 175,
+          "largest_component_nodes": 78,
+          "stored_links": 173,
+          "weakly_connected_components": 406
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 111,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 8.40909
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 86.59091
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 94.09091
+          },
+          "graph_cited_passages": 440,
+          "largest_component_cited_passages": 381,
+          "largest_component_nodes": 449,
+          "stored_links": 632,
+          "weakly_connected_components": 57
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 39,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 8.86364
+          },
+          "any_links": {
+            "anchors_with_any_loss": 1,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 86.59091
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 94.09091
+          },
+          "graph_cited_passages": 440,
+          "largest_component_cited_passages": 381,
+          "largest_component_nodes": 448,
+          "stored_links": 703,
+          "weakly_connected_components": 58
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 5,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 8.86364
+          },
+          "any_links": {
+            "anchors_with_any_loss": 1,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 86.59091
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 94.09091
+          },
+          "graph_cited_passages": 440,
+          "largest_component_cited_passages": 381,
+          "largest_component_nodes": 448,
+          "stored_links": 778,
+          "weakly_connected_components": 58
+        }
+      }
+    },
+    "beam-0013": {
+      "nodes": 655,
+      "original_graph_cited_passages": 427,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 2.10773
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.0445
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 93.67681
+          },
+          "graph_cited_passages": 427,
+          "largest_component_cited_passages": 314,
+          "largest_component_nodes": 305,
+          "stored_links": 1065,
+          "weakly_connected_components": 172
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 480,
+            "median_paired_loss_percentage_points": 1.63934,
+            "median_percent_of_original_graph_cited_passages": 0.23419
+          },
+          "any_links": {
+            "anchors_with_any_loss": 483,
+            "median_paired_loss_percentage_points": 2.8103,
+            "median_percent_of_original_graph_cited_passages": 0.23419
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 619,
+            "median_paired_loss_percentage_points": 10.77283,
+            "median_percent_of_original_graph_cited_passages": 82.90398
+          },
+          "graph_cited_passages": 427,
+          "largest_component_cited_passages": 42,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 655
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 356,
+            "median_paired_loss_percentage_points": 0.23419,
+            "median_percent_of_original_graph_cited_passages": 0.46838
+          },
+          "any_links": {
+            "anchors_with_any_loss": 402,
+            "median_paired_loss_percentage_points": 1.63934,
+            "median_percent_of_original_graph_cited_passages": 0.46838
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 619,
+            "median_paired_loss_percentage_points": 3.0445,
+            "median_percent_of_original_graph_cited_passages": 90.63232
+          },
+          "graph_cited_passages": 427,
+          "largest_component_cited_passages": 140,
+          "largest_component_nodes": 105,
+          "stored_links": 827,
+          "weakly_connected_components": 349
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 405,
+            "median_paired_loss_percentage_points": 0.46838,
+            "median_percent_of_original_graph_cited_passages": 0.23419
+          },
+          "any_links": {
+            "anchors_with_any_loss": 437,
+            "median_paired_loss_percentage_points": 2.34192,
+            "median_percent_of_original_graph_cited_passages": 0.23419
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 619,
+            "median_paired_loss_percentage_points": 8.43091,
+            "median_percent_of_original_graph_cited_passages": 85.2459
+          },
+          "graph_cited_passages": 427,
+          "largest_component_cited_passages": 79,
+          "largest_component_nodes": 26,
+          "stored_links": 240,
+          "weakly_connected_components": 450
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 86,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 1.63934
+          },
+          "any_links": {
+            "anchors_with_any_loss": 305,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 2.57611
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 615,
+            "median_paired_loss_percentage_points": 0.23419,
+            "median_percent_of_original_graph_cited_passages": 93.44262
+          },
+          "graph_cited_passages": 427,
+          "largest_component_cited_passages": 174,
+          "largest_component_nodes": 127,
+          "stored_links": 571,
+          "weakly_connected_components": 182
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 53,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 1.87354
+          },
+          "any_links": {
+            "anchors_with_any_loss": 332,
+            "median_paired_loss_percentage_points": 0.23419,
+            "median_percent_of_original_graph_cited_passages": 2.57611
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 615,
+            "median_paired_loss_percentage_points": 1.63934,
+            "median_percent_of_original_graph_cited_passages": 92.03747
+          },
+          "graph_cited_passages": 427,
+          "largest_component_cited_passages": 309,
+          "largest_component_nodes": 295,
+          "stored_links": 1001,
+          "weakly_connected_components": 194
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 35,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 2.10773
+          },
+          "any_links": {
+            "anchors_with_any_loss": 322,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.0445
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 615,
+            "median_paired_loss_percentage_points": 1.40515,
+            "median_percent_of_original_graph_cited_passages": 92.27166
+          },
+          "graph_cited_passages": 427,
+          "largest_component_cited_passages": 308,
+          "largest_component_nodes": 298,
+          "stored_links": 1036,
+          "weakly_connected_components": 183
+        }
+      }
+    },
+    "beam-0014": {
+      "nodes": 646,
+      "original_graph_cited_passages": 409,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 16.87042
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 92.42054
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 95.84352
+          },
+          "graph_cited_passages": 409,
+          "largest_component_cited_passages": 378,
+          "largest_component_nodes": 499,
+          "stored_links": 705,
+          "weakly_connected_components": 113
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 535,
+            "median_paired_loss_percentage_points": 16.62592,
+            "median_percent_of_original_graph_cited_passages": 0.2445
+          },
+          "any_links": {
+            "anchors_with_any_loss": 536,
+            "median_paired_loss_percentage_points": 91.93154,
+            "median_percent_of_original_graph_cited_passages": 0.2445
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 634,
+            "median_paired_loss_percentage_points": 14.42543,
+            "median_percent_of_original_graph_cited_passages": 81.41809
+          },
+          "graph_cited_passages": 409,
+          "largest_component_cited_passages": 54,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 646
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 505,
+            "median_paired_loss_percentage_points": 4.15648,
+            "median_percent_of_original_graph_cited_passages": 0.489
+          },
+          "any_links": {
+            "anchors_with_any_loss": 527,
+            "median_paired_loss_percentage_points": 90.46455,
+            "median_percent_of_original_graph_cited_passages": 0.489
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 634,
+            "median_paired_loss_percentage_points": 8.55746,
+            "median_percent_of_original_graph_cited_passages": 87.28606
+          },
+          "graph_cited_passages": 409,
+          "largest_component_cited_passages": 306,
+          "largest_component_nodes": 161,
+          "stored_links": 339,
+          "weakly_connected_components": 411
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 512,
+            "median_paired_loss_percentage_points": 4.40098,
+            "median_percent_of_original_graph_cited_passages": 0.2445
+          },
+          "any_links": {
+            "anchors_with_any_loss": 533,
+            "median_paired_loss_percentage_points": 91.93154,
+            "median_percent_of_original_graph_cited_passages": 0.2445
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 634,
+            "median_paired_loss_percentage_points": 12.71394,
+            "median_percent_of_original_graph_cited_passages": 83.12958
+          },
+          "graph_cited_passages": 409,
+          "largest_component_cited_passages": 304,
+          "largest_component_nodes": 138,
+          "stored_links": 223,
+          "weakly_connected_components": 485
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 41,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 16.87042
+          },
+          "any_links": {
+            "anchors_with_any_loss": 499,
+            "median_paired_loss_percentage_points": 2.44499,
+            "median_percent_of_original_graph_cited_passages": 89.97555
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 95.84352
+          },
+          "graph_cited_passages": 409,
+          "largest_component_cited_passages": 368,
+          "largest_component_nodes": 473,
+          "stored_links": 658,
+          "weakly_connected_components": 116
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 30,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 16.87042
+          },
+          "any_links": {
+            "anchors_with_any_loss": 499,
+            "median_paired_loss_percentage_points": 0.978,
+            "median_percent_of_original_graph_cited_passages": 91.44254
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 628,
+            "median_paired_loss_percentage_points": 0.7335,
+            "median_percent_of_original_graph_cited_passages": 95.11002
+          },
+          "graph_cited_passages": 409,
+          "largest_component_cited_passages": 374,
+          "largest_component_nodes": 496,
+          "stored_links": 665,
+          "weakly_connected_components": 115
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 17,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 16.87042
+          },
+          "any_links": {
+            "anchors_with_any_loss": 505,
+            "median_paired_loss_percentage_points": 0.978,
+            "median_percent_of_original_graph_cited_passages": 91.44254
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 628,
+            "median_paired_loss_percentage_points": 0.2445,
+            "median_percent_of_original_graph_cited_passages": 95.59902
+          },
+          "graph_cited_passages": 409,
+          "largest_component_cited_passages": 374,
+          "largest_component_nodes": 492,
+          "stored_links": 676,
+          "weakly_connected_components": 120
+        }
+      }
+    },
+    "beam-0015": {
+      "nodes": 471,
+      "original_graph_cited_passages": 359,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 9.47075
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 88.85794
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 98.05014
+          },
+          "graph_cited_passages": 359,
+          "largest_component_cited_passages": 319,
+          "largest_component_nodes": 357,
+          "stored_links": 725,
+          "weakly_connected_components": 51
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 424,
+            "median_paired_loss_percentage_points": 8.91365,
+            "median_percent_of_original_graph_cited_passages": 0.27855
+          },
+          "any_links": {
+            "anchors_with_any_loss": 424,
+            "median_paired_loss_percentage_points": 88.30084,
+            "median_percent_of_original_graph_cited_passages": 0.27855
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 466,
+            "median_paired_loss_percentage_points": 36.49025,
+            "median_percent_of_original_graph_cited_passages": 61.55989
+          },
+          "graph_cited_passages": 354,
+          "largest_component_cited_passages": 47,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 471
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 382,
+            "median_paired_loss_percentage_points": 4.17827,
+            "median_percent_of_original_graph_cited_passages": 0.83565
+          },
+          "any_links": {
+            "anchors_with_any_loss": 408,
+            "median_paired_loss_percentage_points": 80.50139,
+            "median_percent_of_original_graph_cited_passages": 1.11421
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 466,
+            "median_paired_loss_percentage_points": 11.14206,
+            "median_percent_of_original_graph_cited_passages": 86.90808
+          },
+          "graph_cited_passages": 359,
+          "largest_component_cited_passages": 200,
+          "largest_component_nodes": 74,
+          "stored_links": 443,
+          "weakly_connected_components": 246
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 384,
+            "median_paired_loss_percentage_points": 5.29248,
+            "median_percent_of_original_graph_cited_passages": 0.27855
+          },
+          "any_links": {
+            "anchors_with_any_loss": 410,
+            "median_paired_loss_percentage_points": 88.30084,
+            "median_percent_of_original_graph_cited_passages": 0.27855
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 466,
+            "median_paired_loss_percentage_points": 23.39833,
+            "median_percent_of_original_graph_cited_passages": 74.65181
+          },
+          "graph_cited_passages": 359,
+          "largest_component_cited_passages": 200,
+          "largest_component_nodes": 74,
+          "stored_links": 170,
+          "weakly_connected_components": 332
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 58,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 7.79944
+          },
+          "any_links": {
+            "anchors_with_any_loss": 357,
+            "median_paired_loss_percentage_points": 4.45682,
+            "median_percent_of_original_graph_cited_passages": 84.40111
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 98.05014
+          },
+          "graph_cited_passages": 359,
+          "largest_component_cited_passages": 303,
+          "largest_component_nodes": 328,
+          "stored_links": 546,
+          "weakly_connected_components": 52
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 35,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 9.47075
+          },
+          "any_links": {
+            "anchors_with_any_loss": 2,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 88.85794
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 98.05014
+          },
+          "graph_cited_passages": 359,
+          "largest_component_cited_passages": 319,
+          "largest_component_nodes": 357,
+          "stored_links": 660,
+          "weakly_connected_components": 52
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 4,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 9.47075
+          },
+          "any_links": {
+            "anchors_with_any_loss": 1,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 88.85794
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 98.05014
+          },
+          "graph_cited_passages": 359,
+          "largest_component_cited_passages": 319,
+          "largest_component_nodes": 356,
+          "stored_links": 696,
+          "weakly_connected_components": 52
+        }
+      }
+    },
+    "beam-0016": {
+      "nodes": 738,
+      "original_graph_cited_passages": 446,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 17.04036
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 91.92825
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.53363
+          },
+          "graph_cited_passages": 446,
+          "largest_component_cited_passages": 410,
+          "largest_component_nodes": 617,
+          "stored_links": 934,
+          "weakly_connected_components": 62
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 684,
+            "median_paired_loss_percentage_points": 16.59193,
+            "median_percent_of_original_graph_cited_passages": 0.22422
+          },
+          "any_links": {
+            "anchors_with_any_loss": 686,
+            "median_paired_loss_percentage_points": 91.70404,
+            "median_percent_of_original_graph_cited_passages": 0.22422
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 723,
+            "median_paired_loss_percentage_points": 96.41256,
+            "median_percent_of_original_graph_cited_passages": 0.89686
+          },
+          "graph_cited_passages": 446,
+          "largest_component_cited_passages": 22,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 738
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 669,
+            "median_paired_loss_percentage_points": 14.23767,
+            "median_percent_of_original_graph_cited_passages": 0.44843
+          },
+          "any_links": {
+            "anchors_with_any_loss": 681,
+            "median_paired_loss_percentage_points": 90.80717,
+            "median_percent_of_original_graph_cited_passages": 0.44843
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 723,
+            "median_paired_loss_percentage_points": 21.52466,
+            "median_percent_of_original_graph_cited_passages": 76.00897
+          },
+          "graph_cited_passages": 446,
+          "largest_component_cited_passages": 72,
+          "largest_component_nodes": 96,
+          "stored_links": 371,
+          "weakly_connected_components": 447
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 675,
+            "median_paired_loss_percentage_points": 16.47982,
+            "median_percent_of_original_graph_cited_passages": 0.22422
+          },
+          "any_links": {
+            "anchors_with_any_loss": 683,
+            "median_paired_loss_percentage_points": 91.47982,
+            "median_percent_of_original_graph_cited_passages": 0.22422
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 723,
+            "median_paired_loss_percentage_points": 51.79372,
+            "median_percent_of_original_graph_cited_passages": 45.73991
+          },
+          "graph_cited_passages": 446,
+          "largest_component_cited_passages": 74,
+          "largest_component_nodes": 21,
+          "stored_links": 124,
+          "weakly_connected_components": 616
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 93,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 17.04036
+          },
+          "any_links": {
+            "anchors_with_any_loss": 617,
+            "median_paired_loss_percentage_points": 14.57399,
+            "median_percent_of_original_graph_cited_passages": 77.35426
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 718,
+            "median_paired_loss_percentage_points": 2.24215,
+            "median_percent_of_original_graph_cited_passages": 95.29148
+          },
+          "graph_cited_passages": 446,
+          "largest_component_cited_passages": 345,
+          "largest_component_nodes": 489,
+          "stored_links": 902,
+          "weakly_connected_components": 71
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 18,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 17.04036
+          },
+          "any_links": {
+            "anchors_with_any_loss": 619,
+            "median_paired_loss_percentage_points": 1.12108,
+            "median_percent_of_original_graph_cited_passages": 90.80717
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.53363
+          },
+          "graph_cited_passages": 446,
+          "largest_component_cited_passages": 405,
+          "largest_component_nodes": 612,
+          "stored_links": 897,
+          "weakly_connected_components": 65
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 41,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 17.04036
+          },
+          "any_links": {
+            "anchors_with_any_loss": 617,
+            "median_paired_loss_percentage_points": 0.22422,
+            "median_percent_of_original_graph_cited_passages": 91.70404
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 718,
+            "median_paired_loss_percentage_points": 0.22422,
+            "median_percent_of_original_graph_cited_passages": 97.30942
+          },
+          "graph_cited_passages": 446,
+          "largest_component_cited_passages": 409,
+          "largest_component_nodes": 615,
+          "stored_links": 756,
+          "weakly_connected_components": 64
+        }
+      }
+    },
+    "beam-0017": {
+      "nodes": 661,
+      "original_graph_cited_passages": 375,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 5.33333
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 87.73333
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 93.06667
+          },
+          "graph_cited_passages": 375,
+          "largest_component_cited_passages": 329,
+          "largest_component_nodes": 500,
+          "stored_links": 1300,
+          "weakly_connected_components": 89
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 563,
+            "median_paired_loss_percentage_points": 4.8,
+            "median_percent_of_original_graph_cited_passages": 0.26667
+          },
+          "any_links": {
+            "anchors_with_any_loss": 565,
+            "median_paired_loss_percentage_points": 87.46667,
+            "median_percent_of_original_graph_cited_passages": 0.26667
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 638,
+            "median_paired_loss_percentage_points": 90.4,
+            "median_percent_of_original_graph_cited_passages": 1.6
+          },
+          "graph_cited_passages": 375,
+          "largest_component_cited_passages": 20,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 661
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 517,
+            "median_paired_loss_percentage_points": 2.66667,
+            "median_percent_of_original_graph_cited_passages": 0.53333
+          },
+          "any_links": {
+            "anchors_with_any_loss": 555,
+            "median_paired_loss_percentage_points": 80.0,
+            "median_percent_of_original_graph_cited_passages": 0.53333
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 629,
+            "median_paired_loss_percentage_points": 18.13333,
+            "median_percent_of_original_graph_cited_passages": 74.93333
+          },
+          "graph_cited_passages": 375,
+          "largest_component_cited_passages": 181,
+          "largest_component_nodes": 157,
+          "stored_links": 891,
+          "weakly_connected_components": 378
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 530,
+            "median_paired_loss_percentage_points": 4.26667,
+            "median_percent_of_original_graph_cited_passages": 0.26667
+          },
+          "any_links": {
+            "anchors_with_any_loss": 560,
+            "median_paired_loss_percentage_points": 87.2,
+            "median_percent_of_original_graph_cited_passages": 0.26667
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 638,
+            "median_paired_loss_percentage_points": 42.66667,
+            "median_percent_of_original_graph_cited_passages": 50.4
+          },
+          "graph_cited_passages": 375,
+          "largest_component_cited_passages": 84,
+          "largest_component_nodes": 46,
+          "stored_links": 170,
+          "weakly_connected_components": 501
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 113,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.2
+          },
+          "any_links": {
+            "anchors_with_any_loss": 500,
+            "median_paired_loss_percentage_points": 16.0,
+            "median_percent_of_original_graph_cited_passages": 71.73333
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 618,
+            "median_paired_loss_percentage_points": 0.53333,
+            "median_percent_of_original_graph_cited_passages": 92.53333
+          },
+          "graph_cited_passages": 375,
+          "largest_component_cited_passages": 269,
+          "largest_component_nodes": 366,
+          "stored_links": 698,
+          "weakly_connected_components": 102
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 45,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 5.06667
+          },
+          "any_links": {
+            "anchors_with_any_loss": 508,
+            "median_paired_loss_percentage_points": 0.8,
+            "median_percent_of_original_graph_cited_passages": 86.93333
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 93.06667
+          },
+          "graph_cited_passages": 375,
+          "largest_component_cited_passages": 326,
+          "largest_component_nodes": 492,
+          "stored_links": 1247,
+          "weakly_connected_components": 93
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 45,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 5.06667
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 87.73333
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 93.06667
+          },
+          "graph_cited_passages": 375,
+          "largest_component_cited_passages": 329,
+          "largest_component_nodes": 500,
+          "stored_links": 1234,
+          "weakly_connected_components": 89
+        }
+      }
+    },
+    "beam-0018": {
+      "nodes": 718,
+      "original_graph_cited_passages": 512,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 2.73438
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 75.0
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 94.53125
+          },
+          "graph_cited_passages": 512,
+          "largest_component_cited_passages": 384,
+          "largest_component_nodes": 510,
+          "stored_links": 763,
+          "weakly_connected_components": 110
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 621,
+            "median_paired_loss_percentage_points": 2.53906,
+            "median_percent_of_original_graph_cited_passages": 0.19531
+          },
+          "any_links": {
+            "anchors_with_any_loss": 626,
+            "median_paired_loss_percentage_points": 74.80469,
+            "median_percent_of_original_graph_cited_passages": 0.19531
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 688,
+            "median_paired_loss_percentage_points": 46.875,
+            "median_percent_of_original_graph_cited_passages": 1.17188
+          },
+          "graph_cited_passages": 512,
+          "largest_component_cited_passages": 34,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 718
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 572,
+            "median_paired_loss_percentage_points": 1.5625,
+            "median_percent_of_original_graph_cited_passages": 0.39062
+          },
+          "any_links": {
+            "anchors_with_any_loss": 609,
+            "median_paired_loss_percentage_points": 36.52344,
+            "median_percent_of_original_graph_cited_passages": 0.39062
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 688,
+            "median_paired_loss_percentage_points": 21.875,
+            "median_percent_of_original_graph_cited_passages": 72.65625
+          },
+          "graph_cited_passages": 512,
+          "largest_component_cited_passages": 197,
+          "largest_component_nodes": 177,
+          "stored_links": 313,
+          "weakly_connected_components": 434
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 582,
+            "median_paired_loss_percentage_points": 1.75781,
+            "median_percent_of_original_graph_cited_passages": 0.19531
+          },
+          "any_links": {
+            "anchors_with_any_loss": 614,
+            "median_paired_loss_percentage_points": 74.41406,
+            "median_percent_of_original_graph_cited_passages": 0.19531
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 688,
+            "median_paired_loss_percentage_points": 39.25781,
+            "median_percent_of_original_graph_cited_passages": 55.27344
+          },
+          "graph_cited_passages": 512,
+          "largest_component_cited_passages": 154,
+          "largest_component_nodes": 81,
+          "stored_links": 172,
+          "weakly_connected_components": 550
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 107,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 2.73438
+          },
+          "any_links": {
+            "anchors_with_any_loss": 510,
+            "median_paired_loss_percentage_points": 5.07812,
+            "median_percent_of_original_graph_cited_passages": 69.92188
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 688,
+            "median_paired_loss_percentage_points": 1.5625,
+            "median_percent_of_original_graph_cited_passages": 92.96875
+          },
+          "graph_cited_passages": 512,
+          "largest_component_cited_passages": 358,
+          "largest_component_nodes": 448,
+          "stored_links": 724,
+          "weakly_connected_components": 119
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 42,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 2.73438
+          },
+          "any_links": {
+            "anchors_with_any_loss": 534,
+            "median_paired_loss_percentage_points": 0.97656,
+            "median_percent_of_original_graph_cited_passages": 74.02344
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 688,
+            "median_paired_loss_percentage_points": 0.78125,
+            "median_percent_of_original_graph_cited_passages": 93.75
+          },
+          "graph_cited_passages": 512,
+          "largest_component_cited_passages": 379,
+          "largest_component_nodes": 495,
+          "stored_links": 687,
+          "weakly_connected_components": 118
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 8,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 2.73438
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 75.0
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 94.53125
+          },
+          "graph_cited_passages": 512,
+          "largest_component_cited_passages": 384,
+          "largest_component_nodes": 510,
+          "stored_links": 737,
+          "weakly_connected_components": 110
+        }
+      }
+    },
+    "beam-0019": {
+      "nodes": 653,
+      "original_graph_cited_passages": 532,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 5.07519
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 95.11278
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.74436
+          },
+          "graph_cited_passages": 532,
+          "largest_component_cited_passages": 506,
+          "largest_component_nodes": 575,
+          "stored_links": 817,
+          "weakly_connected_components": 52
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 600,
+            "median_paired_loss_percentage_points": 4.69925,
+            "median_percent_of_original_graph_cited_passages": 0.18797
+          },
+          "any_links": {
+            "anchors_with_any_loss": 603,
+            "median_paired_loss_percentage_points": 94.92481,
+            "median_percent_of_original_graph_cited_passages": 0.18797
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 639,
+            "median_paired_loss_percentage_points": 27.06767,
+            "median_percent_of_original_graph_cited_passages": 70.67669
+          },
+          "graph_cited_passages": 532,
+          "largest_component_cited_passages": 115,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 653
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 582,
+            "median_paired_loss_percentage_points": 3.57143,
+            "median_percent_of_original_graph_cited_passages": 0.56391
+          },
+          "any_links": {
+            "anchors_with_any_loss": 594,
+            "median_paired_loss_percentage_points": 93.60902,
+            "median_percent_of_original_graph_cited_passages": 0.56391
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 639,
+            "median_paired_loss_percentage_points": 10.90226,
+            "median_percent_of_original_graph_cited_passages": 86.84211
+          },
+          "graph_cited_passages": 532,
+          "largest_component_cited_passages": 304,
+          "largest_component_nodes": 174,
+          "stored_links": 369,
+          "weakly_connected_components": 345
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 592,
+            "median_paired_loss_percentage_points": 4.13534,
+            "median_percent_of_original_graph_cited_passages": 0.18797
+          },
+          "any_links": {
+            "anchors_with_any_loss": 602,
+            "median_paired_loss_percentage_points": 94.73684,
+            "median_percent_of_original_graph_cited_passages": 0.18797
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 639,
+            "median_paired_loss_percentage_points": 25.18797,
+            "median_percent_of_original_graph_cited_passages": 72.55639
+          },
+          "graph_cited_passages": 532,
+          "largest_component_cited_passages": 272,
+          "largest_component_nodes": 56,
+          "stored_links": 172,
+          "weakly_connected_components": 504
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 137,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.69925
+          },
+          "any_links": {
+            "anchors_with_any_loss": 575,
+            "median_paired_loss_percentage_points": 5.6391,
+            "median_percent_of_original_graph_cited_passages": 89.47368
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 97.74436
+          },
+          "graph_cited_passages": 532,
+          "largest_component_cited_passages": 476,
+          "largest_component_nodes": 507,
+          "stored_links": 768,
+          "weakly_connected_components": 63
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 107,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 4.69925
+          },
+          "any_links": {
+            "anchors_with_any_loss": 582,
+            "median_paired_loss_percentage_points": 4.51128,
+            "median_percent_of_original_graph_cited_passages": 90.6015
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 639,
+            "median_paired_loss_percentage_points": 0.75188,
+            "median_percent_of_original_graph_cited_passages": 96.99248
+          },
+          "graph_cited_passages": 532,
+          "largest_component_cited_passages": 482,
+          "largest_component_nodes": 539,
+          "stored_links": 696,
+          "weakly_connected_components": 60
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 22,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 5.07519
+          },
+          "any_links": {
+            "anchors_with_any_loss": 578,
+            "median_paired_loss_percentage_points": 0.18797,
+            "median_percent_of_original_graph_cited_passages": 94.92481
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 639,
+            "median_paired_loss_percentage_points": 0.18797,
+            "median_percent_of_original_graph_cited_passages": 97.55639
+          },
+          "graph_cited_passages": 532,
+          "largest_component_cited_passages": 505,
+          "largest_component_nodes": 574,
+          "stored_links": 790,
+          "weakly_connected_components": 55
+        }
+      }
+    },
+    "beam-0020": {
+      "nodes": 823,
+      "original_graph_cited_passages": 554,
+      "variants": {
+        "all_links": {
+          "2": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.61011
+          },
+          "any_links": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 85.01805
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 96.7509
+          },
+          "graph_cited_passages": 554,
+          "largest_component_cited_passages": 471,
+          "largest_component_nodes": 605,
+          "stored_links": 888,
+          "weakly_connected_components": 112
+        },
+        "node_citations_only": {
+          "2": {
+            "anchors_with_any_loss": 713,
+            "median_paired_loss_percentage_points": 3.2491,
+            "median_percent_of_original_graph_cited_passages": 0.18051
+          },
+          "any_links": {
+            "anchors_with_any_loss": 719,
+            "median_paired_loss_percentage_points": 84.65704,
+            "median_percent_of_original_graph_cited_passages": 0.18051
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 805,
+            "median_paired_loss_percentage_points": 32.12996,
+            "median_percent_of_original_graph_cited_passages": 64.62094
+          },
+          "graph_cited_passages": 554,
+          "largest_component_cited_passages": 67,
+          "largest_component_nodes": 1,
+          "stored_links": 0,
+          "weakly_connected_components": 823
+        },
+        "without_about": {
+          "2": {
+            "anchors_with_any_loss": 678,
+            "median_paired_loss_percentage_points": 2.52708,
+            "median_percent_of_original_graph_cited_passages": 0.36101
+          },
+          "any_links": {
+            "anchors_with_any_loss": 704,
+            "median_paired_loss_percentage_points": 81.58845,
+            "median_percent_of_original_graph_cited_passages": 0.36101
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 793,
+            "median_paired_loss_percentage_points": 20.93863,
+            "median_percent_of_original_graph_cited_passages": 75.81227
+          },
+          "graph_cited_passages": 554,
+          "largest_component_cited_passages": 272,
+          "largest_component_nodes": 188,
+          "stored_links": 349,
+          "weakly_connected_components": 522
+        },
+        "without_four_common_labels": {
+          "2": {
+            "anchors_with_any_loss": 691,
+            "median_paired_loss_percentage_points": 2.70758,
+            "median_percent_of_original_graph_cited_passages": 0.36101
+          },
+          "any_links": {
+            "anchors_with_any_loss": 711,
+            "median_paired_loss_percentage_points": 84.47653,
+            "median_percent_of_original_graph_cited_passages": 0.36101
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 805,
+            "median_paired_loss_percentage_points": 27.97834,
+            "median_percent_of_original_graph_cited_passages": 68.77256
+          },
+          "graph_cited_passages": 554,
+          "largest_component_cited_passages": 192,
+          "largest_component_nodes": 59,
+          "stored_links": 207,
+          "weakly_connected_components": 628
+        },
+        "without_precedes": {
+          "2": {
+            "anchors_with_any_loss": 119,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.4296
+          },
+          "any_links": {
+            "anchors_with_any_loss": 605,
+            "median_paired_loss_percentage_points": 8.12274,
+            "median_percent_of_original_graph_cited_passages": 76.89531
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 96.7509
+          },
+          "graph_cited_passages": 554,
+          "largest_component_cited_passages": 426,
+          "largest_component_nodes": 542,
+          "stored_links": 836,
+          "weakly_connected_components": 120
+        },
+        "without_refines": {
+          "2": {
+            "anchors_with_any_loss": 26,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.61011
+          },
+          "any_links": {
+            "anchors_with_any_loss": 1,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 85.01805
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 0,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 96.7509
+          },
+          "graph_cited_passages": 554,
+          "largest_component_cited_passages": 471,
+          "largest_component_nodes": 604,
+          "stored_links": 833,
+          "weakly_connected_components": 113
+        },
+        "without_supersedes": {
+          "2": {
+            "anchors_with_any_loss": 34,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 3.61011
+          },
+          "any_links": {
+            "anchors_with_any_loss": 7,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 85.01805
+          },
+          "any_links_and_source_lookup": {
+            "anchors_with_any_loss": 12,
+            "median_paired_loss_percentage_points": 0.0,
+            "median_percent_of_original_graph_cited_passages": 96.7509
+          },
+          "graph_cited_passages": 554,
+          "largest_component_cited_passages": 471,
+          "largest_component_nodes": 605,
+          "stored_links": 853,
+          "weakly_connected_components": 115
+        }
+      }
+    }
+  },
+  "independent_set_walk_checks": 1260,
+  "intervention": "Mask whole relationship rows with the stated exact label. Nodes, node citations and all remaining link citations stay fixed. Masking can remove an edge-only citation and remove a path. The report counts remaining globally cited passages separately.",
+  "largest_exact_label_link_counts": {
+    "about": 7351,
+    "precedes": 3293,
+    "refines": 1429,
+    "supersedes": 727
+  },
+  "offline_ceiling": "The test enumerates every page of eligible metadata. It describes reachable citation records. The actual agent must find the anchor, select tools, open the sources and read the passages under its context policy.",
+  "original_anchor_nodes": 11601,
+  "original_anchor_reach_sha256": "bb7191ccb68756f8a58844ef461f0e21a6c08b31fe282460e3c3409b78104092",
+  "original_citations": 8144,
+  "original_links": 15638,
+  "route_views": {
+    "2": "up to two incident links in either direction, including their citations and endpoint citations",
+    "any_links": "any number of incident links in either direction",
+    "any_links_and_source_lookup": "any number of incident links and repeated nodes-for-passage lookups from known citations"
+  },
+  "scope": "Offline reachability stress test on 20 frozen BEAM graphs. Each of 11,601 native nodes starts once. No model or observed trajectory was used.",
+  "snapshot_manifest_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c",
+  "variants": {
+    "all_links": {
+      "passages_cited_anywhere_after_mask": 8144,
+      "reach_by_view": {
+        "2": {
+          "anchors_with_any_loss": 0,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 84.70588,
+            "median": 5.68182,
+            "minimum": 0.15974,
+            "p10": 0.42463,
+            "p90": 49.59569,
+            "q1": 1.33333,
+            "q3": 23.68421
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 0.0,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          }
+        },
+        "any_links": {
+          "anchors_with_any_loss": 0,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 95.11278,
+            "median": 85.01805,
+            "minimum": 0.15974,
+            "p10": 0.46838,
+            "p90": 92.42054,
+            "q1": 3.59477,
+            "q3": 90.23355
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 0.0,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          }
+        },
+        "any_links_and_source_lookup": {
+          "anchors_with_any_loss": 0,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 98.88889,
+            "median": 96.7509,
+            "minimum": 0.15974,
+            "p10": 92.92605,
+            "p90": 98.05014,
+            "q1": 93.67681,
+            "q3": 97.53363
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 0.0,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          }
+        }
+      },
+      "retained_links": 15638,
+      "weakly_connected_components_using_links": 1750
+    },
+    "node_citations_only": {
+      "passages_cited_anywhere_after_mask": 8134,
+      "reach_by_view": {
+        "2": {
+          "anchors_with_any_loss": 9913,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 21.61654,
+            "median": 0.27855,
+            "minimum": 0.15974,
+            "p10": 0.18797,
+            "p90": 0.8,
+            "q1": 0.22727,
+            "q3": 0.47923
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 83.52941,
+            "median": 5.16304,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 49.11765,
+            "q1": 0.90253,
+            "q3": 23.22738
+          }
+        },
+        "any_links": {
+          "anchors_with_any_loss": 9965,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 21.61654,
+            "median": 0.27855,
+            "minimum": 0.15974,
+            "p10": 0.18797,
+            "p90": 0.8,
+            "q1": 0.22727,
+            "q3": 0.47923
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 94.92481,
+            "median": 84.65704,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 92.17604,
+            "q1": 2.98913,
+            "q3": 90.02123
+          }
+        },
+        "any_links_and_source_lookup": {
+          "anchors_with_any_loss": 11222,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 82.90398,
+            "median": 5.43131,
+            "minimum": 0.15974,
+            "p10": 0.23419,
+            "p90": 70.67669,
+            "q1": 0.44843,
+            "q3": 48.28571
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 98.51852,
+            "median": 62.70096,
+            "minimum": 0.0,
+            "p10": 14.42543,
+            "p90": 97.0852,
+            "q1": 36.49025,
+            "q3": 94.56522
+          }
+        }
+      },
+      "retained_links": 0,
+      "weakly_connected_components_using_links": 11601
+    },
+    "without_about": {
+      "passages_cited_anywhere_after_mask": 8144,
+      "reach_by_view": {
+        "2": {
+          "anchors_with_any_loss": 9227,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 67.97066,
+            "median": 0.53908,
+            "minimum": 0.15974,
+            "p10": 0.19531,
+            "p90": 5.97826,
+            "q1": 0.26667,
+            "q3": 1.40515
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 62.94118,
+            "median": 3.22581,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 45.68182,
+            "q1": 0.29412,
+            "q3": 20.38043
+          }
+        },
+        "any_links": {
+          "anchors_with_any_loss": 9696,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 74.81663,
+            "median": 0.54348,
+            "minimum": 0.15974,
+            "p10": 0.21231,
+            "p90": 48.19533,
+            "q1": 0.26954,
+            "q3": 3.76884
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 94.92481,
+            "median": 71.89696,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 91.47982,
+            "q1": 2.73438,
+            "q3": 87.22045
+          }
+        },
+        "any_links_and_source_lookup": {
+          "anchors_with_any_loss": 11176,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 90.63232,
+            "median": 74.93333,
+            "minimum": 0.15974,
+            "p10": 0.36101,
+            "p90": 87.28606,
+            "q1": 63.34405,
+            "q3": 80.04246
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 98.51852,
+            "median": 21.52466,
+            "minimum": 0.0,
+            "p10": 8.55746,
+            "p90": 94.33594,
+            "q1": 13.71429,
+            "q3": 27.17391
+          }
+        }
+      },
+      "retained_links": 8287,
+      "weakly_connected_components_using_links": 6937
+    },
+    "without_four_common_labels": {
+      "passages_cited_anywhere_after_mask": 8144,
+      "reach_by_view": {
+        "2": {
+          "anchors_with_any_loss": 9450,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 67.97066,
+            "median": 0.32154,
+            "minimum": 0.15974,
+            "p10": 0.18797,
+            "p90": 2.10773,
+            "q1": 0.23419,
+            "q3": 0.65359
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 62.94118,
+            "median": 4.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 47.70889,
+            "q1": 0.489,
+            "q3": 22.02166
+          }
+        },
+        "any_links": {
+          "anchors_with_any_loss": 9825,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 74.32763,
+            "median": 0.32154,
+            "minimum": 0.15974,
+            "p10": 0.18797,
+            "p90": 5.55556,
+            "q1": 0.23419,
+            "q3": 0.67265
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 94.92481,
+            "median": 79.62963,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 91.91375,
+            "q1": 2.8103,
+            "q3": 88.57939
+          }
+        },
+        "any_links_and_source_lookup": {
+          "anchors_with_any_loss": 11222,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 85.2459,
+            "median": 47.71242,
+            "minimum": 0.15974,
+            "p10": 0.25126,
+            "p90": 74.65181,
+            "q1": 0.58594,
+            "q3": 66.30728
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 98.51852,
+            "median": 39.25781,
+            "minimum": 0.0,
+            "p10": 12.71394,
+            "p90": 96.81529,
+            "q1": 27.97834,
+            "q3": 93.21608
+          }
+        }
+      },
+      "retained_links": 2838,
+      "weakly_connected_components_using_links": 9046
+    },
+    "without_precedes": {
+      "passages_cited_anywhere_after_mask": 8144,
+      "reach_by_view": {
+        "2": {
+          "anchors_with_any_loss": 1523,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 82.64706,
+            "median": 4.69925,
+            "minimum": 0.15974,
+            "p10": 0.37594,
+            "p90": 49.41176,
+            "q1": 1.12782,
+            "q3": 23.20261
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 43.55972,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 0.39062,
+            "q1": 0.0,
+            "q3": 0.0
+          }
+        },
+        "any_links": {
+          "anchors_with_any_loss": 7060,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 90.57143,
+            "median": 74.18478,
+            "minimum": 0.15974,
+            "p10": 0.42463,
+            "p90": 89.97555,
+            "q1": 1.8797,
+            "q3": 84.92569
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 94.92481,
+            "median": 2.71565,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 16.0,
+            "q1": 0.0,
+            "q3": 5.6391
+          }
+        },
+        "any_links_and_source_lookup": {
+          "anchors_with_any_loss": 3572,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 98.88889,
+            "median": 95.84352,
+            "minimum": 0.15974,
+            "p10": 91.31833,
+            "p90": 97.84367,
+            "q1": 93.44262,
+            "q3": 97.42857
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 97.64706,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 1.60772,
+            "q1": 0.0,
+            "q3": 0.53333
+          }
+        }
+      },
+      "retained_links": 12345,
+      "weakly_connected_components_using_links": 1846
+    },
+    "without_refines": {
+      "passages_cited_anywhere_after_mask": 8144,
+      "reach_by_view": {
+        "2": {
+          "anchors_with_any_loss": 947,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 84.70588,
+            "median": 5.46624,
+            "minimum": 0.15974,
+            "p10": 0.37594,
+            "p90": 49.41176,
+            "q1": 1.27389,
+            "q3": 23.47188
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 18.33741,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          }
+        },
+        "any_links": {
+          "anchors_with_any_loss": 6232,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 92.99191,
+            "median": 85.01805,
+            "minimum": 0.15974,
+            "p10": 0.42463,
+            "p90": 90.80717,
+            "q1": 2.57611,
+            "q3": 90.23355
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 94.73684,
+            "median": 0.58824,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 4.51128,
+            "q1": 0.0,
+            "q3": 2.07668
+          }
+        },
+        "any_links_and_source_lookup": {
+          "anchors_with_any_loss": 5029,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 98.88889,
+            "median": 96.32588,
+            "minimum": 0.15974,
+            "p10": 92.03747,
+            "p90": 97.84367,
+            "q1": 93.06667,
+            "q3": 97.42857
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 97.64706,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 1.63934,
+            "q1": 0.0,
+            "q3": 0.75188
+          }
+        }
+      },
+      "retained_links": 14209,
+      "weakly_connected_components_using_links": 1860
+    },
+    "without_supersedes": {
+      "passages_cited_anywhere_after_mask": 8144,
+      "reach_by_view": {
+        "2": {
+          "anchors_with_any_loss": 377,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 84.70588,
+            "median": 5.66038,
+            "minimum": 0.15974,
+            "p10": 0.39062,
+            "p90": 49.41176,
+            "q1": 1.30719,
+            "q3": 23.52941
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 13.37047,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          }
+        },
+        "any_links": {
+          "anchors_with_any_loss": 2475,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 94.92481,
+            "median": 85.01805,
+            "minimum": 0.15974,
+            "p10": 0.44843,
+            "p90": 91.70404,
+            "q1": 3.33333,
+            "q3": 90.23355
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 94.73684,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 0.978,
+            "q1": 0.0,
+            "q3": 0.0
+          }
+        },
+        "any_links_and_source_lookup": {
+          "anchors_with_any_loss": 3395,
+          "percent_of_original_graph_cited_passages": {
+            "maximum": 98.88889,
+            "median": 96.7509,
+            "minimum": 0.15974,
+            "p10": 90.70352,
+            "p90": 98.05014,
+            "q1": 93.06667,
+            "q3": 97.42857
+          },
+          "within_anchor_loss_percentage_points": {
+            "maximum": 97.55639,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 1.40515,
+            "q1": 0.0,
+            "q3": 0.18797
+          }
+        }
+      },
+      "retained_links": 14911,
+      "weakly_connected_components_using_links": 1796
+    }
+  }
+}

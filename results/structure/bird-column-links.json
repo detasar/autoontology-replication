@@ -1,0 +1,87 @@
+{
+    "scope": "Frozen BIRD compiled catalog",
+    "synonym_terms": 0,
+    "physical_columns": 800,
+    "distinct_columns_mapped": 687,
+    "column_attribute_mappings": 687,
+    "distinct_attributes_mapped": 687,
+    "column_coverage_by_database": [
+        {
+            "database": "california_schools",
+            "mapped_columns": 86,
+            "physical_columns": 89,
+            "unlinked_fk_endpoint_columns": 2,
+            "unlinked_primary_key_columns": 2
+        },
+        {
+            "database": "card_games",
+            "mapped_columns": 106,
+            "physical_columns": 115,
+            "unlinked_fk_endpoint_columns": 4,
+            "unlinked_primary_key_columns": 0
+        },
+        {
+            "database": "codebase_community",
+            "mapped_columns": 57,
+            "physical_columns": 71,
+            "unlinked_fk_endpoint_columns": 13,
+            "unlinked_primary_key_columns": 0
+        },
+        {
+            "database": "debit_card_specializing",
+            "mapped_columns": 18,
+            "physical_columns": 21,
+            "unlinked_fk_endpoint_columns": 1,
+            "unlinked_primary_key_columns": 1
+        },
+        {
+            "database": "european_football_2",
+            "mapped_columns": 168,
+            "physical_columns": 199,
+            "unlinked_fk_endpoint_columns": 31,
+            "unlinked_primary_key_columns": 0
+        },
+        {
+            "database": "financial",
+            "mapped_columns": 47,
+            "physical_columns": 55,
+            "unlinked_fk_endpoint_columns": 8,
+            "unlinked_primary_key_columns": 0
+        },
+        {
+            "database": "formula_1",
+            "mapped_columns": 75,
+            "physical_columns": 94,
+            "unlinked_fk_endpoint_columns": 19,
+            "unlinked_primary_key_columns": 4
+        },
+        {
+            "database": "student_club",
+            "mapped_columns": 40,
+            "physical_columns": 48,
+            "unlinked_fk_endpoint_columns": 8,
+            "unlinked_primary_key_columns": 2
+        },
+        {
+            "database": "superhero",
+            "mapped_columns": 20,
+            "physical_columns": 31,
+            "unlinked_fk_endpoint_columns": 11,
+            "unlinked_primary_key_columns": 0
+        },
+        {
+            "database": "thrombosis_prediction",
+            "mapped_columns": 62,
+            "physical_columns": 64,
+            "unlinked_fk_endpoint_columns": 2,
+            "unlinked_primary_key_columns": 1
+        },
+        {
+            "database": "toxicology",
+            "mapped_columns": 8,
+            "physical_columns": 13,
+            "unlinked_fk_endpoint_columns": 5,
+            "unlinked_primary_key_columns": 2
+        }
+    ]
+}

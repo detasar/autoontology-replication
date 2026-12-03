@@ -1,0 +1,54 @@
+{
+  "assigned_per_arm": 500,
+  "correctness_changes": [
+    {
+      "arm": "ontology",
+      "db_id": "financial",
+      "elapsed_seconds": 28.398999458997423,
+      "generation_status": "ok",
+      "id": "BIRD:211:en",
+      "nvidia_correct": true,
+      "nvidia_error": null,
+      "nvidia_gold_result": "nonempty_gold",
+      "original_correct": false,
+      "original_status": "timeout"
+    }
+  ],
+  "database_clusters": 11,
+  "improved": 23,
+  "limits": "Fixed historical predictions. Timed differences can reflect runtime variation as well as evaluator behavior; the original registered analysis is retained.",
+  "nvidia_evaluator_revision": "871bb9244ae8efc57a950721e4496dbb4c3adbb5",
+  "original_correct": {
+    "ontology": 446,
+    "raw": 437
+  },
+  "paired": {
+    "bootstrap_95": [
+      0.005249000288576494,
+      0.030837004405286344
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 11,
+    "control": 0.874,
+    "delta": 0.02,
+    "leave_one_cluster_out": [
+      0.017738359201773836,
+      0.024229074889867842
+    ],
+    "n": 500,
+    "seed": 20261127,
+    "treatment": 0.894
+  },
+  "reanalysis": "Pinned NVIDIA execute_and_compare on both complete native arms, frozen prediction SQL, shared 30-second comparator, no model calls",
+  "regressed": 13,
+  "replay_ledgers_sha256": {
+    "ontology": "3063683e82cac789236df5376b5c63d085e202947f25085029e6b30ab320f581",
+    "raw": "499c7c5bdd0124737ab0333260f857dfe366c99ef5d95348eccc414868d478f6"
+  },
+  "rescore_correct": {
+    "ontology": 447,
+    "raw": 437
+  },
+  "sqlite_version": "3.53.1",
+  "ties": 464
+}

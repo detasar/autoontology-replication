@@ -1,0 +1,509 @@
+{
+  "experiment": "BIRD SQLite Mini-Dev 1024",
+  "type": "post hoc timeout-only sensitivity for the native raw and compiled arms",
+  "completed_utc": "2026-11-27T17:54:55.942946+00:00",
+  "method": {
+    "selection": "All predictions with status timeout in either registered native arm. Only those statuses can change in the diagnostic. All 500 original assignments remain in the denominator.",
+    "assignments": 500,
+    "distinct_timeout_questions": 13,
+    "timeout_predictions_replayed": 20,
+    "batches": {
+      "1": "Six one-sided timeouts followed by both predictions of ID 58. First-batch elapsed values were recorded at two decimal places from the earlier private execution output.",
+      "2": "Both predictions for each remaining shared-timeout ID in numerical order."
+    },
+    "comparison": "Frozen aobench.scoring.bounded_query invokes one isolated process per query, opens mode=ro&immutable=1, limits output to 100000 rows, compares unordered Python sets. Nonempty gold was recomputed for all 13 IDs with original 30s limit in each batch. Predictions got 60s SQLite progress deadline plus the registered two-second parent startup allowance.",
+    "concurrency": "Maximum two separately isolated predictions at once. Gold and EXPLAIN were serial.",
+    "timing": "Per-prediction elapsed wall time in seconds, including evaluator process overhead and excluding reference execution.",
+    "plan_counts": "SQLite EXPLAIN QUERY PLAN correlated, SCAN, and temporary B-tree nodes before replay. Counts alone do not identify identical plans or prove a cause."
+  },
+  "provenance": {
+    "instrument_commit": "4da9586932e76dedc6fcae8d4bbeb39ce8b70c62",
+    "frozen_instrument_sha256": "8399fc77726c2de16e0921eb36f24f20eeb4fe334da4589baecd36d864ddc30a",
+    "source_release_revision": "5b256b5a9c17478f06ed6912612e9a14d17065c8",
+    "cohort_sha256": "2317f05c2667bb2d64d469ef77a34fc147efb355cf2f252b7d916542e47c0a91",
+    "gold_sha256": "5f3aa85f2d5881f3b77de823784a7acaf0b69388c308f2e494298240b8ece7bd",
+    "sqlite_version": "3.53.1",
+    "recorded_generation_stage_python": "3.12.13 (main, Jul 18 2026, 16:55:18) [Clang 22.1.3 ]",
+    "diagnostic_python": "3.12.13 (main, Aug  7 2026, 02:15:23) [Clang 22.1.3 ]",
+    "source_db_sha256_verified_against_cohort_and_harbor": {
+      "card_games": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+      "codebase_community": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+      "debit_card_specializing": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691",
+      "european_football_2": "f72f5c9b990371417288a67b27a02e601ef904d45525c2c9f7931fb01001c536",
+      "financial": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e"
+    },
+    "arm_files": {
+      "raw": {
+        "predictions_sha256": "65bad6acfdc940c157cc581f0950ca70e1edbb2d5d98d5ac27354807d84ad5aa",
+        "predictions_bytes": 280108,
+        "run_manifest_sha256": "8f4d818780477f33c81a168e000baa3c095318fb06688c263c82631ef24fadc4",
+        "original_score_sha256": "e937b6ca64ed04bcb6ea5658b8d319ea7e8b9096369ca45af3e12f0a2bbb9634"
+      },
+      "ontology": {
+        "predictions_sha256": "2abc26294a56ab4c3ab38baad52382106696fcb185f136b53aff327ac250b3cc",
+        "predictions_bytes": 280139,
+        "run_manifest_sha256": "e0180048b8f277dbfffa0ee6e97de3e5c432d48eb8b0bbef5347ea7fc8cb51b1",
+        "original_score_sha256": "8b5a8b8d0a963a06fa24a97bc2934bc426a49a4d08d6e309f46395b90c28e827"
+      }
+    },
+    "original_public_outcomes_verified_against_private_scores": true
+  },
+  "limitations": [
+    "This post hoc rerun did not re-evaluate original non-timeout predictions.",
+    "Two concurrent queries, cache state, host load and timing can differ from the registered run; timing is not a causal effect estimate.",
+    "The Python version and SQLite version matched, but the local Python build timestamp differs from the historical generation manifest.",
+    "A prediction that still timed out has an unknown eventual result. The EXPLAIN features cannot prove which graph relation or retrieval influenced generation."
+  ],
+  "summary": {
+    "assigned": 500,
+    "registered_correct": {
+      "raw": 437,
+      "ontology": 446
+    },
+    "after_timeout_only_replay_correct": {
+      "raw": 438,
+      "ontology": 447
+    },
+    "registered_delta_questions": 9,
+    "diagnostic_delta_questions": 9,
+    "diagnostic_delta_percentage_points": 1.8,
+    "diagnostic_transitions_raw_to_ontology": {
+      "0->0": 40,
+      "1->0": 13,
+      "1->1": 425,
+      "0->1": 22
+    },
+    "prediction_replay_dispositions": {
+      "raw": {
+        "timeout": 8,
+        "correct": 1
+      },
+      "ontology": {
+        "timeout": 10,
+        "correct": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "BIRD:50:en",
+      "db_id": "card_games",
+      "arm": "ontology",
+      "batch": 1,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "correct",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.09,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 2,
+        "scan_nodes": 3,
+        "temp_btree_nodes": 1
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 0,
+        "scan_nodes": 3,
+        "temp_btree_nodes": 2
+      }
+    },
+    {
+      "id": "BIRD:58:en",
+      "db_id": "card_games",
+      "arm": "raw",
+      "batch": 1,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.22,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:58:en",
+      "db_id": "card_games",
+      "arm": "ontology",
+      "batch": 1,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.22,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:119:en",
+      "db_id": "codebase_community",
+      "arm": "raw",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.13,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 1
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 1
+      }
+    },
+    {
+      "id": "BIRD:119:en",
+      "db_id": "codebase_community",
+      "arm": "ontology",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.16,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 1
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 1
+      }
+    },
+    {
+      "id": "BIRD:126:en",
+      "db_id": "codebase_community",
+      "arm": "ontology",
+      "batch": 1,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "correct",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.08,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 0,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 1
+      }
+    },
+    {
+      "id": "BIRD:132:en",
+      "db_id": "codebase_community",
+      "arm": "raw",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.61,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 3,
+        "scan_nodes": 6,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 3,
+        "scan_nodes": 6,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:132:en",
+      "db_id": "codebase_community",
+      "arm": "ontology",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.57,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 3,
+        "scan_nodes": 6,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 3,
+        "scan_nodes": 6,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:145:en",
+      "db_id": "codebase_community",
+      "arm": "ontology",
+      "batch": 1,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "correct",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.08,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 0,
+        "scan_nodes": 1,
+        "temp_btree_nodes": 1
+      }
+    },
+    {
+      "id": "BIRD:156:en",
+      "db_id": "debit_card_specializing",
+      "arm": "ontology",
+      "batch": 1,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "correct",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.09,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 1,
+        "temp_btree_nodes": 1
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 0,
+        "scan_nodes": 1,
+        "temp_btree_nodes": 2
+      }
+    },
+    {
+      "id": "BIRD:165:en",
+      "db_id": "european_football_2",
+      "arm": "raw",
+      "batch": 1,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "result_mismatch",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.09,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 1
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 0,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 2
+      }
+    },
+    {
+      "id": "BIRD:171:en",
+      "db_id": "european_football_2",
+      "arm": "raw",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.71,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:171:en",
+      "db_id": "european_football_2",
+      "arm": "ontology",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.7,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:184:en",
+      "db_id": "european_football_2",
+      "arm": "raw",
+      "batch": 1,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "correct",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.09,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 0,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 2
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 0,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 2
+      }
+    },
+    {
+      "id": "BIRD:186:en",
+      "db_id": "european_football_2",
+      "arm": "raw",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 61.07,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:186:en",
+      "db_id": "european_football_2",
+      "arm": "ontology",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 61.04,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:204:en",
+      "db_id": "financial",
+      "arm": "raw",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.19,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:204:en",
+      "db_id": "financial",
+      "arm": "ontology",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "timeout",
+      "gold_relation": "no_result_to_compare",
+      "prediction_wall_seconds": 60.19,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:211:en",
+      "db_id": "financial",
+      "arm": "raw",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "correct",
+      "gold_relation": "set_equals_reference",
+      "prediction_wall_seconds": 34.86,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      }
+    },
+    {
+      "id": "BIRD:211:en",
+      "db_id": "financial",
+      "arm": "ontology",
+      "batch": 2,
+      "original_status": "timeout",
+      "opposite_arm_original_status": "timeout",
+      "replay_status": "correct",
+      "gold_relation": "set_equals_reference",
+      "prediction_wall_seconds": 32.93,
+      "original_prediction_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      },
+      "original_opposite_plan_counts": {
+        "correlated_nodes": 1,
+        "scan_nodes": 2,
+        "temp_btree_nodes": 0
+      }
+    }
+  ]
+}

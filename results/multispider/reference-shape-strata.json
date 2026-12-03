@@ -1,0 +1,280 @@
+{
+  "author": {
+    "contains_duplicate_rows": {
+      "other_references": {
+        "assigned": 991,
+        "control_scores_one": 210,
+        "difference_percentage_points": 3.632694248234107,
+        "gain": 71,
+        "loss": 35,
+        "ties": 885,
+        "treatment_scores_one": 246,
+        "valid_reference": 991
+      },
+      "tagged_references": {
+        "assigned": 43,
+        "control_scores_one": 8,
+        "difference_percentage_points": 11.627906976744185,
+        "gain": 6,
+        "loss": 1,
+        "ties": 36,
+        "treatment_scores_one": 13,
+        "valid_reference": 43
+      }
+    },
+    "empty": {
+      "other_references": {
+        "assigned": 985,
+        "control_scores_one": 204,
+        "difference_percentage_points": 4.568527918781726,
+        "gain": 77,
+        "loss": 32,
+        "ties": 876,
+        "treatment_scores_one": 249,
+        "valid_reference": 985
+      },
+      "tagged_references": {
+        "assigned": 49,
+        "control_scores_one": 14,
+        "difference_percentage_points": -8.16326530612245,
+        "gain": 0,
+        "loss": 4,
+        "ties": 45,
+        "treatment_scores_one": 10,
+        "valid_reference": 49
+      }
+    },
+    "explicit_multirow_order": {
+      "other_references": {
+        "assigned": 976,
+        "control_scores_one": 188,
+        "difference_percentage_points": 3.6885245901639343,
+        "gain": 70,
+        "loss": 34,
+        "ties": 872,
+        "treatment_scores_one": 224,
+        "valid_reference": 976
+      },
+      "tagged_references": {
+        "assigned": 58,
+        "control_scores_one": 30,
+        "difference_percentage_points": 8.620689655172415,
+        "gain": 7,
+        "loss": 2,
+        "ties": 49,
+        "treatment_scores_one": 35,
+        "valid_reference": 58
+      }
+    }
+  },
+  "cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+  "matched_english_primary": {
+    "contains_duplicate_rows": {
+      "other_references": {
+        "assigned": 149,
+        "control_scores_one": 114,
+        "difference_percentage_points": 2.684563758389262,
+        "gain": 8,
+        "loss": 4,
+        "ties": 137,
+        "treatment_scores_one": 118,
+        "valid_reference": 149
+      },
+      "tagged_references": {
+        "assigned": 7,
+        "control_scores_one": 4,
+        "difference_percentage_points": 28.571428571428573,
+        "gain": 2,
+        "loss": 0,
+        "ties": 5,
+        "treatment_scores_one": 6,
+        "valid_reference": 7
+      }
+    },
+    "empty": {
+      "other_references": {
+        "assigned": 149,
+        "control_scores_one": 113,
+        "difference_percentage_points": 4.697986577181208,
+        "gain": 10,
+        "loss": 3,
+        "ties": 136,
+        "treatment_scores_one": 120,
+        "valid_reference": 149
+      },
+      "tagged_references": {
+        "assigned": 7,
+        "control_scores_one": 5,
+        "difference_percentage_points": -14.285714285714286,
+        "gain": 0,
+        "loss": 1,
+        "ties": 6,
+        "treatment_scores_one": 4,
+        "valid_reference": 7
+      }
+    },
+    "explicit_multirow_order": {
+      "other_references": {
+        "assigned": 145,
+        "control_scores_one": 109,
+        "difference_percentage_points": 4.137931034482759,
+        "gain": 10,
+        "loss": 4,
+        "ties": 131,
+        "treatment_scores_one": 115,
+        "valid_reference": 145
+      },
+      "tagged_references": {
+        "assigned": 11,
+        "control_scores_one": 9,
+        "difference_percentage_points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "ties": 11,
+        "treatment_scores_one": 9,
+        "valid_reference": 11
+      }
+    }
+  },
+  "matched_spanish_primary": {
+    "contains_duplicate_rows": {
+      "other_references": {
+        "assigned": 149,
+        "control_scores_one": 102,
+        "difference_percentage_points": 1.342281879194631,
+        "gain": 7,
+        "loss": 5,
+        "ties": 137,
+        "treatment_scores_one": 104,
+        "valid_reference": 149
+      },
+      "tagged_references": {
+        "assigned": 7,
+        "control_scores_one": 5,
+        "difference_percentage_points": 14.285714285714286,
+        "gain": 1,
+        "loss": 0,
+        "ties": 6,
+        "treatment_scores_one": 6,
+        "valid_reference": 7
+      }
+    },
+    "empty": {
+      "other_references": {
+        "assigned": 149,
+        "control_scores_one": 102,
+        "difference_percentage_points": 2.684563758389262,
+        "gain": 8,
+        "loss": 4,
+        "ties": 137,
+        "treatment_scores_one": 106,
+        "valid_reference": 149
+      },
+      "tagged_references": {
+        "assigned": 7,
+        "control_scores_one": 5,
+        "difference_percentage_points": -14.285714285714286,
+        "gain": 0,
+        "loss": 1,
+        "ties": 6,
+        "treatment_scores_one": 4,
+        "valid_reference": 7
+      }
+    },
+    "explicit_multirow_order": {
+      "other_references": {
+        "assigned": 145,
+        "control_scores_one": 98,
+        "difference_percentage_points": 2.0689655172413794,
+        "gain": 8,
+        "loss": 5,
+        "ties": 132,
+        "treatment_scores_one": 101,
+        "valid_reference": 145
+      },
+      "tagged_references": {
+        "assigned": 11,
+        "control_scores_one": 9,
+        "difference_percentage_points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "ties": 11,
+        "treatment_scores_one": 9,
+        "valid_reference": 11
+      }
+    }
+  },
+  "paired_audit_sha256": "b45dfd9c57df7878885e252a435dda6c64255e7b1df3ac012d6097f468a9919c",
+  "primary": {
+    "contains_duplicate_rows": {
+      "other_references": {
+        "assigned": 991,
+        "control_scores_one": 710,
+        "difference_percentage_points": 0.10090817356205853,
+        "gain": 49,
+        "loss": 48,
+        "ties": 894,
+        "treatment_scores_one": 711,
+        "valid_reference": 991
+      },
+      "tagged_references": {
+        "assigned": 43,
+        "control_scores_one": 29,
+        "difference_percentage_points": 0.0,
+        "gain": 2,
+        "loss": 2,
+        "ties": 39,
+        "treatment_scores_one": 29,
+        "valid_reference": 43
+      }
+    },
+    "empty": {
+      "other_references": {
+        "assigned": 985,
+        "control_scores_one": 703,
+        "difference_percentage_points": 1.7258883248730965,
+        "gain": 51,
+        "loss": 34,
+        "ties": 900,
+        "treatment_scores_one": 720,
+        "valid_reference": 985
+      },
+      "tagged_references": {
+        "assigned": 49,
+        "control_scores_one": 36,
+        "difference_percentage_points": -32.6530612244898,
+        "gain": 0,
+        "loss": 16,
+        "ties": 33,
+        "treatment_scores_one": 20,
+        "valid_reference": 49
+      }
+    },
+    "explicit_multirow_order": {
+      "other_references": {
+        "assigned": 976,
+        "control_scores_one": 693,
+        "difference_percentage_points": 0.0,
+        "gain": 49,
+        "loss": 49,
+        "ties": 878,
+        "treatment_scores_one": 693,
+        "valid_reference": 976
+      },
+      "tagged_references": {
+        "assigned": 58,
+        "control_scores_one": 46,
+        "difference_percentage_points": 1.7241379310344827,
+        "gain": 2,
+        "loss": 1,
+        "ties": 55,
+        "treatment_scores_one": 47,
+        "valid_reference": 58
+      }
+    }
+  },
+  "scope": "Descriptive score differences within reference shapes. The original paired totals, registered examples, and scoring procedure are unchanged. Shape groups can overlap.",
+  "shape_tags_sha256": "0186c228cefdab0eddac1a4b3c05cc5d5cb191a9d4dbc12a62a9fd9324fb63e3",
+  "source_sha256": "53e0c45e398be0f6120b32f7b7781b01acc2e062494b976780f340035d35e640",
+  "suite": "MultiSpider"
+}

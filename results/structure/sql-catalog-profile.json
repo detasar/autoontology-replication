@@ -1,0 +1,708 @@
+{
+  "benchmarks": {
+    "bird": {
+      "attribute_description_count": 687,
+      "attribute_description_matches_exact_physical_description": 0,
+      "catalog_oids": {
+        "compiled": 18207,
+        "raw": 17502
+      },
+      "effective_description_origin": {
+        "compiled": {
+          "absent": 0,
+          "has_attribute": 0,
+          "own": 687,
+          "semantic_fk": 113
+        },
+        "raw": {
+          "absent": 800,
+          "has_attribute": 0,
+          "own": 0,
+          "semantic_fk": 0
+        }
+      },
+      "field_metadata": {
+        "data_type": {
+          "changed": 0,
+          "compiled_populated": 800,
+          "newly_populated": 0,
+          "raw_populated": 800,
+          "removed": 0
+        },
+        "distinct_ratio": {
+          "changed": 767,
+          "compiled_populated": 767,
+          "newly_populated": 767,
+          "raw_populated": 0,
+          "removed": 0
+        },
+        "distinct_values": {
+          "changed": 229,
+          "compiled_populated": 229,
+          "newly_populated": 229,
+          "raw_populated": 0,
+          "removed": 0
+        },
+        "format": {
+          "changed": 42,
+          "compiled_populated": 42,
+          "newly_populated": 42,
+          "raw_populated": 0,
+          "removed": 0
+        },
+        "is_nullable": {
+          "changed": 0,
+          "compiled_populated": 800,
+          "newly_populated": 0,
+          "raw_populated": 800,
+          "removed": 0
+        },
+        "is_unique": {
+          "changed": 798,
+          "compiled_populated": 798,
+          "newly_populated": 798,
+          "raw_populated": 0,
+          "removed": 0
+        },
+        "ordinal_position": {
+          "changed": 0,
+          "compiled_populated": 800,
+          "newly_populated": 0,
+          "raw_populated": 800,
+          "removed": 0
+        },
+        "physical_description": {
+          "changed": 687,
+          "compiled_populated": 687,
+          "newly_populated": 687,
+          "raw_populated": 0,
+          "removed": 0
+        },
+        "pii_processed": {
+          "changed": 0,
+          "compiled_populated": 800,
+          "newly_populated": 0,
+          "raw_populated": 800,
+          "removed": 0
+        },
+        "sample_values": {
+          "changed": 720,
+          "compiled_populated": 720,
+          "newly_populated": 720,
+          "raw_populated": 0,
+          "removed": 0
+        }
+      },
+      "field_names": {
+        "different_normalized_text": 375,
+        "differs_only_by_case_or_selected_separators": 271,
+        "identical": 41
+      },
+      "fresh_independent_read_matches_both_projections": true,
+      "physical_fields": 800,
+      "physical_tables": 76,
+      "projection_sha256": {
+        "compiled": "3be2f08205d6d4f7cdcff839bff26bbd8a52f7b84774d3b6d4f304832eb311c9",
+        "raw": "f3d9936d283e6f7ba3f4e6c55a28013c73da9ebfdf8dd8214659de5027bb2d37"
+      },
+      "same_physical_directed_foreign_key_pairs": 104,
+      "same_physical_primary_key_columns": 81,
+      "table_metadata": {
+        "is_junction_table": {
+          "changed": 10,
+          "compiled_populated": 76,
+          "newly_populated": 0,
+          "raw_populated": 76,
+          "removed": 0
+        },
+        "table_description": {
+          "changed": 0,
+          "compiled_populated": 0,
+          "newly_populated": 0,
+          "raw_populated": 0,
+          "removed": 0
+        }
+      },
+      "table_names": {
+        "different_normalized_text": 44,
+        "differs_only_by_case_or_selected_separators": 24,
+        "identical": 5
+      },
+      "term_description_count": 73,
+      "true_junction_flags_compiled": 10,
+      "true_junction_flags_raw": 0
+    },
+    "es": {
+      "attribute_description_count": 375,
+      "attribute_description_matches_exact_physical_description": 15,
+      "catalog_oids": {
+        "compiled": 48940,
+        "raw": 47509
+      },
+      "effective_description_origin": {
+        "compiled": {
+          "absent": 0,
+          "has_attribute": 0,
+          "own": 375,
+          "semantic_fk": 64
+        },
+        "raw": {
+          "absent": 439,
+          "has_attribute": 0,
+          "own": 0,
+          "semantic_fk": 0
+        }
+      },
+      "field_metadata": {
+        "data_type": {
+          "changed": 0,
+          "compiled_populated": 439,
+          "newly_populated": 0,
+          "raw_populated": 439,
+          "removed": 0
+        },
+        "distinct_ratio": {
+          "changed": 414,
+          "compiled_populated": 414,
+          "newly_populated": 414,
+          "raw_populated": 0,
+          "removed": 0
+        },
+        "distinct_values": {
+          "changed": 142,
+          "compiled_populated": 142,
+          "newly_populated": 142,
+          "raw_populated": 0,
+          "removed": 0
+        },
+        "format": {
+          "changed": 21,
+          "compiled_populated": 21,
+          "newly_populated": 21,
+          "raw_populated": 0,
+          "removed": 0
+        },
+        "is_nullable": {
+          "changed": 0,
+          "compiled_populated": 439,
+          "newly_populated": 0,
+          "raw_populated": 439,
+          "removed": 0
+        },
+        "is_unique": {
+          "changed": 439,
+          "compiled_populated": 439,
+          "newly_populated": 439,
+          "raw_populated": 0,
+          "removed": 0
+        },
+        "ordinal_position": {
+          "changed": 0,
+          "compiled_populated": 439,
+          "newly_populated": 0,
+          "raw_populated": 439,
+          "removed": 0
+        },
+        "physical_description": {
+          "changed": 375,
+          "compiled_populated": 375,
+          "newly_populated": 375,
+          "raw_populated": 0,
+          "removed": 0
+        },
+        "pii_processed": {
+          "changed": 0,
+          "compiled_populated": 439,
+          "newly_populated": 0,
+          "raw_populated": 439,
+          "removed": 0
+        },
+        "sample_values": {
+          "changed": 396,
+          "compiled_populated": 396,
+          "newly_populated": 396,
+          "raw_populated": 0,
+          "removed": 0
+        }
+      },
+      "field_names": {
+        "different_normalized_text": 49,
+        "differs_only_by_case_or_selected_separators": 259,
+        "identical": 67
+      },
+      "fresh_independent_read_matches_both_projections": true,
+      "physical_fields": 439,
+      "physical_tables": 80,
+      "projection_sha256": {
+        "compiled": "60593867166e2feb7c6137e51a61c34abe2c113992299ce70189bb7eb4473520",
+        "raw": "62790a0307e949eadef238cadd3d7020c1af25300f2edfc1efbda87e84c1ac90"
+      },
+      "same_physical_directed_foreign_key_pairs": 63,
+      "same_physical_primary_key_columns": 83,
+      "table_metadata": {
+        "is_junction_table": {
+          "changed": 11,
+          "compiled_populated": 80,
+          "newly_populated": 0,
+          "raw_populated": 80,
+          "removed": 0
+        },
+        "table_description": {
+          "changed": 0,
+          "compiled_populated": 0,
+          "newly_populated": 0,
+          "raw_populated": 0,
+          "removed": 0
+        }
+      },
+      "table_names": {
+        "different_normalized_text": 48,
+        "differs_only_by_case_or_selected_separators": 25,
+        "identical": 2
+      },
+      "term_description_count": 75,
+      "true_junction_flags_compiled": 11,
+      "true_junction_flags_raw": 0
+    }
+  },
+  "bird_card_source_counts": {
+    "frame_version": [
+      {
+        "rows": 5510,
+        "type": "text",
+        "value": "1993"
+      },
+      {
+        "rows": 9257,
+        "type": "text",
+        "value": "1997"
+      },
+      {
+        "rows": 16462,
+        "type": "text",
+        "value": "2003"
+      },
+      {
+        "rows": 25500,
+        "type": "text",
+        "value": "2015"
+      },
+      {
+        "rows": 93,
+        "type": "text",
+        "value": "future"
+      }
+    ],
+    "is_textless": [
+      {
+        "rows": 56707,
+        "type": "integer",
+        "value": 0
+      },
+      {
+        "rows": 115,
+        "type": "integer",
+        "value": 1
+      }
+    ],
+    "private_census_receipt_sha256": "1a84546f7ae30474004d53e46902c4006e7be1999c41d03a6fbeef585c6c1676",
+    "source_sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+    "sqlite_version": "3.53.1"
+  },
+  "bird_frame_version_profile_replay": {
+    "after_low_cardinality_distinct_expansion": [
+      "2003",
+      "1993",
+      "2015",
+      "1997",
+      "future"
+    ],
+    "full_distinct_domain_format": null,
+    "independent_check_sha256": "f24c22646a9fd009be62cf2e4f366bee0c36603e7469b5a17aba18f8fa2225c1",
+    "independent_read_only_check": {
+      "distinct_probe_query": "SELECT DISTINCT \"frameVersion\" FROM \"main\".\"cards\" WHERE \"frameVersion\" IS NOT NULL LIMIT 26",
+      "identical_table_scan_and_1000_row_counts": true,
+      "independent_sqlite_version": "3.51.0",
+      "ordered_rendered_examples_reproduced": true,
+      "original_native_replay_sha256": "0bbb4fed0d4f58725e18b91097bede032a5a35a0103529fb20b8da16d0287cae",
+      "values_from_distinct_probe": [
+        "2003",
+        "1993",
+        "2015",
+        "1997",
+        "future"
+      ]
+    },
+    "library_revision": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7",
+    "most_frequent_values_in_unordered_prefix": [
+      "2003",
+      "1993",
+      "2015"
+    ],
+    "profile_rows": 1000,
+    "row_sample_format": "YYYY",
+    "same_cached_examples_as_frozen_compiled_lookup": true,
+    "same_flag_examples_as_frozen_lookup": true,
+    "same_format_as_frozen_compiled_lookup": true,
+    "sample_frame_version_value_counts": {
+      "1993": 302,
+      "2003": 508,
+      "2015": 190
+    },
+    "sample_is_textless_value_counts": {
+      "0": 1000
+    },
+    "sample_query": "SELECT * FROM \"main\".\"cards\" LIMIT 1000",
+    "sample_query_plan": [
+      "SCAN main.cards"
+    ],
+    "sample_with_one_future_format": null,
+    "scope": "Replay of the pinned LIMIT query on the immutable study source and of the exact format helper on the resulting field. DISTINCT expansion and the actual stored values are checked separately. The historical profiling input rows were not logged.",
+    "source_sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+    "sqlite_version": "3.53.1"
+  },
+  "friend_alias_roles_in_native_lookup": {
+    "compiled": {
+      "network_1.Friend.friend_id": {
+        "description": "Uniquely identifies the high school student, serving as the reference point for their friendships and social likes.",
+        "full_line_contains_values": true,
+        "full_line_sha256": "c202c0c6b4306d2932f718669a64715fed5d5d264a1d830d182df6e8d89fcf1a",
+        "has_description": true,
+        "has_samples": true,
+        "physical_field_shown": true,
+        "physical_type": "INT",
+        "referenced_field": "main.Highschooler.ID",
+        "short_line_contains_format": false,
+        "short_line_contains_values": false,
+        "visible_format": null
+      },
+      "network_1.Friend.student_id": {
+        "description": "Uniquely identifies the high school student, serving as the reference point for their friendships and social likes.",
+        "full_line_contains_values": true,
+        "full_line_sha256": "a1a06bd63110619286d567b7f991f6552ce3c655d4e20fd8b83c064677cd65c6",
+        "has_description": true,
+        "has_samples": true,
+        "physical_field_shown": true,
+        "physical_type": "INT",
+        "referenced_field": "main.Highschooler.ID",
+        "short_line_contains_format": false,
+        "short_line_contains_values": false,
+        "visible_format": null
+      }
+    },
+    "method": "Held table and column anchors in both Spanish catalogs. The original source column names distinguish student and friend. The compiled columns inherit the same target description and both reference Highschooler.ID.",
+    "raw": {
+      "network_1.Friend.friend_id": {
+        "full_line_contains_values": false,
+        "full_line_sha256": "e68131e83a66eb2fcfcf4bafc6d9a1d8db048cd0bb173035d7fc50e45e78dcdc",
+        "has_description": false,
+        "has_samples": false,
+        "physical_field_shown": true,
+        "physical_type": "INT",
+        "referenced_field": null,
+        "short_line_contains_format": false,
+        "short_line_contains_values": false,
+        "visible_format": null
+      },
+      "network_1.Friend.student_id": {
+        "full_line_contains_values": false,
+        "full_line_sha256": "8acc32d423e26e7a21b16c9a8dea42f70cd03de86ebfff3d12d02d8b7b3864ac",
+        "has_description": false,
+        "has_samples": false,
+        "physical_field_shown": true,
+        "physical_type": "INT",
+        "referenced_field": null,
+        "short_line_contains_format": false,
+        "short_line_contains_values": false,
+        "visible_format": null
+      }
+    },
+    "sha256": "44309137cb257cf1d642b442348a477959c52c46c180d92640730ffd3e3904d7"
+  },
+  "independent_validation": {
+    "catalog_and_lookup_inference_count": 0,
+    "method": "Read the same accepted catalog IDs again. Check field and key identities, label text categories, physical metadata populating, and nonblank effective descriptions against the pinned source precedence.",
+    "receipt_sha256": "94e96238a9ae108a699ff415515db77e59946fdffa1e13d549974e80e937b82c",
+    "reviewer": "GPT-6.2 Astra, max effort, independent read-only analysis",
+    "source_level_fallback_count_query_sha256": "679eadf2b508fab568fc52f1464ecbbf45f1dc171f2f2519895f5a05326da646"
+  },
+  "label_examples": {
+    "bird": [
+      {
+        "database": "card_games",
+        "label": "Is Textless",
+        "physical": "isTextless",
+        "table": "cards"
+      },
+      {
+        "database": "california_schools",
+        "label": "National School Lunch Program Provision Status",
+        "physical": "NSLP Provision Status",
+        "table": "frpm"
+      }
+    ],
+    "es": [
+      {
+        "database": "concert_singer",
+        "label": "Song Name",
+        "physical": "Song_Name",
+        "table": "singer"
+      },
+      {
+        "database": "car_1",
+        "label": "Miles Per Gallon",
+        "physical": "MPG",
+        "table": "cars_data"
+      }
+    ]
+  },
+  "native_sql_column_renderer": {
+    "benchmarks": {
+      "bird": {
+        "compiled": {
+          "columns": {
+            "california_schools.schools.OpenDate": {
+              "full_line_contains_values": false,
+              "full_line_sha256": "d4cc7e2aa81bf448b291b2754ca0e52eff2ce454223263eecbe9b6aa25e17185",
+              "has_description": true,
+              "has_samples": false,
+              "physical_field_shown": true,
+              "physical_type": "DATE",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": "YYYY-MM-DD"
+            },
+            "card_games.cards.frameVersion": {
+              "frame_version_examples": [
+                "2003",
+                "1993",
+                "2015",
+                "1997",
+                "future"
+              ],
+              "full_line_contains_values": true,
+              "full_line_sha256": "b23d737ff18b27fbca4eae3b276b412dade3fefff510a8ee8f3d3ae0d91a15b2",
+              "has_description": true,
+              "has_samples": true,
+              "physical_description": "The card's frame design version, identified by a year or a style label such as future.",
+              "physical_field_shown": true,
+              "physical_type": "TEXT",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": "YYYY"
+            },
+            "card_games.cards.isTextless": {
+              "binary_value_examples": [
+                0
+              ],
+              "full_line_contains_values": true,
+              "full_line_sha256": "fcb552d8b65237ef468e3c7b82f028cb18f73b914b02461fa3ce575ef956bfcd",
+              "has_description": true,
+              "has_samples": true,
+              "physical_description": "Indicates whether the card is a textless printing.",
+              "physical_field_shown": true,
+              "physical_type": "INTEGER",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": null
+            }
+          },
+          "read_only_queries": 4
+        },
+        "raw": {
+          "columns": {
+            "california_schools.schools.OpenDate": {
+              "full_line_contains_values": false,
+              "full_line_sha256": "871f7b736f376c9b2fc50d2b801d7cc5307d16740f778c0a750da5f8bbb89d90",
+              "has_description": false,
+              "has_samples": false,
+              "physical_field_shown": true,
+              "physical_type": "DATE",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": null
+            },
+            "card_games.cards.frameVersion": {
+              "full_line_contains_values": false,
+              "full_line_sha256": "709fe8358736c3766aa8dd2e43d2169d8c7c2f037e1629acc25a24d9b7a53c3d",
+              "has_description": false,
+              "has_samples": false,
+              "physical_field_shown": true,
+              "physical_type": "TEXT",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": null
+            },
+            "card_games.cards.isTextless": {
+              "full_line_contains_values": false,
+              "full_line_sha256": "b88942859bdc6b47588dc84c4c0db4aefc3b2a62879b176200cc0bbd0368fea2",
+              "has_description": false,
+              "has_samples": false,
+              "physical_field_shown": true,
+              "physical_type": "INTEGER",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": null
+            }
+          },
+          "read_only_queries": 4
+        }
+      },
+      "es": {
+        "compiled": {
+          "columns": {
+            "car_1.cars_data.MPG": {
+              "full_line_contains_values": true,
+              "full_line_sha256": "40398d2ec1571f1c02cfd1933d60ad145c9d948a780fe150ca91dcfd72c8c285",
+              "has_description": true,
+              "has_samples": true,
+              "physical_field_shown": true,
+              "physical_type": "TEXT",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": null
+            },
+            "concert_singer.singer.Song_Name": {
+              "full_line_contains_values": true,
+              "full_line_sha256": "ff27941374fa97053fd1053f936d06beeb9aa0f5939f6c8d515e19088e61edc7",
+              "has_description": true,
+              "has_samples": true,
+              "physical_field_shown": true,
+              "physical_type": "TEXT",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": null
+            },
+            "concert_singer.singer.Song_release_year": {
+              "full_line_contains_values": true,
+              "full_line_sha256": "71d62bb7630a6ecec7f056cdb792eac00324c692007aace0142a61016f1ce366",
+              "has_description": true,
+              "has_samples": true,
+              "physical_field_shown": true,
+              "physical_type": "TEXT",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": "YYYY"
+            }
+          },
+          "read_only_queries": 4
+        },
+        "raw": {
+          "columns": {
+            "car_1.cars_data.MPG": {
+              "full_line_contains_values": false,
+              "full_line_sha256": "71d4f9f26fbb16df3dd1b5c4ead2f34d026955589d524ec7d24071a6b1bd2a3c",
+              "has_description": false,
+              "has_samples": false,
+              "physical_field_shown": true,
+              "physical_type": "TEXT",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": null
+            },
+            "concert_singer.singer.Song_Name": {
+              "full_line_contains_values": false,
+              "full_line_sha256": "f1cfae4844579799d2da0db1ffe12b811543b31f9db7d7fcb31ac728e299335b",
+              "has_description": false,
+              "has_samples": false,
+              "physical_field_shown": true,
+              "physical_type": "TEXT",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": null
+            },
+            "concert_singer.singer.Song_release_year": {
+              "full_line_contains_values": false,
+              "full_line_sha256": "1fd5ffeda08732019242d58c903a0f032a2d95f7276ce8ecdfb09e3ab1179e5f",
+              "has_description": false,
+              "has_samples": false,
+              "physical_field_shown": true,
+              "physical_type": "TEXT",
+              "short_line_contains_format": false,
+              "short_line_contains_values": false,
+              "visible_format": null
+            }
+          },
+          "read_only_queries": 4
+        }
+      }
+    },
+    "method": "Forced lookup of identical table and column anchors in both arms via pinned fetch_tables_by_ids, then normal and shortened native SQL renderers. Text compared without model calls.",
+    "private_replay_receipt_sha256": "2aba16e7a37bbcbf4801267bc4d89904fd9acbeb9cb8da0e7e546cc39413fc47"
+  },
+  "normalization": "Unicode NFC and casefold, then omit whitespace, underscore and hyphen",
+  "read_only_projection_sql_sha256": "974ba71194345b8d3e61872d99a55c3d8c81e99369544ca3afdc60aec598c746",
+  "schema": "autoontology-sql-catalog-profile-v1",
+  "scope": "Raw versus compiled, on two accepted catalog pairs. The table and field addresses, physical types, ordinal positions and nullability are preserved. Native compilation also writes physical profiles and creates semantic mappings. The replay supplies an identical field anchor and establishes possible presentation. Saved episodes retain final SQL and counts of tool actions, leaving actual intermediate exposure open.",
+  "spanish_airport_case_lookup": {
+    "benchmark_case_id": "MultiSpider:216:es",
+    "compiled": {
+      "flight_2.airports.AirportCode": {
+        "examples_with_leading_space": 0,
+        "full_line_contains_values": true,
+        "full_line_sha256": "ef9fa99604923ea428e5117b0b5d6e4582f4786597afe4fd4785318c27cc8297",
+        "has_description": true,
+        "has_samples": true,
+        "physical_field_shown": true,
+        "physical_type": "TEXT",
+        "rendered_examples": 5,
+        "rendered_examples_include_exact_target_code_with_space": false,
+        "rendered_examples_include_target_code_without_space": false,
+        "short_line_contains_format": false,
+        "short_line_contains_values": false,
+        "visible_format": null
+      },
+      "flight_2.flights.DestAirport": {
+        "examples_with_leading_space": 5,
+        "full_line_contains_values": true,
+        "full_line_sha256": "f386684025f1002bc7170de7246cee9fa82c1855d531a71bd93bb493f347019d",
+        "has_description": true,
+        "has_samples": true,
+        "physical_field_shown": true,
+        "physical_type": "TEXT",
+        "rendered_examples": 5,
+        "rendered_examples_include_exact_target_code_with_space": true,
+        "rendered_examples_include_target_code_without_space": false,
+        "short_line_contains_format": false,
+        "short_line_contains_values": false,
+        "visible_format": null
+      }
+    },
+    "method": "Exact controlled field anchors; actual native table and column rendering. The historical trajectory does not show whether this view was requested.",
+    "raw": {
+      "flight_2.airports.AirportCode": {
+        "examples_with_leading_space": 0,
+        "full_line_contains_values": false,
+        "full_line_sha256": "bf5811626fe95241434d6ac658bb0a17ca9b7ac9cb0cfa24e3ac7106aefae9ce",
+        "has_description": false,
+        "has_samples": false,
+        "physical_field_shown": true,
+        "physical_type": "TEXT",
+        "rendered_examples": 0,
+        "rendered_examples_include_exact_target_code_with_space": false,
+        "rendered_examples_include_target_code_without_space": false,
+        "short_line_contains_format": false,
+        "short_line_contains_values": false,
+        "visible_format": null
+      },
+      "flight_2.flights.DestAirport": {
+        "examples_with_leading_space": 0,
+        "full_line_contains_values": false,
+        "full_line_sha256": "0cfb58c015491fbbe511596309105fc983594c3f2f467c8bd833dce6b1b6ad84",
+        "has_description": false,
+        "has_samples": false,
+        "physical_field_shown": true,
+        "physical_type": "TEXT",
+        "rendered_examples": 0,
+        "rendered_examples_include_exact_target_code_with_space": false,
+        "rendered_examples_include_target_code_without_space": false,
+        "short_line_contains_format": false,
+        "short_line_contains_values": false,
+        "visible_format": null
+      }
+    },
+    "sha256": "0a57c21f9404bf6898edcb42c56c50d6cba3c0e4d18d70d14a8a1d0eceeb9d81",
+    "sqlite_source_sha256": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af"
+  },
+  "upstream_revision": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7"
+}

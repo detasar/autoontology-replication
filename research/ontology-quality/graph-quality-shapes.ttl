@@ -1,0 +1,49 @@
+@prefix q: <https://github.com/detasar/autoontology-replication/ontology-quality/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+q:StoredEdgeShape a sh:NodeShape ;
+    sh:targetClass q:StoredEdge ;
+    sh:property q:StoredEdgeSource, q:StoredEdgeTarget,
+                q:StoredEdgeScope, q:StoredEdgeCitation .
+
+q:StoredEdgeSource sh:path q:source ; sh:minCount 1 ; sh:maxCount 1 ; sh:class q:Node .
+q:StoredEdgeTarget sh:path q:target ; sh:minCount 1 ; sh:maxCount 1 ; sh:class q:Node .
+q:StoredEdgeScope sh:path ( q:source q:history ) ; sh:equals q:targetHistory .
+q:StoredEdgeCitation sh:path q:citation ; sh:minCount 1 ; sh:class q:IndexedPassage .
+
+q:SemanticEdgeShape a sh:NodeShape ;
+    sh:targetClass q:SemanticEdge ;
+    sh:property q:SemanticEdgeSource, q:SemanticEdgeTarget .
+
+q:SemanticEdgeSource sh:path q:source ; sh:class q:Statement .
+q:SemanticEdgeTarget sh:path q:target ; sh:class q:Statement .
+
+q:AboutEdgeShape a sh:NodeShape ;
+    sh:targetClass q:AboutEdge ;
+    sh:property q:AboutEdgeSource, q:AboutEdgeTarget .
+
+q:AboutEdgeSource sh:path q:source ; sh:class q:Statement .
+q:AboutEdgeTarget sh:path q:target ; sh:class q:Object .
+
+q:StatementShape a sh:NodeShape ;
+    sh:targetClass q:Statement ;
+    sh:property q:StatementSubjectCount .
+
+q:StatementSubjectCount sh:path q:hasAboutEdge ; sh:maxCount 1 .
+
+q:PrecedesEdgeShape a sh:NodeShape ;
+    sh:targetClass q:PrecedesEdge ;
+    sh:property q:PrecedesEdgeSource, q:PrecedesEdgeTarget .
+
+q:PrecedesEdgeSource sh:path q:source ; sh:class q:Event .
+q:PrecedesEdgeTarget sh:path q:target ; sh:class q:Event .
+
+q:DerivedPrecedesShape a sh:NodeShape ;
+    sh:targetClass q:DerivedPrecedesEdge ;
+    sh:property q:DerivedPrecedesStart, q:DerivedPrecedesEnd .
+
+q:DerivedPrecedesStart sh:path q:earlierDate ; sh:minCount 1 ; sh:maxCount 1 ;
+    sh:datatype xsd:date ; sh:lessThan q:laterDate .
+q:DerivedPrecedesEnd sh:path q:laterDate ; sh:minCount 1 ; sh:maxCount 1 ;
+    sh:datatype xsd:date .

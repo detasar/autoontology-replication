@@ -1,0 +1,1370 @@
+{
+  "audit_date": "2026-12-01",
+  "new_capital_join_source_replay": {
+    "compiled_relation": {
+      "attribute_name": "City ID",
+      "database": "world_1",
+      "included_in_default_paths": true,
+      "source_column": "Capital",
+      "source_table": "country",
+      "target_column": "ID",
+      "target_database": "world_1",
+      "target_table": "city"
+    },
+    "es_physical_query": {
+      "country_rows": 239,
+      "join_key_tuples_sha256": "f67482acfdfae7dd0a685182b447965395705fa86503afa6fb6e5cd497c459ae",
+      "joined_city_rows": 232,
+      "non_null_capital_keys": 232,
+      "non_null_without_city": 0,
+      "row_example": {
+        "city": "Paris",
+        "city_country_code": "FRA",
+        "city_id": 2974,
+        "country": "France",
+        "country_code": "FRA"
+      },
+      "same_country_code": 232,
+      "sql": "SELECT s.\"Code\",s.\"Name\",s.\"Capital\", t.\"ID\",\n            t.\"CountryCode\", t.\"Name\"\n            FROM \"country\" AS s LEFT JOIN \"city\" AS t ON s.\"Capital\" = t.\"ID\""
+    },
+    "interpretation": "Matches test referential consistency using physical city country codes. The single positive example establishes the named capital on the assigned SQLite instance. Whole-benchmark use requires submitted-query analysis.",
+    "paired_unchanged_country_and_city_codes": true,
+    "reference_lexical_query_check": {
+      "es": {
+        "capital_name_occurs_as_word_in_reference_sql": 0,
+        "country_and_language_wildcard_reference_entries": 1,
+        "identifier": "Capital",
+        "reference_queries": 120,
+        "wildcard_includes_capital_column_in_returned_rows": true,
+        "wildcard_referenced_tables": [
+          "country",
+          "countrylanguage"
+        ],
+        "wildcard_result_column_count": 19
+      },
+      "tr": {
+        "capital_name_occurs_as_word_in_reference_sql": 0,
+        "country_and_language_wildcard_reference_entries": 1,
+        "identifier": "Başkent",
+        "reference_queries": 120,
+        "wildcard_includes_capital_column_in_returned_rows": true,
+        "wildcard_referenced_tables": [
+          "ülke",
+          "ülkedili"
+        ],
+        "wildcard_result_column_count": 19
+      }
+    },
+    "scope": "Source-side replay of the one added semantic mapping in accepted Spanish MultiSpider. No saved answers or new generation.",
+    "tr_corresponding_physical_query": {
+      "country_rows": 239,
+      "join_key_tuples_sha256": "f67482acfdfae7dd0a685182b447965395705fa86503afa6fb6e5cd497c459ae",
+      "joined_city_rows": 232,
+      "non_null_capital_keys": 232,
+      "non_null_without_city": 0,
+      "row_example": {
+        "city": "Paris",
+        "city_country_code": "FRA",
+        "city_id": 2974,
+        "country": "Fransa",
+        "country_code": "FRA"
+      },
+      "same_country_code": 232,
+      "sql": "SELECT s.\"Kod\",s.\"İsim\",s.\"Başkent\", t.\"No\",\n            t.\"ÜlkeKodu\", t.\"İsim\"\n            FROM \"ülke\" AS s LEFT JOIN \"şehir\" AS t ON s.\"Başkent\" = t.\"No\""
+    }
+  },
+  "scope": "Two immutable source editions and the accepted Spanish catalogs. This audit reads no generated answers or score products.",
+  "source_editions": {
+    "authors_schema_metadata_sha256": {
+      "en": "1b8adf58041f5f20e188e833ac85264697df4103ec261e660cbe7f7c77c55272",
+      "es": "4f85a31a72fe94f0d7f2f657e39d783183198fd979aa922c1367512bd5745e5c"
+    },
+    "cohort_manifest_sha256": {
+      "es": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+      "tr": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d"
+    },
+    "database_alignment": "The 1,034 question positions fall in exactly 20 one-to-one corresponding database blocks. Counts of physical tables, columns and primary-key columns match per block. Positional agreement of database IDs does not establish item-level alignment of Turkish intent.",
+    "database_pairs": [
+      {
+        "multispider": "concert_singer",
+        "question_positions": 45,
+        "source_sha256": {
+          "es": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d",
+          "tr": "06eb0e77d2d6721423cdaa898a714f3dd852d13f394087665e79cfa34dece072"
+        },
+        "structure": {
+          "es": {
+            "columns": 21,
+            "declared_foreign_key_column_pairs": 3,
+            "distinct_declared_endpoint_pairs": 3,
+            "primary_keys": 5,
+            "tables": 4
+          },
+          "tr": {
+            "columns": 21,
+            "declared_foreign_key_column_pairs": 3,
+            "distinct_declared_endpoint_pairs": 3,
+            "primary_keys": 5,
+            "tables": 4
+          }
+        },
+        "turspider": "konser_şarkıcı",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 5,
+            "multispider_table": "concert",
+            "rows": 6,
+            "turspider_table": "konser",
+            "typed_row_multiset_sha256": "94deb039ea671aecb71c514219afd54cb605802d5d3581e57de9d6c0974d38d1"
+          },
+          {
+            "columns": 2,
+            "multispider_table": "singer_in_concert",
+            "rows": 10,
+            "turspider_table": "konserdeki_şarkıcı",
+            "typed_row_multiset_sha256": "fb965a097e4feeb5e8269f084dc011653af41b8e993cb39a2e738a264297a30f"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "singer",
+            "stadium"
+          ],
+          "tr": [
+            "stadyum",
+            "şarkıcı"
+          ]
+        }
+      },
+      {
+        "multispider": "pets_1",
+        "question_positions": 42,
+        "source_sha256": {
+          "es": "8ffe0ea9b3b034ca8860a2f18300a98c7583ce2522ea195726a04803f675e5bb",
+          "tr": "ae22eb93717e20c153db2365bd0332af92f009159d1f7f5fcde177b2a095d2d0"
+        },
+        "structure": {
+          "es": {
+            "columns": 14,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 2,
+            "tables": 3
+          },
+          "tr": {
+            "columns": 14,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 2,
+            "tables": 3
+          }
+        },
+        "turspider": "evcil_hayvanlar_1",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 2,
+            "multispider_table": "Has_Pet",
+            "rows": 3,
+            "turspider_table": "Evcil_Hayvana_Sahip",
+            "typed_row_multiset_sha256": "11c705c2d243559bb8890bfcc9bee358fae4b24eada4445647deec9e6b564d92"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "Pets",
+            "Student"
+          ],
+          "tr": [
+            "Evcil_hayvanlar",
+            "öğrenci"
+          ]
+        }
+      },
+      {
+        "multispider": "car_1",
+        "question_positions": 92,
+        "source_sha256": {
+          "es": "9d851e396e02997a1de073ae982fe1e4b1769fdffce2fac6e325857a3a938709",
+          "tr": "cd84c45e0101bcd0eccc1acaddb9ebe6be2896499c647bc6f1e7e43c8b965e16"
+        },
+        "structure": {
+          "es": {
+            "columns": 23,
+            "declared_foreign_key_column_pairs": 5,
+            "distinct_declared_endpoint_pairs": 5,
+            "primary_keys": 6,
+            "tables": 6
+          },
+          "tr": {
+            "columns": 23,
+            "declared_foreign_key_column_pairs": 5,
+            "distinct_declared_endpoint_pairs": 5,
+            "primary_keys": 6,
+            "tables": 6
+          }
+        },
+        "turspider": "araba_1",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 4,
+            "multispider_table": "car_makers",
+            "rows": 22,
+            "turspider_table": "araba_imalatçıları",
+            "typed_row_multiset_sha256": "7e2d18e06120bf1f39f42053e2dc76e79913f8c002fe2909534ff8be1ccddf06"
+          },
+          {
+            "columns": 8,
+            "multispider_table": "cars_data",
+            "rows": 406,
+            "turspider_table": "araba_verileri",
+            "typed_row_multiset_sha256": "5d7cb7d876f2ab6cb46bf7b24c74ee1143f6f003ec3529a3a8ea8acfdfd62d82"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "car_names",
+            "continents",
+            "countries",
+            "model_list"
+          ],
+          "tr": [
+            "araba_isimleri",
+            "kıtalar",
+            "model_listesi",
+            "ülkeler"
+          ]
+        }
+      },
+      {
+        "multispider": "flight_2",
+        "question_positions": 80,
+        "source_sha256": {
+          "es": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af",
+          "tr": "48074c278f0888cc60ba1ccfde796040d8eb9cbbbba2c0794882478adcd3f200"
+        },
+        "structure": {
+          "es": {
+            "columns": 13,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 4,
+            "tables": 3
+          },
+          "tr": {
+            "columns": 13,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 4,
+            "tables": 3
+          }
+        },
+        "turspider": "uçuş_2",
+        "unique_strict_content_pairs": [],
+        "unmatched_table_names": {
+          "es": [
+            "airlines",
+            "airports",
+            "flights"
+          ],
+          "tr": [
+            "hava_yolları",
+            "havaalanları",
+            "uçuşlar"
+          ]
+        }
+      },
+      {
+        "multispider": "employee_hire_evaluation",
+        "question_positions": 38,
+        "source_sha256": {
+          "es": "760fec5cc872ef0cdf99242614f05c93dbd00d422ac9da87ea64fcf555be7373",
+          "tr": "09cc1e48c70b089db0b992c7241fcbb1b9ec4461b8423976a8e95b46ccd57074"
+        },
+        "structure": {
+          "es": {
+            "columns": 17,
+            "declared_foreign_key_column_pairs": 3,
+            "distinct_declared_endpoint_pairs": 3,
+            "primary_keys": 5,
+            "tables": 4
+          },
+          "tr": {
+            "columns": 17,
+            "declared_foreign_key_column_pairs": 3,
+            "distinct_declared_endpoint_pairs": 3,
+            "primary_keys": 5,
+            "tables": 4
+          }
+        },
+        "turspider": "eleman_işe_alım_değerlendirme",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 4,
+            "multispider_table": "employee",
+            "rows": 10,
+            "turspider_table": "eleman",
+            "typed_row_multiset_sha256": "fc224adb7d4953ac72d86aa301d2f62305ac368ac4cc3bdbb857508511eb4635"
+          },
+          {
+            "columns": 3,
+            "multispider_table": "evaluation",
+            "rows": 6,
+            "turspider_table": "değerlendirme",
+            "typed_row_multiset_sha256": "576b70ca1d7e26d69c377b9411d921a040e7acb9598792588d03f8d5f6fc414c"
+          },
+          {
+            "columns": 6,
+            "multispider_table": "shop",
+            "rows": 9,
+            "turspider_table": "mağaza",
+            "typed_row_multiset_sha256": "5d1ada9ab2f186f8690a2a42f2434eb4655eecc47318fb3638a1386309a22647"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "hiring"
+          ],
+          "tr": [
+            "işe_alım"
+          ]
+        }
+      },
+      {
+        "multispider": "cre_Doc_Template_Mgt",
+        "question_positions": 84,
+        "source_sha256": {
+          "es": "9c3fdd03d8795ecde60aae782ce50c4fb1d6c03de1401fcdd6dc177342a53df5",
+          "tr": "eeed761822796bb66d85470e30132f57c9ddd9dccf69cbd15143f68dd7cf125e"
+        },
+        "structure": {
+          "es": {
+            "columns": 17,
+            "declared_foreign_key_column_pairs": 3,
+            "distinct_declared_endpoint_pairs": 3,
+            "primary_keys": 4,
+            "tables": 4
+          },
+          "tr": {
+            "columns": 17,
+            "declared_foreign_key_column_pairs": 3,
+            "distinct_declared_endpoint_pairs": 3,
+            "primary_keys": 4,
+            "tables": 4
+          }
+        },
+        "turspider": "cre_Doküman_Şablon_İşletme",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 5,
+            "multispider_table": "Documents",
+            "rows": 15,
+            "turspider_table": "dokümanlar",
+            "typed_row_multiset_sha256": "a4f175a99eb979d020ded47cb42eb8cbc192cc193258537e0454050f1417e235"
+          },
+          {
+            "columns": 6,
+            "multispider_table": "Templates",
+            "rows": 20,
+            "turspider_table": "şablonlar",
+            "typed_row_multiset_sha256": "4546a638c47e0e62b4158222592c51cbc914a17942af50c18656737a9d403396"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "Paragraphs",
+            "Ref_Template_Types"
+          ],
+          "tr": [
+            "paragraflar",
+            "ref_şablon_türleri"
+          ]
+        }
+      },
+      {
+        "multispider": "course_teach",
+        "question_positions": 30,
+        "source_sha256": {
+          "es": "da45fcdde64ac2b9330146506b7653ad4417489d8e496e509045e1b02245d793",
+          "tr": "3c9866fab80072b3d25c0608cabcb18cac27afe6987f803a32cbeb2eb0dd3ca2"
+        },
+        "structure": {
+          "es": {
+            "columns": 10,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 5,
+            "tables": 3
+          },
+          "tr": {
+            "columns": 10,
+            "declared_foreign_key_column_pairs": 0,
+            "distinct_declared_endpoint_pairs": 0,
+            "primary_keys": 5,
+            "tables": 3
+          }
+        },
+        "turspider": "ders_öğret",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 3,
+            "multispider_table": "course_arrange",
+            "rows": 6,
+            "turspider_table": "ders_düzenlemesi",
+            "typed_row_multiset_sha256": "2afc3131d33a0ed6a598ffa7b229099d30b13fa3b0d5b0ca78ba04e0fae6b73a"
+          },
+          {
+            "columns": 4,
+            "multispider_table": "teacher",
+            "rows": 7,
+            "turspider_table": "öğretmen",
+            "typed_row_multiset_sha256": "71a7a878cbea1d513fa646a094760995d5780139c3cba528feaa63289f02bbbb"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "course"
+          ],
+          "tr": [
+            "ders"
+          ]
+        }
+      },
+      {
+        "multispider": "museum_visit",
+        "question_positions": 18,
+        "source_sha256": {
+          "es": "3217aee38d8e3661d374bf025591b7164a1179c568ef5d20f3c338035fc6e1dd",
+          "tr": "9b4acf8e37cd540b9d7e163efa1a4088696ea3ab7b1d237c2fb58004d164c9f3"
+        },
+        "structure": {
+          "es": {
+            "columns": 12,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 4,
+            "tables": 3
+          },
+          "tr": {
+            "columns": 12,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 4,
+            "tables": 3
+          }
+        },
+        "turspider": "müze_ziyareti",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 4,
+            "multispider_table": "visit",
+            "rows": 6,
+            "turspider_table": "ziyaret",
+            "typed_row_multiset_sha256": "ae4df3408b28ae7aef69414e79e9a7b3d05d52b74ae0e33b4ac07935d6cb6dce"
+          },
+          {
+            "columns": 4,
+            "multispider_table": "visitor",
+            "rows": 6,
+            "turspider_table": "ziyaretçi",
+            "typed_row_multiset_sha256": "383e9fac6e87fc28e54de2f61ac233cdfb5c72be3a31c52c2d67676510961ed1"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "museum"
+          ],
+          "tr": [
+            "müze"
+          ]
+        }
+      },
+      {
+        "multispider": "wta_1",
+        "question_positions": 62,
+        "source_sha256": {
+          "es": "8f20747456d7748674b4f05432f3de96446ced95b8bd5a6fd01284f6c28f727c",
+          "tr": "e0361e930180fe86811e5e984bff967602d2a8b6e666583bb7ac86a82eb600c8"
+        },
+        "structure": {
+          "es": {
+            "columns": 43,
+            "declared_foreign_key_column_pairs": 3,
+            "distinct_declared_endpoint_pairs": 3,
+            "primary_keys": 1,
+            "tables": 3
+          },
+          "tr": {
+            "columns": 43,
+            "declared_foreign_key_column_pairs": 0,
+            "distinct_declared_endpoint_pairs": 0,
+            "primary_keys": 1,
+            "tables": 3
+          }
+        },
+        "turspider": "ktb_1",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 5,
+            "multispider_table": "rankings",
+            "rows": 510437,
+            "turspider_table": "sıralamalar",
+            "typed_row_multiset_sha256": "12bb16de5087330b31c5a57c962d3e8d345752d24e2485a8441122d990dcf82f"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "matches",
+            "players"
+          ],
+          "tr": [
+            "maçlar",
+            "oyuncular"
+          ]
+        }
+      },
+      {
+        "multispider": "battle_death",
+        "question_positions": 16,
+        "source_sha256": {
+          "es": "12569f4493a9655639c4ea86ba4bd8a4ea6411e1b8ae0e1fdf3d6a995344265d",
+          "tr": "e4db1950e72b782ff3e77d6d077a6e70cd0cab455d4afd6a8b6373089072c5bf"
+        },
+        "structure": {
+          "es": {
+            "columns": 18,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 3,
+            "tables": 3
+          },
+          "tr": {
+            "columns": 18,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 3,
+            "tables": 3
+          }
+        },
+        "turspider": "muharebe_ölüm",
+        "unique_strict_content_pairs": [],
+        "unmatched_table_names": {
+          "es": [
+            "battle",
+            "death",
+            "ship"
+          ],
+          "tr": [
+            "gemi",
+            "muharebe",
+            "ölüm"
+          ]
+        }
+      },
+      {
+        "multispider": "student_transcripts_tracking",
+        "question_positions": 78,
+        "source_sha256": {
+          "es": "5a1f4928a1fd36f6edb31c4f054203b2e2fab6b18e5951c4f5633628f82a8e56",
+          "tr": "6889f071a6553b88b7aa726e2fb052392cf1664dbbfcffc3376ca81849c4ec67"
+        },
+        "structure": {
+          "es": {
+            "columns": 56,
+            "declared_foreign_key_column_pairs": 11,
+            "distinct_declared_endpoint_pairs": 11,
+            "primary_keys": 10,
+            "tables": 11
+          },
+          "tr": {
+            "columns": 56,
+            "declared_foreign_key_column_pairs": 11,
+            "distinct_declared_endpoint_pairs": 11,
+            "primary_keys": 10,
+            "tables": 11
+          }
+        },
+        "turspider": "öğrenci_transkript_takip",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 4,
+            "multispider_table": "Courses",
+            "rows": 15,
+            "turspider_table": "Dersler",
+            "typed_row_multiset_sha256": "6002fbad37a0fc37ab101d955aadd5905e3c4a5e6ac5b598562519fac14d3122"
+          },
+          {
+            "columns": 5,
+            "multispider_table": "Sections",
+            "rows": 15,
+            "turspider_table": "Dallar",
+            "typed_row_multiset_sha256": "13cd1d77a7c62881e516390c9e8fe8ca8473840e804929d93ae52a2959fc8ff4"
+          },
+          {
+            "columns": 5,
+            "multispider_table": "Student_Enrolment",
+            "rows": 15,
+            "turspider_table": "öğrenci_kayıt",
+            "typed_row_multiset_sha256": "773ddc2d53758ca50869540b7df2323fbcf09535432ad88a71f46bfefc8f0be7"
+          },
+          {
+            "columns": 3,
+            "multispider_table": "Student_Enrolment_Courses",
+            "rows": 15,
+            "turspider_table": "öğrenci_Kayıt_Dersler",
+            "typed_row_multiset_sha256": "2792fc14b863585f6e00d3a997c0942aa88abbb5a47af35e9b2dd19761043403"
+          },
+          {
+            "columns": 12,
+            "multispider_table": "Students",
+            "rows": 15,
+            "turspider_table": "öğrenciler",
+            "typed_row_multiset_sha256": "837f9bfe83899fe5d4e110048493231d908fdeda00267ab79e93f19c09d3df2d"
+          },
+          {
+            "columns": 2,
+            "multispider_table": "Transcript_Contents",
+            "rows": 15,
+            "turspider_table": "Transkript_içeriği",
+            "typed_row_multiset_sha256": "84a51215c84808b26481819c891aeb103676091367a0f9451abab3f4a99fb648"
+          },
+          {
+            "columns": 3,
+            "multispider_table": "Transcripts",
+            "rows": 15,
+            "turspider_table": "Transkriptler",
+            "typed_row_multiset_sha256": "f44d77d462ac6ff2547cb800a415cfcb9a8acd99e167c420bb631738e5220649"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "Addresses",
+            "Degree_Programs",
+            "Departments",
+            "Semesters"
+          ],
+          "tr": [
+            "Adresler",
+            "Departmanlar",
+            "Lisans_Programları",
+            "Sömestrlar"
+          ]
+        }
+      },
+      {
+        "multispider": "tvshow",
+        "question_positions": 62,
+        "source_sha256": {
+          "es": "1212c2e75cf1dcf3aeb4055331a85298b073d8a613ead77975b13bd3346b9fc4",
+          "tr": "3e4a8ca324560bab6d07f50dc27a839ceaf33a50f6d086ccccb7cfcb65d4d3fa"
+        },
+        "structure": {
+          "es": {
+            "columns": 25,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 3,
+            "tables": 3
+          },
+          "tr": {
+            "columns": 25,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 3,
+            "tables": 3
+          }
+        },
+        "turspider": "tvprogramı",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 7,
+            "multispider_table": "Cartoon",
+            "rows": 12,
+            "turspider_table": "çizgi_film",
+            "typed_row_multiset_sha256": "62b78190503c700a9bd22b50d0583cbde4aba8ac7f79156673a8db6df60b9ba5"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "TV_Channel",
+            "TV_series"
+          ],
+          "tr": [
+            "TV_Kanalı",
+            "TV_serisi"
+          ]
+        }
+      },
+      {
+        "multispider": "poker_player",
+        "question_positions": 40,
+        "source_sha256": {
+          "es": "63fffd7b68524f07a742a74b74b95a4ba178e6419f3574b9ee78b8dda1df46ba",
+          "tr": "72d1c7a5646c03179f7dec37515a50ddb17277bb5a1a9f10ee4f20494d0c81ee"
+        },
+        "structure": {
+          "es": {
+            "columns": 11,
+            "declared_foreign_key_column_pairs": 1,
+            "distinct_declared_endpoint_pairs": 1,
+            "primary_keys": 2,
+            "tables": 2
+          },
+          "tr": {
+            "columns": 11,
+            "declared_foreign_key_column_pairs": 1,
+            "distinct_declared_endpoint_pairs": 1,
+            "primary_keys": 2,
+            "tables": 2
+          }
+        },
+        "turspider": "poker_oyuncusu",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 6,
+            "multispider_table": "poker_player",
+            "rows": 5,
+            "turspider_table": "poker_oyuncusu",
+            "typed_row_multiset_sha256": "6af2298f1944fe92dec5d6e291e0efa09b3d6efc5450162a3c9c1d51f34eba4f"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "people"
+          ],
+          "tr": [
+            "kişi"
+          ]
+        }
+      },
+      {
+        "multispider": "voter_1",
+        "question_positions": 15,
+        "source_sha256": {
+          "es": "815bf1611b8a32f649d292a6138562f1761a0c10cb256e20f6561199cff31531",
+          "tr": "daecbd4fb78cf919363f4e35280e7db6c45710848ee54fb352d1fbeea0ae4baf"
+        },
+        "structure": {
+          "es": {
+            "columns": 9,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 3,
+            "tables": 3
+          },
+          "tr": {
+            "columns": 9,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 3,
+            "tables": 3
+          }
+        },
+        "turspider": "seçmen_1",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 2,
+            "multispider_table": "AREA_CODE_STATE",
+            "rows": 305,
+            "turspider_table": "ALAN_KODU_EYALET",
+            "typed_row_multiset_sha256": "3f9f33560ba61c0d521d3f56a6b949c2bcf7e7c9bfc3254541b05ef8312ae281"
+          },
+          {
+            "columns": 2,
+            "multispider_table": "CONTESTANTS",
+            "rows": 11,
+            "turspider_table": "ADAYLAR",
+            "typed_row_multiset_sha256": "e06598223c61a9125972ac3489856f55e343e2f57d039d718c5d0f994325d2b3"
+          },
+          {
+            "columns": 5,
+            "multispider_table": "VOTES",
+            "rows": 4,
+            "turspider_table": "OYLAR",
+            "typed_row_multiset_sha256": "b219228ade3cff81a944d39118d1c53c3bc7bfcf49cf3229d46660084041850b"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [],
+          "tr": []
+        }
+      },
+      {
+        "multispider": "world_1",
+        "question_positions": 120,
+        "source_sha256": {
+          "es": "17b986695f16786d58d66f85e49dba87bdfe72953207ab9b1b49da9d2301ef65",
+          "tr": "59f058013535690e4d5f8313ef3f1c23025f0026d03efe3a791575257c20897e"
+        },
+        "structure": {
+          "es": {
+            "columns": 24,
+            "declared_foreign_key_column_pairs": 2,
+            "distinct_declared_endpoint_pairs": 2,
+            "primary_keys": 4,
+            "tables": 3
+          },
+          "tr": {
+            "columns": 24,
+            "declared_foreign_key_column_pairs": 0,
+            "distinct_declared_endpoint_pairs": 0,
+            "primary_keys": 4,
+            "tables": 3
+          }
+        },
+        "turspider": "dünya_1",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 5,
+            "multispider_table": "city",
+            "rows": 4079,
+            "turspider_table": "şehir",
+            "typed_row_multiset_sha256": "13f4d459a688c178bea4f561ae7e0a164ae8c39f1dd21f143e1acd6056ec35a1"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "country",
+            "countrylanguage"
+          ],
+          "tr": [
+            "ülke",
+            "ülkedili"
+          ]
+        }
+      },
+      {
+        "multispider": "orchestra",
+        "question_positions": 40,
+        "source_sha256": {
+          "es": "13b64af1cf6fcbd34953a44f951b2bf79bedc000b344549212dac1a9345e2f86",
+          "tr": "6403812ff6aace1a2751ffde0c2a03ad0811cde73a06ae8a73aa7fb7242693c0"
+        },
+        "structure": {
+          "es": {
+            "columns": 23,
+            "declared_foreign_key_column_pairs": 3,
+            "distinct_declared_endpoint_pairs": 3,
+            "primary_keys": 3,
+            "tables": 4
+          },
+          "tr": {
+            "columns": 23,
+            "declared_foreign_key_column_pairs": 3,
+            "distinct_declared_endpoint_pairs": 3,
+            "primary_keys": 3,
+            "tables": 4
+          }
+        },
+        "turspider": "orkestra",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 5,
+            "multispider_table": "show",
+            "rows": 5,
+            "turspider_table": "gösteri",
+            "typed_row_multiset_sha256": "bfe1db9a5850a26be049ceb32bd210f54b93b326274cf1a40571cde2d04225fe"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "conductor",
+            "orchestra",
+            "performance"
+          ],
+          "tr": [
+            "orkestra",
+            "orkestra_şefi",
+            "performans"
+          ]
+        }
+      },
+      {
+        "multispider": "network_1",
+        "question_positions": 56,
+        "source_sha256": {
+          "es": "bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca",
+          "tr": "c1249bafd587d5aac5629009c82b05094ef1137aceb064fb11d7593cb532f4a3"
+        },
+        "structure": {
+          "es": {
+            "columns": 7,
+            "declared_foreign_key_column_pairs": 4,
+            "distinct_declared_endpoint_pairs": 4,
+            "primary_keys": 5,
+            "tables": 3
+          },
+          "tr": {
+            "columns": 7,
+            "declared_foreign_key_column_pairs": 0,
+            "distinct_declared_endpoint_pairs": 0,
+            "primary_keys": 5,
+            "tables": 3
+          }
+        },
+        "turspider": "ağ_1",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 2,
+            "multispider_table": "Friend",
+            "rows": 20,
+            "turspider_table": "Arkadaş",
+            "typed_row_multiset_sha256": "e880214172c4d8e3f351c9cf915da7836e11f8df2cb1bad204ce1d57d3b4f5ee"
+          },
+          {
+            "columns": 3,
+            "multispider_table": "Highschooler",
+            "rows": 16,
+            "turspider_table": "Lise_öğrencisi",
+            "typed_row_multiset_sha256": "069477e54206caeb3a2872f9abd9c699404819fa4ac7be3d3f8e4a11bf2cbf8d"
+          },
+          {
+            "columns": 2,
+            "multispider_table": "Likes",
+            "rows": 10,
+            "turspider_table": "Beğeniler",
+            "typed_row_multiset_sha256": "1b08b6db857f2bb9d468d44e92dad6dfabf95e8206cc59477ef0e867aa58360a"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [],
+          "tr": []
+        }
+      },
+      {
+        "multispider": "dog_kennels",
+        "question_positions": 82,
+        "source_sha256": {
+          "es": "ea5fbc6cf6aaf500371c5c121c339d9802ba6f5fbecd948a5274c0b487a9f486",
+          "tr": "2dddb2cf4ca0479002517f8a1d00ab4281349196734432ac4fa5f556aaa330e9"
+        },
+        "structure": {
+          "es": {
+            "columns": 49,
+            "declared_foreign_key_column_pairs": 7,
+            "distinct_declared_endpoint_pairs": 6,
+            "primary_keys": 8,
+            "tables": 8
+          },
+          "tr": {
+            "columns": 49,
+            "declared_foreign_key_column_pairs": 3,
+            "distinct_declared_endpoint_pairs": 3,
+            "primary_keys": 8,
+            "tables": 8
+          }
+        },
+        "turspider": "köpek_kulübeleri",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 2,
+            "multispider_table": "Breeds",
+            "rows": 3,
+            "turspider_table": "Cinsler",
+            "typed_row_multiset_sha256": "4938dc4f59744070ae498a7b9e59894b77fc692a05463691671b362c5ee019f2"
+          },
+          {
+            "columns": 13,
+            "multispider_table": "Dogs",
+            "rows": 15,
+            "turspider_table": "Köpekler",
+            "typed_row_multiset_sha256": "718303be6074d2bac8117fde528c71233a28cc70aab9c6c5a5ad048b2016f1ec"
+          },
+          {
+            "columns": 10,
+            "multispider_table": "Owners",
+            "rows": 15,
+            "turspider_table": "Sahipler",
+            "typed_row_multiset_sha256": "ba797909b87dd8d578416d0150f7479eaf9a4b90637c715131b3a538549bce90"
+          },
+          {
+            "columns": 6,
+            "multispider_table": "Treatments",
+            "rows": 15,
+            "turspider_table": "Tedaviler",
+            "typed_row_multiset_sha256": "14667b1f07eaf79286364dcc17619e188c157baa8cfaddc96868f069a52e8af9"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "Charges",
+            "Professionals",
+            "Sizes",
+            "Treatment_Types"
+          ],
+          "tr": [
+            "Masraflar",
+            "Profesyoneller",
+            "Tedavi_Türleri",
+            "Ölçüler"
+          ]
+        }
+      },
+      {
+        "multispider": "singer",
+        "question_positions": 30,
+        "source_sha256": {
+          "es": "5c1b72755d148c294b26d7b479307e8799b93485ac918720f953e2ab84d59a0a",
+          "tr": "77e50b02b1087fd95605a2910ecf777b891d42235c812b5324f4e1d888891185"
+        },
+        "structure": {
+          "es": {
+            "columns": 10,
+            "declared_foreign_key_column_pairs": 1,
+            "distinct_declared_endpoint_pairs": 1,
+            "primary_keys": 2,
+            "tables": 2
+          },
+          "tr": {
+            "columns": 10,
+            "declared_foreign_key_column_pairs": 1,
+            "distinct_declared_endpoint_pairs": 1,
+            "primary_keys": 2,
+            "tables": 2
+          }
+        },
+        "turspider": "şarkıcı",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 5,
+            "multispider_table": "song",
+            "rows": 8,
+            "turspider_table": "şarkı",
+            "typed_row_multiset_sha256": "5db7be96e7945796b409ab5060df454431fb5efe194bc835adbe20fe042ed6da"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "singer"
+          ],
+          "tr": [
+            "şarkıcı"
+          ]
+        }
+      },
+      {
+        "multispider": "real_estate_properties",
+        "question_positions": 4,
+        "source_sha256": {
+          "es": "5d0bd83afa93a843e68f892d8430fe625d7ed2508aae00a341926b0b5b478a29",
+          "tr": "ff526a52151aef46ae4bca05f0a4470d529a052ccf0dbb857265389dbbe6855d"
+        },
+        "structure": {
+          "es": {
+            "columns": 37,
+            "declared_foreign_key_column_pairs": 4,
+            "distinct_declared_endpoint_pairs": 4,
+            "primary_keys": 4,
+            "tables": 5
+          },
+          "tr": {
+            "columns": 37,
+            "declared_foreign_key_column_pairs": 4,
+            "distinct_declared_endpoint_pairs": 4,
+            "primary_keys": 4,
+            "tables": 5
+          }
+        },
+        "turspider": "gayrimenkuller",
+        "unique_strict_content_pairs": [
+          {
+            "columns": 3,
+            "multispider_table": "Other_Property_Features",
+            "rows": 15,
+            "turspider_table": "Diğer_Mülk_özellikleri",
+            "typed_row_multiset_sha256": "3d6bb72b78561ab012550144eb6fcbaa4cf35187e0e52ab0b78b35792dd85740"
+          }
+        ],
+        "unmatched_table_names": {
+          "es": [
+            "Other_Available_Features",
+            "Properties",
+            "Ref_Feature_Types",
+            "Ref_Property_Types"
+          ],
+          "tr": [
+            "Diğer_Mevcut_özellikler",
+            "Mülkler",
+            "Ref_Mülk_Türleri",
+            "Ref_özellik_Türleri"
+          ]
+        }
+      }
+    ],
+    "duplicate_sqlite_declaration": {
+      "database": "dog_kennels",
+      "declarations": [
+        {
+          "from": "owner_id",
+          "id": 0,
+          "match": "NONE",
+          "on_delete": "NO ACTION",
+          "on_update": "NO ACTION",
+          "seq": 0,
+          "table": "Owners",
+          "to": "owner_id"
+        },
+        {
+          "from": "owner_id",
+          "id": 1,
+          "match": "NONE",
+          "on_delete": "NO ACTION",
+          "on_update": "NO ACTION",
+          "seq": 0,
+          "table": "Owners",
+          "to": "owner_id"
+        }
+      ],
+      "distinct_pairs": 6,
+      "endpoint": "Dogs.owner_id → Owners.owner_id",
+      "raw_rows": 7,
+      "sql": "SELECT * FROM pragma_foreign_key_list('Dogs')",
+      "table": "Dogs"
+    },
+    "english_anchors_used_in_the_registered_run": 156,
+    "english_queries_matching_spanish_by_position": 1034,
+    "naming_example": {
+      "authors_spanish_metadata_label": "nombre de la canción",
+      "multispider_physical": "singer.Song_Name",
+      "turspider_physical": "şarkıcı.şarkı_ismi"
+    },
+    "row_hashing": "JSON serialize row arrays using ensure_ascii=True, separators comma and colon, UTF-8 TEXT with surrogateescape, byte BLOBs encoded as an object with blob hex, and strict finite numbers. SHA-256 the ASCII encoding of each row. Sort distinct 32-byte row hashes and append each unsigned big-endian eight-byte multiplicity to yield the table SHA-256.",
+    "scope": "Data and schema comparison from frozen input releases. No generated SQL, scores or model requests.",
+    "singer_value_check": {
+      "France_to_Fransa": 4,
+      "countries_equal": 0,
+      "database_pair": [
+        "concert_singer",
+        "konser_şarkıcı"
+      ],
+      "names_equal": 6,
+      "paired_singer_ids": 6,
+      "read_only_sql": {
+        "es": "SELECT \"Singer_ID\",\"Name\",\"Country\",\"Song_Name\" FROM \"singer\" ORDER BY \"Singer_ID\"",
+        "tr": "SELECT \"şarkıcı_no\",\"isim\",\"ülke\",\"şarkı_ismi\" FROM \"şarkıcı\" ORDER BY \"şarkıcı_no\""
+      },
+      "song_titles_equal": 6
+    },
+    "six_declared_join_replays": [
+      {
+        "equal_joined_key_multisets": true,
+        "equal_joined_locator_and_key_multisets": true,
+        "multispider": "world_1",
+        "multispider_join": {
+          "declared_foreign_key": true,
+          "joined_locator_and_key_multiset_sha256": "731edce1244d89e462d10e3ee87458ba80e38ec5899f66bfdeb4b2dc1d8c7270",
+          "key_pair_multiset_sha256": "bfaaa6bd47dd2678c46c12b009c428599363224eeed3025215c079d457f4ec8c",
+          "key_projection_sql": "SELECT s.\"CountryCode\", t.\"Code\" FROM \"city\" AS s LEFT JOIN \"country\" AS t ON s.\"CountryCode\" = t.\"Code\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 4079,
+          "sql": "SELECT s.\"ID\", s.\"CountryCode\", t.\"Code\" FROM \"city\" AS s LEFT JOIN \"country\" AS t ON s.\"CountryCode\" = t.\"Code\""
+        },
+        "turspider": "dünya_1",
+        "turspider_join": {
+          "declared_foreign_key": false,
+          "joined_locator_and_key_multiset_sha256": "731edce1244d89e462d10e3ee87458ba80e38ec5899f66bfdeb4b2dc1d8c7270",
+          "key_pair_multiset_sha256": "bfaaa6bd47dd2678c46c12b009c428599363224eeed3025215c079d457f4ec8c",
+          "key_projection_sql": "SELECT s.\"ÜlkeKodu\", t.\"Kod\" FROM \"şehir\" AS s LEFT JOIN \"ülke\" AS t ON s.\"ÜlkeKodu\" = t.\"Kod\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 4079,
+          "sql": "SELECT s.\"No\", s.\"ÜlkeKodu\", t.\"Kod\" FROM \"şehir\" AS s LEFT JOIN \"ülke\" AS t ON s.\"ÜlkeKodu\" = t.\"Kod\""
+        }
+      },
+      {
+        "equal_joined_key_multisets": true,
+        "equal_joined_locator_and_key_multisets": false,
+        "multispider": "world_1",
+        "multispider_join": {
+          "declared_foreign_key": true,
+          "joined_locator_and_key_multiset_sha256": "02c6d0b489a3a671d83f96229c8484cbe465b0024d721cefb0fa61f725a077df",
+          "key_pair_multiset_sha256": "d1b0192bacc82c3893cf9738d23e470db17dc4ee4ad0e9fefda1101baec66771",
+          "key_projection_sql": "SELECT s.\"CountryCode\", t.\"Code\" FROM \"countrylanguage\" AS s LEFT JOIN \"country\" AS t ON s.\"CountryCode\" = t.\"Code\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 984,
+          "sql": "SELECT s.\"CountryCode\", s.\"Language\", s.\"CountryCode\", t.\"Code\" FROM \"countrylanguage\" AS s LEFT JOIN \"country\" AS t ON s.\"CountryCode\" = t.\"Code\""
+        },
+        "turspider": "dünya_1",
+        "turspider_join": {
+          "declared_foreign_key": false,
+          "joined_locator_and_key_multiset_sha256": "441b541127806b10c4916257d5383f35cc071bdf03be160bc429cf74c745f682",
+          "key_pair_multiset_sha256": "d1b0192bacc82c3893cf9738d23e470db17dc4ee4ad0e9fefda1101baec66771",
+          "key_projection_sql": "SELECT s.\"ÜlkeKodu\", t.\"Kod\" FROM \"ülkedili\" AS s LEFT JOIN \"ülke\" AS t ON s.\"ÜlkeKodu\" = t.\"Kod\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 984,
+          "sql": "SELECT s.\"ÜlkeKodu\", s.\"Dil\", s.\"ÜlkeKodu\", t.\"Kod\" FROM \"ülkedili\" AS s LEFT JOIN \"ülke\" AS t ON s.\"ÜlkeKodu\" = t.\"Kod\""
+        }
+      },
+      {
+        "equal_joined_key_multisets": true,
+        "equal_joined_locator_and_key_multisets": true,
+        "multispider": "network_1",
+        "multispider_join": {
+          "declared_foreign_key": true,
+          "joined_locator_and_key_multiset_sha256": "c8fefa1f5c566a9473062d1ff0410fc1ac83b7c71936a4138bac4b50fae6620a",
+          "key_pair_multiset_sha256": "a9f4e0695468c3ece5054d956ea63201f6966b7f2871393c012388f94dcfe68e",
+          "key_projection_sql": "SELECT s.\"student_id\", t.\"ID\" FROM \"Friend\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"student_id\" = t.\"ID\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 20,
+          "sql": "SELECT s.\"student_id\", s.\"friend_id\", s.\"student_id\", t.\"ID\" FROM \"Friend\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"student_id\" = t.\"ID\""
+        },
+        "turspider": "ağ_1",
+        "turspider_join": {
+          "declared_foreign_key": false,
+          "joined_locator_and_key_multiset_sha256": "c8fefa1f5c566a9473062d1ff0410fc1ac83b7c71936a4138bac4b50fae6620a",
+          "key_pair_multiset_sha256": "a9f4e0695468c3ece5054d956ea63201f6966b7f2871393c012388f94dcfe68e",
+          "key_projection_sql": "SELECT s.\"öğrenci_no\", t.\"no\" FROM \"Arkadaş\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"öğrenci_no\" = t.\"no\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 20,
+          "sql": "SELECT s.\"öğrenci_no\", s.\"arkadaş_no\", s.\"öğrenci_no\", t.\"no\" FROM \"Arkadaş\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"öğrenci_no\" = t.\"no\""
+        }
+      },
+      {
+        "equal_joined_key_multisets": true,
+        "equal_joined_locator_and_key_multisets": true,
+        "multispider": "network_1",
+        "multispider_join": {
+          "declared_foreign_key": true,
+          "joined_locator_and_key_multiset_sha256": "bdee7660466829fac8b1a04fa79ad1603567a7ada6ca342439eee8cac50770f9",
+          "key_pair_multiset_sha256": "b1d01fabd2eb403ee1f5dfce00a960096df6cba52dcfe45ec1e74f303fa0f3c0",
+          "key_projection_sql": "SELECT s.\"friend_id\", t.\"ID\" FROM \"Friend\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"friend_id\" = t.\"ID\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 20,
+          "sql": "SELECT s.\"student_id\", s.\"friend_id\", s.\"friend_id\", t.\"ID\" FROM \"Friend\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"friend_id\" = t.\"ID\""
+        },
+        "turspider": "ağ_1",
+        "turspider_join": {
+          "declared_foreign_key": false,
+          "joined_locator_and_key_multiset_sha256": "bdee7660466829fac8b1a04fa79ad1603567a7ada6ca342439eee8cac50770f9",
+          "key_pair_multiset_sha256": "b1d01fabd2eb403ee1f5dfce00a960096df6cba52dcfe45ec1e74f303fa0f3c0",
+          "key_projection_sql": "SELECT s.\"arkadaş_no\", t.\"no\" FROM \"Arkadaş\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"arkadaş_no\" = t.\"no\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 20,
+          "sql": "SELECT s.\"öğrenci_no\", s.\"arkadaş_no\", s.\"arkadaş_no\", t.\"no\" FROM \"Arkadaş\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"arkadaş_no\" = t.\"no\""
+        }
+      },
+      {
+        "equal_joined_key_multisets": true,
+        "equal_joined_locator_and_key_multisets": true,
+        "multispider": "network_1",
+        "multispider_join": {
+          "declared_foreign_key": true,
+          "joined_locator_and_key_multiset_sha256": "5e2e6cd67c4abdf120996eed4aa9579e81ce3e4411a5988cc227cf3b9b976a04",
+          "key_pair_multiset_sha256": "29662c72c6d57ac36808272f28e6772bc86d58dcc5365770e521d27a2463d48f",
+          "key_projection_sql": "SELECT s.\"student_id\", t.\"ID\" FROM \"Likes\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"student_id\" = t.\"ID\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 10,
+          "sql": "SELECT s.\"student_id\", s.\"liked_id\", s.\"student_id\", t.\"ID\" FROM \"Likes\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"student_id\" = t.\"ID\""
+        },
+        "turspider": "ağ_1",
+        "turspider_join": {
+          "declared_foreign_key": false,
+          "joined_locator_and_key_multiset_sha256": "5e2e6cd67c4abdf120996eed4aa9579e81ce3e4411a5988cc227cf3b9b976a04",
+          "key_pair_multiset_sha256": "29662c72c6d57ac36808272f28e6772bc86d58dcc5365770e521d27a2463d48f",
+          "key_projection_sql": "SELECT s.\"öğrenci_no\", t.\"no\" FROM \"Beğeniler\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"öğrenci_no\" = t.\"no\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 10,
+          "sql": "SELECT s.\"öğrenci_no\", s.\"beğeni_no\", s.\"öğrenci_no\", t.\"no\" FROM \"Beğeniler\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"öğrenci_no\" = t.\"no\""
+        }
+      },
+      {
+        "equal_joined_key_multisets": true,
+        "equal_joined_locator_and_key_multisets": true,
+        "multispider": "network_1",
+        "multispider_join": {
+          "declared_foreign_key": true,
+          "joined_locator_and_key_multiset_sha256": "c1f3317ad8bb22e57f4b5f355751aa51038dd3ec1bcbc53f53afb8ad45b37bf7",
+          "key_pair_multiset_sha256": "4aedb8177b5083a9704d27c64857119a7087e2467ab582de1bdbb90554b1a445",
+          "key_projection_sql": "SELECT s.\"liked_id\", t.\"ID\" FROM \"Likes\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"liked_id\" = t.\"ID\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 10,
+          "sql": "SELECT s.\"student_id\", s.\"liked_id\", s.\"liked_id\", t.\"ID\" FROM \"Likes\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"liked_id\" = t.\"ID\""
+        },
+        "turspider": "ağ_1",
+        "turspider_join": {
+          "declared_foreign_key": false,
+          "joined_locator_and_key_multiset_sha256": "c1f3317ad8bb22e57f4b5f355751aa51038dd3ec1bcbc53f53afb8ad45b37bf7",
+          "key_pair_multiset_sha256": "4aedb8177b5083a9704d27c64857119a7087e2467ab582de1bdbb90554b1a445",
+          "key_projection_sql": "SELECT s.\"beğeni_no\", t.\"no\" FROM \"Beğeniler\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"beğeni_no\" = t.\"no\"",
+          "null_source_key_rows": 0,
+          "rows_without_target": 0,
+          "source_rows": 10,
+          "sql": "SELECT s.\"öğrenci_no\", s.\"beğeni_no\", s.\"beğeni_no\", t.\"no\" FROM \"Beğeniler\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"beğeni_no\" = t.\"no\""
+        }
+      }
+    ],
+    "source_sha256": {
+      "en": "e0362e61db13bbd35297b8791f3db5a15535ef3fa2f24ffa17ad01261a9583e1",
+      "es": "53e0c45e398be0f6120b32f7b7781b01acc2e062494b976780f340035d35e640",
+      "tr": "ef2f35958e6fda764ae14cc9dd7032ff94b0945b82e6f38fb88880625ede8329"
+    },
+    "sqlite_version": "3.53.1",
+    "summary": {
+      "ambiguous_equal_content_table_slots": 0,
+      "authored_column_labels_in_es_metadata_changed": 435,
+      "authored_table_labels_in_es_metadata_changed": 79,
+      "db_pairs_where_foreign_key_total_changes": 5,
+      "es_declared_foreign_key_column_pairs": 64,
+      "es_distinct_declared_endpoint_pairs": 63,
+      "es_tables": 80,
+      "tr_declared_foreign_key_column_pairs": 49,
+      "tr_distinct_declared_endpoint_pairs": 49,
+      "tr_tables": 80,
+      "unique_strict_content_pairs": 38
+    },
+    "table_content_check": "Within each corresponding database pair, match tables by equal column count and equal unordered multiset of typed original row tuples in physical column order. Unique singletons identify content-equivalent tables. Remaining tables may differ in values, types or column order, or may be ambiguous.",
+    "world_language_value_check": {
+      "key": "FRA",
+      "matched_country_rows": {
+        "es": 6,
+        "tr": 6
+      },
+      "multispider_category": {
+        "French": 1
+      },
+      "queries": {
+        "es": "SELECT \"Language\" FROM \"countrylanguage\" WHERE \"CountryCode\" = ?",
+        "tr": "SELECT \"Dil\" FROM \"ülkedili\" WHERE \"ÜlkeKodu\" = ?"
+      },
+      "turspider_category": {
+        "Fransızca": 1
+      }
+    }
+  },
+  "spanish_semantic_endpoints": {
+    "by_relation_origin": {
+      "declared": 63,
+      "inferred": 1
+    },
+    "compile_accepted_receipt_sha256": "8db074ed9fedd2badb289477231d520fc8fe29499648a4af87e556c25b8eaeae",
+    "declared_endpoint_pairs_without_semantic_proxy": [],
+    "distinct_semantic_endpoints": 64,
+    "new_or_unmapped_semantic_rows": [
+      {
+        "attribute_name": "City ID",
+        "database": "world_1",
+        "included_in_default_paths": true,
+        "source_column": "Capital",
+        "source_table": "country",
+        "target_column": "ID",
+        "target_database": "world_1",
+        "target_table": "city"
+      }
+    ],
+    "paired_arms": "Raw and compiled Spanish MultiSpider",
+    "physical_catalog_sql": "WITH names AS (\n    SELECT c.id, bd.name AS db, t.name AS table, c.name AS column\n    FROM catalog_column c JOIN catalog_table t ON t.id=c.table_id\n    JOIN catalog_schema s ON s.id=t.schema_id JOIN catalog_database bd ON bd.id=s.database_id\n) SELECT a.db,a.table,a.column,b.db,b.table,b.column\nFROM column__foreign_key f JOIN names a ON a.id=f.source_column_id JOIN names b ON b.id=f.target_column_id\nORDER BY a.db,a.table,a.column,b.db,b.table,b.column",
+    "physical_rows_in_each_arm": 63,
+    "scope": "Two catalog databases in explicit PostgreSQL read-only transactions; no benchmark answers examined.",
+    "semantic_catalog_sql": "WITH names AS (\n    SELECT c.id, bd.name AS db, t.name AS table, c.name AS column\n    FROM catalog_column c JOIN catalog_table t ON t.id=c.table_id\n    JOIN catalog_schema s ON s.id=t.schema_id JOIN catalog_database bd ON bd.id=s.database_id\n) SELECT a.db,a.table,a.column,b.db,b.table,b.column,\n       f.use_in_join_paths, ca.name\nFROM column__semantic_fk f JOIN names a ON a.id=f.column_id\nJOIN column_attribute ca ON ca.id=f.attribute_id\nLEFT JOIN column__has_attribute map ON map.attribute_id=f.attribute_id\nLEFT JOIN names b ON b.id=map.column_id\nORDER BY a.db,a.table,a.column,b.db,b.table,b.column,ca.name",
+    "semantic_rows": 64
+  }
+}

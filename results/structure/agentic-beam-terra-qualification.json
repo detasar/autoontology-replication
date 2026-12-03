@@ -1,0 +1,76 @@
+{
+  "action_counts_by_case": {
+    "synthetic-path:graph": {
+      "answer": 1,
+      "links": 2,
+      "nodes_for_passage": 1,
+      "open": 6
+    },
+    "synthetic-path:vector": {
+      "answer": 1,
+      "open": 6,
+      "search": 2
+    },
+    "synthetic-unsupported:graph": {
+      "insufficient": 1,
+      "node_search": 2,
+      "open": 1
+    },
+    "synthetic-unsupported:vector": {
+      "insufficient": 1,
+      "open": 6,
+      "search": 2
+    }
+  },
+  "client": {
+    "family": "official Codex CLI",
+    "fresh_turns": 32,
+    "model_selected_from_bundled_catalog": true,
+    "shell_and_web_tools_disabled": true,
+    "successful_turns": 32,
+    "version": "0.171.0-alpha.13.2"
+  },
+  "controller_sha256": "abcba2e25828daa367ff929328b48190c4aa18792e6b183c68213a684dc58461",
+  "controls": {
+    "graph": {
+      "answer_and_citation_match": true,
+      "opened_required_passages_at_least_once": true,
+      "path_stop": "answered",
+      "unsupported_stop": "insufficient",
+      "used_distinctive_navigation": true
+    },
+    "vector": {
+      "answer_and_citation_match": true,
+      "opened_required_passages_at_least_once": true,
+      "path_stop": "answered",
+      "unsupported_stop": "insufficient",
+      "used_distinctive_navigation": true
+    }
+  },
+  "decision_calls": 32,
+  "decision_counts_by_case": {
+    "synthetic-path:graph": 10,
+    "synthetic-path:vector": 9,
+    "synthetic-unsupported:graph": 4,
+    "synthetic-unsupported:vector": 9
+  },
+  "events": {
+    "native_controller_sha256": "abcba2e25828daa367ff929328b48190c4aa18792e6b183c68213a684dc58461",
+    "total_client_seconds": 203.811,
+    "usage_fields_retained": [
+      "cache_write_input_tokens",
+      "cached_input_tokens",
+      "input_tokens",
+      "output_tokens",
+      "reasoning_output_tokens"
+    ]
+  },
+  "local_model_requests": 0,
+  "model": "gpt-6.1-terra",
+  "native_fictional_fixture_sha256": "f1c85194c866c99f100fe36f2ebbf1976fd0e084d34f15bfbda582341bc2bb52",
+  "passed": true,
+  "reasoning_effort": "low",
+  "remote_route_accounting": "Existing ChatGPT subscription usage",
+  "route": "Codex ChatGPT subscription login and forced ChatGPT mode, with API key and override environment variables removed",
+  "scope": "Fictional tool qualification only. The exact native search controller uses constant fixture vectors."
+}

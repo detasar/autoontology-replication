@@ -1,0 +1,501 @@
+{
+  "by_database": {
+    "battle_death": {
+      "database_sha256": "12569f4493a9655639c4ea86ba4bd8a4ea6411e1b8ae0e1fdf3d6a995344265d",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 39,
+        "mapped_table_no_direct_label": 8
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 7,
+      "queries_with_unlabeled_field_on_mapped_table": 7,
+      "questions_with_empty_column_table_read": 0,
+      "questions_with_named_field_read": 16,
+      "reference_count": 16,
+      "reference_questions": 16,
+      "unique_database_table_field_reads": 17
+    },
+    "car_1": {
+      "database_sha256": "9d851e396e02997a1de073ae982fe1e4b1769fdffce2fac6e325857a3a938709",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 214,
+        "mapped_table_no_direct_label": 98
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 62,
+      "queries_with_unlabeled_field_on_mapped_table": 62,
+      "questions_with_empty_column_table_read": 6,
+      "questions_with_named_field_read": 88,
+      "reference_count": 92,
+      "reference_questions": 92,
+      "unique_database_table_field_reads": 22
+    },
+    "concert_singer": {
+      "database_sha256": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 105,
+        "mapped_table_no_direct_label": 12,
+        "no_own_table_term": 8
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 6,
+      "queries_with_at_least_one_field_without_direct_label": 18,
+      "queries_with_unlabeled_field_on_mapped_table": 12,
+      "questions_with_empty_column_table_read": 2,
+      "questions_with_named_field_read": 43,
+      "reference_count": 45,
+      "reference_questions": 45,
+      "unique_database_table_field_reads": 18
+    },
+    "course_teach": {
+      "database_sha256": "da45fcdde64ac2b9330146506b7653ad4417489d8e496e509045e1b02245d793",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 62,
+        "mapped_table_no_direct_label": 18
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 12,
+      "queries_with_unlabeled_field_on_mapped_table": 12,
+      "questions_with_empty_column_table_read": 2,
+      "questions_with_named_field_read": 28,
+      "reference_count": 30,
+      "reference_questions": 30,
+      "unique_database_table_field_reads": 8
+    },
+    "cre_Doc_Template_Mgt": {
+      "database_sha256": "9c3fdd03d8795ecde60aae782ce50c4fb1d6c03de1401fcdd6dc177342a53df5",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 102,
+        "mapped_table_no_direct_label": 84
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 68,
+      "queries_with_unlabeled_field_on_mapped_table": 68,
+      "questions_with_empty_column_table_read": 8,
+      "questions_with_named_field_read": 78,
+      "reference_count": 84,
+      "reference_questions": 84,
+      "unique_database_table_field_reads": 13
+    },
+    "dog_kennels": {
+      "database_sha256": "ea5fbc6cf6aaf500371c5c121c339d9802ba6f5fbecd948a5274c0b487a9f486",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 198,
+        "mapped_table_no_direct_label": 64
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 52,
+      "queries_with_unlabeled_field_on_mapped_table": 52,
+      "questions_with_empty_column_table_read": 6,
+      "questions_with_named_field_read": 82,
+      "reference_count": 82,
+      "reference_questions": 82,
+      "unique_database_table_field_reads": 37
+    },
+    "employee_hire_evaluation": {
+      "database_sha256": "760fec5cc872ef0cdf99242614f05c93dbd00d422ac9da87ea64fcf555be7373",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 70,
+        "mapped_table_no_direct_label": 16
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 14,
+      "queries_with_unlabeled_field_on_mapped_table": 14,
+      "questions_with_empty_column_table_read": 2,
+      "questions_with_named_field_read": 36,
+      "reference_count": 38,
+      "reference_questions": 38,
+      "unique_database_table_field_reads": 16
+    },
+    "flight_2": {
+      "database_sha256": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 176,
+        "mapped_table_no_direct_label": 52
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 44,
+      "queries_with_unlabeled_field_on_mapped_table": 44,
+      "questions_with_empty_column_table_read": 6,
+      "questions_with_named_field_read": 74,
+      "reference_count": 80,
+      "reference_questions": 80,
+      "unique_database_table_field_reads": 12
+    },
+    "museum_visit": {
+      "database_sha256": "3217aee38d8e3661d374bf025591b7164a1179c568ef5d20f3c338035fc6e1dd",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 46,
+        "mapped_table_no_direct_label": 10
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 8,
+      "queries_with_unlabeled_field_on_mapped_table": 8,
+      "questions_with_empty_column_table_read": 0,
+      "questions_with_named_field_read": 18,
+      "reference_count": 18,
+      "reference_questions": 18,
+      "unique_database_table_field_reads": 12
+    },
+    "network_1": {
+      "database_sha256": "bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 86,
+        "no_own_table_term": 42
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 36,
+      "queries_with_at_least_one_field_without_direct_label": 36,
+      "queries_with_unlabeled_field_on_mapped_table": 0,
+      "questions_with_empty_column_table_read": 2,
+      "questions_with_named_field_read": 54,
+      "reference_count": 56,
+      "reference_questions": 56,
+      "unique_database_table_field_reads": 7
+    },
+    "orchestra": {
+      "database_sha256": "13b64af1cf6fcbd34953a44f951b2bf79bedc000b344549212dac1a9345e2f86",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 68,
+        "mapped_table_no_direct_label": 12
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 12,
+      "queries_with_unlabeled_field_on_mapped_table": 12,
+      "questions_with_empty_column_table_read": 2,
+      "questions_with_named_field_read": 38,
+      "reference_count": 40,
+      "reference_questions": 40,
+      "unique_database_table_field_reads": 15
+    },
+    "pets_1": {
+      "database_sha256": "8ffe0ea9b3b034ca8860a2f18300a98c7583ce2522ea195726a04803f675e5bb",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 118,
+        "no_own_table_term": 42
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 26,
+      "queries_with_at_least_one_field_without_direct_label": 26,
+      "queries_with_unlabeled_field_on_mapped_table": 0,
+      "questions_with_empty_column_table_read": 8,
+      "questions_with_named_field_read": 42,
+      "reference_count": 42,
+      "reference_questions": 42,
+      "unique_database_table_field_reads": 12
+    },
+    "poker_player": {
+      "database_sha256": "63fffd7b68524f07a742a74b74b95a4ba178e6419f3574b9ee78b8dda1df46ba",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 76,
+        "mapped_table_no_direct_label": 16
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 16,
+      "queries_with_unlabeled_field_on_mapped_table": 16,
+      "questions_with_empty_column_table_read": 2,
+      "questions_with_named_field_read": 38,
+      "reference_count": 40,
+      "reference_questions": 40,
+      "unique_database_table_field_reads": 10
+    },
+    "real_estate_properties": {
+      "database_sha256": "5d0bd83afa93a843e68f892d8430fe625d7ed2508aae00a341926b0b5b478a29",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 7,
+        "mapped_table_no_direct_label": 3
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 3,
+      "queries_with_unlabeled_field_on_mapped_table": 3,
+      "questions_with_empty_column_table_read": 1,
+      "questions_with_named_field_read": 3,
+      "reference_count": 4,
+      "reference_questions": 4,
+      "unique_database_table_field_reads": 9
+    },
+    "singer": {
+      "database_sha256": "5c1b72755d148c294b26d7b479307e8799b93485ac918720f953e2ab84d59a0a",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 58,
+        "mapped_table_no_direct_label": 10
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 10,
+      "queries_with_unlabeled_field_on_mapped_table": 10,
+      "questions_with_empty_column_table_read": 2,
+      "questions_with_named_field_read": 28,
+      "reference_count": 30,
+      "reference_questions": 30,
+      "unique_database_table_field_reads": 8
+    },
+    "student_transcripts_tracking": {
+      "database_sha256": "5a1f4928a1fd36f6edb31c4f054203b2e2fab6b18e5951c4f5633628f82a8e56",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 160,
+        "mapped_table_no_direct_label": 46,
+        "no_own_table_term": 6
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 6,
+      "queries_with_at_least_one_field_without_direct_label": 44,
+      "queries_with_unlabeled_field_on_mapped_table": 38,
+      "questions_with_empty_column_table_read": 4,
+      "questions_with_named_field_read": 74,
+      "reference_count": 78,
+      "reference_questions": 78,
+      "unique_database_table_field_reads": 40
+    },
+    "tvshow": {
+      "database_sha256": "1212c2e75cf1dcf3aeb4055331a85298b073d8a613ead77975b13bd3346b9fc4",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 132,
+        "mapped_table_no_direct_label": 20
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 20,
+      "queries_with_unlabeled_field_on_mapped_table": 20,
+      "questions_with_empty_column_table_read": 0,
+      "questions_with_named_field_read": 62,
+      "reference_count": 62,
+      "reference_questions": 62,
+      "unique_database_table_field_reads": 20
+    },
+    "voter_1": {
+      "database_sha256": "815bf1611b8a32f649d292a6138562f1761a0c10cb256e20f6561199cff31531",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 24,
+        "mapped_table_no_direct_label": 12
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 10,
+      "queries_with_unlabeled_field_on_mapped_table": 10,
+      "questions_with_empty_column_table_read": 3,
+      "questions_with_named_field_read": 14,
+      "reference_count": 15,
+      "reference_questions": 15,
+      "unique_database_table_field_reads": 9
+    },
+    "world_1": {
+      "database_sha256": "17b986695f16786d58d66f85e49dba87bdfe72953207ab9b1b49da9d2301ef65",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 349,
+        "mapped_table_no_direct_label": 63
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 56,
+      "queries_with_unlabeled_field_on_mapped_table": 56,
+      "questions_with_empty_column_table_read": 0,
+      "questions_with_named_field_read": 120,
+      "reference_count": 120,
+      "reference_questions": 120,
+      "unique_database_table_field_reads": 23
+    },
+    "wta_1": {
+      "database_sha256": "8f20747456d7748674b4f05432f3de96446ced95b8bd5a6fd01284f6c28f727c",
+      "deduplicated_field_occurrences_by_query": {
+        "direct_semantic_label": 128,
+        "mapped_table_no_direct_label": 10
+      },
+      "queries_with_at_least_one_field_on_table_without_own_term": 0,
+      "queries_with_at_least_one_field_without_direct_label": 10,
+      "queries_with_unlabeled_field_on_mapped_table": 10,
+      "questions_with_empty_column_table_read": 4,
+      "questions_with_named_field_read": 58,
+      "reference_count": 62,
+      "reference_questions": 62,
+      "unique_database_table_field_reads": 23
+    }
+  },
+  "catalog": {
+    "column_labels": {
+      "on_mapped_table_without_direct_label": 54,
+      "on_unmapped_table": 10,
+      "with_local_term_direct_label": 375
+    },
+    "compiled_sql_attributes": 3,
+    "compiled_tables_with_own_term": 75,
+    "compiled_tables_without_own_term": 5,
+    "databases": 20,
+    "direct_label_properties": {
+      "changed_name_text": 308,
+      "changed_type_text": 0,
+      "described_labels": 375,
+      "direct_labels": 375
+    },
+    "physical_columns_in_both": 439,
+    "physical_tables_in_both": 80
+  },
+  "english_anchor_subset": {
+    "deduplicated_field_occurrences_by_query": {
+      "direct_semantic_label": 339,
+      "mapped_table_no_direct_label": 75,
+      "no_own_table_term": 17
+    },
+    "queries_with_at_least_one_field_on_table_without_own_term": 12,
+    "queries_with_at_least_one_field_without_direct_label": 74,
+    "queries_with_unlabeled_field_on_mapped_table": 62,
+    "questions_with_empty_column_table_read": 8,
+    "questions_with_named_field_read": 150,
+    "reference_questions": 156,
+    "unique_database_table_field_reads": 225
+  },
+  "field_strata_source_registration_sha256": "be4fc65fbd059d3fe8bb734ffd822f0e036c28e0a0c82d2140b1dd86e41b7901",
+  "four_answer_panel_source_registration_sha256": "0f05fda487f0ce9a9fe0b12cdfa86be121f1db44c0266cb9bc368de8ab8435f0",
+  "independent_validation": {
+    "every_field_set_reproduced": true,
+    "method": "Prepared real reference SQL with sqlite3_prepare_v3 and a fresh immutable read-only connection for each question. Finalized each statement before stepping it.",
+    "model": "GPT-6.2 Astra",
+    "reasoning_effort": "max",
+    "reference_preparations": 1190,
+    "source_database_hashes_verified": 20,
+    "sqlite_version": "3.51.0"
+  },
+  "method": {
+    "all_recorded_reads_match_across_versions": true,
+    "empty_column_table_reads_are_separate": true,
+    "original_sql_result_queries_executed": 0,
+    "query_plans_prepared": 1034,
+    "separate_prepared_statement_per_reference": "A unique harmless comment prevents reusing a prepared plan for repeated reference SQL.",
+    "sqlite_versions": [
+      "3.53.1",
+      "3.51.0"
+    ]
+  },
+  "physical_name_lookup": {
+    "catalog_snapshot_sha256": "b9e6105606905ab8164ef8a0c42ce40890cbb6a76c3e1fcd60fe07242f27c490",
+    "method": "Pinned catalog retrieval with one known physical table name and a fresh scoped context per call. Native name lookup, SQL data access and rendering use the accepted catalogs. Both embedding branches are disabled for the replay.",
+    "model_inference_calls": 0,
+    "raw_and_compiled": {
+      "compiled": {
+        "read_only_catalog_queries": 41,
+        "tables": [
+          {
+            "database": "concert_singer",
+            "fields_exposed": [
+              "Singer_ID",
+              "concert_ID"
+            ],
+            "full_table_seen": true,
+            "known_table": "singer_in_concert"
+          },
+          {
+            "database": "network_1",
+            "fields_exposed": [
+              "friend_id",
+              "student_id"
+            ],
+            "full_table_seen": true,
+            "known_table": "Friend"
+          },
+          {
+            "database": "network_1",
+            "fields_exposed": [
+              "liked_id",
+              "student_id"
+            ],
+            "full_table_seen": true,
+            "known_table": "Likes"
+          },
+          {
+            "database": "pets_1",
+            "fields_exposed": [
+              "PetID",
+              "StuID"
+            ],
+            "full_table_seen": true,
+            "known_table": "Has_Pet"
+          },
+          {
+            "database": "student_transcripts_tracking",
+            "fields_exposed": [
+              "student_course_id",
+              "transcript_id"
+            ],
+            "full_table_seen": true,
+            "known_table": "Transcript_Contents"
+          }
+        ]
+      },
+      "raw": {
+        "read_only_catalog_queries": 41,
+        "tables": [
+          {
+            "database": "concert_singer",
+            "fields_exposed": [
+              "Singer_ID",
+              "concert_ID"
+            ],
+            "full_table_seen": true,
+            "known_table": "singer_in_concert"
+          },
+          {
+            "database": "network_1",
+            "fields_exposed": [
+              "friend_id",
+              "student_id"
+            ],
+            "full_table_seen": true,
+            "known_table": "Friend"
+          },
+          {
+            "database": "network_1",
+            "fields_exposed": [
+              "liked_id",
+              "student_id"
+            ],
+            "full_table_seen": true,
+            "known_table": "Likes"
+          },
+          {
+            "database": "pets_1",
+            "fields_exposed": [
+              "PetID",
+              "StuID"
+            ],
+            "full_table_seen": true,
+            "known_table": "Has_Pet"
+          },
+          {
+            "database": "student_transcripts_tracking",
+            "fields_exposed": [
+              "student_course_id",
+              "transcript_id"
+            ],
+            "full_table_seen": true,
+            "known_table": "Transcript_Contents"
+          }
+        ]
+      }
+    },
+    "replay_sha256": "24b62140b02c5e45d28b6adc5e58438dd2b7a01cb4119dadc2f3d88e7fedce28",
+    "schema": "multispider-native-physical-name-witness-v1",
+    "scope": "The five compiled tables without their own term. This replay supplies the full known table name and verifies the returned physical fields.",
+    "upstream_revision": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7"
+  },
+  "schema": "multispider-reference-field-coverage-v1",
+  "scope": "Two accepted Spanish catalogs with identical physical fields. A direct semantic label is a column attribute attached to its physical field and a term linked to that same table. The SQLite audit records named physical fields for which preparation of a reference query asks read authorization. Counts describe ingredients of the published SQL on these databases.",
+  "source_bindings": {
+    "catalog_acceptance_receipts": {
+      "compiled": "8db074ed9fedd2badb289477231d520fc8fe29499648a4af87e556c25b8eaeae",
+      "raw": "50562e7245c383ba159f0a9c5e3304de3658b4041e1b9620baf4198095904885"
+    },
+    "catalog_projection_sha256": "b9e6105606905ab8164ef8a0c42ce40890cbb6a76c3e1fcd60fe07242f27c490",
+    "frozen_catalog_read_sql_sha256": "73fce0e5c58a6040a29853a55e2ff002f732f6bd20c2b1a4e1a97cf6b7b43ec6",
+    "read_only_reference_script_sha256": "633b062f77855d603d5720214a29af29b34d4723005c7d95e56c6e4be3b3b8ed",
+    "registered_cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+    "registered_reference_sha256": "a3cd86fd553723bdddcae7e1de81ad4b117c7b728b30a53e46924360d41423f1",
+    "sqlite_3_51_0_reads_sha256": "36aba43ad3db28027ab84c609df3bcaac0e7a1d45b680a3371b69865d67fb29c",
+    "sqlite_3_53_1_reads_sha256": "1577f997251c8650dd7d0d6fb6188b2b40c3a38d7d793c98c5ada2062d8c9576"
+  },
+  "spanish": {
+    "deduplicated_field_occurrences_by_query": {
+      "direct_semantic_label": 2218,
+      "mapped_table_no_direct_label": 554,
+      "no_own_table_term": 98
+    },
+    "queries_with_at_least_one_field_on_table_without_own_term": 74,
+    "queries_with_at_least_one_field_without_direct_label": 528,
+    "queries_with_unlabeled_field_on_mapped_table": 454,
+    "questions_with_empty_column_table_read": 60,
+    "questions_with_named_field_read": 994,
+    "reference_questions": 1034,
+    "unique_database_table_field_reads": 331
+  }
+}

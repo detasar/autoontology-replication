@@ -1,0 +1,176 @@
+{
+  "blind_source_review": [
+    {
+      "derived": false,
+      "joint": [
+        {
+          "astra": "unsupported",
+          "n": 8,
+          "terra": "unsupported"
+        }
+      ],
+      "n": 8,
+      "role": "refines"
+    },
+    {
+      "derived": false,
+      "joint": [
+        {
+          "astra": "unsupported",
+          "n": 4,
+          "terra": "unsupported"
+        }
+      ],
+      "n": 4,
+      "role": "supersedes"
+    },
+    {
+      "derived": true,
+      "joint": [
+        {
+          "astra": "supported",
+          "n": 2,
+          "terra": "partial"
+        }
+      ],
+      "n": 2,
+      "role": "supersedes"
+    }
+  ],
+  "directed_structure": {
+    "precedes": {
+      "cycles_components_sizes": [],
+      "edge_count": 0
+    },
+    "refines": {
+      "cycles_components_sizes": [
+        22
+      ],
+      "edge_count": 254
+    },
+    "supersedes": {
+      "cycles_components_sizes": [],
+      "edge_count": 49
+    }
+  },
+  "example": {
+    "both_reviewers": "unsupported",
+    "case": "3749cbcd7d9c8",
+    "direct_packets": [
+      249
+    ],
+    "observed_claim": "A successful check of input 62 is a refinement of a successful check of input 63.",
+    "role": "refines",
+    "source_witness": "The same test log reports independent results for the two inputs. Neither result adds specificity to the other."
+  },
+  "frozen_graph_sha256": "8d0b4ac34780b532e3a5c4a017570c640dada2cf24fcf7b09ac2d2c060b702b6",
+  "graph_inventory": {
+    "coverage": {
+      "edges": 303,
+      "embeddings": {
+        "1hop_pathes": 303,
+        "conversation": 250,
+        "conversation_semantic": 77
+      },
+      "nodes": 77,
+      "physical_turns": 250,
+      "sha256": "8d0b4ac34780b532e3a5c4a017570c640dada2cf24fcf7b09ac2d2c060b702b6"
+    },
+    "coverage_reverified": true,
+    "history": "ama-0141",
+    "instrument": "7a36f467825649ec63f0d7b29e6e5ca22dfbf81df40d18c302b0521f85df2cbb",
+    "model_profile": {
+      "digest": "sha256:107fa291b399e9d4da203f8e797628cd5b71dc2968ec389fef999d664641cc68",
+      "endpoint": "http://127.0.0.1:11434/v1",
+      "family": "gpt-oss",
+      "model": "aobench-gpt-oss:local-pilot",
+      "reasoning_effort": "low"
+    },
+    "node_kinds": [
+      {
+        "count": 72,
+        "kinds": [
+          "fact"
+        ]
+      },
+      {
+        "count": 1,
+        "kinds": [
+          "object"
+        ]
+      },
+      {
+        "count": 1,
+        "kinds": [
+          "request"
+        ]
+      },
+      {
+        "count": 3,
+        "kinds": [
+          "state"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "count": 254,
+        "derived": false,
+        "role": "refines",
+        "type": "semantic"
+      },
+      {
+        "count": 45,
+        "derived": false,
+        "role": "supersedes",
+        "type": "semantic"
+      },
+      {
+        "count": 4,
+        "derived": true,
+        "role": "supersedes",
+        "type": "semantic"
+      }
+    ],
+    "scope": "First completed AMA graph only, prior to answers. Model receipt records one HTTP 500 during relation classification.",
+    "seconds": 3684.8317832090033
+  },
+  "hashes": {
+    "directed-components.json": "4f220741b9af46e416be867f20312bca6d854cce632bdb0a2884964748072b6d",
+    "first-graph-edge-sample.private.json": "423f2007d7cd8abc39185be4eba62792f294f461ce85669176676b39379c1433",
+    "grades-astra.private.json": "a7aa4ea7ef2604c10b4e2bc0e40ba5bf98b997e0cc784f59debccf41c694b87e",
+    "grades-terra.private.json": "b6101a311d621105a1f35562c80b5ed0a134f2cb7edefb27d010e1d85dd2970d",
+    "shortest-refines-cycle.private.json": "c4d93449b940988982c68472ec975927afc67c54f6c4e1bd9a788b1e66486d5d",
+    "structure.json": "1304dbac711bf662db5cb0496b3df33fd8b28a868d5d43f315efc3c49af7d625"
+  },
+  "interpretation": "This probe covers the first graph only. Source support is separate from downstream use and scored effects.",
+  "native_verdict_accepts_unrelated": true,
+  "refinement_cycle": [
+    {
+      "direct_packets": [
+        190,
+        191,
+        249
+      ],
+      "label": "match in case 55"
+    },
+    {
+      "direct_packets": [
+        123,
+        125,
+        190,
+        191
+      ],
+      "label": "match after patch"
+    },
+    {
+      "direct_packets": [
+        123,
+        125,
+        249
+      ],
+      "label": "parse failure in case 78"
+    }
+  ],
+  "scope": "One completed software-memory history. This is a structure and source diagnostic before answering."
+}

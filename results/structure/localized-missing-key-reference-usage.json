@@ -1,0 +1,377 @@
+{
+  "by_language": {
+    "es": {
+      "database_counts": {
+        "course_teach": {
+          "endpoint_census": [
+            {
+              "both_endpoint_tables_named": 6,
+              "direct_equality_queries": 6,
+              "endpoint": [
+                "course_arrange",
+                "Course_ID",
+                "course",
+                "Course_ID"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 12,
+              "direct_equality_queries": 10,
+              "endpoint": [
+                "course_arrange",
+                "Teacher_ID",
+                "teacher",
+                "Teacher_ID"
+              ]
+            }
+          ],
+          "official_queries": 30,
+          "queries_with_at_least_one_lost_endpoint_equality": 10,
+          "scope_parse_errors": 0
+        },
+        "dog_kennels": {
+          "endpoint_census": [
+            {
+              "both_endpoint_tables_named": 14,
+              "direct_equality_queries": 8,
+              "endpoint": [
+                "Treatments",
+                "dog_id",
+                "Dogs",
+                "dog_id"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 16,
+              "direct_equality_queries": 12,
+              "endpoint": [
+                "Treatments",
+                "professional_id",
+                "Professionals",
+                "professional_id"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 6,
+              "direct_equality_queries": 6,
+              "endpoint": [
+                "Treatments",
+                "treatment_type_code",
+                "Treatment_Types",
+                "treatment_type_code"
+              ]
+            }
+          ],
+          "official_queries": 82,
+          "queries_with_at_least_one_lost_endpoint_equality": 24,
+          "scope_parse_errors": 0
+        },
+        "network_1": {
+          "endpoint_census": [
+            {
+              "both_endpoint_tables_named": 22,
+              "direct_equality_queries": 2,
+              "endpoint": [
+                "Friend",
+                "friend_id",
+                "Highschooler",
+                "ID"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 22,
+              "direct_equality_queries": 20,
+              "endpoint": [
+                "Friend",
+                "student_id",
+                "Highschooler",
+                "ID"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 10,
+              "direct_equality_queries": 2,
+              "endpoint": [
+                "Likes",
+                "liked_id",
+                "Highschooler",
+                "ID"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 10,
+              "direct_equality_queries": 8,
+              "endpoint": [
+                "Likes",
+                "student_id",
+                "Highschooler",
+                "ID"
+              ]
+            }
+          ],
+          "official_queries": 56,
+          "queries_with_at_least_one_lost_endpoint_equality": 28,
+          "scope_parse_errors": 0
+        },
+        "world_1": {
+          "endpoint_census": [
+            {
+              "both_endpoint_tables_named": 6,
+              "direct_equality_queries": 6,
+              "endpoint": [
+                "city",
+                "CountryCode",
+                "country",
+                "Code"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 42,
+              "direct_equality_queries": 40,
+              "endpoint": [
+                "countrylanguage",
+                "CountryCode",
+                "country",
+                "Code"
+              ]
+            }
+          ],
+          "official_queries": 120,
+          "queries_with_at_least_one_lost_endpoint_equality": 42,
+          "scope_parse_errors": 0
+        },
+        "wta_1": {
+          "endpoint_census": [
+            {
+              "both_endpoint_tables_named": 4,
+              "direct_equality_queries": 0,
+              "endpoint": [
+                "matches",
+                "loser_id",
+                "players",
+                "player_id"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 4,
+              "direct_equality_queries": 4,
+              "endpoint": [
+                "matches",
+                "winner_id",
+                "players",
+                "player_id"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 6,
+              "direct_equality_queries": 6,
+              "endpoint": [
+                "rankings",
+                "player_id",
+                "players",
+                "player_id"
+              ]
+            }
+          ],
+          "official_queries": 62,
+          "queries_with_at_least_one_lost_endpoint_equality": 10,
+          "scope_parse_errors": 0
+        }
+      },
+      "queries_with_at_least_one_lost_endpoint_equality": 114,
+      "scope_parse_errors": 0,
+      "total_queries_in_five_blocks": 350
+    },
+    "tr": {
+      "database_counts": {
+        "ağ_1": {
+          "endpoint_census": [
+            {
+              "both_endpoint_tables_named": 22,
+              "direct_equality_queries": 2,
+              "endpoint": [
+                "Arkadaş",
+                "arkadaş_no",
+                "Lise_öğrencisi",
+                "no"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 22,
+              "direct_equality_queries": 20,
+              "endpoint": [
+                "Arkadaş",
+                "öğrenci_no",
+                "Lise_öğrencisi",
+                "no"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 10,
+              "direct_equality_queries": 2,
+              "endpoint": [
+                "Beğeniler",
+                "beğeni_no",
+                "Lise_öğrencisi",
+                "no"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 10,
+              "direct_equality_queries": 8,
+              "endpoint": [
+                "Beğeniler",
+                "öğrenci_no",
+                "Lise_öğrencisi",
+                "no"
+              ]
+            }
+          ],
+          "official_queries": 56,
+          "queries_with_at_least_one_lost_endpoint_equality": 28,
+          "scope_parse_errors": 0
+        },
+        "ders_öğret": {
+          "endpoint_census": [
+            {
+              "both_endpoint_tables_named": 6,
+              "direct_equality_queries": 6,
+              "endpoint": [
+                "ders_düzenlemesi",
+                "Ders_No",
+                "ders",
+                "Ders_No"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 12,
+              "direct_equality_queries": 10,
+              "endpoint": [
+                "ders_düzenlemesi",
+                "Öğretmen_No",
+                "öğretmen",
+                "Öğretmen_No"
+              ]
+            }
+          ],
+          "official_queries": 30,
+          "queries_with_at_least_one_lost_endpoint_equality": 10,
+          "scope_parse_errors": 0
+        },
+        "dünya_1": {
+          "endpoint_census": [
+            {
+              "both_endpoint_tables_named": 6,
+              "direct_equality_queries": 6,
+              "endpoint": [
+                "şehir",
+                "ÜlkeKodu",
+                "ülke",
+                "Kod"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 42,
+              "direct_equality_queries": 40,
+              "endpoint": [
+                "ülkedili",
+                "ÜlkeKodu",
+                "ülke",
+                "Kod"
+              ]
+            }
+          ],
+          "official_queries": 120,
+          "queries_with_at_least_one_lost_endpoint_equality": 42,
+          "scope_parse_errors": 0
+        },
+        "ktb_1": {
+          "endpoint_census": [
+            {
+              "both_endpoint_tables_named": 4,
+              "direct_equality_queries": 0,
+              "endpoint": [
+                "maçlar",
+                "kaybeden_no",
+                "oyuncular",
+                "oyuncu_no"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 4,
+              "direct_equality_queries": 4,
+              "endpoint": [
+                "maçlar",
+                "kazanan_no",
+                "oyuncular",
+                "oyuncu_no"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 6,
+              "direct_equality_queries": 6,
+              "endpoint": [
+                "sıralamalar",
+                "oyuncu_no",
+                "oyuncular",
+                "oyuncu_no"
+              ]
+            }
+          ],
+          "official_queries": 62,
+          "queries_with_at_least_one_lost_endpoint_equality": 10,
+          "scope_parse_errors": 0
+        },
+        "köpek_kulübeleri": {
+          "endpoint_census": [
+            {
+              "both_endpoint_tables_named": 14,
+              "direct_equality_queries": 8,
+              "endpoint": [
+                "Tedaviler",
+                "köpek_no",
+                "Köpekler",
+                "köpek_no"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 16,
+              "direct_equality_queries": 12,
+              "endpoint": [
+                "Tedaviler",
+                "profesyonel_no",
+                "Profesyoneller",
+                "profesyonel_no"
+              ]
+            },
+            {
+              "both_endpoint_tables_named": 6,
+              "direct_equality_queries": 6,
+              "endpoint": [
+                "Tedaviler",
+                "tedavi_tipi_kodu",
+                "Tedavi_Türleri",
+                "tedavi_türü_kodu"
+              ]
+            }
+          ],
+          "official_queries": 82,
+          "queries_with_at_least_one_lost_endpoint_equality": 24,
+          "scope_parse_errors": 0
+        }
+      },
+      "queries_with_at_least_one_lost_endpoint_equality": 114,
+      "scope_parse_errors": 0,
+      "total_queries_in_five_blocks": 350
+    }
+  },
+  "lost_declarations_record_sha256": "cd188c88b4471ff6f22e8d37aec18bc2030d5c816ea1a8d28571cd45d560bc37",
+  "positions_with_direct_lost_endpoint_equality_in_both_editions": 114,
+  "reference_source_sha256": {
+    "es": "53e0c45e398be0f6120b32f7b7781b01acc2e062494b976780f340035d35e640",
+    "tr": "ef2f35958e6fda764ae14cc9dd7032ff94b0945b82e6f38fb88880625ede8329"
+  },
+  "same_positions_for_this_direct_equality_indicator": true,
+  "scope": "Published reference SQL in the five source blocks with missing Turkish foreign-key declarations. Match direct column equalities within a common SQL scope after physical table and alias resolution. Does not count indirect, correlated, or otherwise unbound uses.",
+  "sqlglot_version": "30.17.0"
+}

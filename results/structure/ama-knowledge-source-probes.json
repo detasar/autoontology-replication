@@ -1,0 +1,46 @@
+{
+  "both_supported_after_sources_of_endpoints": 5,
+  "both_supported_direct": 3,
+  "examples": [
+    {
+      "both_supported_with_supplement": "supported",
+      "case": "69a981780e8e1",
+      "description": "The graph linked serialization of a query to the module that implements it. The edge cited imports and narrative. An endpoint packet showed the module receiving the query object for serialization.",
+      "direct_packets": [
+        0
+      ],
+      "endpoint_packets": [
+        1
+      ],
+      "role": "built_with"
+    },
+    {
+      "both_supported_with_supplement": "partial",
+      "case": "d1d99ae361132",
+      "description": "The graph linked deserialization itself to malformed model instances. The trace shows serialization, recovery of the query, reassignment and subsequent evaluation. It does not isolate the individual step responsible.",
+      "direct_packets": [
+        1,
+        5
+      ],
+      "endpoint_packets": [],
+      "role": "causes"
+    }
+  ],
+  "hashes": {
+    "grades-astra.private.json": "4a0c228fab4c110b8e23233360b0a7a95a3c79b101a523d5dce0c8bcba81de55",
+    "grades-terra.private.json": "865a5c9c7a185614b0ccd0105614b0eb3680073cee8762510172e45ab28141a8",
+    "knowledge-edge-sample.private.json": "cbd548ee3ad419a3d52de4a44361681977cd54d9cf2c5edf39f3cfa6da6d0816"
+  },
+  "reviewers": [
+    "GPT-6.2 Astra",
+    "GPT-6.1 Terra"
+  ],
+  "role_counts": {
+    "about": 2,
+    "built_with": 1,
+    "causes": 1,
+    "uses": 2
+  },
+  "scope": "Third graph, stratified examples from 28 native knowledge edges after the first observed structure check. No aggregate prevalence or downstream outcome inference.",
+  "structure_fingerprint_proof_sha256": "a1a32324e6a6a534d73f7b3cfabd5bd0df3ba1113d5ea9abbdd5f93b424eb466"
+}

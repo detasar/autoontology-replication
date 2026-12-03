@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/NVIDIA/auto-ontology-eval/pull/42",
+  "source_type": "NVIDIA pull request report, recorded 2026-12-03",
+  "benchmark": "BIRD Dev",
+  "assigned": 1534,
+  "scorable": 1533,
+  "schema_only_correct": 1079,
+  "ontology_workflow_correct": 1172,
+  "ontology_workflow_with_question_specific_examples": 1534,
+  "ontology_workflow_with_value_hints": 1401
+}

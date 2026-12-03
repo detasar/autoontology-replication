@@ -1,0 +1,49 @@
+{
+  "ama": {
+    "histories": 23,
+    "histories_with_no_subject_links": 7,
+    "leave_one_history_out_range": [
+      -0.3884214,
+      -0.2150557
+    ],
+    "negative_change_and_no_subject_links": 1,
+    "pooled_statement_subject_coverage": {
+      "statements": 913,
+      "statements_with_subject": 190
+    },
+    "positive_change_and_no_subject_links": 2,
+    "sources_sha256": {
+      "accepted_graph_manifest": "3f41f79dccebf77baa86d1c619db27ca6c8623160045ba43c8fd2e542cf1835e",
+      "projection": "c51b4ee8396b69afc8558661031eac2577d0bd4bcc0cde62ba693972bf5fd7a3",
+      "public_ledger": "acdce1d419cedf3a39a55b043af37786ce27ba3807e4116f04cf546953e07fab"
+    },
+    "spearman_rho_with_ties": -0.2967264
+  },
+  "beam": {
+    "histories": 20,
+    "histories_with_no_subject_links": 0,
+    "leave_one_history_out_range": [
+      -0.3589294,
+      -0.1825362
+    ],
+    "negative_change_and_no_subject_links": 0,
+    "pooled_statement_subject_coverage": {
+      "statements": 8004,
+      "statements_with_subject": 7351
+    },
+    "positive_change_and_no_subject_links": 0,
+    "sources_sha256": {
+      "accepted_graph_manifest": "92cc4c6d3e4201a8a6deaf6be7d9e8f98ffd2c01037b3e5073db18549c7deb1f",
+      "private_question_ledger": "3e184720291f7a89eb5d2f23605f21a1e24360b8aeb5e5dacff3275102c67849",
+      "private_sealed_score": "7fabf525ed806fdcce59d435ab80bb420d3e269035d810342cbe90b5ee3cbc98",
+      "projection": "1351cca91fa83ee255128e5b157eab90d3e10c7eba518146cf3b3177c1ec3bfb",
+      "public_aggregate": "b183693f504ed5f4031d5fa2f8db654122ea2f269e3de1f195733064c8ae2836"
+    },
+    "spearman_rho_with_ties": -0.2579917
+  },
+  "ranges": "Recompute after dropping each history one at a time. This is a sensitivity range, not a confidence interval.",
+  "scope": "Exploratory history-level association within each observed fixed-reader benchmark. One unit per history. No causal inference or prediction.",
+  "ties": "Average ranks for tied x or y values. BEAM score differences rounded to 12 decimal places before assigning ranks.",
+  "x": "Share of all stored statements in that history with at least one outgoing native knowledge edge labeled about.",
+  "y": "Mean paired score change over all assigned questions in each included history, using the benchmark's completed adjudication."
+}

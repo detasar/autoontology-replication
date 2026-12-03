@@ -1,0 +1,111 @@
+{
+  "description": "Source capacity replay on three previously audited BEAM questions",
+  "design": "Retain every selected packet except for complete original turns explicitly removed. Add the previously documented missing packet from the paired condition. Keep every other individually documented witness in the base context. Enumerate removal sets by cardinality and use the smallest source-turn index order to choose a representative feasible allocation.",
+  "limits": {
+    "original_turns": 12,
+    "rendered_characters": 16000
+  },
+  "observations": [
+    {
+      "case": "gain-03",
+      "base_context": "vector",
+      "added_packet": 39,
+      "added_packet_role_in_question": "Dated first-person account of the lunch",
+      "protected_witness_packets": [
+        40,
+        184,
+        186
+      ],
+      "observed": {
+        "original_turns": 9,
+        "rendered_characters": 13002
+      },
+      "add_only": {
+        "original_turns": 10,
+        "rendered_characters": 13259
+      },
+      "minimum_original_turns_removed": 0,
+      "valid_minimal_allocations": 1,
+      "deterministic_example": {
+        "removed_source_turns": [],
+        "original_turns": 10,
+        "rendered_characters": 13259
+      },
+      "original_vector_candidate_packets": 12,
+      "original_vector_packets_admitted": 12
+    },
+    {
+      "case": "loss-03",
+      "base_context": "graph_plus_vector",
+      "added_packet": 243,
+      "added_packet_role_in_question": "User’s own probability calculation",
+      "protected_witness_packets": [
+        54,
+        90,
+        134
+      ],
+      "observed": {
+        "original_turns": 11,
+        "rendered_characters": 15624
+      },
+      "add_only": {
+        "original_turns": 12,
+        "rendered_characters": 16454
+      },
+      "minimum_original_turns_removed": 1,
+      "valid_minimal_allocations": 8,
+      "deterministic_example": {
+        "removed_source_turns": [
+          71
+        ],
+        "original_turns": 11,
+        "rendered_characters": 14946
+      }
+    },
+    {
+      "case": "loss-05",
+      "base_context": "graph_plus_vector",
+      "added_packet": 275,
+      "added_packet_role_in_question": "Earlier first-person account of successful repair",
+      "protected_witness_packets": [
+        199,
+        294,
+        361
+      ],
+      "observed": {
+        "original_turns": 12,
+        "rendered_characters": 15176
+      },
+      "add_only": {
+        "original_turns": 13,
+        "rendered_characters": 16673
+      },
+      "minimum_original_turns_removed": 1,
+      "valid_minimal_allocations": 8,
+      "deterministic_example": {
+        "removed_source_turns": [
+          6
+        ],
+        "original_turns": 12,
+        "rendered_characters": 15481
+      }
+    }
+  ],
+  "provenance": {
+    "frozen_packet_verification_sha256": "951125e5aecdee97743f51f2a79896f9dad1e50b7a0441b1af4a32430ecd1191",
+    "case_panel_sha256": "248bfc882489bb1e8d8e60fc44f86881259abf42b2cef5fae5ab8cb2f273c340",
+    "historical_sources": {
+      "raw": {
+        "run_manifest_sha256": "c3e78767bfc973932977c373b1e8d90ae0f492a04d55ed2e7f7fca1a8e7c96a0",
+        "predictions_sha256": "b95f60d4bb5b7fc602a35df0c1f4f6594934d17b6546deaa6d6b8fb56dd3102f",
+        "predictions_bytes": 495003
+      },
+      "ontology": {
+        "run_manifest_sha256": "38df1c4aced48e0853a5ec8f1a08c4ad87db38c41a2ae2549680e6aa127e1513",
+        "predictions_sha256": "3ea350b661ed5799c155a4122b80b7938085dea719821cadd9a7a7b750ff33a9",
+        "predictions_bytes": 496947
+      }
+    }
+  },
+  "scope": "Post hoc exact packing feasibility on the known saved packets. It does not estimate a retrieval policy effect, use new inference or alter any grade."
+}

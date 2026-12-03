@@ -1,0 +1,396 @@
+{
+  "aggregate": {
+    "paired_question_counts": {
+      "adds_only_assistant_turns": 27,
+      "adds_user_source_turns": 356,
+      "equal_user_source_turns": 40,
+      "fewer_user_source_turns": 4,
+      "graph_has_no_user_source_turns": 18,
+      "more_user_source_turns": 344,
+      "raw_has_no_user_source_turns": 150,
+      "removes_user_source_turns": 50
+    },
+    "questions": 388,
+    "role_appearances_by_bucket": {
+      "added": {
+        "assistant": 447,
+        "user": 1094
+      },
+      "graph": {
+        "assistant": 2459,
+        "user": 1699
+      },
+      "raw": {
+        "assistant": 2625,
+        "user": 669
+      },
+      "removed": {
+        "assistant": 613,
+        "user": 64
+      },
+      "shared": {
+        "assistant": 2012,
+        "user": 605
+      }
+    }
+  },
+  "by_ability": {
+    "abstention": {
+      "paired_question_counts": {
+        "adds_user_source_turns": 36,
+        "equal_user_source_turns": 1,
+        "more_user_source_turns": 36,
+        "raw_has_no_user_source_turns": 7,
+        "removes_user_source_turns": 1
+      },
+      "questions": 37,
+      "role_appearances_by_bucket": {
+        "added": {
+          "assistant": 24,
+          "user": 111
+        },
+        "graph": {
+          "assistant": 200,
+          "user": 178
+        },
+        "raw": {
+          "assistant": 221,
+          "user": 68
+        },
+        "removed": {
+          "assistant": 45,
+          "user": 1
+        },
+        "shared": {
+          "assistant": 176,
+          "user": 67
+        }
+      }
+    },
+    "contradiction_resolution": {
+      "paired_question_counts": {
+        "adds_user_source_turns": 38,
+        "equal_user_source_turns": 1,
+        "fewer_user_source_turns": 1,
+        "more_user_source_turns": 37,
+        "raw_has_no_user_source_turns": 1,
+        "removes_user_source_turns": 6
+      },
+      "questions": 39,
+      "role_appearances_by_bucket": {
+        "added": {
+          "assistant": 15,
+          "user": 117
+        },
+        "graph": {
+          "assistant": 213,
+          "user": 230
+        },
+        "raw": {
+          "assistant": 233,
+          "user": 122
+        },
+        "removed": {
+          "assistant": 35,
+          "user": 9
+        },
+        "shared": {
+          "assistant": 198,
+          "user": 113
+        }
+      }
+    },
+    "event_ordering": {
+      "paired_question_counts": {
+        "adds_only_assistant_turns": 3,
+        "adds_user_source_turns": 35,
+        "equal_user_source_turns": 4,
+        "graph_has_no_user_source_turns": 3,
+        "more_user_source_turns": 34,
+        "raw_has_no_user_source_turns": 19,
+        "removes_user_source_turns": 8
+      },
+      "questions": 38,
+      "role_appearances_by_bucket": {
+        "added": {
+          "assistant": 78,
+          "user": 112
+        },
+        "graph": {
+          "assistant": 264,
+          "user": 144
+        },
+        "raw": {
+          "assistant": 273,
+          "user": 42
+        },
+        "removed": {
+          "assistant": 87,
+          "user": 10
+        },
+        "shared": {
+          "assistant": 186,
+          "user": 32
+        }
+      }
+    },
+    "information_extraction": {
+      "paired_question_counts": {
+        "adds_only_assistant_turns": 5,
+        "adds_user_source_turns": 33,
+        "equal_user_source_turns": 7,
+        "graph_has_no_user_source_turns": 4,
+        "more_user_source_turns": 31,
+        "raw_has_no_user_source_turns": 12,
+        "removes_user_source_turns": 4
+      },
+      "questions": 38,
+      "role_appearances_by_bucket": {
+        "added": {
+          "assistant": 54,
+          "user": 87
+        },
+        "graph": {
+          "assistant": 235,
+          "user": 146
+        },
+        "raw": {
+          "assistant": 237,
+          "user": 65
+        },
+        "removed": {
+          "assistant": 56,
+          "user": 6
+        },
+        "shared": {
+          "assistant": 181,
+          "user": 59
+        }
+      }
+    },
+    "instruction_following": {
+      "paired_question_counts": {
+        "adds_only_assistant_turns": 4,
+        "adds_user_source_turns": 34,
+        "equal_user_source_turns": 4,
+        "fewer_user_source_turns": 1,
+        "graph_has_no_user_source_turns": 2,
+        "more_user_source_turns": 33,
+        "raw_has_no_user_source_turns": 21,
+        "removes_user_source_turns": 5
+      },
+      "questions": 38,
+      "role_appearances_by_bucket": {
+        "added": {
+          "assistant": 62,
+          "user": 98
+        },
+        "graph": {
+          "assistant": 267,
+          "user": 135
+        },
+        "raw": {
+          "assistant": 272,
+          "user": 42
+        },
+        "removed": {
+          "assistant": 67,
+          "user": 5
+        },
+        "shared": {
+          "assistant": 205,
+          "user": 37
+        }
+      }
+    },
+    "knowledge_update": {
+      "paired_question_counts": {
+        "adds_only_assistant_turns": 1,
+        "adds_user_source_turns": 37,
+        "equal_user_source_turns": 2,
+        "more_user_source_turns": 37,
+        "raw_has_no_user_source_turns": 11,
+        "removes_user_source_turns": 1
+      },
+      "questions": 39,
+      "role_appearances_by_bucket": {
+        "added": {
+          "assistant": 19,
+          "user": 106
+        },
+        "graph": {
+          "assistant": 233,
+          "user": 180
+        },
+        "raw": {
+          "assistant": 243,
+          "user": 75
+        },
+        "removed": {
+          "assistant": 29,
+          "user": 1
+        },
+        "shared": {
+          "assistant": 214,
+          "user": 74
+        }
+      }
+    },
+    "multi_session_reasoning": {
+      "paired_question_counts": {
+        "adds_only_assistant_turns": 2,
+        "adds_user_source_turns": 38,
+        "equal_user_source_turns": 4,
+        "graph_has_no_user_source_turns": 1,
+        "more_user_source_turns": 36,
+        "raw_has_no_user_source_turns": 17,
+        "removes_user_source_turns": 5
+      },
+      "questions": 40,
+      "role_appearances_by_bucket": {
+        "added": {
+          "assistant": 50,
+          "user": 120
+        },
+        "graph": {
+          "assistant": 273,
+          "user": 186
+        },
+        "raw": {
+          "assistant": 294,
+          "user": 72
+        },
+        "removed": {
+          "assistant": 71,
+          "user": 6
+        },
+        "shared": {
+          "assistant": 223,
+          "user": 66
+        }
+      }
+    },
+    "preference_following": {
+      "paired_question_counts": {
+        "adds_only_assistant_turns": 11,
+        "adds_user_source_turns": 29,
+        "equal_user_source_turns": 11,
+        "fewer_user_source_turns": 2,
+        "graph_has_no_user_source_turns": 8,
+        "more_user_source_turns": 27,
+        "raw_has_no_user_source_turns": 29,
+        "removes_user_source_turns": 5
+      },
+      "questions": 40,
+      "role_appearances_by_bucket": {
+        "added": {
+          "assistant": 77,
+          "user": 74
+        },
+        "graph": {
+          "assistant": 290,
+          "user": 109
+        },
+        "raw": {
+          "assistant": 298,
+          "user": 41
+        },
+        "removed": {
+          "assistant": 85,
+          "user": 6
+        },
+        "shared": {
+          "assistant": 213,
+          "user": 35
+        }
+      }
+    },
+    "summarization": {
+      "paired_question_counts": {
+        "adds_only_assistant_turns": 1,
+        "adds_user_source_turns": 38,
+        "equal_user_source_turns": 3,
+        "more_user_source_turns": 36,
+        "raw_has_no_user_source_turns": 21,
+        "removes_user_source_turns": 10
+      },
+      "questions": 39,
+      "role_appearances_by_bucket": {
+        "added": {
+          "assistant": 39,
+          "user": 138
+        },
+        "graph": {
+          "assistant": 246,
+          "user": 192
+        },
+        "raw": {
+          "assistant": 294,
+          "user": 68
+        },
+        "removed": {
+          "assistant": 87,
+          "user": 14
+        },
+        "shared": {
+          "assistant": 207,
+          "user": 54
+        }
+      }
+    },
+    "temporal_reasoning": {
+      "paired_question_counts": {
+        "adds_user_source_turns": 38,
+        "equal_user_source_turns": 3,
+        "more_user_source_turns": 37,
+        "raw_has_no_user_source_turns": 12,
+        "removes_user_source_turns": 5
+      },
+      "questions": 40,
+      "role_appearances_by_bucket": {
+        "added": {
+          "assistant": 29,
+          "user": 131
+        },
+        "graph": {
+          "assistant": 238,
+          "user": 199
+        },
+        "raw": {
+          "assistant": 260,
+          "user": 74
+        },
+        "removed": {
+          "assistant": 51,
+          "user": 6
+        },
+        "shared": {
+          "assistant": 209,
+          "user": 68
+        }
+      }
+    }
+  },
+  "cohort": "frozen BEAM 100K cohort of 20 histories",
+  "interpretation": "Role labels measure what reaches the reader. They do not establish relevance or answer correctness.",
+  "schema_version": 1,
+  "scope": "388 assigned questions with a successful answer in both arms",
+  "source_unit": "Distinct original turn within one question. A turn can appear for multiple questions.",
+  "sources": {
+    "a-ontology": {
+      "predictions_bytes": 496947,
+      "predictions_sha256": "3ea350b661ed5799c155a4122b80b7938085dea719821cadd9a7a7b750ff33a9",
+      "run_manifest_sha256": "38df1c4aced48e0853a5ec8f1a08c4ad87db38c41a2ae2549680e6aa127e1513"
+    },
+    "a-raw": {
+      "predictions_bytes": 495003,
+      "predictions_sha256": "b95f60d4bb5b7fc602a35df0c1f4f6594934d17b6546deaa6d6b8fb56dd3102f",
+      "run_manifest_sha256": "c3e78767bfc973932977c373b1e8d90ae0f492a04d55ed2e7f7fca1a8e7c96a0"
+    },
+    "build": {
+      "predictions_bytes": 876288,
+      "predictions_sha256": "1d24d65c98aa83a94684ac56308df3dba487e8e9d87672e48bcf71244d0e437c",
+      "run_manifest_sha256": "92cc4c6d3e4201a8a6deaf6be7d9e8f98ffd2c01037b3e5073db18549c7deb1f"
+    }
+  }
+}

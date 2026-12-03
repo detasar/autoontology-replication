@@ -1,0 +1,21 @@
+{
+  "assigned_history_cohort": 276,
+  "binding": {
+    "accepted_answers_sha256": "416a78b1fa407046230e5a2fe70e96af68d1880eb3501e242f56dea06dcdc69a",
+    "gold_sha256": "d45bd3d94989a44246abd4060768dc46d63c188b37546b7b71eca3eb1a6f64a6",
+    "scorer_sha256": "66063c76d78092deede2077f979f136bbbe78d6cc7d11dcd83cb9e6c3f14009f"
+  },
+  "blank_predictions": {
+    "graph": 1,
+    "vector": 3
+  },
+  "delta_on_0_to_1_scale": 0.0012070632307507048,
+  "interpretation": "Supplemental lexical score on returned predictions. This score measures token overlap.",
+  "means_on_0_to_1_scale": {
+    "graph": 0.14129178140086668,
+    "vector": 0.14008471817011597
+  },
+  "metric": "Unicode-token lexical F1 from the pinned scorer, using lowercased Unicode word counts and multiset overlap",
+  "n": 230,
+  "population": "The same 230 prediction records with status ok in each arm, including empty predictions as zero"
+}

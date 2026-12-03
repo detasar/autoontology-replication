@@ -1,0 +1,668 @@
+{
+  "assigned": 1034,
+  "bindings": {
+    "reference_probe_sha256": "7b963e54bdffc6619e8351956df0121715c72c4b5b507302af2cadb512d4079f",
+    "registered_sqlite_records_sha256": "702e6f56a52c89dbbcb662fcdda4e344e4a439dd49fbb812cc6e3a34f2b55111",
+    "system_sqlite_records_sha256": "8f063c0ff1075f81db1687ae59b3380ec941f5b9bbfb7660aa1fa52a6362a713"
+  },
+  "by_database": {
+    "araba_1": {
+      "database_sha256": "cd84c45e0101bcd0eccc1acaddb9ebe6be2896499c647bc6f1e7e43c8b965e16",
+      "query_counts": {
+        "assigned": 92,
+        "localized_column_only": 40,
+        "localized_table_and_column": 36,
+        "localized_table_only": 4,
+        "named_fields": 88,
+        "neither": 12,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 80,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 80
+      },
+      "used_named_coordinates": 23,
+      "used_tables": 6
+    },
+    "ağ_1": {
+      "database_sha256": "c1249bafd587d5aac5629009c82b05094ef1137aceb064fb11d7593cb532f4a3",
+      "query_counts": {
+        "assigned": 56,
+        "localized_column_only": 0,
+        "localized_table_and_column": 51,
+        "localized_table_only": 5,
+        "named_fields": 54,
+        "neither": 0,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 56,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 56
+      },
+      "used_named_coordinates": 7,
+      "used_tables": 3
+    },
+    "cre_Doküman_Şablon_İşletme": {
+      "database_sha256": "eeed761822796bb66d85470e30132f57c9ddd9dccf69cbd15143f68dd7cf125e",
+      "query_counts": {
+        "assigned": 84,
+        "localized_column_only": 12,
+        "localized_table_and_column": 66,
+        "localized_table_only": 4,
+        "named_fields": 78,
+        "neither": 2,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 82,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 82
+      },
+      "used_named_coordinates": 13,
+      "used_tables": 4
+    },
+    "ders_öğret": {
+      "database_sha256": "3c9866fab80072b3d25c0608cabcb18cac27afe6987f803a32cbeb2eb0dd3ca2",
+      "query_counts": {
+        "assigned": 30,
+        "localized_column_only": 0,
+        "localized_table_and_column": 22,
+        "localized_table_only": 8,
+        "named_fields": 28,
+        "neither": 0,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 30,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 30
+      },
+      "used_named_coordinates": 8,
+      "used_tables": 3
+    },
+    "dünya_1": {
+      "database_sha256": "59f058013535690e4d5f8313ef3f1c23025f0026d03efe3a791575257c20897e",
+      "query_counts": {
+        "assigned": 120,
+        "localized_column_only": 0,
+        "localized_table_and_column": 116,
+        "localized_table_only": 4,
+        "named_fields": 120,
+        "neither": 0,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 120,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 120
+      },
+      "used_named_coordinates": 23,
+      "used_tables": 3
+    },
+    "eleman_işe_alım_değerlendirme": {
+      "database_sha256": "09cc1e48c70b089db0b992c7241fcbb1b9ec4461b8423976a8e95b46ccd57074",
+      "query_counts": {
+        "assigned": 38,
+        "localized_column_only": 6,
+        "localized_table_and_column": 18,
+        "localized_table_only": 12,
+        "named_fields": 36,
+        "neither": 2,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 36,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 36
+      },
+      "used_named_coordinates": 16,
+      "used_tables": 4
+    },
+    "evcil_hayvanlar_1": {
+      "database_sha256": "ae22eb93717e20c153db2365bd0332af92f009159d1f7f5fcde177b2a095d2d0",
+      "query_counts": {
+        "assigned": 42,
+        "localized_column_only": 16,
+        "localized_table_and_column": 26,
+        "localized_table_only": 0,
+        "named_fields": 42,
+        "neither": 0,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 42,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 42
+      },
+      "used_named_coordinates": 12,
+      "used_tables": 3
+    },
+    "gayrimenkuller": {
+      "database_sha256": "ff526a52151aef46ae4bca05f0a4470d529a052ccf0dbb857265389dbbe6855d",
+      "query_counts": {
+        "assigned": 4,
+        "localized_column_only": 0,
+        "localized_table_and_column": 3,
+        "localized_table_only": 1,
+        "named_fields": 3,
+        "neither": 0,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 4,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 4
+      },
+      "used_named_coordinates": 8,
+      "used_tables": 4
+    },
+    "konser_şarkıcı": {
+      "database_sha256": "06eb0e77d2d6721423cdaa898a714f3dd852d13f394087665e79cfa34dece072",
+      "query_counts": {
+        "assigned": 45,
+        "localized_column_only": 10,
+        "localized_table_and_column": 19,
+        "localized_table_only": 4,
+        "named_fields": 43,
+        "neither": 12,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 33,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 33
+      },
+      "used_named_coordinates": 18,
+      "used_tables": 4
+    },
+    "ktb_1": {
+      "database_sha256": "e0361e930180fe86811e5e984bff967602d2a8b6e666583bb7ac86a82eb600c8",
+      "query_counts": {
+        "assigned": 62,
+        "localized_column_only": 16,
+        "localized_table_and_column": 32,
+        "localized_table_only": 10,
+        "named_fields": 58,
+        "neither": 4,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 58,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 58
+      },
+      "used_named_coordinates": 23,
+      "used_tables": 3
+    },
+    "köpek_kulübeleri": {
+      "database_sha256": "2dddb2cf4ca0479002517f8a1d00ab4281349196734432ac4fa5f556aaa330e9",
+      "query_counts": {
+        "assigned": 82,
+        "localized_column_only": 8,
+        "localized_table_and_column": 36,
+        "localized_table_only": 12,
+        "named_fields": 82,
+        "neither": 26,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 56,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 56
+      },
+      "used_named_coordinates": 37,
+      "used_tables": 7
+    },
+    "muharebe_ölüm": {
+      "database_sha256": "e4db1950e72b782ff3e77d6d077a6e70cd0cab455d4afd6a8b6373089072c5bf",
+      "query_counts": {
+        "assigned": 16,
+        "localized_column_only": 5,
+        "localized_table_and_column": 5,
+        "localized_table_only": 1,
+        "named_fields": 16,
+        "neither": 5,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 11,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 11
+      },
+      "used_named_coordinates": 17,
+      "used_tables": 3
+    },
+    "müze_ziyareti": {
+      "database_sha256": "9b4acf8e37cd540b9d7e163efa1a4088696ea3ab7b1d237c2fb58004d164c9f3",
+      "query_counts": {
+        "assigned": 18,
+        "localized_column_only": 1,
+        "localized_table_and_column": 17,
+        "localized_table_only": 0,
+        "named_fields": 18,
+        "neither": 0,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 18,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 18
+      },
+      "used_named_coordinates": 12,
+      "used_tables": 3
+    },
+    "orkestra": {
+      "database_sha256": "6403812ff6aace1a2751ffde0c2a03ad0811cde73a06ae8a73aa7fb7242693c0",
+      "query_counts": {
+        "assigned": 40,
+        "localized_column_only": 16,
+        "localized_table_and_column": 16,
+        "localized_table_only": 6,
+        "named_fields": 38,
+        "neither": 2,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 38,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 38
+      },
+      "used_named_coordinates": 15,
+      "used_tables": 4
+    },
+    "poker_oyuncusu": {
+      "database_sha256": "72d1c7a5646c03179f7dec37515a50ddb17277bb5a1a9f10ee4f20494d0c81ee",
+      "query_counts": {
+        "assigned": 40,
+        "localized_column_only": 10,
+        "localized_table_and_column": 18,
+        "localized_table_only": 10,
+        "named_fields": 38,
+        "neither": 2,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 38,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 38
+      },
+      "used_named_coordinates": 10,
+      "used_tables": 2
+    },
+    "seçmen_1": {
+      "database_sha256": "daecbd4fb78cf919363f4e35280e7db6c45710848ee54fb352d1fbeea0ae4baf",
+      "query_counts": {
+        "assigned": 15,
+        "localized_column_only": 9,
+        "localized_table_and_column": 0,
+        "localized_table_only": 0,
+        "named_fields": 14,
+        "neither": 6,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 9,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 9
+      },
+      "used_named_coordinates": 9,
+      "used_tables": 3
+    },
+    "tvprogramı": {
+      "database_sha256": "3e4a8ca324560bab6d07f50dc27a839ceaf33a50f6d086ccccb7cfcb65d4d3fa",
+      "query_counts": {
+        "assigned": 62,
+        "localized_column_only": 10,
+        "localized_table_and_column": 44,
+        "localized_table_only": 8,
+        "named_fields": 62,
+        "neither": 0,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 62,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 62
+      },
+      "used_named_coordinates": 20,
+      "used_tables": 3
+    },
+    "uçuş_2": {
+      "database_sha256": "48074c278f0888cc60ba1ccfde796040d8eb9cbbbba2c0794882478adcd3f200",
+      "query_counts": {
+        "assigned": 80,
+        "localized_column_only": 0,
+        "localized_table_and_column": 66,
+        "localized_table_only": 14,
+        "named_fields": 74,
+        "neither": 0,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 80,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 80
+      },
+      "used_named_coordinates": 12,
+      "used_tables": 3
+    },
+    "öğrenci_transkript_takip": {
+      "database_sha256": "6889f071a6553b88b7aa726e2fb052392cf1664dbbfcffc3376ca81849c4ec67",
+      "query_counts": {
+        "assigned": 78,
+        "localized_column_only": 14,
+        "localized_table_and_column": 34,
+        "localized_table_only": 18,
+        "named_fields": 74,
+        "neither": 12,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 66,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 66
+      },
+      "used_named_coordinates": 40,
+      "used_tables": 11
+    },
+    "şarkıcı": {
+      "database_sha256": "77e50b02b1087fd95605a2910ecf777b891d42235c812b5324f4e1d888891185",
+      "query_counts": {
+        "assigned": 30,
+        "localized_column_only": 0,
+        "localized_table_and_column": 28,
+        "localized_table_only": 2,
+        "named_fields": 28,
+        "neither": 0,
+        "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+        "ref_with_isolated_nonmatching_address_remove_turkish_letters": 30,
+        "ref_with_isolated_nonmatching_address_unicode_uppercase": 30
+      },
+      "used_named_coordinates": 8,
+      "used_tables": 2
+    }
+  },
+  "cohort_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+  "double_quoted_projection": {
+    "bindings": {
+      "confirmed_turkish_reference_example_sha256": "42778d95d9375134f9a0d754bc5ec44c74cd93c1bf5cfa883bcb941ce84ccc66",
+      "cross_edition_reference_prepare_sha256": "0bb22e4ade99e4c1a326dfce72d2d05bb30168bf79ad11ce0a9cfaa72b8de9d5",
+      "physical_projection_replay_sha256": "9c5cfefa468d6c9719544a277def48d87a1eaa73e59b00ef9745895ba3978f8f",
+      "physical_replay_program_sha256": "1a8e464f3ef42d521aeb1ed6d7620b1efad0c3865f01998e57aee4afadce83ef",
+      "scanner_sha256": "6fc0763536f8755631f9913bbdbfd3ebe1f2c801563a650398d93ae0ad731ae1",
+      "turkish_reference_prepare_sha256": "9b34dc89d00d7b5c759b094fdc5ae804c54555ce629733bc3dd6ea042bc56e7d"
+    },
+    "by_database_column_count": {
+      "araba_1": 13,
+      "ağ_1": 5,
+      "cre_Doküman_Şablon_İşletme": 12,
+      "ders_öğret": 4,
+      "dünya_1": 18,
+      "eleman_işe_alım_değerlendirme": 8,
+      "evcil_hayvanlar_1": 6,
+      "gayrimenkuller": 8,
+      "konser_şarkıcı": 7,
+      "ktb_1": 11,
+      "köpek_kulübeleri": 12,
+      "muharebe_ölüm": 6,
+      "müze_ziyareti": 9,
+      "orkestra": 9,
+      "poker_oyuncusu": 6,
+      "seçmen_1": 4,
+      "tvprogramı": 13,
+      "uçuş_2": 9,
+      "öğrenci_transkript_takip": 22,
+      "şarkıcı": 7
+    },
+    "cohort_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+    "database_count": 20,
+    "immutable_sources_verified": true,
+    "independent_validation": {
+      "all_16_cells_match": true,
+      "immutable_sources_verified_before_and_after": true,
+      "matrix_receipt_sha256": "f111713bc7c8791453640b34cd927ce4b9698de9edafc07a66ce81a2efec0628",
+      "model": "GPT-6.2 Astra via existing Codex subscription",
+      "reference_preparation_receipt_sha256": "54e30d6476a854ff49e3defe28cb2a09f5da85342758c62fcc40976c42363686",
+      "reference_prepares_each_setting": 1034,
+      "route": "Native Apple SQLite C interface. Inspect column origin, EXPLAIN opcode, enabled and disabled settings, then compare the witness result sets.",
+      "sqlite_version": "3.51.0",
+      "turkish_reference_counts_match": true
+    },
+    "isolated_identifier_source_sha256": "702e6f56a52c89dbbcb662fcdda4e344e4a439dd49fbb812cc6e3a34f2b55111",
+    "method": "Prepare simple SELECT projections without applying SQLite result queries in the 3,024-candidate matrix. Read authorization identifies the physical column and EXPLAIN bytecode identifies a string literal. Execute both witness projections on the same frozen source.",
+    "native_dqs_dml": true,
+    "outcomes": [
+      {
+        "column_form": "qualified",
+        "connection": "dqs_dml_disabled",
+        "counts": {
+          "same_physical_column": 189
+        },
+        "transformation": "ascii_uppercase_only"
+      },
+      {
+        "column_form": "qualified",
+        "connection": "dqs_dml_disabled",
+        "counts": {
+          "same_physical_column": 189
+        },
+        "transformation": "original"
+      },
+      {
+        "column_form": "qualified",
+        "connection": "dqs_dml_disabled",
+        "counts": {
+          "unresolved_column": 189
+        },
+        "transformation": "replace_turkish_letters"
+      },
+      {
+        "column_form": "qualified",
+        "connection": "dqs_dml_disabled",
+        "counts": {
+          "same_physical_column": 7,
+          "unresolved_column": 182
+        },
+        "transformation": "unicode_uppercase"
+      },
+      {
+        "column_form": "unqualified",
+        "connection": "dqs_dml_disabled",
+        "counts": {
+          "same_physical_column": 189
+        },
+        "transformation": "ascii_uppercase_only"
+      },
+      {
+        "column_form": "unqualified",
+        "connection": "dqs_dml_disabled",
+        "counts": {
+          "same_physical_column": 189
+        },
+        "transformation": "original"
+      },
+      {
+        "column_form": "unqualified",
+        "connection": "dqs_dml_disabled",
+        "counts": {
+          "unresolved_column": 189
+        },
+        "transformation": "replace_turkish_letters"
+      },
+      {
+        "column_form": "unqualified",
+        "connection": "dqs_dml_disabled",
+        "counts": {
+          "same_physical_column": 7,
+          "unresolved_column": 182
+        },
+        "transformation": "unicode_uppercase"
+      },
+      {
+        "column_form": "qualified",
+        "connection": "native_default",
+        "counts": {
+          "same_physical_column": 189
+        },
+        "transformation": "ascii_uppercase_only"
+      },
+      {
+        "column_form": "qualified",
+        "connection": "native_default",
+        "counts": {
+          "same_physical_column": 189
+        },
+        "transformation": "original"
+      },
+      {
+        "column_form": "qualified",
+        "connection": "native_default",
+        "counts": {
+          "unresolved_column": 189
+        },
+        "transformation": "replace_turkish_letters"
+      },
+      {
+        "column_form": "qualified",
+        "connection": "native_default",
+        "counts": {
+          "same_physical_column": 7,
+          "unresolved_column": 182
+        },
+        "transformation": "unicode_uppercase"
+      },
+      {
+        "column_form": "unqualified",
+        "connection": "native_default",
+        "counts": {
+          "same_physical_column": 189
+        },
+        "transformation": "ascii_uppercase_only"
+      },
+      {
+        "column_form": "unqualified",
+        "connection": "native_default",
+        "counts": {
+          "same_physical_column": 189
+        },
+        "transformation": "original"
+      },
+      {
+        "column_form": "unqualified",
+        "connection": "native_default",
+        "counts": {
+          "string_literal": 189
+        },
+        "transformation": "replace_turkish_letters"
+      },
+      {
+        "column_form": "unqualified",
+        "connection": "native_default",
+        "counts": {
+          "same_physical_column": 7,
+          "string_literal": 182
+        },
+        "transformation": "unicode_uppercase"
+      }
+    ],
+    "probes": 3024,
+    "reference_only": {
+      "cross_edition": {
+        "by_position": [
+          {
+            "references": 819,
+            "spanish": "both_prepare",
+            "turkish": "both_prepare"
+          },
+          {
+            "references": 2,
+            "spanish": "both_prepare",
+            "turkish": "only_native_prepares"
+          },
+          {
+            "references": 213,
+            "spanish": "only_native_prepares",
+            "turkish": "only_native_prepares"
+          }
+        ],
+        "english_anchors": {
+          "both_prepare": 135,
+          "only_native_prepares": 21
+        },
+        "generated_sql_opened": 0,
+        "matched_reference_positions": 1034,
+        "spanish": {
+          "both_prepare": 821,
+          "only_native_prepares": 213
+        },
+        "spanish_reference_sha256": "a3cd86fd553723bdddcae7e1de81ad4b117c7b728b30a53e46924360d41423f1",
+        "sqlite_version": "3.53.1",
+        "turkish": {
+          "both_prepare": 819,
+          "only_native_prepares": 215
+        },
+        "turkish_scanner_record_sha256": "9b34dc89d00d7b5c759b094fdc5ae804c54555ce629733bc3dd6ea042bc56e7d"
+      },
+      "method": "Prepare each unchanged reference in the registered evaluator and in a new connection with only DQS_DML disabled. MultiSpider and TURSpider are matched by official input position.",
+      "turkish_strict_error": "no such column in all 215 changed preparations",
+      "turkish_witness": {
+        "both_returned_class": 12,
+        "database": "ağ_1",
+        "database_sha256": "c1249bafd587d5aac5629009c82b05094ef1137aceb064fb11d7593cb532f4a3",
+        "default_original_unique_rows": 1,
+        "id": "TURSpider:868:tr",
+        "origin": "unchanged official reference SQL",
+        "original_sql": "SELECT sınıf FROM Lise_öğrencisi WHERE isim = \"Kyle\"",
+        "sets_equal_native_and_strict_requoted": true,
+        "single_quoted_literal_sql": "SELECT sınıf FROM Lise_öğrencisi WHERE isim = 'Kyle'",
+        "strict_original": "no such column",
+        "strict_requoted_unique_rows": 1
+      }
+    },
+    "reference_sha256": "2d1889c3f193debc121cea08244ad502e4ed1dbfd3cccb380207a1ead29d1e2d",
+    "schema": "turspider-double-quoted-column-name-replay-v1",
+    "scope": "Columns addressed by the registered Turkish references that contain one of the recorded Turkish glyphs. Qualification is q. with the original physical table aliased as q. The replay makes no changes to any scored submission or reference.",
+    "sqlite_version": "3.53.1",
+    "tested_physical_columns": 189,
+    "witness": {
+      "database": "konser_şarkıcı",
+      "original_distinct_rows": 6,
+      "original_sql": "SELECT \"şarkı_ismi\" FROM \"şarkıcı\" AS q",
+      "overlap": 0,
+      "registered_sqlite_source_sha256": "06eb0e77d2d6721423cdaa898a714f3dd852d13f394087665e79cfa34dece072",
+      "replacement_distinct_rows": 1,
+      "replacement_sql": "SELECT \"sarki_ismi\" FROM \"şarkıcı\" AS q",
+      "replacement_value": "sarki_ismi",
+      "rows_each": 6
+    }
+  },
+  "independent_validation": {
+    "all_counts_reproduced": true,
+    "isolated_address_preparations": 708,
+    "method": "Native SQLite prepare on immutable sources. Prepare each named address with a qualified placeholder query and finalize before result execution.",
+    "model": "GPT-6.2 Astra",
+    "reasoning_effort": "max",
+    "reference_preparations": 1034,
+    "source_database_hashes_verified": 20,
+    "sqlite_version": "3.51.0",
+    "terminal_result_queries": 0
+  },
+  "isolated_identifier_results": {
+    "column": {
+      "ascii_case_only": {
+        "same_physical_address": 189
+      },
+      "remove_turkish_letters": {
+        "unresolved": 189
+      },
+      "unicode_uppercase": {
+        "same_physical_address": 7,
+        "unresolved": 182
+      }
+    },
+    "table": {
+      "ascii_case_only": {
+        "same_physical_address": 47
+      },
+      "remove_turkish_letters": {
+        "unresolved": 47
+      },
+      "unicode_uppercase": {
+        "unresolved": 47
+      }
+    }
+  },
+  "method": {
+    "alternatives": {
+      "ascii_case_only": "Uppercase only ASCII a–z. Keep the 12 Turkish-specific glyphs byte-identical.",
+      "remove_turkish_letters": "Substitute the 12 recorded Turkish letters with C, O, U, c, o, u, G, g, I, i, S, s respectively.",
+      "unicode_uppercase": "Apply standard Unicode uppercase to the identifier."
+    },
+    "isolated_probe_note": "Each probe tests one stored table name or one qualified column name with the original table held fixed.",
+    "physical_address_probes": {
+      "column": 189,
+      "table": 47
+    },
+    "result_queries_executed": 0,
+    "scope": "For every frozen Turkish reference, collect named fields and table-only authorization callbacks during query-plan preparation. Reconcile callback spelling to the physical schema with ASCII case matching. Probe each used address that contains one of the recorded Turkish letters by changing that name in an independently prepared, qualified read-only statement.",
+    "source_databases": 20,
+    "source_hashes_unchanged": true,
+    "sqlite_versions": [
+      "3.53.1",
+      "3.51.0"
+    ],
+    "turkish_letter_set": [
+      "Ç",
+      "Ö",
+      "Ü",
+      "ç",
+      "ö",
+      "ü",
+      "Ğ",
+      "ğ",
+      "İ",
+      "ı",
+      "Ş",
+      "ş"
+    ],
+    "whole_query_rewrites": 0
+  },
+  "query_counts": {
+    "assigned": 1034,
+    "localized_column_only": 173,
+    "localized_table_and_column": 653,
+    "localized_table_only": 123,
+    "named_fields": 994,
+    "neither": 85,
+    "ref_with_isolated_nonmatching_address_ascii_case_only": 0,
+    "ref_with_isolated_nonmatching_address_remove_turkish_letters": 949,
+    "ref_with_isolated_nonmatching_address_unicode_uppercase": 949
+  },
+  "reference_sha256": "2d1889c3f193debc121cea08244ad502e4ed1dbfd3cccb380207a1ead29d1e2d",
+  "schema": "turspider-isolated-reference-identifier-preflight-v1"
+}

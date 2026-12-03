@@ -1,0 +1,61 @@
+{
+  "arms": {
+    "ontology": {
+      "accuracy_changes": [
+        "BIRD:211:en"
+      ],
+      "original_score_sha256": "8b5a8b8d0a963a06fa24a97bc2934bc426a49a4d08d6e309f46395b90c28e827",
+      "outcomes": {
+        "correct": 447,
+        "pred_sql_timeout": 10,
+        "result_mismatch": 43
+      },
+      "sqlite_version": "3.53.1",
+      "terminal_rows": 500
+    },
+    "raw": {
+      "accuracy_changes": [],
+      "original_score_sha256": "e937b6ca64ed04bcb6ea5658b8d319ea7e8b9096369ca45af3e12f0a2bbb9634",
+      "outcomes": {
+        "correct": 437,
+        "pred_sql_missing": 3,
+        "pred_sql_timeout": 9,
+        "result_mismatch": 51
+      },
+      "sqlite_version": "3.53.1",
+      "terminal_rows": 500
+    },
+    "schema": {
+      "accuracy_changes": [],
+      "original_score_sha256": "ceaae1c48439428a84f076f5f1ee647ff8c4ecb89248288ed95afeac0dba3dd0",
+      "outcomes": {
+        "correct": 393,
+        "pred_sql_error": 3,
+        "pred_sql_timeout": 9,
+        "result_mismatch": 95
+      },
+      "sqlite_version": "3.53.1",
+      "terminal_rows": 500
+    }
+  },
+  "cohort_sha256": "2317f05c2667bb2d64d469ef77a34fc147efb355cf2f252b7d916542e47c0a91",
+  "complete": true,
+  "contrasts": {
+    "raw_vs_ontology": {
+      "accuracy_delta": 0.02,
+      "assigned": 500,
+      "improved": 23,
+      "worsened": 13
+    },
+    "schema_vs_ontology": {
+      "accuracy_delta": 0.108,
+      "assigned": 500,
+      "improved": 74,
+      "worsened": 20
+    }
+  },
+  "shared_seconds": 30,
+  "smoke": false,
+  "test": "NVIDIA pinned SQLite BIRD scoring on the verified frozen SQL",
+  "vendor_revision": "871bb9244ae8efc57a950721e4496dbb4c3adbb5"
+}

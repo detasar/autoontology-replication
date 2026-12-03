@@ -1,0 +1,563 @@
+\documentclass[10pt,a4paper]{article}
+\newcommand{\PaperKind}{Supplementary material}\input{shared}
+\usepackage{placeins}
+\geometry{left=22mm,right=22mm,top=18mm,bottom=18mm}
+\setlength{\parskip}{0.30em}
+\setlength{\textfloatsep}{14pt plus 3pt minus 3pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\hypersetup{pdftitle={Supplementary material for Evaluating NVIDIA Auto Ontology},pdfauthor={Davut Emre Taşar}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\captionsetup[table]{hypcap=false,position=top}
+\newenvironment{stable}[2]{%
+  \par\noindent\begin{minipage}{\linewidth}%
+  \small\renewcommand{\arraystretch}{1.12}%
+  \captionof{table}{#1}\label{#2}\noindent\ignorespaces%
+}{\par\end{minipage}\par}
+\newcommand{\sources}[1]{\par\smallskip{\footnotesize\color{muted}#1\par}}
+\newcommand{\topic}[1]{\par\smallskip\noindent{\large\bfseries\color{ink}#1}\par\nobreak}
+\newcommand{\caseentry}[2]{\par\smallskip\noindent\textbf{#1.} #2\par}
+\begin{document}
+{\large\color{accent}\bfseries Supplementary material\par}
+{\LARGE\bfseries\color{ink} Evaluating NVIDIA Auto Ontology\par}
+\smallskip
+{\normalsize Database queries, agent memory, and the search for evidence\par}
+\smallskip
+{\large\StudyAuthor\par}
+{\small\StudyDate\par}
+
+\medskip
+The supplement traces the paired outcomes to their evidence. It records what each cohort shared, how missing answers were scored and which passages or query edits explain individual differences. The source checks distinguish stored structure, read-only replays and observations in scored episodes.
+
+\smallskip
+{\small
+\hyperref[sec:s-cohorts]{Data and scoring}\artifactsep
+\hyperref[sec:s-bird]{BIRD outcomes and replays}\artifactsep
+\hyperref[sec:s-structure]{Catalog and graph quality}\artifactsep
+\hyperref[sec:s-beam-cases]{Conversational cases}\artifactsep
+\hyperref[sec:s-ama]{Software memory}\artifactsep
+\hyperref[sec:s-languages]{Language and localization}\artifactsep
+\hyperref[sec:s-agentic]{Agent-led search}\par}
+
+\section{Benchmark sources and assignment}\label{sec:s-cohorts}
+BIRD uses the corrected SQLite Mini-Dev 1024 release. BEAM uses the smallest published tier, labeled 100K in its data and 128K in its paper. Table~\ref{tab:cohorts} covers the five completed benchmarks. Section~S17 describes the separately registered 200-question navigation subset and 40 pairs for the source audit. \citep{bird,birdmini,beam}
+
+\begin{stable}{Cohorts frozen before generation. The short revisions identify the upstream data releases. Full SHA-256 digests and source-file locations appear in the input guide.}{tab:cohorts}
+\begin{tabularx}{\linewidth}{@{}l l Y@{}}
+\toprule
+Source & Revision & Assigned observations and verification \\
+\midrule
+BIRD SQLite & \texttt{5b256b5} & 500 questions on 11 databases distributed as Harbor seeds. All 500 reference queries executed and returned at least one row. \\
+BEAM 100K & \texttt{3205395} & 400 questions on 20 synthetic conversations. Every history contributed two questions per ability across ten abilities, and each original rubric entered the grading map. \\
+AMA-Bench & \texttt{a577737} & 288 questions across 24 eligible histories. The paired answer cohort contains 276 questions across 23 histories with completed graphs. \\
+MultiSpider & \texttt{8e159f5} & 1,034 Spanish questions and 156 English comparison questions on the same 20 databases. \\
+TURSpider & \texttt{b01f5fc} & 1,034 Turkish questions on 20 databases with localized identifiers. \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+BIRD's cohort and model were fixed before semantic compilation or answering. The disagreement sampling rules preceded the compiled scores. BEAM's screened transcripts preceded graph construction. Its complete Terra assessment was registered after answer generation and judge qualification and before adjudication. Source fingerprints and run manifests identify the inputs and gate dates. \artifact{DATA.md}{Source hashes}\artifactsep \artifact{research/amendments.md}{Dated amendments}\artifactsep \artifact{results/beam/terra-full/protocol.json}{Scoring registration}
+
+A clean Codex turn ran the plugin, skill and hook on a paired pilot. The BIRD ledgers permit item-level recomputation. Exact BEAM reaggregation uses the protected outputs and grades. \artifact{research/codex-replication.md}{One-prompt pilot}\artifactsep \artifact{research/scientific-validity.md}{Data and scoring scope}
+
+
+\begin{stable}{Models by stage and comparison. Construction and answering profiles are fixed within their respective paired studies. The full model record gives routing, effort, local checkpoint hashes and excluded attempts.}{tab:models}
+\begin{tabularx}{\linewidth}{@{}l Y Y@{}}
+\toprule
+Comparison & Construction and answering & Scoring \\
+\midrule
+BIRD & GPT-6.1 Sol, low effort & SQLite execution \\
+Fixed-reader BEAM & GPT-6.1 Sol, low effort & Blinded GPT-6.1 Terra, high effort \\
+AMA-Bench & Local GPT-OSS 20B, low effort & Separate blinded GPT-6.1 Terra \\
+MultiSpider and TURSpider & Local Qwen3.8 27B, no reasoning & SQLite and separate author scoring \\
+Agent-led BEAM & Reused BEAM graph, then GPT-6.1 Terra at low effort & Registered common rubric and independent source audit \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+The pinned catalog and history builders are from the November 25 conversation merge, \texttt{e83ea37c}. The local ranker uses the registered EmbeddingGemma checkpoint. \artifact{research/local-model-checkpoints.md}{Model and embedding checkpoints}\artifactsep \artifact{research/upstream-version-review.md}{Version comparison}
+
+\section{Units, scoring and uncertainty}
+Let $Y_{ia}$ be the assigned score for question $i$ in arm $a$. SQL receives one for matching the reference set of row tuples on the registered SQLite database. Column order matters within each tuple, and repeated rows coalesce. Other outcomes receive zero. Executing on multiple instances would test a stronger notion of query equivalence. \citep{testsuite}
+
+BEAM assigns a grade $z_{iaj}$ to each original criterion $j$, with $r_i$ criteria for question $i$:
+\[
+Y_{ia}=r_i^{-1}\sum_{j=1}^{r_i}z_{iaj},\qquad
+\widehat\Delta=100N^{-1}\sum_{i=1}^{N}(Y_{i1}-Y_{i0}).
+\]
+Each question has equal weight. An original criterion still contributes one grade after a conjunction is split. A failed generation receives zero, while a missing verdict on a generated answer leaves the assigned-cohort grade incomplete. BIRD and AMA use the same paired difference with a binary score. AMA conditions on completed graphs. BEAM differences are expressed in rubric points out of 100 and SQL and AMA differences in percentage points of accuracy.
+
+\begin{stable}{The contrast depends on which parts of the workflow change. Interval endpoints are in the units of the respective outcome.}{tab:estimands}
+\begin{tabularx}{\linewidth}{@{}Y l r l@{}}
+\toprule
+Contrast & Questions & Difference & 95\% interval \\
+\midrule
+BIRD, compiled versus raw catalog in the same native agent & 500 & $+1.80$ & $[0.00,3.07]$ \\
+BIRD, raw agent versus one-call schema prompt & 500 & $+8.80$ & $[2.29,17.83]$ \\
+BIRD, compiled agent versus one-call schema prompt & 500 & $+10.60$ & $[3.74,19.88]$ \\
+BEAM, graph plus vector versus vector retrieval with one reader and Terra grading & 400 & $+5.97$ & $[3.43,8.82]$ \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+The 10,000 bootstrap draws resample whole databases or histories with replacement and keep both arms for each question. A draw averages all its questions. The fixed seed is 20261127 and intervals interpolate the 2.5th and 97.5th percentiles. Equal database weights give BIRD $+1.07$ points. BEAM's 20 history groups have equal sizes. The original order gives the registered interval $[3.43,8.82]$. On the released effect-ranked histories, the same seed gives $[3.45,8.76]$. The seed selects positions in the ordered list. Both intervals condition on the saved answers and grades. \artifact{results/beam/terra-full/public-history-resampling-check.json}{Seeded replay} \artifact{aobench/compare.py}{Estimator}\artifactsep \artifact{results/validity/audit.json}{Alternative weights}
+
+\section{BIRD catalog construction and evaluation}
+Both catalogs refer to 76 physical tables, 800 columns and 104 declared foreign-key pairs across 11 verified databases. Compilation produced direct terms for 73 tables and SQL bridge attributes for the other three junctions. It had access to source metadata and values, with the questions and reference SQL kept outside the build. Both native arms used GPT-6.1 Sol at low reasoning effort, ten tool calls, four SQL executions and the same local embedder. SQLite scoring allowed 30 seconds and 100,000 rows. All 4,992 successful model calls identify the registered model. The receipt for one raw request is incomplete. Recorded charges and latency quantiles are reported with their coverage. \citep{ao,evaluator,birdmini} \artifact{results/bird/run.json}{Stage settings}\artifactsep \artifact{results/bird/receipt-summary.json}{Usage and latency}\artifactsep \artifact{research/preflight/bird-harbor-artifacts.json}{Source seeds}
+
+\section{BIRD performance by database and difficulty}\label{sec:s-bird}
+\begin{stable}{Question counts on all 11 databases. The three arm columns count queries whose result sets matched the reference. A gain is a compiled-only success against the raw agent, and a loss is a raw-only success. The official difficulty groups at the bottom are a second partition of the same questions.}{tab:birddb}
+\begin{tabularx}{\linewidth}{@{}Y r r r r r r@{}}
+\toprule
+Database or difficulty & Assigned & Raw & Compiled & Schema & Gains & Losses \\
+\midrule
+California Schools & 49 & 39 & 41 & 24 & 5 & 3 \\
+Card Games & 69 & 61 & 63 & 56 & 3 & 1 \\
+Codebase Community & 31 & 26 & 26 & 27 & 2 & 2 \\
+Debit Card Specializing & 14 & 13 & 12 & 11 & 0 & 1 \\
+European Football 2 & 31 & 26 & 27 & 27 & 1 & 0 \\
+Financial & 46 & 41 & 39 & 38 & 1 & 3 \\
+Formula 1 & 55 & 50 & 52 & 49 & 2 & 0 \\
+Student Club & 37 & 30 & 30 & 26 & 1 & 1 \\
+Superhero & 50 & 45 & 47 & 44 & 3 & 1 \\
+Thrombosis Prediction & 86 & 76 & 78 & 76 & 3 & 1 \\
+Toxicology & 32 & 30 & 31 & 15 & 1 & 0 \\
+\midrule
+All assigned & 500 & 437 & 446 & 393 & 22 & 13 \\
+\midrule
+Challenging & 460 & 406 & 416 & 368 & 21 & 11 \\
+Moderate & 32 & 23 & 23 & 19 & 1 & 1 \\
+Simple & 8 & 8 & 7 & 6 & 0 & 1 \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+Of the 500 native pairs, both arms succeeded on 424 and both failed on 41. The 22 gains included three raw generation failures. Thirteen regressions offset part of the gain. Seven databases had a positive net difference, two had a negative difference and two had a tie. In California Schools, the result-set disagreements divided three to three, and the compiled arm answered the two questions with raw generation failures. In Codebase Community two gains from different result sets were offset by two compiled timeouts. Financial had one gain and three losses, all from result-set disagreements. Removing one database at a time gave aggregate differences of $+1.55$ to $+2.42$ points.
+
+\topic{Coverage and schema control}
+Among the 497 questions with SQL in both native arms, raw succeeded on 437 and compiled on 443. The conditional difference was $+1.21$ points with a 95\% database interval of $[-0.51,2.49]$. The restriction depends on successful generation. Across all 500 assignments, allowing each missing raw outcome to take either binary value gives a fixed-cohort difference from $+1.20$ to $+1.80$ points. This range follows from changing at most three outcomes.
+
+The schema-only arm returned SQL on every assignment. Its 107 misses comprised 95 result mismatches, nine timeouts and three invalid queries. Against the compiled agent 74 questions succeeded only with the agent and 21 only with the single prompt. Against the raw agent the corresponding counts were 71 and 27. These comparisons include the agent's tools and access to execution feedback.
+
+\sources{Counts and paired transitions are available in the \artifact{results/bird/stratified-summary.json}{database and difficulty breakdown}, \artifact{results/bird/paired-native.json}{matched scores}, \artifact{results/bird/paired-schema.json}{schema comparison}, and \artifact{results/validity/audit.json}{coverage and missing-output sensitivity}.}
+
+\section{A census of all inferred physical joins}
+The audit selected inferred physical column pairs absent from the declared foreign-key table in the inferred direction. Nine pairs qualified across four databases. The initial check took up to the first 1,024 distinct nonnull source values in SQLite sort order and tested membership in the target column. It observed complete overlap for eight pairs. A post hoc census on the same verified seeds tested every distinct nonnull source value against the nonnull target values with SQLite \texttt{IN}. Four pairs retained complete support. Five had at least one source value without a target match.
+
+\begin{stable}{All nine inferred pairs. Fractions count matched distinct source values over those examined. The final column gives the setting for default join paths. Identifiers retain the source spelling.}{tab:joins}
+\begingroup\setlength{\tabcolsep}{4pt}%
+\begin{tabularx}{\linewidth}{@{}Y r r c@{}}
+\toprule
+Inferred source $\rightarrow$ target & Initial check & Census & Default \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Card Games}}\\
+\texttt{cards.multiverseId} $\to$ \texttt{foreign\_data.id} & 1,024/1,024 & 19,526/41,871 & Yes\\
+\texttt{cards.mcmId} $\to$ \texttt{foreign\_data.id} & 1,024/1,024 & 19,233/47,971 & No\\
+\texttt{cards.mcmMetaId} $\to$ \texttt{foreign\_data.id} & 1,024/1,024 & 17,188/20,902 & No\\
+\texttt{sets.parentCode} $\to$ \texttt{sets.code} & 117/117 & 117/117 & Yes\\
+\texttt{cards.setCode} $\to$ \texttt{sets.code} & 536/536 & 536/536 & Yes\\
+\multicolumn{4}{@{}l}{\emph{California Schools}}\\
+\texttt{frpm.Charter School Number} $\to$ \texttt{schools.CharterNum} & 1,023/1,024 & 1,151/1,152 & Yes\\
+\multicolumn{4}{@{}l}{\emph{Debit Card Specializing}}\\
+\texttt{transactions\_1k.ProductID} $\to$ \texttt{products.ProductID} & 28/28 & 28/28 & Yes\\
+\texttt{transactions\_1k.GasStationID} $\to$ \texttt{gasstations.GasStationID} & 437/437 & 437/437 & Yes\\
+\multicolumn{4}{@{}l}{\emph{Codebase Community}}\\
+\texttt{posts.AcceptedAnswerId} $\to$ \texttt{posts.Id} & 1,024/1,024 & 14,696/14,697 & No\\
+\bottomrule
+\end{tabularx}\endgroup
+\end{stable}
+
+\topic{A declared key checks card-record identity}
+The database declares \texttt{foreign\_data.uuid} as a reference to \texttt{cards.uuid} and contains 56,822 distinct nonnull card UUIDs. For every joined row under each proposed equality to \texttt{foreign\_data.id}, the census compared these two UUIDs. This second check counts physical row pairs. Its denominator can exceed the number of matching distinct values in Table~\ref{tab:joins}.
+
+\begin{stable}{Agreement of joined rows on the card UUID identified by the declared key.}{tab:uuid}
+\begin{tabularx}{\linewidth}{@{}Y r r l@{}}
+\toprule
+Source identifier & Joined rows & Same card UUID & Default path \\
+\midrule
+\texttt{multiverseId} & 19,568 & 0 & Enabled \\
+\texttt{mcmId} & 19,533 & 2 & Excluded \\
+\texttt{mcmMetaId} & 33,739 & 1 & Excluded \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+The compiled tool emitted the external-ID equality in both table orders. The declared link is forward-only because \texttt{cards.uuid} is outside the primary key. In that direction the internal ID sort favored the inferred link. Omitting it from the path projection recovered the UUID line from \texttt{foreign\_data}. Both disabled candidates still appeared as column references. This replay supplied both tables in advance.
+
+\sources{\artifact{results/bird/inferred-join-audit.json}{Ordered sample}, \artifact{results/bird/inferred-join-census.json}{SQLite 3.51.1 census}, and \artifact{results/structure/bird-card-join-presentation.json}{native route replay}.}
+
+\section{BIRD disagreements traced to four query changes}\label{sec:birdrepairs}
+All 35 native correctness disagreements have a terminal status for the failing arm. Different result sets account for 18 compiled-only successes and nine raw-only successes. Timeouts account for one and four, respectively. Failure before returning SQL accounts for three and zero. This classification describes what the scorer observed on all disagreements. To examine the SQL semantics, the audit ranked the eligible item identifiers by salted SHA-256, took eight from each direction and presented the two predictions in an anonymized A/B order to one coding pass.
+
+\begin{stable}{Primary error codes in the 16 hash-selected BIRD disagreements. One code was assigned per case. The two columns identify which arm failed.}{tab:errorcodes}
+\begin{tabularx}{\linewidth}{@{}Y r r@{}}
+\toprule
+Code & Raw failure & Compiled failure \\
+\midrule
+Execution timeout & 1 & 3 \\
+Schema linking & 2 & 1 \\
+Literal choice, value representation or filtering & 3 & 3 \\
+Aggregation or granularity & 0 & 1 \\
+Infrastructure or generation & 1 & 0 \\
+Other or unclear & 1 & 0 \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+Four of the 16 cases were selected for localized edits to the failing SQL. The replay used the same source database and unordered-set criterion, a 30-second deadline and the 100,000-row ceiling. The first three original mismatches reproduced. All four previously successful predictions from the opposite arm replayed correctly.
+
+\caseentry{Card Games, \texttt{BIRD:96:en}}{The raw query inferred a flag from the presence of descriptive text. Substituting the catalog Boolean while retaining the frame-version condition recovered the one-row reference set in 0.043 seconds. The distinction between a value being described and a property holding was consequential on this database.}
+\caseentry{Financial, \texttt{BIRD:225:en}}{The compiled query ranked a window in descending order. Reversing that single ordering direction recovered all 21 distinct expected rows in 0.003 seconds. Ranking reverses which records meet the outer selection even when the partitions and other expressions stay fixed.}
+\caseentry{Superhero, \texttt{BIRD:348:en}}{The compiled query averaged records without the reference's positive-weight eligibility predicate. Restoring the predicate before aggregation recovered the one-row result in 0.005 seconds. Here the population entering the aggregate determined the error.}
+\caseentry{Codebase Community, \texttt{BIRD:145:en}}{A compiled query counted qualifying records separately for each outer user and timed out. A rewrite grouped qualifying owner IDs and tested membership while preserving the outer projection. SQLite's plan contained one correlated operator before the edit and zero afterward. The edited query returned the correct one-row set in 0.104 seconds.}
+
+The edits establish that those changes sufficed on the saved cases. Selection required an isolatable edit, and one elapsed time per edited query offers limited evidence about typical runtime. The benchmark scores retain the originally generated SQL.
+
+\sources{See the \artifact{research/audit-rules.md}{sampling and coding rules}, \artifact{results/bird/disagreement-audit.json}{anonymized records}, and \artifact{results/bird/failure-mechanism-audit.json}{four replay records with query, score and database digests}.}
+
+The 60-second sensitivity replayed nine raw and eleven compiled predictions that reached the 30-second limit. One question recovered in both arms, giving 438 raw and 447 compiled successes and the same net gain of nine. In the four compiled-only timeouts, the compiled plans contain one or two correlated subqueries. The corresponding raw plans contain none. \artifact{results/bird/timeout-60s-audit.json}{All twenty executions and plans}
+
+\section{BEAM transcripts, graph and reader}
+All 5,732 original message positions entered the screened projection. Source roles, session order and time anchors survived projection. Neutral markers replaced 44 whole content fields across four histories, comprising 222,195 of 12,232,071 original characters. Recognized patterns elsewhere received finer masking. All 400 questions, 40 supplied ideal responses and 1,051 original rubric items matched the pinned source. Questions, ideal responses, rubrics, ability labels and extra message metadata stayed outside the graph build. \citep{beam,ao,evaluator}
+
+Long turns were segmented into packets with stable links to the original turn. Thus 12,368 indexed packets cover 5,732 source positions. The native graph builder used 12,000-character extraction windows and included at most 64 previously known nodes in the relevant prompts. The graph contained 11,601 nodes and 15,638 edges. The build and indexing took 5,795 seconds. Vector, graph and answer stages used the same accepted catalog snapshot and one scope per history.
+
+\topic{What the answerer could read}
+Both arms retrieved native vector candidates in the current history. The graph arm additionally resolved semantic hits to original evidence and could prioritize up to six distinct source turns before filling the packet budget from the vector route. Each context admitted at most 12 distinct original turns and 16,000 characters, including labels. Selected packets were serialized chronologically. The fixed reader received the same prompt form with the question and available evidence, including an instruction to acknowledge insufficient evidence. The answer call received no ability or reference answer.
+
+Every successful generative-model receipt in the build and answer stages identifies GPT-6.1 Sol, configured with low reasoning effort. The reader requested up to 8,192 output tokens. Each answer arm attempted 400 questions. Eleven questions failed in both arms before producing an answer. One additional graph answer was missing despite a returned reader call in that arm. A local retrieval probe reproduced empty native vector results on the eleven shared failures. Ranking a materialized set of candidates within each conversation returned 12 candidates for each. The original failures count as assigned zeros.
+
+The historical ledger estimates \$58.62 from unrounded usage across four stages. It records 8,197 returned build calls, 389 in each answer arm and 114 from the incomplete first adjudication. A separate 1,937 attempted judge calls have unknown billing. Subsequent Terra adjudication used the existing subscription and added \$0 in metered model API charges. The subscription's price and local computation are outside that figure.
+
+Of the 388 questions with two saved answers, 163 ran faster with graph assistance and 225 ran slower. The median within-question change was $+0.17$ seconds. Across all assignments, the respective arms recorded 789 and 400 successful query-embedding calls. The graph arm used 4.9\% more model input tokens. Episode timings combine retrieval and model service under the original schedule. \artifact{results/beam/terra-full/fixed-reader-paired-workload.json}{Timing and receipt audit}
+
+\sources{The \artifact{research/memory-run-addendum.md}{screened input specification}, \artifact{results/beam/initial-judging/run-status.json}{frozen output snapshots}, \artifact{results/beam/initial-judging/metered-usage.json}{historical metering}, and \artifact{results/beam/initial-judging/retrieval.json}{local retrieval probe} give source counts, model metadata, usage and diagnostics.}
+
+\section{Structural validity and source support}\label{sec:s-structure}
+
+\topic{Quality dimensions and conformance}
+Structural validity, source fidelity and observed coverage use separate denominators \citep{zaveri2016,kontokostas2014}. A SHACL Core projection retains each active edge as a distinct RDF record with its native endpoints, origin and citations. We use explicit closed-world constraints and no entailment. OntoClean and taxonomy-based measures require class subsumption or class populations. The native artifacts are catalog mappings and claims with source evidence. \citep{ontoclean2002,shacl2017} \artifact{research/ontology-quality/README.md}{Detailed quality profile and reproduction}
+
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+Eligible records passing each check & BEAM & AMA-Bench \\
+\midrule
+Edge endpoints, history and indexed citation & 15,638/15,638 & 2,908/2,908 \\
+Semantic edge between two statements & 5,531/5,531 & 2,697/2,697 \\
+Subject link from statement to object & 7,351/7,351 & 190/190 \\
+Statement with at most one subject & 8,004/8,004 & 913/913 \\
+Statement with one recorded subject & 7,351/8,004 & 190/913 \\
+Time-order edge with two event tags & 3,166/3,293 & --- \\
+Rule-derived time-order edge with increasing dates & 2,710/2,710 & --- \\
+\bottomrule
+\end{tabularx}
+
+The software graphs store no time-order links and their two event-tagged nodes are undated. Refinement cycles affect seven BEAM and 17 AMA-Bench histories. A strict specificity ordering would forbid them. NVIDIA's relation permits statements to contribute detail to one another, so we describe those cycles separately. \artifact{results/structure/quality-shacl/beam.json}{BEAM SHACL results}\artifactsep \artifact{results/structure/quality-shacl/ama.json}{AMA-Bench SHACL results}
+
+\topic{Physical tables, table terms and relationships in BIRD}
+All 104 declared BIRD key pairs appear among the 113 stored semantic endpoints. Of the nine added proposals, four retain complete observed source-value membership. A separate UUID check shows that the default Card Games proposal joins the wrong identifiers. Across 69 Card Games questions, the relevant external IDs appear in neither reference nor saved final SQL. \artifact{results/structure/bird-catalog-inventory.sql}{Catalog inventory}\artifactsep \artifact{results/structure/bird-terminal-exposure.json}{Terminal-query exposure}
+
+\topic{Field profiles and label names after SQL compilation}
+Compilation caches samples for 720 of 800 BIRD fields and 396 of 439 Spanish MultiSpider fields. It adds formats to 42 and 21 fields, respectively. After normalizing case, spaces and punctuation separators, 375 of 687 BIRD labels and 49 of 375 Spanish labels differ from the physical column. Fallback descriptions on 113 BIRD and 64 Spanish columns can describe a linked target. Both friendship columns inherit the same student ID description while their physical names distinguish the roles. \artifact{results/structure/sql-catalog-profile.json}{Native lookup replays}
+
+\topic{Frozen lineage and direction in BEAM}
+The independent review reproduced all 20 fingerprints from the frozen source, graph and vectors. It excludes cached \texttt{unrelated} decisions. Neither \texttt{precedes} nor \texttt{supersedes} has a directed cycle. Five non-derived time links hold equal dates and remain unresolved within their day. Of 12,457 pairs with distinct stored dates, 2,975 have a direct forward edge and 5,280 have a forward path. \artifact{results/structure/beam-independent-structure.json}{Directed components}\artifactsep \artifact{results/structure/beam-date-reach.json}{Stored date paths}
+
+In the sparse rule, 78 interior date groups have the incoming and outgoing arrows on different events. Stored model links add 1,769 pairs to the 3,511 reached by rules alone. The read-only alternative adds 315 rule arrows, including 23 already present as model links, and restores forward paths for all 12,457 ordered pairs. \artifact{results/structure/beam-temporal-chain.json}{Exact replay}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/beam-precedence-paths.pdf}
+\caption{In the illustrated history the native rule links the April 5 event to one of two April 6 events. No saved precedence path connects the April 5 event to the second April 6 event. The dashed arrow is one addition from the read-only replay of the date rule.}
+\label{fig:s-date-paths}
+\end{figure}
+
+With the stored model links retained, 289 of the 7,177 restored pairs get a direct link. Their shortest routes have a median of nine links and a 90th percentile of 23. The longest requires 43 links. The distances count \texttt{precedes} links within a conversation using the stored dates. \artifact{media/figures/beam-date-path-length.pdf}{Cumulative paths by length}\artifactsep \artifact{results/structure/beam-temporal-path-length.json}{Per-conversation path distributions}
+
+\topic{Who the stored nodes cite}
+The adapter labels the speaker in each packet. The native extraction prompt treats a standing preference as the user's and classifies an unadopted assistant suggestion as a proposal. Among 421 preference nodes, 419 cite only user material and two cite both speakers. All 365 request nodes cite user material alone. Among 3,160 proposed nodes, 2,814 cite only assistant material. These are counts of the sources cited by each tagged node. \artifact{results/structure/beam-node-citation-roles.sql}{Read-only source-role query}\artifactsep \artifact{results/structure/agentic-beam-source-coverage.json}{Citation counts}
+
+\topic{Revision claims and source support}
+All 220 rule-derived \texttt{supersedes} links use the same populated structured attribute key at both ends. Among the 507 non-derived links, 458 have a proposal, target or request at one or both ends. An earlier proposal can genuinely be replaced. The key question is whether the later statement changes the same commitment. Across all 727 links, the replacing endpoint's citations are entirely later on 684, overlap or interleave on 43, and are entirely earlier on zero. In the blinded audit, the two readers examined the direct evidence first and the endpoint evidence afterward. The case in which two writing-break proposals are connected shows why correct citation order alone cannot establish replacement. The other example, ordering an exercise class and a summer camp, has explicit source support. Both examples were drawn from the frozen edge audit. \artifact{results/structure/ontology-structure-evidence.json}{Audited examples and packet indices}\artifactsep \artifact{results/structure/beam-edge-source-support.json}{Sampling and independent decisions}
+
+\topic{From a stored citation to a reader passage}
+In BEAM history \texttt{beam-0007}, the source object cites packets 372, 373 and 520, and the target cites 488. The relation \texttt{editing\_planned\_during} directly cites 493. The indexed one-hop representation carries all five positions. A hit can nominate the two objects, whose candidate citations include 372, 373, 488 and 520. Passage 488 already states the July 16--18 editing dates. Of these five passages, only 493 gives the July 20 submission deadline. Another matched node or vector result can surface 493. Of 10,107 BEAM knowledge edges, 201 have this separation for at least one packet, with 268 distinct edge--packet incidences. All 5,531 BEAM semantic edges have endpoint coverage of their stored citations. The native relation rules and model decisions populate semantic edge citations from the endpoints. \artifact{results/structure/edge-only-citation-example.json}{Frozen record}\artifactsep \artifact{results/structure/edge-citation-exposure.sql}{Census query}
+
+\noindent The paper illustrates this case. \artifact{media/figures/beam-citation-routing.pdf}{The relation and its original sources}
+
+
+\topic{What the graph misses when we start from the source}
+We sampled two first packets from anchored user messages in different sessions for each history using a fixed hash order. An independent source reader sealed one explicit claim per packet before the graph reviewers opened their evidence. The two reviewers agreed on 38 of 40 five-way codes. Both found a graph equivalent for 35 claims and a citation to the selected original message for 32. Both judged five to have only a partial or unlocated match. In addition to the savings example, one graph preserved a streaming service's concurrent-use limit but omitted the user's statement that they had just learned it. This distinguishes facts about an object from user-specific changes in knowledge.
+
+In four claim pairs the source reader identified an event order involving a stated commitment. Graph review recovered equivalents for both endpoints in each pair. Directed traversal from every matched node found neither a forward nor reverse \texttt{precedes} path. At least one matched endpoint lacked a usable event date in each pair. The current data model can store a commitment as a statement without an event date. These are probe results on four specific expectations. They provide an example of temporal structure lost during extraction even when the endpoint propositions survive. \artifact{results/structure/beam-source-first.json}{Sealed source and graph review records}
+
+\section{BEAM rubric verification and blind adjudication}
+Source reviewers checked all 1,051 original criteria, reusing 62 verified maps and 57 complete single literals. The other 932 received a source review, with an independent check of 549 rewordings or uncertain retentions. It accepted 478 proposals, repaired 52 and retained 19 originals verbatim. A further 383 stayed verbatim after one review.
+
+A split preserves the original full-credit requirement. Reviewers keep linked attribution, scope, negation, quantities, time or alternatives together when necessary. A verbatim criterion receives a direct ternary grade. A conjunction gives full, half or zero credit when all, some or none of its conditions are fully met. The same map serves both arms.
+
+The final map retains 819 verbatim rubrics and splits 232 conjunctions into verified elements, for 1,418 checks across the 1,051 original criteria.
+
+Thirty-four fresh GPT-6.1 Terra sessions used high effort. Each batch held up to 62 real jobs and two fictional controls, with at most one job per question. The judge received opaque IDs, the question, the exact saved answer and verified scoring conditions. Each valid return is bound to its sealed input. Terra graded 1,026 vector and 1,025 graph criterion slots. Missing answers account for the other 25 and 26 slots, which received zero. \artifact{results/beam/terra-full/source-audit.json}{Rubric provenance}\artifactsep \artifact{results/beam/terra-full/judge-instructions.txt}{Exact instructions}\artifactsep \artifact{results/validity/audit.json}{Dispatch audit}
+
+\section{Grader qualification and agreement}
+The locked pilot selected 32 previously ungraded questions and one criterion per answer. Two independent model-assisted readings supplied the research reference, leaving two marks indeterminate. Terra matched 59 of 62 determinate grades and Qwen matched 51. In the balanced panel, Terra matched six of eight half-credit grades and condition vectors. Qwen matched five grades and four vectors. Terra also matched 29 of 31 paired directions and nine of ten non-ties, meeting every registered threshold.
+
+\begin{stable}{Agreement matrices. Each triplet counts Terra grades of zero, one-half and one, in that order, for the reference grade heading its column. For identical answers the columns refer to the graph arm's Terra grade and rows to the vector arm's.}{tab:matrices}
+\begin{tabularx}{\linewidth}{@{}Y c c c r@{}}
+\toprule
+Comparison & Reference 0 & Reference $\tfrac12$ & Reference 1 & Exact \\
+\midrule
+Locked research reference, determinate pilot & (21,0,1) & (2,10,0) & (0,0,28) & 59/62 \\
+Fabricated checks in full run & (20,0,0) & (1,30,0) & (0,3,14) & 64/68 \\
+Terra pilot versus fresh full run & (22,3,0) & (0,10,0) & (0,0,29) & 61/64 \\
+Incomplete initial judge versus fresh Terra & (31,6,4) & (2,4,5) & (3,2,57) & 92/114 \\
+Identical answer text in both arms & (2,0,0) & (0,0,0) & (0,0,24) & 26/26 \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+The 68 fabricated checks sit outside the score. Disagreements concern a year-only response and three repeats where the subject of lessons and practice was implicit. Of 64 real jobs graded in both the pilot and the full assessment, 60 complete mark vectors recurred. Identical replies across arms had identical grades on all 26 shared criteria. The first, separate judging attempt covered eight full pairs. Its missing-grade bounds run from $-92.55$ to $+91.35$ points. \artifact{research/local-beam-judge.md}{Qualification sequence}\artifactsep \artifact{results/beam/terra-full/diagnostics.json}{Agreement counts}\artifactsep \artifact{results/beam/initial-judging/score-bounds.json}{Incomplete assessment}
+
+\section{BEAM outcomes by ability and history}
+\begin{stable}{All 400 assigned questions with Terra grading. Each ability contains 40 questions from 20 histories. Scores and differences are in rubric points out of 100. The final column counts questions with higher, lower and equal scores under graph retrieval. Intervals are descriptive and unadjusted for multiple comparisons.}{tab:beamabilities}
+\begingroup\setlength{\tabcolsep}{3.5pt}%
+\begin{tabularx}{\linewidth}{@{}Y r r r l c@{}}
+\toprule
+Ability & Vector & Graph + vector & Difference & 95\% interval & Higher/lower/tie \\
+\midrule
+Temporal reasoning & 46.88 & 68.75 & $+21.88$ & $[10.00,34.38]$ & 14/2/24 \\
+Knowledge update & 50.62 & 68.12 & $+17.50$ & $[5.00,31.25]$ & 8/1/31 \\
+Multi-session reasoning & 53.74 & 62.77 & $+9.03$ & $[2.31,16.44]$ & 10/5/25 \\
+Contradiction resolution & 55.00 & 63.44 & $+8.44$ & $[1.25,15.62]$ & 18/10/12 \\
+Information extraction & 69.32 & 73.54 & $+4.22$ & $[-5.36,13.75]$ & 10/4/26 \\
+Preference following & 90.62 & 91.88 & $+1.25$ & $[-1.25,3.75]$ & 3/1/36 \\
+Summarization & 25.50 & 26.69 & $+1.19$ & $[-2.04,4.19]$ & 13/11/16 \\
+Event ordering & 41.72 & 42.33 & $+0.61$ & $[-5.47,6.86]$ & 16/15/9 \\
+Abstention & 72.50 & 71.25 & $-1.25$ & $[-8.75,6.25]$ & 3/3/34 \\
+Instruction following & 68.75 & 65.62 & $-3.12$ & $[-10.00,4.38]$ & 5/6/29 \\
+\midrule
+All abilities & 57.47 & 63.44 & $+5.97$ & $[3.43,8.82]$ & 100/58/242 \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{stable}
+
+Temporal reasoning and knowledge updates account for 80 of 400 questions and 3.94 of the 5.97 overall points. Grouping the original question means after scoring gives $+19.69$ points within those two abilities ($[12.81,26.88]$) and $+2.55$ on the other 320 questions ($[0.36,4.96]$). Both intervals resample all 20 paired histories and are descriptive for the selected groups. \artifact{results/beam/terra-full/ability-concentration.json}{Grouped means, weights and intervals}\artifactsep \artifact{media/figures/beam-ability-concentration.pdf}{Contribution figure}
+
+Sixteen of 20 histories improved. Every history has 20 questions. The history means range from $-1.67$ to $+22.46$ points, and removing one history at a time produces overall differences from $+5.11$ to $+6.38$. The archive uses rank labels in place of original history identifiers. \artifact{results/beam/terra-full/summary.json}{Every ranked history and ability}\artifactsep \artifact{media/figures/beam-score-distribution.pdf}{History and ability figure}
+
+\section{BEAM sensitivity and changes in retrieved evidence}
+\begin{stable}{Sensitivity of the paired outcome. Scores and interval endpoints use the 0--100 rubric scale. All rows use the saved outputs. The last two rows are exploratory groupings by the type of rubric attached to the question.}{tab:sensitivity}
+\begingroup\setlength{\tabcolsep}{3.5pt}%
+\begin{tabularx}{\linewidth}{@{}Y r r r r l@{}}
+\toprule
+Population or scoring rule & $N$ & Vector & Graph & Difference & 95\% interval \\
+\midrule
+All assigned & 400 & 57.47 & 63.44 & $+5.97$ & $[3.43,8.82]$ \\
+Both arms generated & 388 & 59.24 & 65.40 & $+6.16$ & $[3.56,9.01]$ \\
+Pilot questions excluded & 368 & 57.95 & 63.38 & $+5.43$ & $[2.90,8.23]$ \\
+Half credit valued at zero & 400 & 50.58 & 57.23 & $+6.66$ & $[4.10,9.52]$ \\
+Half credit valued at one & 400 & 64.36 & 69.65 & $+5.29$ & $[2.23,8.48]$ \\
+No whole-message quarantine & 320 & 57.81 & 64.15 & $+6.34$ & $[3.29,9.70]$ \\
+Every criterion verbatim & 285 & 62.68 & 68.70 & $+6.02$ & $[2.88,9.49]$ \\
+At least one split criterion & 115 & 44.54 & 50.39 & $+5.85$ & $[2.46,8.95]$ \\
+\bottomrule
+\end{tabularx}\endgroup
+\end{stable}
+
+The input addendum prespecified the 16-history quarantine restriction. Those histories can still contain field-level masking. Their 320 questions yielded 83 higher scores, 49 lower scores and 188 ties. The two rubric-mode subsets each span all 20 histories and contain different questions. Their respective higher/lower/tie counts were 57/31/197 and 43/27/45. A comparison of the two rows mixes question composition, difficulty and rubric design. Regrading the same answer under different scoring rules would address a different estimand.
+
+All net gain came from the 388 shared generated pairs. Eleven questions failed in both arms. The only vector-only answer scored zero, yielding a tie under the assigned rule. There were eleven missing vector answers and twelve missing graph answers. Allowing each such answer to earn any question score between zero and one puts the assigned-cohort difference between $+3.22$ and $+8.97$ points. These are deterministic bounds with the other scores fixed.
+
+\topic{What changed in the reader's context}
+Of 388 pairs with two answers, 384 had different ordered packet lists. Adding graph retrieval both removed and added source turns in 272 pairs. The median was four additions and two removals per pair. In 344 pairs the graph arm supplied more distinct user-authored turns. Their mean difference was $+6.78$ points (95\% interval $[3.85,9.87]$). The other 44 had a mean difference of $+1.33$ ($[-5.85,8.22]$). In 132 pairs where only the graph arm retrieved a user turn, the mean difference was $+7.49$ ($[1.74,13.26]$). Across all 388 pairs, vector supplied 669 user-turn appearances and graph retrieval supplied 1,699. An appearance is counted separately for each question using that turn. These strata are defined after retrieval, so their differences may reflect question mix or accompanying changes to content, order and context length.
+
+In 383 of 388 successful graph answers the selector supplied at least one original turn outside its vector shortlist. None used the graph-empty fallback. The median paired overlap of original source turns, measured by intersection divided by union, was 0.538. The graph context was longer in 251 pairs, shorter in 130 and equally long in seven. Across successful answers the median context lengths were 14,411 characters for vector and 14,800 for graph plus vector. Shared budget and chronological display therefore allowed substantial differences in the text available to the reader. \artifact{results/beam/frozen-retrieval-explainability.json}{Packet overlap and context length}
+
+The fixed wrapper gives passages cited by matched nodes first claim on the reader's input and fills the remaining space from vector candidates. The 388 graph-assisted inputs contained 5,035 passage exposures. Four were cited by links alone and 997 had no graph citation at all. All 1,001 necessarily entered through vector fill and were also present in the corresponding vector inputs. All 1,698 exposures unique to the graph-assisted contexts had a node citation. Among 897 exposures found only in the vector inputs, 594 still had a node citation. These counts establish which source routes were available and which passages needed the vector route. Source counts repeat a passage each time it appears in an input. An independent recomputation matched the counts, the sealed case mapping and the frozen graph and reader hashes. \artifact{results/structure/beam-fixed-reader-source-routes.json}{Paired source exposures}\artifactsep \artifact{media/figures/beam-hybrid-evidence.pdf}{Routes in the saved contexts}
+
+\sources{See the \artifact{results/validity/audit.json}{quarantine, mode and missing-output analyses}, \artifact{results/beam/terra-full/summary.json}{scoring sensitivities}, \artifact{results/beam/terra-full/diagnostics.json}{score-linked retrieval strata}, and \artifact{results/beam/evidence-role-shift.json}{role counts}.}
+
+\section{BEAM gains and losses at the passage level}\label{sec:s-beam-cases}
+The case rules select six extreme gains and six extreme losses from the pairs with two answers, using a fixed hash to break ties and limiting the cases to one per history within each direction where possible. The panel adds two ties with large evidence changes and all four pairs with identical ordered packets. Four of the six gains expose a directly relevant fact absent from the vector input. The others add evidence that helps identify which fact applies. The selected panel describes possible mechanisms. \artifact{results/beam/terra-full/case-audit.json}{All case summaries, separate grades and source review}
+
+\begin{stable}{Selected BEAM comparisons. Paired scores go from vector to graph-assisted. Each score is the question's mean rubric grade on the 0--1 scale.}{tab:s-beam-cases}
+\begin{tabularx}{\linewidth}{@{} p{.16\linewidth} p{.15\linewidth} X @{}}
+\toprule
+Case & Paired scores & Source and answer change \\
+\midrule
+Gain 01 & $0 \to 1$ & The user's firsthand revision supported a larger budget. Its scope was ambiguous. \\
+Gain 02 & $0 \to 1$ & An earlier acquisition report supported an interval and conflicted with a later denial. \\
+Gain 03 & $0 \to 1$ & The graph-assisted input added the lunch date to the webinar date both readers got from vectors. \\
+Gain 04 & $0 \to 1$ & The user's explicit increase in a reading goal displaced the old target. An intermediate summary complicated the interpretation. \\
+Gain 05 & $0 \to 1$ & The graph arm found the recommendation and shared memory. The vector arm described another plausible evening. \\
+Gain 06 & $0 \to 1$ & A prior encounter helped the answer attach the shared recommender to the intended event. \\
+\addlinespace
+Loss 01 & $1 \to 0$ & Both readers saw a standing preference and a venue-specific exception. The graph answer applied the exception. \\
+Loss 02 & $1 \to 0$ & Added general advice was used to attribute a choice to the user. The vector answer withheld that attribution. \\
+Loss 03 & $1 \to 0$ & The user's card calculation stayed in the graph and left the reader input. The answer used another example. \\
+Loss 04 & $0.75 \to 0$ & Both readers saw the topic. The rubric favored thematic organization over a list of episodes. \\
+Loss 05 & $0.875 \to 0.25$ & The first repair report was left out even though six nodes cited it. Both inputs kept the later denial. \\
+Loss 06 & $0.5 \to 0$ & Both replies gave the two appointment times. Leading with the revision received less credit. \\
+\addlinespace
+Changed 01 & $0.25 \to 0.25$ & Each context added different career-planning events. Different credited criteria gave the same total. \\
+Changed 02 & $0 \to 0$ & Vector found a third calculation and counted an extra one. The graph answer stopped at two. \\
+Identical 01 & $0.375 \to 0.375$ & Both replies used the denial, omitted the affirmative claim and selected the same account. \\
+Identical 02 & $1 \to 1$ & Both replies used the same two sprint dates to calculate the interval. \\
+Identical 03 & $0 \to 0$ & Both attributed the assistant's suggestions to the user and qualified that attribution later. \\
+Identical 04 & $1 \to 1$ & Both used the revised deadline and linked it to the work added to the plan. \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+The 777 saved inputs were reconstructed from their packet indices and mappings. All recorded lengths matched. Independent model-assisted review verified 96 source anchors across the 18 cases. The public ledger gives the case summaries and recording hashes. For the appointment example, the order in which the times were presented and an additional date give little basis for the grade difference. Separately, 20 identical-answer pairs agreed on all 26 matched rubric grades. \artifact{results/beam/terra-full/diagnostics.json}{Context and agreement checks}
+
+The lunch date fits in the saved vector input. In the two losses, adding the missing source alone exceeds at least one of the reader's limits. Each can fit after any of eight single-turn removals that retain all the other identified supporting passages. Figure~\ref{fig:s-capacity} shows these feasible alternative inputs and the saved ones. \artifact{results/beam/source-capacity.json}{Exact capacity replays}\artifactsep \artifact{media/figures/beam-repair-evidence.pdf}{Stored, selected and fitted evidence for Loss 05}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/beam-source-capacity.pdf}
+\caption{Possible inputs under the shared BEAM limits. The circle marks the saved input. The square adds a source seen by the other arm. The diamond shows one way to make room by removing another turn while keeping all other identified evidence.}
+\label{fig:s-capacity}
+\end{figure}
+
+\section{Software-memory graph checks}
+Across the 23 accepted AMA-Bench histories, 7,442 source packets produce 1,095 nodes and 2,908 active links. The catalog contains 211 object or claim links from extraction, 59 relations built by field rules and 2,638 positive model decisions. Of the model decisions that reached storage, 2,251 say one claim refines another, 386 say it replaces another and one identifies a contradiction. Seventeen histories contain 24 cyclic refinement components. No stored pair was marked \texttt{unrelated}. These counts come from the edge table, including rows withheld from active retrieval. \artifact{results/structure/ama-relation-validation.json}{Stored links and counts by origin}
+
+\sources{The \artifact{media/figures/ama-graph-census.pdf}{graph-size figure} aligns the per-history packet, node and link counts.}
+
+\topic{Which directions came from the model}
+The first graph has a loop through three parser results. The latest cited passage for the match on input 55 is 249. For the post-patch match it is 191, and for the failure on input 78 it is 125. The library falls back to the earlier last citation as the source of a refinement. The two observed arrows from 249 to 191 and 191 to 125 require the model's explicit source choice. The third arrow, from 125 to 249, can follow either branch. A fallback edge always goes forward in the ordering by last citation and then by statement-list position. Every cyclic component therefore needs an explicit direction somewhere inside it. With 24 disjoint components and two such edges verified in the first component, at least 25 recorded directions came from explicit model choices. This test establishes how those links were oriented. Its outcome is separate from the quality of individual answers.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/ama-refinement-cycle.pdf}
+\caption{One three-claim loop in the frozen software-memory graph. Input numbers identify test cases. Passage numbers locate the last citations of the claims within the same history. A separate sample examined whether particular graph links were supported by their source passages.}
+\label{fig:ama-refinement-loop}
+\end{figure}
+
+\topic{Could the tested implementation retain a negative verdict?}
+An offline fixture passed a synthetic \texttt{unrelated} decision with JSON null as its source through the actual response decoder and native relation writer. The code produced an insert for a cached verdict and zero active retrieval paths. A synthetic string in place of JSON null was rejected. The fixture demonstrates that the tested path can preserve a well-formed refusal to link a pair. Historical response bodies were unavailable. Some candidate pairs produce no stored row when a model call or parse fails, or when a proposed replacement fails a native field check. The zero count is therefore a property of the stored artifacts. \artifact{analysis/check-native-relation-verdict.py}{Socket-blocked fixture}
+
+\section{Software-memory scoring and source coverage}\label{sec:s-ama}
+
+\topic{Which assignments advanced to the reader}
+The unavailable graph stopped after intake of 216 packets. Its first extraction reply on the same-model retry had a tool-call finish status. A fictional reply carrying JSON only in tool arguments reproduced the error. The same JSON parsed in the normal reply body. The original payloads were unavailable. The conditional run fixed the other 23 histories before answering and used no outputs from an earlier database outage. Each arm called the reader on 230 of 276 questions. The vector arm returned 227 nonempty answers and graph assistance returned 229, with 226 overlaps. The 46 shared pre-reader failures remain in the score. \artifact{results/structure/ama-extraction-reply-format.json}{Response replay}\artifactsep \artifact{results/ama/answer-coverage.json}{Coverage and inference counts}
+
+\topic{Why the completed assessment is secondary}
+The registered Gemma judge finished four model judgments in the first arm, then two consecutive requests exceeded 900 seconds. An operational stopping rule was written after the first timeout and before opening the complete secondary comparison. The local pass was closed when the second timeout was observed. One fixed Terra route judged every available nonempty response. The 456 responses were split into 20 blinded batches, each with one answer per question and the author's reference. The adjudicator returned one binary score. No local verdict entered the completed comparison. An agreement audit selected one question per enrolled history by a fixed hash order. Twenty of the 24 selected questions had two answers available for independent review. Exact agreement was 37 of 40 responses (19 of 20 vector, 18 of 20 graph). Fresh reviewers confirmed all 31 Terra negatives and six of nine positives. The 19 matching paired directions comprise 18 ties and one gain. These are model agreement counts in a small sample dominated by ties. \artifact{research/ama-score-audit.md}{Assessment and audit design}\artifactsep \artifact{results/ama/terra-items.json}{Frozen item scores}
+
+\begin{stable}{The same binary grade ledger viewed under multiple denominators. Resample whole software histories for the 95\% intervals. The common-answer row is conditioned on realized answer availability.}{tab:ama-scores}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Population & Vector correct & Graph correct & Difference (percentage points) \\
+\midrule
+276 questions from 23 completed graphs & 53 & 60 & $+2.54$ [$-1.45$, $+6.88$] \\
+226 questions with two available answers & 53 & 60 & $+3.10$ [$-1.80$, $+8.14$] \\
+264 questions without the qualification history & 51 & 57 & $+2.27$ [$-1.52$, $+6.82$] \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+On the 276 assigned questions, the 24 improvements and 17 regressions all occur among pairs with two nonempty answers. If all missing answers in the conditional cohort could take arbitrary binary values, the paired difference would range from $-15.22$ to $+19.57$ percentage points. This is a deterministic coverage sensitivity. The separate range over all 288 registered questions is $-1.74$ to $+6.60$ points when only the 12 questions from the unavailable graph vary. Recall accounts for six of the seven net correct answers. Causal inference adds two, state updating is even, and state abstraction loses one. The predefined Unicode-token lexical F1 changes from 0.1401 to 0.1413 on the same 230 returned predictions per arm, with blank predictions scoring zero. This is an overlap measure on a coverage-conditioned subset. \artifact{results/ama/lexical-overlap.json}{Exact lexical result and source hashes}\artifactsep \artifact{results/ama/terra-conditional.json}{Counts and every sensitivity}
+
+\topic{What the read-only replay can diagnose}
+Each route used the same question vector, accepted catalog and limit of 12. The failure group includes the 46 question pairs that stopped before calling either reader. The control group includes one hash-selected successful pair per affected history. These read-only queries test candidate availability. The historical SQL plans and candidate lists are unavailable. \artifact{results/ama/retrieval-replay.json}{Replay bindings}\artifactsep \artifact{media/figures/ama-retrieval-paths.pdf}{Full retrieval diagram}
+
+\begin{stable}{Passages from a replay of the initial AMA-Bench search. On the 46 failure questions, both workflows stopped before calling a reader. The 22 controls represent one question with two saved replies per affected history.}{tab:ama-retrieval-replay}
+\begin{tabularx}{\linewidth}{@{}Xll@{}}
+\toprule
+Lookup route & Passages for each failure & Controls with a passage \\
+\midrule
+Native library lookup & 0 & 22 of 22 \\
+Scope-filtered approximate SQL & 0 & 22 of 22 \\
+Exact ranking within the target history & 12 & 22 of 22 \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+\topic{How representation affects the reference}
+The benchmark formatter gives an action and observation the same original step. The study's projection preserves that step in source metadata. The displayed position differs for all 4,766 action and observation records in the accepted histories. In \texttt{ama-0141:q01}, the code insertion occurs at original step 76, displayed as source 153. Both readers saw it. The first actual output occurs at step 77, displayed as source 156, and only graph assistance supplied it. The graph reader distinguished insertion from output and identified source 156. Both stored answers received zero against the reference step 77. Among the 33 questions whose wording asks for a step and whose reference specifies one step, three vector contexts and seven graph contexts contain a packet mapped to the expected original step. The text of those packets never labeled it explicitly with that step number, and matching the original step leaves semantic relevance open. \artifact{results/ama/step-labels.json}{Numbering and exact coverage}\artifactsep \artifact{results/ama/case-review.md}{Blind source and answer comparison}
+
+The display replay added the original step to the outer heading of each selected passage. It fit within 16,000 characters for all ten contexts with a passage from the requested step, and for 409 of the 456 nonblank contexts. The other 47 exceeded the limit by at most 226 characters. Putting the step in place of the outer source position fit all 456. Role and part still distinguished action and output, and the stored packet retained its source annotation. \artifact{results/ama/step-header-budget.json}{Header changes and proof bindings}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=.91\linewidth]{figures/ama-step-mapping.pdf}
+\caption{A concrete mismatch between original and displayed step numbers. The graph-assisted reply correctly identifies the test output, which only it saw, while reporting the displayed locator. The proposed label change would expose the reference step directly. The plotted grades correspond to the original presentation.}
+\label{fig:ama-step-mapping}
+\end{figure}
+
+\FloatBarrier
+\section{Spanish and Turkish question wording and database identifiers}\label{sec:s-languages}
+MultiSpider aligns all 1,034 English and Spanish positions by database and exact reference SQL. The English comparison executes 156 of these questions. TURSpider localizes physical identifiers and changes some stored values and key declarations. The multilingual comparisons use one fixed local Qwen3.8 27B profile. \citep{multispider,turspider} \artifact{research/local-model-checkpoints.md}{Model pins}\artifactsep \artifact{results/structure/multilingual-edition-audit.json}{Input comparison}
+
+\begin{stable}{The benchmark names identify three distinct language settings. The 156 matched questions test English and Spanish wording on one set of sources. The Turkish evaluation changes the dataset edition as well.}{tab:language-settings}
+\begin{tabularx}{\linewidth}{@{}l Y Y@{}}
+\toprule
+Questions & Physical SQLite identifiers & Registered use \\
+\midrule
+English MultiSpider & Original Spider schema, e.g.\ \texttt{singer.Song\_Name} & 156 sampled questions with the same references as Spanish \\
+Spanish MultiSpider & Same physical schema. Spanish labels appear in the benchmark metadata & 1,034 questions with SQLite and structural scores \\
+Turkish TURSpider & Localized schema, e.g.\ \texttt{\c{s}ark{\i}c{\i}.\c{s}ark{\i}\_ismi} & 1,034 questions with SQLite and ordered results \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+\topic{Physical keys and the catalog}
+Together the 20 source pairs represent 80 tables and 439 columns per edition. MultiSpider and TURSpider declare 63 and 49 distinct directed key pairs, respectively. They share 48. Fifteen original pairs disappear, including the concert bridge's cross-table key, which becomes a self-reference. Four reference positions use the lost concert route. Across five other databases, 14 lost join declarations still join the same typed key pairs in both editions. References use at least one of these equalities at the same 114 positions. The compiled Spanish catalog maps all 63 declared pairs and infers the capital-city route. The compiled Turkish catalog preserves 49 physical pairs and maps 52 semantic pairs, including four restored default joins. In the same 916, 26, 86 and six reference positions per edition, the SQL uses no affected equality, only restored ones, only absent ones, or both. \artifact{results/structure/multilingual-key-endpoint-audit.json}{Directed pairs and reference groups}\artifactsep \artifact{results/structure/turspider-compiled-catalog-audit.json}{Compiled endpoints and replays}
+
+\topic{What the alternative scorers count}
+The primary metric compares unordered sets. The Spanish author scorer ignores literal values and \texttt{DISTINCT}. It accepted all ten audited role swaps across five distinct SQL pairs. Three pairs changed the result. \artifact{results/structure/multispider-role-scorer-replay.json}{Join-role replay} The Turkish author scorer keeps order and multiplicity after normalization. A reversible UTF-8 decoder handles two legacy TEXT references in \texttt{wta\_1}. \artifact{research/multilingual-metrics.md}{Author metrics and qualification}
+
+\topic{Identifier spelling and stored values}
+References are empty on 49 Spanish and 27 Turkish questions, including 30 and eight flight questions. A leading space in the Spanish source makes the reference for \texttt{APG} departures empty, versus eleven Turkish rows. Trimming leading spaces in only the two route columns of a copy makes 20 Spanish references nonempty and two empty. Scores use the original sources. In the car example, the same 230 qualifying rows yield 28 and 178 distinct values from different projections. \artifact{research/sql-metric-diagnostics.md}{Reference replays}
+
+SQLite requested a name with a Turkish letter while preparing 949 of 1,034 references. Transliteration inside an unqualified double-quoted projection returned the misspelled name as a literal in all 189 field probes. Adding the table alias made SQLite report a missing field. Both SQLite versions identified 215 references that need legacy double-quoted strings. Every saved submission prepared in both modes. \artifact{results/structure/turspider-reference-identifiers.json}{Projection replays}\artifactsep \artifact{results/turspider/quote-preparation-diagnostic.json}{Reference and submission preparation}
+
+\topic{Equality checks and weighting}
+On 466 references with shared direct field labels, matches rise from 355 to 365 in Spanish and from 332 to 341 in Turkish. On 422 Turkish references requesting an unlabeled field, matches fall from 279 to 260. These exploratory groups differ in schema and task. Equal weighting of database--reference strings gives $+0.35$ Spanish points over 564 groups and $-0.43$ Turkish points over 586. \artifact{results/multispider/field-coverage-strata.json}{Spanish groups}\artifactsep \artifact{results/multispider/repeated-reference-sensitivity.json}{Spanish weighting}\artifactsep \artifact{results/turspider/field-label-strata.json}{Turkish groups}\artifactsep \artifact{results/turspider/repeated-reference-sensitivity.json}{Turkish weighting}
+
+The syntax replay reproduced every original author status. Removing eligible qualifiers yields 277 versus 293 structural matches, explicit aliases yield 306 versus 378, and both yield 395 versus 425. On 118 missing-key references, the combined edit recovers 28 and 29 matches from zero. A lookup of an implicit alias was the first error on 101 and 109 submissions. Revised syntax trees were checked, and the 235 runnable predictions kept all ordered typed rows under either edit or both. \artifact{results/multispider/author-syntax-sensitivity.json}{Full syntax sensitivity}\artifactsep \artifact{results/multispider/source-key-parser-audit.json}{Join-query replay}
+
+\topic{Execution and answer-stage time}
+Unordered-only matches number 43 raw and 44 compiled. SQL was submitted by only the compiled arm on nine questions (five matches), only the raw arm on five (three matches), and neither on six. The compiled arm executed 1,531 SQL statements versus 2,158. Median paired time with two submissions rose by 4.31 seconds. Total answering time rose by 71.43 minutes, including 66.37 in timed successful model calls. \artifact{results/turspider/summary.json}{Coverage and scores}\artifactsep \artifact{results/turspider/local-workload.json}{Timing and tool counts}
+
+\topic{How the same database gives a different average}
+The 24-case blind review reproduced all 96 judgments across two metrics and tested 29 query edits. Compilation supplies an incident count for injuries and a key-valid dog-to-treatment join that repeats ages. \artifact{results/turspider/selected-case-replays.json}{Independent query replays}\artifactsep \artifact{results/turspider/case-catalog-surfaces.json}{Recorded catalog views}
+
+\begin{stable}{Two TURSpider averages and the observations counted by the saved SQL. Values are rounded to three decimals. The original source is the same in both arms of each question.}{tab:tr-grain}
+\begin{tabularx}{\linewidth}{@{}p{.225\linewidth}YYr@{}}
+\toprule
+Question & Raw catalog & Compiled catalog & Reference \\
+\midrule
+495. Average injuries & 14 over 6 ship totals, $2.333$ & 14 over 13 incident rows, $1.077$ & $1.077$ \\
+921. Treated dogs' age & 46 years over 9 dogs, $5.111$ & 82 years over 15 joined rows, $5.467$ & $5.111$ \\
+\bottomrule
+\end{tabularx}
+\end{stable}
+
+The six extra treatment rows contribute 36 years. One repeats age one, two repeat age four and three repeat age nine. Their mean of six years raises the joined mean above the per-dog result. Deduplicating only the treatment-side dog IDs recovers the reference. The tool replays establish that the generated description and join were available. The saved episode records leave exposure to the previews open. \artifact{media/figures/turspider-observation-grain.pdf}{Two cases with their exact denominators}\artifactsep \artifact{results/turspider/case-grain.json}{Read-only queries, row counts and source digests}
+
+\section{Agent-led retrieval and source sufficiency}\label{sec:s-agentic}
+Both agents began with the same four passage candidates and chose when to stop. Across 200 questions from 20 histories, graph search gained 4.82 rubric points (95\% interval, 1.09 to 8.69), including eight assigned zero scores for operational endings. The 195 pairs with two voluntary stops gained 4.69 points ($0.80$ to $8.74$).
+
+The fixed decision profile made 9,826 confirmed calls through the existing Codex subscription and used local embeddings. The 400 episodes took 14 hours and 34 minutes in serial. The 18 grading sessions matched all 36 diagnostic grades. \artifact{results/beam/agentic/execution-receipt.json}{Execution receipts}\artifactsep \artifact{results/beam/agentic/completion-sensitivity.json}{Voluntary stops}
+
+On the prespecified 40 questions, the difference was $+4.54$ points under Terra (95\% interval, $-5.23$ to $14.125$) and $+5.58$ under Astra ($-4.44$ to $15.50$). The two judges agreed on all 16 directions with unequal scores under both, and on 20 ties. Exact grades matched on 67 of 80 replies. \artifact{results/beam/agentic/judge-sensitivity.json}{Independent grading}\artifactsep \artifact{results/beam/agentic/public-history-resampling-check.json}{Anonymous history intervals}
+
+The earlier fixed-reader contrast on the same 200 questions was $+6.62$ points ($3.41$ to $9.71$), with a different model and tools. \artifact{results/beam/terra-full/navigation-matched-context.json}{Scope-matched fixed-reader scores}
+
+The full-history review found witnesses for 31 of 40 questions. In 21 of those, some node exposed all the cited passage IDs within two links. A scripted replay with more links and passage-to-node lookup covered 27 citation bundles. \artifact{results/structure/agentic-beam-source-reference-audit.json}{Full-history review}\artifactsep \artifact{media/figures/beam-single-anchor-reach.pdf}{Reach from one node}
+
+The reviewers found sufficient original text visible at 24 graph stops and 21 passage stops, with two disputed graph stops. Both arms were classifiable in 38 pairs. Among the 31 reference-answerable questions, the supported-stop counts were 18 and 17. \artifact{media/figures/agentic-beam-stop-traces.pdf}{All 80 source timelines}\artifactsep \artifact{results/beam/agentic/source-stop-audit.json}{Source judgments}
+
+Both trajectories for one unresolved shoe-size question had earlier sufficient sets and insufficient stop sets. The earlier inputs omitted a mention of 10.5. Both agents saw it at the stop and listed three sizes against a two-size rubric. \artifact{results/beam/agentic/source-stop-cases.json}{Source and grading cases}
+
+\begingroup
+\small
+\setlength{\bibsep}{1pt plus 1pt minus .5pt}
+\bibliography{references}
+\endgroup
+
+\end{document}

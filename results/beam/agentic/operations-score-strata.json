@@ -1,0 +1,47 @@
+{
+  "data_binding": {
+    "evidence_sha256": "7a5efa3487eb92938e51829324aa0bdcfa45e5f7d29258814ca88d6ff0647992",
+    "navigation_traces_sha256": "3064e2226ad3191cde99942b867a91227d257998c97bc49571ec2bb83f524eb9",
+    "primary_case_ledger_sha256": "511ab2ae3bba1fd4e65f6e31844c4b60b8afcdf0b2dda3733ddc35c06240c698"
+  },
+  "groups": {
+    "no_link_call_returned_a_relation": {
+      "contribution_to_all_200": 0.0515,
+      "graph_first_link_listed_source_exposures": 0,
+      "graph_higher": 42,
+      "graph_lower": 30,
+      "graph_mean": 0.5716681641209941,
+      "nonempty_graph_link_calls": 0,
+      "paired_mean_difference": 0.06477987421383648,
+      "pairs": 159,
+      "passage_mean": 0.5068882899071578,
+      "tie": 87
+    },
+    "nonempty_link_call_without_opening_link_listed_text": {
+      "contribution_to_all_200": -0.009333333333333332,
+      "graph_first_link_listed_source_exposures": 0,
+      "graph_higher": 3,
+      "graph_lower": 5,
+      "graph_mean": 0.7069444444444445,
+      "nonempty_graph_link_calls": 35,
+      "paired_mean_difference": -0.07777777777777777,
+      "pairs": 24,
+      "passage_mean": 0.7847222222222222,
+      "tie": 16
+    },
+    "opened_link_listed_text": {
+      "contribution_to_all_200": 0.006041666666666667,
+      "graph_first_link_listed_source_exposures": 81,
+      "graph_higher": 9,
+      "graph_lower": 1,
+      "graph_mean": 0.471078431372549,
+      "nonempty_graph_link_calls": 65,
+      "paired_mean_difference": 0.07107843137254903,
+      "pairs": 17,
+      "passage_mean": 0.39999999999999997,
+      "tie": 7
+    }
+  },
+  "interpretation": "An observed strategy follows the assignment and depends on the question and search state. These group contrasts and contributions do not identify the effect of using a link.",
+  "scope": "All 200 assigned pairs grouped descriptively by the graph agent's realized actions. Grade proportions use the original 0–1 scale."
+}

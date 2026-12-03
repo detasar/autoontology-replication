@@ -1,0 +1,88 @@
+{
+  "date_observability": {
+    "at_least_one_date_missing": 313,
+    "both_dates_available": 2980
+  },
+  "histories_without_object_nodes": 0,
+  "histories_without_subject_links": 0,
+  "history_count": 20,
+  "known_positive_and_negative_controls_passed": true,
+  "method": "W3C SHACL Core on a record-preserving RDF projection. Each native active edge is a distinct focus record; graph semantics use native row kinds and exclude the unrelated role.",
+  "native_rows": {
+    "edges": 15638,
+    "nodes": 11601,
+    "source_coordinates": 12368
+  },
+  "profiles": {
+    "about_edge": {
+      "conforming_focus_nodes": 7351,
+      "eligible_focus_nodes": 7351,
+      "nonconforming_focus_nodes": 0,
+      "nonconforming_focus_nodes_by_property_shape": {
+        "AboutEdgeSource": 0,
+        "AboutEdgeTarget": 0
+      }
+    },
+    "derived_precedes_strict_date": {
+      "conforming_focus_nodes": 2710,
+      "eligible_focus_nodes": 2710,
+      "nonconforming_focus_nodes": 0,
+      "nonconforming_focus_nodes_by_property_shape": {
+        "DerivedPrecedesEnd": 0,
+        "DerivedPrecedesStart": 0
+      }
+    },
+    "precedes_event_endpoints": {
+      "conforming_focus_nodes": 3166,
+      "eligible_focus_nodes": 3293,
+      "nonconforming_focus_nodes": 127,
+      "nonconforming_focus_nodes_by_property_shape": {
+        "PrecedesEdgeSource": 116,
+        "PrecedesEdgeTarget": 120
+      }
+    },
+    "semantic_edge": {
+      "conforming_focus_nodes": 5531,
+      "eligible_focus_nodes": 5531,
+      "nonconforming_focus_nodes": 0,
+      "nonconforming_focus_nodes_by_property_shape": {
+        "SemanticEdgeSource": 0,
+        "SemanticEdgeTarget": 0
+      }
+    },
+    "statement_subject_count": {
+      "conforming_focus_nodes": 8004,
+      "eligible_focus_nodes": 8004,
+      "nonconforming_focus_nodes": 0,
+      "nonconforming_focus_nodes_by_property_shape": {
+        "StatementSubjectCount": 0
+      }
+    },
+    "stored_edge": {
+      "conforming_focus_nodes": 15638,
+      "eligible_focus_nodes": 15638,
+      "nonconforming_focus_nodes": 0,
+      "nonconforming_focus_nodes_by_property_shape": {
+        "StoredEdgeCitation": 0,
+        "StoredEdgeScope": 0,
+        "StoredEdgeSource": 0,
+        "StoredEdgeTarget": 0
+      }
+    }
+  },
+  "projection_sha256": "996685c3dbefb63dcb55a6e939e5e330a2fb4281fdc40fa88fafe91b745f9eee",
+  "scope": "Shape denominators are focus records targeted by the named constraint profile. Property failures can share a focus record. This check assesses explicit graph structure. Source entailment and reachability use separate audits.",
+  "shapes_sha256": "d6a2dd6c96f5df1116c9225f1ed73fa97b5b97e93f1e840371b4d0e46a462f7b",
+  "tools": {
+    "pyshacl": "0.31.0",
+    "rdflib": "7.6.0"
+  },
+  "totals": {
+    "dated_event_tagged_nodes": 594,
+    "dated_nodes": 594,
+    "event_tagged_nodes": 680,
+    "nodes_with_subject_link": 7351,
+    "objects": 3597,
+    "statements": 8004
+  }
+}

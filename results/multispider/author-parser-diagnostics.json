@@ -1,0 +1,56 @@
+{
+  "cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+  "first_error_classes": {
+    "compiled": {
+      "alias_map_assertion": 6,
+      "column_lookup_assertion": 162,
+      "literal_lookup_assertion": 19,
+      "table_lookup_default_schema_qualifier": 87,
+      "table_lookup_implicit_alias": 437,
+      "table_lookup_key_error": 524
+    },
+    "raw": {
+      "alias_map_assertion": 12,
+      "column_lookup_assertion": 155,
+      "literal_lookup_assertion": 15,
+      "table_lookup_default_schema_qualifier": 192,
+      "table_lookup_implicit_alias": 381,
+      "table_lookup_key_error": 573
+    }
+  },
+  "independent_review": {
+    "aggregate_receipt_sha256": "c4abd92984a81095b4d5c5ba37c071d0000da0a20b41a0b412b2d6772bd15738",
+    "first_failure_review_sha256": "830ee1f94cb368d758627581e5c21dc59f980034db0cea2f3949bc47978e5040",
+    "official_replay_matches_accepted_bytes": true,
+    "prefix_only_replay_sha256": "2f93e0719ca22f78dc20abc75264972a32d84045943183e99395fcb9491969b6",
+    "review_route": "GPT-6.2 Astra max via existing Codex subscription",
+    "stage_and_inputs_reverified": true
+  },
+  "other_diagnostic": "author-syntax-sensitivity.json",
+  "prefix_only_pairs": {
+    "both_execution_correct": 47,
+    "neither_receives_structural_credit": 2,
+    "net_structural_matches": 25,
+    "only_compiled_had_prefix": 11,
+    "only_raw_had_prefix": 38,
+    "structural_gains": 36,
+    "structural_losses": 11,
+    "verified_equal_ordered_results": 49
+  },
+  "prefix_witness": {
+    "database": "employee_hire_evaluation",
+    "database_sha256": "760fec5cc872ef0cdf99242614f05c93dbd00d422ac9da87ea64fcf555be7373",
+    "equal_typed_ordered_results": true,
+    "exact_character_change": "Remove main. from the raw table reference.",
+    "id": "MultiSpider:259:es",
+    "official_author_status": {
+      "ontology": "correct",
+      "raw": "prediction_parse_error"
+    },
+    "original_compiled_sql_sha256": "b1020ab2dbb3866d732d37a97c57713fbd779bae806f43b34a700a742fcd9736",
+    "original_raw_sql_sha256": "6eb7c6c92ca83424bc9a58db52e9673c5307129e5de0c570d1351251cf051319",
+    "source_result_count": 10
+  },
+  "schema": "multispider-verified-author-parser-diagnostics-v1",
+  "scope": "Retrospective checks on the exact frozen outputs. The original structural and primary execution scores stay as registered."
+}

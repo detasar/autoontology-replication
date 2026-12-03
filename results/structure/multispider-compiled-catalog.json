@@ -1,0 +1,161 @@
+{
+  "study": "Spanish MultiSpider raw and compiled catalogs",
+  "scope": "The read-only checks inspect the two accepted catalog states and replay a stored SQL attribute on its immutable source seed. The paired benchmark answer and score stages are separate.",
+  "raw": {
+    "terms": 0,
+    "tables": 80,
+    "columns": 439,
+    "databases": 20,
+    "sql_attributes": 0,
+    "physical_fk_rows": 63,
+    "table_term_links": 0,
+    "column_attributes": 0,
+    "transaction_read_only": "on",
+    "declared_primary_key_columns": 83,
+    "semantic_fk_links": 0
+  },
+  "compiled": {
+    "terms": 75,
+    "tables": 80,
+    "columns": 439,
+    "databases": 20,
+    "sql_attributes": 3,
+    "physical_fk_rows": 63,
+    "table_term_links": 75,
+    "column_attributes": 375,
+    "transaction_read_only": "on",
+    "declared_primary_key_columns": 83,
+    "semantic_fk_links": 64
+  },
+  "compiled_artifact_coverage": {
+    "registered_database_count": 20,
+    "bounds": {
+      "catalog_columns": 439,
+      "catalog_tables": 80,
+      "semantic_tables": 75,
+      "source_columns": 439,
+      "source_fk_columns": 63,
+      "source_fk_pairs": 63,
+      "source_pk_columns": 83,
+      "source_tables": 80,
+      "data_objects_layer": 519,
+      "semantic_layer": 453
+    },
+    "uncompiled_tables": [
+      [
+        "concert_singer",
+        "singer_in_concert"
+      ],
+      [
+        "network_1",
+        "Friend"
+      ],
+      [
+        "network_1",
+        "Likes"
+      ],
+      [
+        "pets_1",
+        "Has_Pet"
+      ],
+      [
+        "student_transcripts_tracking",
+        "Transcript_Contents"
+      ]
+    ],
+    "elapsed_seconds": 16609.72622687499,
+    "artifact_sha256": {
+      "events.jsonl": "c528a095d185319dafbbe8554358f687c5eaf2a3a1618b54f4fd88a35927e563",
+      "manifest.json": "d828ad09c9dd1896168c7467be4b6cd31262981a99ad49806e9a0e303aef6793",
+      "receipts.jsonl": "092c4a3cdcf4566376d6ce7d966d8974c95181685af0147165126f3b49254e83"
+    },
+    "cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba"
+  },
+  "verified_accepted_raw_artifact_sha256": {
+    "events.jsonl": "ba271ee689e9467c2a2854bb1dd8a0bb6a56147470b1588c6f81f9aa3b4aa7bb",
+    "manifest.json": "d6de11baa925478ba13c501e7e2a40d9b3cd9cbd640a73c81f3331d2130af38a",
+    "receipts.jsonl": "9b10488af450aa3d4dbf5aa4606d77716fb738be10c4e3b998bb3cbe1fab9343"
+  },
+  "model": {
+    "local_tag": "aobench-qwen38:local-pilot",
+    "digest": "sha256:e659f6ae5a1027f672bdf549b00260aad68c44863192a4a10aea1542e2c52a1b",
+    "family": "qwen35",
+    "reasoning_effort": "none",
+    "ollama_think": false,
+    "loopback_only": true,
+    "verified_same_profile_in_compilation_and_raw_answer_manifest": true,
+    "raw_answer_start_manifest_sha256": "69be3130917ced30e7ffbb7d03db115afd7aaefd88f7da2535dd0567df312d84"
+  },
+  "concert_example": {
+    "physical_table_kept": "singer_in_concert",
+    "has_own_semantic_term": false,
+    "named_mappings": [
+      {
+        "term": "Concert",
+        "table": "concert"
+      },
+      {
+        "term": "Singer",
+        "table": "singer"
+      },
+      {
+        "term": "Stadium",
+        "table": "stadium"
+      }
+    ],
+    "physical_song_field_attributes": [
+      {
+        "table": "singer",
+        "column": "Song_Name",
+        "attribute": "Song Name",
+        "declared_type": "TEXT"
+      }
+    ],
+    "derived_sql_attributes": [
+      {
+        "term": "Singer",
+        "source": "bridgeTable",
+        "attribute": "Singer Concerts",
+        "mentions_singer_bridge": true
+      },
+      {
+        "term": "Pet",
+        "source": "bridgeTable",
+        "attribute": "Student Pets",
+        "mentions_singer_bridge": false
+      },
+      {
+        "term": "Student Course Enrolment",
+        "source": "bridgeTable",
+        "attribute": "Transcript Course Contents",
+        "mentions_singer_bridge": false
+      }
+    ],
+    "singer_concerts_sql": "SELECT main.singer_in_concert.concert_ID, main.singer_in_concert.Singer_ID, main.concert.concert_ID AS concert_concert_ID, main.singer.Singer_ID AS singer_Singer_ID FROM main.singer_in_concert JOIN main.concert ON main.singer_in_concert.concert_ID = main.concert.concert_ID JOIN main.singer ON main.singer_in_concert.Singer_ID = main.singer.Singer_ID",
+    "sqlite_replay": {
+      "source_sha256": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d",
+      "bridge_rows": 10,
+      "rows_in_stored_sql_attribute": 10,
+      "declared_routes": [
+        {
+          "from": "Singer_ID",
+          "target_table": "singer",
+          "target_column": "Singer_ID"
+        },
+        {
+          "from": "concert_ID",
+          "target_table": "concert",
+          "target_column": "concert_ID"
+        }
+      ],
+      "source_select_only": true,
+      "preserves_exact_bridge_pair_multiplicities": true,
+      "declared_endpoint_primary_keys": {
+        "singer": "Singer_ID",
+        "concert": "concert_ID"
+      },
+      "song_name_declared_type": "TEXT"
+    }
+  },
+  "metered_model_api_calls_in_this_replay": 0
+}

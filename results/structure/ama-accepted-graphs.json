@@ -1,0 +1,1052 @@
+{
+  "accepted_histories": 23,
+  "bindings": {
+    "continuation_manifest_sha256": "f20601ec00896bb7191b90d4a434f19fdfa65890f288c18528cacf7b1801502a",
+    "original_build_journal_sha256": "d4d0bfa84b6e3d54aa100e68cfacc5cef14b5ed6ad26d3cb85ce57ef7a10ed9b",
+    "settled_private_inventory_sha256": "72483d146a77d384d09fe09c9601a13815fbc93682ece6b8b34ed47534ffa476"
+  },
+  "eligible_histories": 24,
+  "excluded_question_assignments": 12,
+  "failed_history": {
+    "case": "ama-0172",
+    "conclusion": "Failure localized to the start of native graph extraction in the retry. Physical intake succeeded, and the model returned before the deadline; its structured output or exception details were not retained.",
+    "configured_windows": 18,
+    "first_window_index_bounds": [
+      0,
+      13
+    ],
+    "intake_packets": 216,
+    "successful_model_request_in_recovery": {
+      "finish_reason": "tool_calls",
+      "request_status": "succeeded",
+      "seconds": 27.099267041994608
+    },
+    "unavailable": "The exact structured response or validation exception"
+  },
+  "histories": [
+    {
+      "active_edges": 303,
+      "coverage_sha256": "8d0b4ac34780b532e3a5c4a017570c640dada2cf24fcf7b09ac2d2c060b702b6",
+      "history": "ama-0141",
+      "initial_build_seconds": 3684.8317832090033,
+      "node_kind_counts": {
+        "fact": 72,
+        "object": 1,
+        "request": 1,
+        "state": 3
+      },
+      "nodes": 77,
+      "packets": 250,
+      "precedes": 0,
+      "refinement_components": [
+        22
+      ],
+      "refines": 254,
+      "relations": [
+        {
+          "count": 254,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 45,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        },
+        {
+          "count": 4,
+          "derived": true,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 49,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 176,
+      "coverage_sha256": "0764702387040e58ddfa8d1ae90abb7c2c5bf70bb11a4d90b1b932834ebab040",
+      "history": "ama-0145",
+      "initial_build_seconds": 2659.861695458996,
+      "node_kind_counts": {
+        "fact": 30,
+        "proposed": 4,
+        "target": 2
+      },
+      "nodes": 34,
+      "packets": 317,
+      "precedes": 0,
+      "refinement_components": [
+        24
+      ],
+      "refines": 145,
+      "relations": [
+        {
+          "count": 145,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 31,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 31,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 107,
+      "coverage_sha256": "2f4e0c64ab45d48ce66deb619837604529629bc3829e1e4866658bd7dfa024fe",
+      "history": "ama-0146",
+      "initial_build_seconds": 2515.6393989169956,
+      "node_kind_counts": {
+        "fact": 15,
+        "object": 8,
+        "request": 1,
+        "state": 22
+      },
+      "nodes": 46,
+      "packets": 318,
+      "precedes": 0,
+      "refinement_components": [
+        3,
+        12
+      ],
+      "refines": 59,
+      "relations": [
+        {
+          "count": 15,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 2,
+          "derived": false,
+          "role": "built_with",
+          "type": "knowledge"
+        },
+        {
+          "count": 2,
+          "derived": false,
+          "role": "causes",
+          "type": "knowledge"
+        },
+        {
+          "count": 2,
+          "derived": false,
+          "role": "targets",
+          "type": "knowledge"
+        },
+        {
+          "count": 7,
+          "derived": false,
+          "role": "uses",
+          "type": "knowledge"
+        },
+        {
+          "count": 59,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 17,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        },
+        {
+          "count": 3,
+          "derived": true,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 20,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 297,
+      "coverage_sha256": "0bd826d61b35601029fdb3cb5a0277f844a7e10164b8a2a8470bc425d5cb9b01",
+      "history": "ama-0148",
+      "initial_build_seconds": 5318.2497205840045,
+      "node_kind_counts": {
+        "fact": 57
+      },
+      "nodes": 57,
+      "packets": 248,
+      "precedes": 0,
+      "refinement_components": [
+        34
+      ],
+      "refines": 220,
+      "relations": [
+        {
+          "count": 220,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 77,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 77,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 18,
+      "coverage_sha256": "59e26b8e696720982a1cb814ac535af0a586f559a65165e088219bd00c3f9e61",
+      "history": "ama-0151",
+      "initial_build_seconds": 1767.6846121249982,
+      "node_kind_counts": {
+        "fact": 15,
+        "object": 3,
+        "state": 1
+      },
+      "nodes": 19,
+      "packets": 212,
+      "precedes": 0,
+      "refinement_components": [],
+      "refines": 9,
+      "relations": [
+        {
+          "count": 7,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 9,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 2,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 2,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 46,
+      "coverage_sha256": "f465cdc86001202b711abfba37e5538e1c20f97c94279f03f2e9181e9ed1574c",
+      "history": "ama-0152",
+      "initial_build_seconds": 1699.7031940000015,
+      "node_kind_counts": {
+        "fact": 29,
+        "object": 7,
+        "proposed": 1
+      },
+      "nodes": 36,
+      "packets": 356,
+      "precedes": 0,
+      "refinement_components": [],
+      "refines": 25,
+      "relations": [
+        {
+          "count": 11,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 1,
+          "derived": false,
+          "role": "builds",
+          "type": "knowledge"
+        },
+        {
+          "count": 7,
+          "derived": false,
+          "role": "uses",
+          "type": "knowledge"
+        },
+        {
+          "count": 25,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 2,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 2,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 40,
+      "coverage_sha256": "d38e85e12302df454c075e418aec175d55118029716abe6e27a2512467feff2b",
+      "history": "ama-0157",
+      "initial_build_seconds": 2421.8763738749985,
+      "node_kind_counts": {
+        "fact": 42,
+        "object": 3
+      },
+      "nodes": 45,
+      "packets": 265,
+      "precedes": 0,
+      "refinement_components": [],
+      "refines": 30,
+      "relations": [
+        {
+          "count": 6,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 1,
+          "derived": true,
+          "role": "contradicts",
+          "type": "semantic"
+        },
+        {
+          "count": 30,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 3,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 3,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 32,
+      "coverage_sha256": "d1e62902dee8e7143426ce7c3b08d26cc14989c198a55fd96479ece5b1869736",
+      "history": "ama-0158",
+      "initial_build_seconds": 1575.7716600000058,
+      "node_kind_counts": {
+        "fact": 21,
+        "object": 3,
+        "request": 1,
+        "state": 2
+      },
+      "nodes": 26,
+      "packets": 404,
+      "precedes": 0,
+      "refinement_components": [
+        3
+      ],
+      "refines": 14,
+      "relations": [
+        {
+          "count": 17,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 14,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 1,
+          "derived": true,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 1,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 193,
+      "coverage_sha256": "ad576dcedffe51fc2e9db2349495fc0273581a737b0a14a813931ea118699e1a",
+      "history": "ama-0159",
+      "initial_build_seconds": 3520.1297548329967,
+      "node_kind_counts": {
+        "fact": 43,
+        "object": 6,
+        "request": 1
+      },
+      "nodes": 50,
+      "packets": 483,
+      "precedes": 0,
+      "refinement_components": [
+        31
+      ],
+      "refines": 164,
+      "relations": [
+        {
+          "count": 5,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 164,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 24,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 24,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 42,
+      "coverage_sha256": "ec6c8a0e713548176fec8b20d0b33f034fd758acfe9c9441d0a56b1a433867ad",
+      "history": "ama-0160",
+      "initial_build_seconds": 1881.7018652500046,
+      "node_kind_counts": {
+        "fact": 28,
+        "object": 2
+      },
+      "nodes": 30,
+      "packets": 305,
+      "precedes": 0,
+      "refinement_components": [
+        6
+      ],
+      "refines": 34,
+      "relations": [
+        {
+          "count": 4,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 34,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 4,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 4,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 14,
+      "coverage_sha256": "d56910b3b5e5be23b446a17d40e2bfaeab2a2b2d5f17459fd54238fb7b29b18a",
+      "history": "ama-0161",
+      "initial_build_seconds": 661.0620657920008,
+      "node_kind_counts": {
+        "fact": 7
+      },
+      "nodes": 7,
+      "packets": 205,
+      "precedes": 0,
+      "refinement_components": [],
+      "refines": 10,
+      "relations": [
+        {
+          "count": 10,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 4,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 4,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 283,
+      "coverage_sha256": "d590cb07cd625284f00d78975de9e164171187a9f5e9cec8f987f33274bad041",
+      "history": "ama-0162",
+      "initial_build_seconds": 4703.056014000002,
+      "node_kind_counts": {
+        "fact": 80,
+        "state": 2,
+        "target": 1
+      },
+      "nodes": 83,
+      "packets": 216,
+      "precedes": 0,
+      "refinement_components": [
+        4,
+        42
+      ],
+      "refines": 208,
+      "relations": [
+        {
+          "count": 14,
+          "derived": true,
+          "role": "contradicts",
+          "type": "semantic"
+        },
+        {
+          "count": 208,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 40,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        },
+        {
+          "count": 21,
+          "derived": true,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 61,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 38,
+      "coverage_sha256": "da0df17c20fa6454d5139f1fa1e801467834a8d707474d3c8789eac3b9dfc58a",
+      "history": "ama-0163",
+      "initial_build_seconds": 1452.277892416998,
+      "node_kind_counts": {
+        "event": 1,
+        "fact": 14,
+        "object": 3
+      },
+      "nodes": 18,
+      "packets": 280,
+      "precedes": 0,
+      "refinement_components": [
+        3
+      ],
+      "refines": 29,
+      "relations": [
+        {
+          "count": 5,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 29,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 3,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        },
+        {
+          "count": 1,
+          "derived": true,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 4,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 22,
+      "coverage_sha256": "c42678e2a364a9fc8bf73209830ec218a3c2f7e8411b1e00cb701e71e0dc5561",
+      "history": "ama-0164",
+      "initial_build_seconds": 1964.9767160840056,
+      "node_kind_counts": {
+        "fact": 16,
+        "object": 58,
+        "preference": 1,
+        "state": 3
+      },
+      "nodes": 78,
+      "packets": 383,
+      "precedes": 0,
+      "refinement_components": [
+        4
+      ],
+      "refines": 13,
+      "relations": [
+        {
+          "count": 9,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 13,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 0,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 214,
+      "coverage_sha256": "49971b1d84a4feb9f5a28dcd21eae5c6ee16460ec299c91b5198d3d131af641d",
+      "history": "ama-0165",
+      "initial_build_seconds": 5485.328796207999,
+      "node_kind_counts": {
+        "fact": 39,
+        "object": 9,
+        "state": 17
+      },
+      "nodes": 65,
+      "packets": 527,
+      "precedes": 0,
+      "refinement_components": [
+        32
+      ],
+      "refines": 182,
+      "relations": [
+        {
+          "count": 10,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 1,
+          "derived": false,
+          "role": "contradicts",
+          "type": "semantic"
+        },
+        {
+          "count": 182,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 14,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        },
+        {
+          "count": 7,
+          "derived": true,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 21,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 99,
+      "coverage_sha256": "5eaa8cc474d5d5c48153b2471eb9a647bf89aa91a8e77167a34759bb8a556eda",
+      "history": "ama-0167",
+      "initial_build_seconds": 2649.265584499997,
+      "node_kind_counts": {
+        "fact": 26,
+        "object": 17,
+        "proposed": 1,
+        "state": 9
+      },
+      "nodes": 53,
+      "packets": 541,
+      "precedes": 0,
+      "refinement_components": [
+        6,
+        12
+      ],
+      "refines": 80,
+      "relations": [
+        {
+          "count": 6,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 80,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 10,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        },
+        {
+          "count": 3,
+          "derived": true,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 13,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 19,
+      "coverage_sha256": "db5c9708ab39f8c1800b532fb558604db62a7035bc68ef76fc4f46d29ee05d8a",
+      "history": "ama-0168",
+      "initial_build_seconds": 1628.4761933749978,
+      "node_kind_counts": {
+        "fact": 21,
+        "object": 8,
+        "proposed": 1
+      },
+      "nodes": 30,
+      "packets": 402,
+      "precedes": 0,
+      "refinement_components": [
+        3
+      ],
+      "refines": 5,
+      "relations": [
+        {
+          "count": 13,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 5,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 1,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 1,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 71,
+      "coverage_sha256": "ee1ed0f7fb390cec65fe7bf7c992be0b26f2167046d6383df59f0b35b0874f25",
+      "history": "ama-0169",
+      "initial_build_seconds": 2477.8866346659925,
+      "node_kind_counts": {
+        "fact": 54,
+        "object": 6,
+        "proposed": 1,
+        "state": 4
+      },
+      "nodes": 64,
+      "packets": 374,
+      "precedes": 0,
+      "refinement_components": [
+        4
+      ],
+      "refines": 47,
+      "relations": [
+        {
+          "count": 20,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 47,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 4,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 4,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 35,
+      "coverage_sha256": "3a25021216c3af17627677fdba03a03be9d3f7bb410763ddee32bef349fa2959",
+      "history": "ama-0170",
+      "initial_build_seconds": 1491.2238307500083,
+      "node_kind_counts": {
+        "fact": 33,
+        "request": 3
+      },
+      "nodes": 36,
+      "packets": 272,
+      "precedes": 0,
+      "refinement_components": [],
+      "refines": 29,
+      "relations": [
+        {
+          "count": 29,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 6,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 6,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 3,
+      "coverage_sha256": "7c4cd2612481d8419d06b637e12d32b1d8cd601bc5e7d8f9372b8685e72931c4",
+      "history": "ama-0171",
+      "initial_build_seconds": 940.4560952499887,
+      "node_kind_counts": {
+        "fact": 3,
+        "object": 23
+      },
+      "nodes": 26,
+      "packets": 269,
+      "precedes": 0,
+      "refinement_components": [],
+      "refines": 1,
+      "relations": [
+        {
+          "count": 2,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 1,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 0,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 205,
+      "coverage_sha256": "ad11c9aa655341894e5d24f20118a1b3f1e46d301808d673df70a08bbb626f8c",
+      "history": "ama-0173",
+      "initial_build_seconds": 2315.6940074160084,
+      "node_kind_counts": {
+        "event": 1,
+        "fact": 53,
+        "object": 1,
+        "state": 1
+      },
+      "nodes": 56,
+      "packets": 260,
+      "precedes": 0,
+      "refinement_components": [
+        3,
+        8,
+        25
+      ],
+      "refines": 184,
+      "relations": [
+        {
+          "count": 3,
+          "derived": true,
+          "role": "contradicts",
+          "type": "semantic"
+        },
+        {
+          "count": 184,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 17,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        },
+        {
+          "count": 1,
+          "derived": true,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 18,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 302,
+      "coverage_sha256": "d44d2737e2a80304cc24e03e5d62f71a2f12e26e9dbc7482e95733973491dc48",
+      "history": "ama-0175",
+      "initial_build_seconds": 4818.056563540988,
+      "node_kind_counts": {
+        "fact": 56,
+        "object": 16
+      },
+      "nodes": 72,
+      "packets": 297,
+      "precedes": 0,
+      "refinement_components": [
+        15,
+        18
+      ],
+      "refines": 226,
+      "relations": [
+        {
+          "count": 4,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 226,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 72,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 72,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    },
+    {
+      "active_edges": 349,
+      "coverage_sha256": "f055de96cc6a7fe664f5613e15e1de5ec389526a5579bc51474faa47208fed6c",
+      "history": "ama-0176",
+      "initial_build_seconds": 3809.1022389169957,
+      "node_kind_counts": {
+        "fact": 78,
+        "object": 8,
+        "state": 1,
+        "target": 1
+      },
+      "nodes": 87,
+      "packets": 258,
+      "precedes": 0,
+      "refinement_components": [
+        3,
+        32
+      ],
+      "refines": 283,
+      "relations": [
+        {
+          "count": 56,
+          "derived": false,
+          "role": "about",
+          "type": "knowledge"
+        },
+        {
+          "count": 283,
+          "derived": false,
+          "role": "refines",
+          "type": "semantic"
+        },
+        {
+          "count": 10,
+          "derived": false,
+          "role": "supersedes",
+          "type": "semantic"
+        }
+      ],
+      "revision_components": [],
+      "supersedes": 10,
+      "temporal_components": [],
+      "unrelated_verdicts": 0
+    }
+  ],
+  "question_assignments_in_accepted_histories": 276,
+  "recorded_utc": "2026-11-29T20:43:30.563774+00:00",
+  "source_scope": "All accepted histories from the frozen, first-pass AMA-Bench software builds",
+  "structure_inspection_before_answers": true,
+  "totals": {
+    "active_edges": 2908,
+    "histories_with_refinement_cycles": 17,
+    "histories_with_revision_cycles": 0,
+    "histories_with_temporal_cycles": 0,
+    "nodes": 1095,
+    "packets": 7442,
+    "precedes": 0,
+    "refines": 2251,
+    "supersedes": 427,
+    "unrelated_verdicts": 0
+  }
+}

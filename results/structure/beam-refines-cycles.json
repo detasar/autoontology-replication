@@ -1,0 +1,102 @@
+{
+  "historical_graph_verification_sha256": "e8dc56c06a636fef3e2fc5d3279f0366a89fcc4d0ead1d5cdf0f42cbeb3275c2",
+  "histories": {
+    "beam-0001": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 52
+    },
+    "beam-0002": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 151
+    },
+    "beam-0003": {
+      "cyclic_component_sizes": [
+        4
+      ],
+      "semantic_refines_edges": 122
+    },
+    "beam-0004": {
+      "cyclic_component_sizes": [
+        3
+      ],
+      "semantic_refines_edges": 70
+    },
+    "beam-0005": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 33
+    },
+    "beam-0006": {
+      "cyclic_component_sizes": [
+        9
+      ],
+      "semantic_refines_edges": 76
+    },
+    "beam-0007": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 34
+    },
+    "beam-0008": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 24
+    },
+    "beam-0009": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 59
+    },
+    "beam-0010": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 44
+    },
+    "beam-0011": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 168
+    },
+    "beam-0012": {
+      "cyclic_component_sizes": [
+        3
+      ],
+      "semantic_refines_edges": 84
+    },
+    "beam-0013": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 64
+    },
+    "beam-0014": {
+      "cyclic_component_sizes": [
+        3
+      ],
+      "semantic_refines_edges": 40
+    },
+    "beam-0015": {
+      "cyclic_component_sizes": [
+        3
+      ],
+      "semantic_refines_edges": 65
+    },
+    "beam-0016": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 37
+    },
+    "beam-0017": {
+      "cyclic_component_sizes": [
+        3
+      ],
+      "semantic_refines_edges": 53
+    },
+    "beam-0018": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 76
+    },
+    "beam-0019": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 121
+    },
+    "beam-0020": {
+      "cyclic_component_sizes": [],
+      "semantic_refines_edges": 55
+    }
+  },
+  "histories_with_a_cycle": 7,
+  "scope": "Exact stored direction of the semantic refines role, 20 frozen BEAM histories.",
+  "semantic_refines_edges": 1428
+}

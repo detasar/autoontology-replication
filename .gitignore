@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.key
+*.pem
+*credentials*
+data/
+datasets/
+artifacts/
+runs/
+logs/
+.cache/
+.pytest_cache/
+*.log
+.semantic_summaries/

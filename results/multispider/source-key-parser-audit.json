@@ -1,0 +1,1039 @@
+{
+  "arms": {
+    "ontology": {
+      "accepted_stage_files": {
+        "es-ontology-answer": {
+          "events.jsonl": "6d0e15a5508549976f6542ca793a399b3bd84107a0b8fcd342e5a29281920542",
+          "manifest.json": "8296c5b83ba4eb652460f06efaf514527c121b944b5507c1e220336c2d5bc81b",
+          "receipts.jsonl": "ae0d7a051707445c8b4e348bc8c4e19fab93e7104d100f392c9573fbaf735180"
+        },
+        "es-ontology-author": {
+          "es-ontology-author.json": "46befc73385708840f6be702c846e9a7d87b99f650350392ed4822343de5b9ab"
+        },
+        "es-ontology-score": {
+          "es-ontology-score.json": "ff900198aa93403786aabec10f6d365ad5cdcd8bd9915a422d874a7a71dc08c9"
+        }
+      },
+      "eligible_prediction_edits": {
+        "combined": {
+          "unchanged_sql": 2,
+          "with_sql_changes": 116
+        },
+        "default_schema_removed": {
+          "unchanged_sql": 113,
+          "with_sql_changes": 5
+        },
+        "explicit_base_table_alias": {
+          "unchanged_sql": 2,
+          "with_sql_changes": 116
+        }
+      },
+      "original_parser_origin_counts": {
+        "AssertionError at process_sql.py:191 (get_tables_with_alias)": 2,
+        "AssertionError at process_sql.py:345 (parse_value)": 2,
+        "KeyError at process_sql.py:298 (parse_table_unit)": 114
+      },
+      "original_status_by_registered_sqlite_result": {
+        "prediction_parse_error|sqlite_False": 45,
+        "prediction_parse_error|sqlite_True": 73
+      },
+      "reference_groups": {
+        "uses_recovered_and_still_absent": {
+          "combined": {
+            "correct": 2,
+            "structural_mismatch": 4
+          },
+          "default_schema_removed": {
+            "prediction_parse_error": 6
+          },
+          "explicit_base_table_alias": {
+            "correct": 2,
+            "structural_mismatch": 4
+          },
+          "original": {
+            "prediction_parse_error": 6
+          }
+        },
+        "uses_recovered_only": {
+          "combined": {
+            "correct": 4,
+            "prediction_parse_error": 11,
+            "structural_mismatch": 11
+          },
+          "default_schema_removed": {
+            "prediction_parse_error": 26
+          },
+          "explicit_base_table_alias": {
+            "correct": 4,
+            "prediction_parse_error": 11,
+            "structural_mismatch": 11
+          },
+          "original": {
+            "prediction_parse_error": 26
+          }
+        },
+        "uses_still_absent_only": {
+          "combined": {
+            "correct": 23,
+            "prediction_parse_error": 33,
+            "structural_mismatch": 30
+          },
+          "default_schema_removed": {
+            "prediction_parse_error": 86
+          },
+          "explicit_base_table_alias": {
+            "correct": 23,
+            "prediction_parse_error": 33,
+            "structural_mismatch": 30
+          },
+          "original": {
+            "prediction_parse_error": 86
+          }
+        }
+      },
+      "references_parsed": 118,
+      "registered_and_replayed_author_statuses": {
+        "combined": {
+          "correct": 29,
+          "prediction_parse_error": 44,
+          "structural_mismatch": 45
+        },
+        "default_schema_removed": {
+          "prediction_parse_error": 118
+        },
+        "explicit_base_table_alias": {
+          "correct": 29,
+          "prediction_parse_error": 44,
+          "structural_mismatch": 45
+        },
+        "original": {
+          "prediction_parse_error": 118
+        }
+      }
+    },
+    "raw": {
+      "accepted_stage_files": {
+        "es-raw-answer": {
+          "events.jsonl": "f689977304f6114e46b753fb4f0bd677faa9147f347d7ac75e6f1d4f5795de71",
+          "manifest.json": "69be3130917ced30e7ffbb7d03db115afd7aaefd88f7da2535dd0567df312d84",
+          "receipts.jsonl": "fa0ae495f029fa0a29d75fd4538a1a62d6cf8d343a4fdbb27b9322d6a4fe3222"
+        },
+        "es-raw-author": {
+          "es-raw-author.json": "72e8c83ecea719562ad84c8bc0613907a7020d834af11cea18ca27233ce6206c"
+        },
+        "es-raw-score": {
+          "es-raw-score.json": "2f7d4a42b8407174998afaf673a61d5a32bf869a5df0b85b4b6add22679235b3"
+        }
+      },
+      "eligible_prediction_edits": {
+        "combined": {
+          "unchanged_sql": 3,
+          "with_sql_changes": 115
+        },
+        "default_schema_removed": {
+          "unchanged_sql": 107,
+          "with_sql_changes": 11
+        },
+        "explicit_base_table_alias": {
+          "unchanged_sql": 3,
+          "with_sql_changes": 115
+        }
+      },
+      "original_parser_origin_counts": {
+        "AssertionError at process_sql.py:191 (get_tables_with_alias)": 2,
+        "AssertionError at process_sql.py:222 (parse_col)": 1,
+        "AssertionError at process_sql.py:345 (parse_value)": 2,
+        "KeyError at process_sql.py:298 (parse_table_unit)": 112,
+        "parsed": 1
+      },
+      "original_status_by_registered_sqlite_result": {
+        "prediction_parse_error|sqlite_False": 45,
+        "prediction_parse_error|sqlite_True": 72,
+        "structural_mismatch|sqlite_True": 1
+      },
+      "reference_groups": {
+        "uses_recovered_and_still_absent": {
+          "combined": {
+            "correct": 2,
+            "prediction_parse_error": 1,
+            "structural_mismatch": 3
+          },
+          "default_schema_removed": {
+            "prediction_parse_error": 6
+          },
+          "explicit_base_table_alias": {
+            "correct": 2,
+            "prediction_parse_error": 1,
+            "structural_mismatch": 3
+          },
+          "original": {
+            "prediction_parse_error": 6
+          }
+        },
+        "uses_recovered_only": {
+          "combined": {
+            "correct": 4,
+            "prediction_parse_error": 8,
+            "structural_mismatch": 14
+          },
+          "default_schema_removed": {
+            "prediction_parse_error": 25,
+            "structural_mismatch": 1
+          },
+          "explicit_base_table_alias": {
+            "correct": 2,
+            "prediction_parse_error": 11,
+            "structural_mismatch": 13
+          },
+          "original": {
+            "prediction_parse_error": 25,
+            "structural_mismatch": 1
+          }
+        },
+        "uses_still_absent_only": {
+          "combined": {
+            "correct": 22,
+            "prediction_parse_error": 31,
+            "structural_mismatch": 33
+          },
+          "default_schema_removed": {
+            "prediction_parse_error": 86
+          },
+          "explicit_base_table_alias": {
+            "correct": 17,
+            "prediction_parse_error": 36,
+            "structural_mismatch": 33
+          },
+          "original": {
+            "prediction_parse_error": 86
+          }
+        }
+      },
+      "references_parsed": 118,
+      "registered_and_replayed_author_statuses": {
+        "combined": {
+          "correct": 28,
+          "prediction_parse_error": 40,
+          "structural_mismatch": 50
+        },
+        "default_schema_removed": {
+          "prediction_parse_error": 117,
+          "structural_mismatch": 1
+        },
+        "explicit_base_table_alias": {
+          "correct": 21,
+          "prediction_parse_error": 48,
+          "structural_mismatch": 49
+        },
+        "original": {
+          "prediction_parse_error": 117,
+          "structural_mismatch": 1
+        }
+      }
+    }
+  },
+  "independent_validation": {
+    "reference_commit": "312228b68ae6b35a033b5ffc967e3022b6076d16",
+    "route": "Separate GPT-6.2 Astra max session through existing Codex subscription",
+    "scope": "Compares ordered typed rows and multiplicity for the same held SQL under two narrow edits in original SQLite. Agreement describes these sources and variants.",
+    "selected_examples": {
+      "ontology": [
+        {
+          "db": "course_teach",
+          "id": "MultiSpider:400:es",
+          "key_group": "uses_still_absent_only",
+          "modes": {
+            "as_only": {
+              "edits": 3,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "correct",
+              "trace": null,
+              "variant_sql": "SELECT t.Name, c.Course\nFROM teacher AS t\nJOIN course_arrange AS ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course AS c ON ca.Course_ID = c.Course_ID"
+            },
+            "both": {
+              "edits": 3,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "correct",
+              "trace": null,
+              "variant_sql": "SELECT t.Name, c.Course\nFROM teacher AS t\nJOIN course_arrange AS ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course AS c ON ca.Course_ID = c.Course_ID"
+            },
+            "main_only": {
+              "edits": 0,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'t'",
+                "token": "t"
+              },
+              "variant_sql": "SELECT t.Name, c.Course\nFROM teacher t\nJOIN course_arrange ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course c ON ca.Course_ID = c.Course_ID"
+            },
+            "original": {
+              "edits": 0,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'t'",
+                "token": "t"
+              },
+              "variant_sql": "SELECT t.Name, c.Course\nFROM teacher t\nJOIN course_arrange ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course c ON ca.Course_ID = c.Course_ID"
+            }
+          },
+          "original_row_count": 6,
+          "prediction": "SELECT t.Name, c.Course\nFROM teacher t\nJOIN course_arrange ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course c ON ca.Course_ID = c.Course_ID",
+          "published_reference_sql_sha256": "58698b05b6529935e1e3093624da2797bf5e1d7d576ec486b230a8cc7a4893f7",
+          "reference_row_count": 6,
+          "sqlite_original": "correct"
+        },
+        {
+          "db": "world_1",
+          "id": "MultiSpider:786:es",
+          "key_group": "uses_recovered_and_still_absent",
+          "modes": {
+            "as_only": {
+              "edits": 3,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "correct",
+              "trace": null
+            },
+            "both": {
+              "edits": 3,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "correct",
+              "trace": null
+            },
+            "main_only": {
+              "edits": 0,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'c'",
+                "token": "c"
+              }
+            },
+            "original": {
+              "edits": 0,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'c'",
+                "token": "c"
+              }
+            }
+          },
+          "original_row_count": 359,
+          "prediction": "SELECT DISTINCT c.Name\nFROM city c\nJOIN country co ON c.CountryCode = co.Code\nJOIN countrylanguage cl ON co.Code = cl.CountryCode\nWHERE co.Continent = 'Asia' AND cl.Language = 'Chinese' AND cl.IsOfficial = 'T'",
+          "published_reference_sql_sha256": "c50d6ab85ba80f6ade4a56ad7f751009857cf70329da077bc71deb7818c9224d",
+          "reference_row_count": 0,
+          "sqlite_original": "result_mismatch"
+        }
+      ],
+      "raw": [
+        {
+          "db": "course_teach",
+          "id": "MultiSpider:400:es",
+          "key_group": "uses_still_absent_only",
+          "modes": {
+            "as_only": {
+              "edits": 3,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "correct",
+              "trace": null,
+              "variant_sql": "SELECT t.Name, c.Course\nFROM teacher AS t\nJOIN course_arrange AS ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course AS c ON ca.Course_ID = c.Course_ID"
+            },
+            "both": {
+              "edits": 3,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "correct",
+              "trace": null,
+              "variant_sql": "SELECT t.Name, c.Course\nFROM teacher AS t\nJOIN course_arrange AS ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course AS c ON ca.Course_ID = c.Course_ID"
+            },
+            "main_only": {
+              "edits": 0,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'t'",
+                "token": "t"
+              },
+              "variant_sql": "SELECT t.Name, c.Course\nFROM teacher t\nJOIN course_arrange ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course c ON ca.Course_ID = c.Course_ID"
+            },
+            "original": {
+              "edits": 0,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'t'",
+                "token": "t"
+              },
+              "variant_sql": "SELECT t.Name, c.Course\nFROM teacher t\nJOIN course_arrange ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course c ON ca.Course_ID = c.Course_ID"
+            }
+          },
+          "original_row_count": 6,
+          "prediction": "SELECT t.Name, c.Course\nFROM teacher t\nJOIN course_arrange ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course c ON ca.Course_ID = c.Course_ID",
+          "published_reference_sql_sha256": "58698b05b6529935e1e3093624da2797bf5e1d7d576ec486b230a8cc7a4893f7",
+          "reference_row_count": 6,
+          "sqlite_original": "correct"
+        },
+        {
+          "db": "course_teach",
+          "id": "MultiSpider:404:es",
+          "key_group": "uses_still_absent_only",
+          "modes": {
+            "as_only": {
+              "edits": 3,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'main.teacher'",
+                "token": "main.teacher"
+              },
+              "variant_sql": "SELECT DISTINCT t.Name\nFROM main.teacher AS t\nJOIN main.course_arrange AS ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN main.course AS c ON ca.Course_ID = c.Course_ID\nWHERE c.Course = 'Math'"
+            },
+            "both": {
+              "edits": 6,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "correct",
+              "trace": null,
+              "variant_sql": "SELECT DISTINCT t.Name\nFROM teacher AS t\nJOIN course_arrange AS ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course AS c ON ca.Course_ID = c.Course_ID\nWHERE c.Course = 'Math'"
+            },
+            "main_only": {
+              "edits": 3,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'t'",
+                "token": "t"
+              },
+              "variant_sql": "SELECT DISTINCT t.Name\nFROM teacher t\nJOIN course_arrange ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN course c ON ca.Course_ID = c.Course_ID\nWHERE c.Course = 'Math'"
+            },
+            "original": {
+              "edits": 0,
+              "gold_ordered_rows_equal": true,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'main.teacher'",
+                "token": "main.teacher"
+              },
+              "variant_sql": "SELECT DISTINCT t.Name\nFROM main.teacher t\nJOIN main.course_arrange ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN main.course c ON ca.Course_ID = c.Course_ID\nWHERE c.Course = 'Math'"
+            }
+          },
+          "original_row_count": 2,
+          "prediction": "SELECT DISTINCT t.Name\nFROM main.teacher t\nJOIN main.course_arrange ca ON t.Teacher_ID = ca.Teacher_ID\nJOIN main.course c ON ca.Course_ID = c.Course_ID\nWHERE c.Course = 'Math'",
+          "published_reference_sql_sha256": "bce44e18344eee142ccc1620fbd3c1e6e88cc1fd4b1e90579f0cd7628c51a485",
+          "reference_row_count": 2,
+          "sqlite_original": "correct"
+        },
+        {
+          "db": "world_1",
+          "id": "MultiSpider:786:es",
+          "key_group": "uses_recovered_and_still_absent",
+          "modes": {
+            "as_only": {
+              "edits": 3,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "correct",
+              "trace": null
+            },
+            "both": {
+              "edits": 3,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "correct",
+              "trace": null
+            },
+            "main_only": {
+              "edits": 0,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'c'",
+                "token": "c"
+              }
+            },
+            "original": {
+              "edits": 0,
+              "same_bag": true,
+              "same_ordered_rows": true,
+              "sqlite_error": null,
+              "status": "prediction_parse_error",
+              "trace": {
+                "error": "KeyError",
+                "file": "process_sql.py",
+                "function": "parse_table_unit",
+                "line": 298,
+                "message": "'c'",
+                "token": "c"
+              }
+            }
+          },
+          "original_row_count": 359,
+          "prediction": "SELECT DISTINCT c.Name\nFROM city c\nJOIN country co ON c.CountryCode = co.Code\nJOIN countrylanguage cl ON co.Code = cl.CountryCode\nWHERE co.Continent = 'Asia'\n  AND cl.Language = 'Chinese'\n  AND cl.IsOfficial = 'T'",
+          "published_reference_sql_sha256": "c50d6ab85ba80f6ade4a56ad7f751009857cf70329da077bc71deb7818c9224d",
+          "reference_row_count": 0,
+          "sqlite_original": "result_mismatch"
+        }
+      ]
+    },
+    "sqlite_version": "3.53.1",
+    "status_trace_and_sqlite_row_checks": {
+      "ontology": {
+        "as_only": {
+          "by_execution_pass": {
+            "correct": 28,
+            "prediction_parse_error": 20,
+            "structural_mismatch": 25
+          },
+          "edits_applied": 116,
+          "from_parse_error": {
+            "correct": 29,
+            "prediction_parse_error": 44,
+            "structural_mismatch": 45
+          },
+          "same_ordered_rows": 118,
+          "same_row_bag": 118,
+          "same_sqlite_error": 0,
+          "status": {
+            "correct": 29,
+            "prediction_parse_error": 44,
+            "structural_mismatch": 45
+          },
+          "trace_site": {
+            "get_tables_with_alias:191": 2,
+            "parse_col:222": 21,
+            "parse_col_unit:246": 2,
+            "parse_table_unit:298": 9,
+            "parse_value:345": 10
+          }
+        },
+        "both": {
+          "by_execution_pass": {
+            "correct": 28,
+            "prediction_parse_error": 20,
+            "structural_mismatch": 25
+          },
+          "edits_applied": 116,
+          "from_parse_error": {
+            "correct": 29,
+            "prediction_parse_error": 44,
+            "structural_mismatch": 45
+          },
+          "same_ordered_rows": 118,
+          "same_row_bag": 118,
+          "same_sqlite_error": 0,
+          "status": {
+            "correct": 29,
+            "prediction_parse_error": 44,
+            "structural_mismatch": 45
+          },
+          "trace_site": {
+            "get_tables_with_alias:191": 2,
+            "parse_col:222": 25,
+            "parse_col_unit:246": 2,
+            "parse_table_unit:298": 4,
+            "parse_value:345": 11
+          }
+        },
+        "main_only": {
+          "by_execution_pass": {
+            "prediction_parse_error": 73
+          },
+          "edits_applied": 5,
+          "from_parse_error": {
+            "prediction_parse_error": 118
+          },
+          "same_ordered_rows": 118,
+          "same_row_bag": 118,
+          "same_sqlite_error": 0,
+          "status": {
+            "prediction_parse_error": 118
+          },
+          "trace_site": {
+            "get_tables_with_alias:191": 2,
+            "parse_table_unit:298": 114,
+            "parse_value:345": 2
+          }
+        },
+        "original": {
+          "by_execution_pass": {
+            "prediction_parse_error": 73
+          },
+          "edits_applied": 0,
+          "from_parse_error": {
+            "prediction_parse_error": 118
+          },
+          "same_ordered_rows": 118,
+          "same_row_bag": 118,
+          "same_sqlite_error": 0,
+          "status": {
+            "prediction_parse_error": 118
+          },
+          "trace_site": {
+            "get_tables_with_alias:191": 2,
+            "parse_table_unit:298": 114,
+            "parse_value:345": 2
+          }
+        }
+      },
+      "raw": {
+        "as_only": {
+          "by_execution_pass": {
+            "correct": 20,
+            "prediction_parse_error": 26,
+            "structural_mismatch": 27
+          },
+          "edits_applied": 115,
+          "from_parse_error": {
+            "correct": 21,
+            "prediction_parse_error": 48,
+            "structural_mismatch": 48
+          },
+          "same_ordered_rows": 117,
+          "same_row_bag": 117,
+          "same_sqlite_error": 1,
+          "status": {
+            "correct": 21,
+            "prediction_parse_error": 48,
+            "structural_mismatch": 49
+          },
+          "trace_site": {
+            "get_tables_with_alias:191": 2,
+            "parse_col:222": 23,
+            "parse_col_unit:246": 1,
+            "parse_table_unit:298": 14,
+            "parse_value:345": 8
+          }
+        },
+        "both": {
+          "by_execution_pass": {
+            "correct": 27,
+            "prediction_parse_error": 19,
+            "structural_mismatch": 27
+          },
+          "edits_applied": 115,
+          "from_parse_error": {
+            "correct": 28,
+            "prediction_parse_error": 40,
+            "structural_mismatch": 49
+          },
+          "same_ordered_rows": 117,
+          "same_row_bag": 117,
+          "same_sqlite_error": 1,
+          "status": {
+            "correct": 28,
+            "prediction_parse_error": 40,
+            "structural_mismatch": 50
+          },
+          "trace_site": {
+            "get_tables_with_alias:191": 2,
+            "parse_col:222": 23,
+            "parse_col_unit:246": 1,
+            "parse_table_unit:298": 5,
+            "parse_value:345": 9
+          }
+        },
+        "main_only": {
+          "by_execution_pass": {
+            "prediction_parse_error": 72,
+            "structural_mismatch": 1
+          },
+          "edits_applied": 11,
+          "from_parse_error": {
+            "prediction_parse_error": 117
+          },
+          "same_ordered_rows": 117,
+          "same_row_bag": 117,
+          "same_sqlite_error": 1,
+          "status": {
+            "prediction_parse_error": 117,
+            "structural_mismatch": 1
+          },
+          "trace_site": {
+            "get_tables_with_alias:191": 2,
+            "parse_col:222": 1,
+            "parse_table_unit:298": 112,
+            "parse_value:345": 2
+          }
+        },
+        "original": {
+          "by_execution_pass": {
+            "prediction_parse_error": 72,
+            "structural_mismatch": 1
+          },
+          "edits_applied": 0,
+          "from_parse_error": {
+            "prediction_parse_error": 117
+          },
+          "same_ordered_rows": 117,
+          "same_row_bag": 117,
+          "same_sqlite_error": 1,
+          "status": {
+            "prediction_parse_error": 117,
+            "structural_mismatch": 1
+          },
+          "trace_site": {
+            "get_tables_with_alias:191": 2,
+            "parse_col:222": 1,
+            "parse_table_unit:298": 112,
+            "parse_value:345": 2
+          }
+        }
+      }
+    },
+    "variant_names": {
+      "as_only": "explicit_base_table_alias",
+      "both": "combined",
+      "main_only": "default_schema_removed",
+      "original": "original"
+    }
+  },
+  "method_source_sha256": "71f4795da1542a1620db715b79648e77776dce87b0ef7f2a70eb55b27728ff4d",
+  "receipt_sha256": {
+    "author_syntax_replay": "57082e65f5b82d6ca01f8ab575a894c6754774b04bd26f110acbd50cffca2a22",
+    "independent_replay": "0efc4408d8186e5a64d6fd0030e320a308a3b63435902b81b95940b542395d2b"
+  },
+  "scope": "118 published MultiSpider Spanish references containing a direct equality affected by the TURSpider source schema changes. The accepted scores are kept. SQL surface-form edits are exploratory and checked in the SQLite AST; no edited execution scores or new answers.",
+  "source_group_outcomes": {
+    "accepted_case_audit_sha256": "b45dfd9c57df7878885e252a435dda6c64255e7b1df3ac012d6097f468a9919c",
+    "accepted_source_artifacts": {
+      "ontology-author": {
+        "artifact_sha256": "46befc73385708840f6be702c846e9a7d87b99f650350392ed4822343de5b9ab",
+        "receipt_sha256": "c3448ecd81d837bfc555916192a3745de421aa26f09fd7864e69583199840b2e"
+      },
+      "ontology-score": {
+        "artifact_sha256": "ff900198aa93403786aabec10f6d365ad5cdcd8bd9915a422d874a7a71dc08c9",
+        "receipt_sha256": "bd4e97bb64e350a6e85d71aad6fa312c12f6206f9f6cd12f50e8f897858310ed"
+      },
+      "paired": {
+        "artifact_sha256": "80592b61687c779b8700fbf0eb3feb25fd72bad17fde779f3a58f14af3492983",
+        "receipt_sha256": "1bfadbfeb0cc09af0a886ceee58d66ff36033b9bc13d3e14ff3a4db6fe2e199b"
+      },
+      "raw-author": {
+        "artifact_sha256": "72e8c83ecea719562ad84c8bc0613907a7020d834af11cea18ca27233ce6206c",
+        "receipt_sha256": "92836466e39ee72ab1452af76aa851cf4efd99d75a121372597c0f99388b83e0"
+      },
+      "raw-score": {
+        "artifact_sha256": "2f7d4a42b8407174998afaf673a61d5a32bf869a5df0b85b4b6add22679235b3",
+        "receipt_sha256": "93442ca61d95c79bd1e4e8a77e80eb1beac6040d913debff0a15a2308482542c"
+      }
+    },
+    "analysis_scope": "Exploratory groups defined by direct locally bound reference equalities before accepted Turkish scores. Smaller groups represent few databases.",
+    "answer_scope": "All 1,034 assigned questions in this edition.",
+    "author_metric": "MultiSpider_official_structural_exact_match",
+    "author_scores": {
+      "no_direct_equality_for_omitted_source_key": {
+        "assigned": 916,
+        "paired": {
+          "bootstrap_95": [
+            0.015889410142588108,
+            0.07447973713033954
+          ],
+          "bootstrap_replicates": 10000,
+          "clusters": 20,
+          "control": 0.23799126637554585,
+          "delta": 0.04475982532751092,
+          "leave_one_cluster_out": [
+            0.03881278538812785,
+            0.052571428571428575
+          ],
+          "n": 916,
+          "seed": 20261127,
+          "treatment": 0.2827510917030568
+        },
+        "reference_exclusions": 0,
+        "transitions": {
+          "0->0": 621,
+          "0->1": 77,
+          "1->0": 36,
+          "1->1": 182
+        }
+      },
+      "uses_recovered_and_still_absent": {
+        "assigned": 6,
+        "paired": {
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "bootstrap_replicates": 10000,
+          "clusters": 2,
+          "control": 0.0,
+          "delta": 0.0,
+          "leave_one_cluster_out": [
+            0.0,
+            0.0
+          ],
+          "n": 6,
+          "seed": 20261127,
+          "treatment": 0.0
+        },
+        "reference_exclusions": 0,
+        "transitions": {
+          "0->0": 6,
+          "0->1": 0,
+          "1->0": 0,
+          "1->1": 0
+        }
+      },
+      "uses_recovered_only": {
+        "assigned": 26,
+        "paired": {
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "bootstrap_replicates": 10000,
+          "clusters": 3,
+          "control": 0.0,
+          "delta": 0.0,
+          "leave_one_cluster_out": [
+            0.0,
+            0.0
+          ],
+          "n": 26,
+          "seed": 20261127,
+          "treatment": 0.0
+        },
+        "reference_exclusions": 0,
+        "transitions": {
+          "0->0": 26,
+          "0->1": 0,
+          "1->0": 0,
+          "1->1": 0
+        }
+      },
+      "uses_still_absent_only": {
+        "assigned": 86,
+        "paired": {
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "bootstrap_replicates": 10000,
+          "clusters": 6,
+          "control": 0.0,
+          "delta": 0.0,
+          "leave_one_cluster_out": [
+            0.0,
+            0.0
+          ],
+          "n": 86,
+          "seed": 20261127,
+          "treatment": 0.0
+        },
+        "reference_exclusions": 0,
+        "transitions": {
+          "0->0": 86,
+          "0->1": 0,
+          "1->0": 0,
+          "1->1": 0
+        }
+      }
+    },
+    "primary_sqlite_execution": {
+      "no_direct_equality_for_omitted_source_key": {
+        "assigned": 916,
+        "paired": {
+          "bootstrap_95": [
+            -0.04924324769433465,
+            0.03807113704446883
+          ],
+          "bootstrap_replicates": 10000,
+          "clusters": 20,
+          "control": 0.7270742358078602,
+          "delta": 0.001091703056768559,
+          "leave_one_cluster_out": [
+            -0.0048543689320388345,
+            0.023923444976076555
+          ],
+          "n": 916,
+          "seed": 20261127,
+          "treatment": 0.7281659388646288
+        },
+        "reference_exclusions": 0,
+        "transitions": {
+          "0->0": 207,
+          "0->1": 43,
+          "1->0": 42,
+          "1->1": 624
+        }
+      },
+      "uses_recovered_and_still_absent": {
+        "assigned": 6,
+        "paired": {
+          "bootstrap_95": [
+            -0.25,
+            0.0
+          ],
+          "bootstrap_replicates": 10000,
+          "clusters": 2,
+          "control": 0.3333333333333333,
+          "delta": -0.16666666666666666,
+          "leave_one_cluster_out": [
+            -0.25,
+            0.0
+          ],
+          "n": 6,
+          "seed": 20261127,
+          "treatment": 0.16666666666666666
+        },
+        "reference_exclusions": 0,
+        "transitions": {
+          "0->0": 4,
+          "0->1": 0,
+          "1->0": 1,
+          "1->1": 1
+        }
+      },
+      "uses_recovered_only": {
+        "assigned": 26,
+        "paired": {
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "bootstrap_replicates": 10000,
+          "clusters": 3,
+          "control": 0.46153846153846156,
+          "delta": 0.0,
+          "leave_one_cluster_out": [
+            0.0,
+            0.0
+          ],
+          "n": 26,
+          "seed": 20261127,
+          "treatment": 0.46153846153846156
+        },
+        "reference_exclusions": 0,
+        "transitions": {
+          "0->0": 14,
+          "0->1": 0,
+          "1->0": 0,
+          "1->1": 12
+        }
+      },
+      "uses_still_absent_only": {
+        "assigned": 86,
+        "paired": {
+          "bootstrap_95": [
+            -0.06666666666666667,
+            0.0425531914893617
+          ],
+          "bootstrap_replicates": 10000,
+          "clusters": 6,
+          "control": 0.686046511627907,
+          "delta": 0.011627906976744186,
+          "leave_one_cluster_out": [
+            -0.02,
+            0.024390243902439025
+          ],
+          "n": 86,
+          "seed": 20261127,
+          "treatment": 0.6976744186046512
+        },
+        "reference_exclusions": 0,
+        "transitions": {
+          "0->0": 19,
+          "0->1": 8,
+          "1->0": 7,
+          "1->1": 52
+        }
+      }
+    },
+    "recorded_utc": "2026-12-01T18:04:40.882792+00:00",
+    "source_groups_sha256": "d0f654a5332c189e75cde81434875f6cb856c91b980c3436abff08fddadd62c7",
+    "suite": "es"
+  },
+  "source_groups_sha256": "d0f654a5332c189e75cde81434875f6cb856c91b980c3436abff08fddadd62c7",
+  "versions": {
+    "sqlglot": "30.17.0"
+  }
+}

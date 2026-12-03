@@ -1,0 +1,68 @@
+{
+  "aggregate_census_sha256": "897f1c7f8eda77afd7eb9863963e291e9ed56f025807ddf648f18490daa0f54e",
+  "edge_only": [
+    493
+  ],
+  "edge_packets": [
+    493
+  ],
+  "exposure_limit": "The recorded trial does not identify whether this particular path matched a benchmark question.",
+  "history": "beam-0007",
+  "indexed_path_packets": [
+    372,
+    373,
+    488,
+    493,
+    520
+  ],
+  "passage_scope": "These five paraphrases were checked against the stored source packets in a read-only copy. Of these five, only packet 493 explicitly gives the July 20 final submission deadline. Other matches outside this illustrated route can provide the same information.",
+  "passages": [
+    {
+      "position": 372,
+      "speaker": "User",
+      "summary": "Asks how to schedule work on the paper."
+    },
+    {
+      "position": 373,
+      "speaker": "Assistant",
+      "summary": "Suggests a schedule for work on the paper."
+    },
+    {
+      "position": 488,
+      "speaker": "User",
+      "summary": "Says editing is set for July 16–18."
+    },
+    {
+      "position": 493,
+      "speaker": "User",
+      "summary": "Plans to edit July 16–18 and submit by July 20."
+    },
+    {
+      "position": 520,
+      "speaker": "User",
+      "summary": "Asks if the paper follows Chicago style."
+    }
+  ],
+  "path_reference": "a3c7314b9a1aa9709923968704fb6016",
+  "plain_relation": "editing planned for",
+  "retrieval_rule": "A matched path nominates its endpoint nodes. Native source selection uses packet citations on the nominated nodes.",
+  "role": "editing_planned_during",
+  "selection": "Small cited-packet sets, then lowest MD5 with a fixed study string. Selection examines only the frozen catalog.",
+  "source_kinds": [
+    "object"
+  ],
+  "source_object": "Conference paper",
+  "source_packets": [
+    372,
+    373,
+    520
+  ],
+  "target_kinds": [
+    "object"
+  ],
+  "target_object": "July 16–18",
+  "target_packets": [
+    488
+  ],
+  "type": "knowledge"
+}

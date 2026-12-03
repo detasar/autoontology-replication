@@ -1,0 +1,67 @@
+{
+    "terms": 73,
+    "term_families": 0,
+    "sql_attributes": 3,
+    "column_attributes": 687,
+    "attribute_examples": [
+        {
+            "term": "Card",
+            "database": "card_games",
+            "attribute": "Frame Version",
+            "attribute_type": "TEXT",
+            "physical_table": "cards",
+            "physical_column": "frameVersion"
+        },
+        {
+            "term": "Card",
+            "database": "card_games",
+            "attribute": "Is Textless",
+            "attribute_type": "INTEGER",
+            "physical_table": "cards",
+            "physical_column": "isTextless"
+        },
+        {
+            "term": "Card",
+            "database": "card_games",
+            "attribute": "uuid",
+            "attribute_type": "TEXT",
+            "physical_table": "cards",
+            "physical_column": "uuid"
+        },
+        {
+            "term": "Product",
+            "database": "debit_card_specializing",
+            "attribute": "Product ID",
+            "attribute_type": "INTEGER",
+            "physical_table": "products",
+            "physical_column": "ProductID"
+        }
+    ],
+    "bridge_sql_attributes": [
+        {
+            "term": "Chemical Bond",
+            "attribute": "Connected Atoms And Bonds",
+            "expression": "SELECT c.*, a1.*, a2.*, b.* FROM main.connected AS c JOIN main.atom AS a1 ON c.atom_id = a1.atom_id JOIN main.atom AS a2 ON c.atom_id2 = a2.atom_id JOIN main.bond AS b ON c.bond_id = b.bond_id"
+        },
+        {
+            "term": "Event",
+            "attribute": "Event Attendance",
+            "expression": "SELECT a.*, m.*, e.* FROM main.attendance AS a JOIN main.member AS m ON a.link_to_member = m.member_id JOIN main.event AS e ON a.link_to_event = e.event_id"
+        },
+        {
+            "term": "Superhero",
+            "attribute": "Hero Powers",
+            "expression": "SELECT * FROM main.hero_power AS hp JOIN main.superpower AS p ON hp.power_id = p.id JOIN main.superhero AS h ON hp.hero_id = h.id"
+        }
+    ],
+    "semantic_fk_endpoints": {
+        "unmapped": 0,
+        "new_mappings": 9,
+        "mapped_records": 113,
+        "declared_mappings": 104,
+        "physical_distinct": 104,
+        "distinct_endpoints": 113
+    },
+    "semantic_foreign_key_links": 113,
+    "column_attribute_term_links": 687
+}

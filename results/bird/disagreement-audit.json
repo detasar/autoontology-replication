@@ -1,0 +1,148 @@
+{
+  "method": "Eight per direction by fixed ID hash. One A/B anonymized coding pass. Execution timeouts reported explicitly. Structural observations carry no SQL or values.",
+  "counts_by_failing_arm": {
+    "ontology": {
+      "execution_timeout": 3,
+      "schema_linking": 1,
+      "literal_or_filter": 3,
+      "aggregation_or_granularity": 1
+    },
+    "raw": {
+      "execution_timeout": 1,
+      "literal_or_filter": 3,
+      "infrastructure": 1,
+      "schema_linking": 2,
+      "other_or_unclear": 1
+    }
+  },
+  "cases": [
+    {
+      "id": "BIRD:126:en",
+      "database": "codebase_community",
+      "failing_arm": "ontology",
+      "status": "timeout",
+      "category": "execution_timeout",
+      "structured_observation": "A correlated absence test exceeded the evaluator deadline."
+    },
+    {
+      "id": "BIRD:145:en",
+      "database": "codebase_community",
+      "failing_arm": "ontology",
+      "status": "timeout",
+      "category": "execution_timeout",
+      "structured_observation": "A per-user correlated count exceeded the evaluator deadline."
+    },
+    {
+      "id": "BIRD:184:en",
+      "database": "european_football_2",
+      "failing_arm": "raw",
+      "status": "timeout",
+      "category": "execution_timeout",
+      "structured_observation": "A player-slot join exceeded the evaluator deadline."
+    },
+    {
+      "id": "BIRD:1:en",
+      "database": "california_schools",
+      "failing_arm": "ontology",
+      "status": "result_mismatch",
+      "category": "schema_linking",
+      "structured_observation": "Two similarly named funding attributes led to different SQL filters."
+    },
+    {
+      "id": "BIRD:202:en",
+      "database": "financial",
+      "failing_arm": "ontology",
+      "status": "result_mismatch",
+      "category": "literal_or_filter",
+      "structured_observation": "The failing prediction mapped a stored code to a display label."
+    },
+    {
+      "id": "BIRD:225:en",
+      "database": "financial",
+      "failing_arm": "ontology",
+      "status": "result_mismatch",
+      "category": "aggregation_or_granularity",
+      "structured_observation": "A descending window rank reversed the reference rank direction."
+    },
+    {
+      "id": "BIRD:348:en",
+      "database": "superhero",
+      "failing_arm": "ontology",
+      "status": "result_mismatch",
+      "category": "literal_or_filter",
+      "structured_observation": "The failing aggregation omitted the positive weight filter."
+    },
+    {
+      "id": "BIRD:357:en",
+      "database": "superhero",
+      "failing_arm": "raw",
+      "status": "result_mismatch",
+      "category": "literal_or_filter",
+      "structured_observation": "A type test admitted numeric values the positive-value filter excludes."
+    },
+    {
+      "id": "BIRD:365:en",
+      "database": "superhero",
+      "failing_arm": "raw",
+      "status": "result_mismatch",
+      "category": "literal_or_filter",
+      "structured_observation": "Extra name exclusions changed the eligible cohort."
+    },
+    {
+      "id": "BIRD:40:en",
+      "database": "california_schools",
+      "failing_arm": "raw",
+      "status": "generation_budget_exhausted",
+      "category": "infrastructure",
+      "structured_observation": "The agent exhausted its generation budget before returning SQL."
+    },
+    {
+      "id": "BIRD:412:en",
+      "database": "thrombosis_prediction",
+      "failing_arm": "raw",
+      "status": "result_mismatch",
+      "category": "schema_linking",
+      "structured_observation": "An unrelated text field stood in for the examination date."
+    },
+    {
+      "id": "BIRD:457:en",
+      "database": "thrombosis_prediction",
+      "failing_arm": "raw",
+      "status": "result_mismatch",
+      "category": "literal_or_filter",
+      "structured_observation": "The failing prediction relabeled a stored care-setting value and changed its date expression."
+    },
+    {
+      "id": "BIRD:46:en",
+      "database": "california_schools",
+      "failing_arm": "ontology",
+      "status": "result_mismatch",
+      "category": "literal_or_filter",
+      "structured_observation": "The failing predicate recognized a narrower category than the reference value pattern."
+    },
+    {
+      "id": "BIRD:50:en",
+      "database": "card_games",
+      "failing_arm": "ontology",
+      "status": "timeout",
+      "category": "execution_timeout",
+      "structured_observation": "A per-printing correlated count exceeded the evaluator deadline."
+    },
+    {
+      "id": "BIRD:86:en",
+      "database": "card_games",
+      "failing_arm": "raw",
+      "status": "result_mismatch",
+      "category": "other_or_unclear",
+      "structured_observation": "Several output-type and eligibility predicates differ. The case has no single assigned cause."
+    },
+    {
+      "id": "BIRD:96:en",
+      "database": "card_games",
+      "failing_arm": "raw",
+      "status": "result_mismatch",
+      "category": "schema_linking",
+      "structured_observation": "The failing predicate used text presence instead of the catalog boolean attribute."
+    }
+  ]
+}

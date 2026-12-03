@@ -1,0 +1,260 @@
+{
+  "beam": {
+    "gain-03": {
+      "ability": "temporal_reasoning",
+      "graph": {
+        "selected_original_turns": 12,
+        "selected_packets_total": 15,
+        "witnesses": [
+          {
+            "index": 39,
+            "role": "user",
+            "shared": false,
+            "source_turn": 20
+          },
+          {
+            "index": 40,
+            "role": "assistant",
+            "shared": true,
+            "source_turn": 21
+          },
+          {
+            "index": 184,
+            "role": "assistant",
+            "shared": true,
+            "source_turn": 83
+          },
+          {
+            "index": 186,
+            "role": "assistant",
+            "shared": true,
+            "source_turn": 85
+          }
+        ]
+      },
+      "graph_score": 1.0,
+      "rubric_items": 2,
+      "vector": {
+        "selected_original_turns": 9,
+        "selected_packets_total": 12,
+        "witnesses": [
+          {
+            "index": 40,
+            "role": "assistant",
+            "shared": true,
+            "source_turn": 21
+          },
+          {
+            "index": 184,
+            "role": "assistant",
+            "shared": true,
+            "source_turn": 83
+          },
+          {
+            "index": 186,
+            "role": "assistant",
+            "shared": true,
+            "source_turn": 85
+          }
+        ]
+      },
+      "vector_score": 0.0
+    },
+    "loss-03": {
+      "ability": "information_extraction",
+      "graph": {
+        "selected_original_turns": 11,
+        "selected_packets_total": 12,
+        "witnesses": [
+          {
+            "index": 54,
+            "role": "assistant",
+            "shared": true,
+            "source_turn": 33
+          },
+          {
+            "index": 90,
+            "role": "assistant",
+            "shared": false,
+            "source_turn": 55
+          },
+          {
+            "index": 134,
+            "role": "assistant",
+            "shared": true,
+            "source_turn": 81
+          }
+        ]
+      },
+      "graph_score": 0.0,
+      "rubric_items": 1,
+      "vector": {
+        "selected_original_turns": 12,
+        "selected_packets_total": 12,
+        "witnesses": [
+          {
+            "index": 54,
+            "role": "assistant",
+            "shared": true,
+            "source_turn": 33
+          },
+          {
+            "index": 134,
+            "role": "assistant",
+            "shared": true,
+            "source_turn": 81
+          },
+          {
+            "index": 243,
+            "role": "user",
+            "shared": false,
+            "source_turn": 126
+          }
+        ]
+      },
+      "vector_score": 1.0
+    },
+    "loss-05": {
+      "ability": "contradiction_resolution",
+      "graph": {
+        "selected_original_turns": 12,
+        "selected_packets_total": 13,
+        "witnesses": [
+          {
+            "index": 199,
+            "role": "user",
+            "shared": false,
+            "source_turn": 92
+          },
+          {
+            "index": 294,
+            "role": "user",
+            "shared": true,
+            "source_turn": 132
+          },
+          {
+            "index": 361,
+            "role": "user",
+            "shared": true,
+            "source_turn": 160
+          }
+        ]
+      },
+      "graph_score": 0.25,
+      "rubric_items": 4,
+      "vector": {
+        "selected_original_turns": 10,
+        "selected_packets_total": 12,
+        "witnesses": [
+          {
+            "index": 275,
+            "role": "user",
+            "shared": false,
+            "source_turn": 124
+          },
+          {
+            "index": 294,
+            "role": "user",
+            "shared": true,
+            "source_turn": 132
+          },
+          {
+            "index": 361,
+            "role": "user",
+            "shared": true,
+            "source_turn": 160
+          }
+        ]
+      },
+      "vector_score": 0.875
+    }
+  },
+  "bird": {
+    "BIRD:225:en": {
+      "database": "financial",
+      "ontology": {
+        "result_distinct_rows": 21,
+        "same_row_as_reference": 1,
+        "sql_sha256": "304ed1b89f686d8dd861b86c88c06e73bcdb4c3f3e57e127a701efda4c2de749",
+        "verified_exact_match": false
+      },
+      "raw": {
+        "result_distinct_rows": 21,
+        "same_row_as_reference": 21,
+        "sql_sha256": "773016e91e71d2016d8c3a95f6dd415f17bd588599f81a4dc528d3b87cfa8e69",
+        "verified_exact_match": true
+      },
+      "reference_distinct_rows": 21,
+      "seed_sha256": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+      "targeted_edit": {
+        "edited_distinct_rows": 21,
+        "edited_sql_sha256": "f5f5b87e6a5ec792ece143f6b101c77209e823ab9d66242625340d18dd6a2655",
+        "edited_status": "correct",
+        "targeted_edit": "change only the window rank direction from descending to ascending"
+      }
+    },
+    "BIRD:348:en": {
+      "database": "superhero",
+      "ontology": {
+        "result_distinct_rows": 1,
+        "same_row_as_reference": 0,
+        "sql_sha256": "d866de944ec9749ba2a1c24f1b979c2a6404a9e9874edbee780c7d5ec6b5e3e5",
+        "verified_exact_match": false
+      },
+      "raw": {
+        "result_distinct_rows": 1,
+        "same_row_as_reference": 1,
+        "sql_sha256": "ee1bd8a27869fa6fc777d0e755cfdb4c61789289dc7112a17d83a6d955a9029d",
+        "verified_exact_match": true
+      },
+      "reference_distinct_rows": 1,
+      "seed_sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+      "targeted_edit": {
+        "edited_distinct_rows": 1,
+        "edited_sql_sha256": "4d28e3701089f3ed5dd3a7bc9d186a574cb6d079501991e3d04d4fb7e8cd000f",
+        "edited_status": "correct",
+        "targeted_edit": "restore the reference weight eligibility predicate before averaging"
+      }
+    },
+    "BIRD:96:en": {
+      "database": "card_games",
+      "distinct_names_by_predicate_difference": {
+        "flag_only": 148,
+        "text_only": 0
+      },
+      "ontology": {
+        "result_distinct_rows": 1,
+        "returned_distinct_card_names": 11558,
+        "same_row_as_reference": 1,
+        "sql_sha256": "a9c0eae57da65c83256b156f550a877ef2679b881b5179349dc4cacce9d300cb",
+        "verified_exact_match": true
+      },
+      "raw": {
+        "result_distinct_rows": 1,
+        "returned_distinct_card_names": 11410,
+        "same_row_as_reference": 0,
+        "sql_sha256": "d4b8b42d965fabf22e31ac1a7bd2d6030c35878aa0af4b3e001da349cce0eebb",
+        "verified_exact_match": false
+      },
+      "reference_distinct_rows": 1,
+      "seed_sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+      "targeted_edit": {
+        "edited_distinct_rows": 1,
+        "edited_sql_sha256": "a9c0eae57da65c83256b156f550a877ef2679b881b5179349dc4cacce9d300cb",
+        "edited_status": "correct",
+        "targeted_edit": "replace text-presence checks with the catalog Boolean, retaining the frame-version condition"
+      }
+    }
+  },
+  "interpretation": "BIRD checks the result of the requested targeted edit, not the model input that induced the original SQL. BEAM reconstructs source exposure, not hidden reasoning or the graph edge responsible for relevance.",
+  "provenance": {
+    "beam_judged_case_summary_sha256": "9fd6254f9b5d8adb34719a72a4d4156fcdd2d50d6ee2ccd9d1629fc189cb3cdb",
+    "beam_sealed_packet_case_bundle_sha256": "248bfc882489bb1e8d8e60fc44f86881259abf42b2cef5fae5ab8cb2f273c340",
+    "bird_prediction_ledgers_sha256": {
+      "ontology": "2abc26294a56ab4c3ab38baad52382106696fcb185f136b53aff327ac250b3cc",
+      "raw": "65bad6acfdc940c157cc581f0950ca70e1edbb2d5d98d5ac27354807d84ad5aa"
+    },
+    "bird_reference_sha256": "5f3aa85f2d5881f3b77de823784a7acaf0b69388c308f2e494298240b8ece7bd",
+    "targeted_replay_audit_sha256": "ef6e021e29af29bc50ce805796806435fe599a33bf66320c11f795a05466aedd"
+  }
+}

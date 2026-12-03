@@ -1,0 +1,21 @@
+{
+  "benchmark_database_sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+  "interpretation": "If this candidate reaches the later non-PII coincidence branch, its string bounds do not define an integer density. The model-based meaning check in that branch is conditional. Other nomination or confirmation stages can change which candidate reaches it.",
+  "later_source_revision": "d5217e0dc3326d1e8cb816068284c2fc561a5d88",
+  "later_source_sha256": "8242c5dc950959b373c89c5b98e19476af9d6036d14bb2db5b1d344f8a17dcaf",
+  "scope": "Read-only inspection of the later source and a SQLite replay of the exact old Card Games identity candidate. No build, model decision or change in accuracy was measured.",
+  "tested_candidate": {
+    "later_density_integer_bound_checks": [
+      false,
+      false
+    ],
+    "matching_sql_pairs": 19568,
+    "same_declared_uuid_pairs": 0,
+    "source": "cards.multiverseId",
+    "sqlite_min_max_types": [
+      "text",
+      "text"
+    ],
+    "target": "foreign_data.id"
+  }
+}

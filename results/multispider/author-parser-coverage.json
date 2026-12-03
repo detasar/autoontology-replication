@@ -1,0 +1,188 @@
+{
+  "author_parse_transitions": {
+    "parsed_to_parsed": {
+      "assigned": 236,
+      "author_gain": 11,
+      "author_loss": 5,
+      "author_ontology_correct": 193,
+      "author_raw_correct": 187,
+      "author_tie": 220,
+      "primary_gain": 7,
+      "primary_loss": 3,
+      "primary_ontology_correct": 201,
+      "primary_raw_correct": 197,
+      "primary_tie": 226
+    },
+    "parsed_to_unparsed": {
+      "assigned": 43,
+      "author_loss": 31,
+      "author_ontology_correct": 0,
+      "author_raw_correct": 31,
+      "author_tie": 12,
+      "primary_loss": 5,
+      "primary_ontology_correct": 31,
+      "primary_raw_correct": 36,
+      "primary_tie": 38
+    },
+    "unparsed_to_parsed": {
+      "assigned": 87,
+      "author_gain": 66,
+      "author_ontology_correct": 66,
+      "author_raw_correct": 0,
+      "author_tie": 21,
+      "primary_gain": 4,
+      "primary_loss": 1,
+      "primary_ontology_correct": 75,
+      "primary_raw_correct": 72,
+      "primary_tie": 82
+    },
+    "unparsed_to_unparsed": {
+      "assigned": 668,
+      "author_ontology_correct": 0,
+      "author_raw_correct": 0,
+      "author_tie": 668,
+      "primary_gain": 40,
+      "primary_loss": 41,
+      "primary_ontology_correct": 433,
+      "primary_raw_correct": 434,
+      "primary_tie": 587
+    }
+  },
+  "both_parsed_by_database": {
+    "battle_death": {
+      "count": 6,
+      "ontology_author_correct": 5,
+      "raw_author_correct": 5
+    },
+    "car_1": {
+      "count": 8,
+      "ontology_author_correct": 4,
+      "raw_author_correct": 6
+    },
+    "concert_singer": {
+      "count": 13,
+      "ontology_author_correct": 10,
+      "raw_author_correct": 10
+    },
+    "course_teach": {
+      "count": 6,
+      "ontology_author_correct": 5,
+      "raw_author_correct": 5
+    },
+    "cre_Doc_Template_Mgt": {
+      "count": 27,
+      "ontology_author_correct": 20,
+      "raw_author_correct": 18
+    },
+    "dog_kennels": {
+      "count": 18,
+      "ontology_author_correct": 14,
+      "raw_author_correct": 14
+    },
+    "employee_hire_evaluation": {
+      "count": 16,
+      "ontology_author_correct": 16,
+      "raw_author_correct": 16
+    },
+    "flight_2": {
+      "count": 11,
+      "ontology_author_correct": 8,
+      "raw_author_correct": 9
+    },
+    "museum_visit": {
+      "count": 7,
+      "ontology_author_correct": 7,
+      "raw_author_correct": 7
+    },
+    "network_1": {
+      "count": 7,
+      "ontology_author_correct": 6,
+      "raw_author_correct": 5
+    },
+    "orchestra": {
+      "count": 14,
+      "ontology_author_correct": 14,
+      "raw_author_correct": 13
+    },
+    "poker_player": {
+      "count": 11,
+      "ontology_author_correct": 10,
+      "raw_author_correct": 10
+    },
+    "real_estate_properties": {
+      "count": 1,
+      "ontology_author_correct": 0,
+      "raw_author_correct": 0
+    },
+    "singer": {
+      "count": 4,
+      "ontology_author_correct": 4,
+      "raw_author_correct": 4
+    },
+    "student_transcripts_tracking": {
+      "count": 16,
+      "ontology_author_correct": 13,
+      "raw_author_correct": 12
+    },
+    "tvshow": {
+      "count": 21,
+      "ontology_author_correct": 17,
+      "raw_author_correct": 15
+    },
+    "voter_1": {
+      "count": 5,
+      "ontology_author_correct": 5,
+      "raw_author_correct": 4
+    },
+    "world_1": {
+      "count": 37,
+      "ontology_author_correct": 27,
+      "raw_author_correct": 27
+    },
+    "wta_1": {
+      "count": 8,
+      "ontology_author_correct": 8,
+      "raw_author_correct": 7
+    }
+  },
+  "cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+  "primary_by_author_status": {
+    "ontology": {
+      "correct": {
+        "correct": 248,
+        "result_mismatch": 11
+      },
+      "prediction_parse_error": {
+        "correct": 464,
+        "result_mismatch": 247
+      },
+      "structural_mismatch": {
+        "correct": 28,
+        "result_mismatch": 36
+      }
+    },
+    "raw": {
+      "correct": {
+        "correct": 208,
+        "result_mismatch": 10
+      },
+      "prediction_parse_error": {
+        "correct": 506,
+        "invalid_sql": 1,
+        "result_mismatch": 248
+      },
+      "structural_mismatch": {
+        "correct": 25,
+        "result_mismatch": 36
+      }
+    }
+  },
+  "schema": "multispider-paired-author-parser-coverage-v1",
+  "scope": "Descriptive intersections of the original accepted scores. Parseability is an observed property of the submitted SQL. The subsets condition on those outputs.",
+  "score_sha256": {
+    "es-ontology-author": "46befc73385708840f6be702c846e9a7d87b99f650350392ed4822343de5b9ab",
+    "es-ontology-score": "ff900198aa93403786aabec10f6d365ad5cdcd8bd9915a422d874a7a71dc08c9",
+    "es-raw-author": "72e8c83ecea719562ad84c8bc0613907a7020d834af11cea18ca27233ce6206c",
+    "es-raw-score": "2f7d4a42b8407174998afaf673a61d5a32bf869a5df0b85b4b6add22679235b3"
+  }
+}

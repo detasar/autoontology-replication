@@ -1,0 +1,63 @@
+{
+  "ama": [
+    {
+      "derived": false,
+      "distinct_edge_packet_pairs_exclusive_to_edge": 0,
+      "layer": "knowledge",
+      "relations": 211,
+      "with_edge_only_citations": 0,
+      "without_direct_citations": 0
+    },
+    {
+      "derived": false,
+      "distinct_edge_packet_pairs_exclusive_to_edge": 0,
+      "layer": "semantic",
+      "relations": 2638,
+      "with_edge_only_citations": 0,
+      "without_direct_citations": 0
+    },
+    {
+      "derived": true,
+      "distinct_edge_packet_pairs_exclusive_to_edge": 0,
+      "layer": "semantic",
+      "relations": 59,
+      "with_edge_only_citations": 0,
+      "without_direct_citations": 0
+    }
+  ],
+  "beam": [
+    {
+      "derived": false,
+      "distinct_edge_packet_pairs_exclusive_to_edge": 268,
+      "layer": "knowledge",
+      "relations": 10107,
+      "with_edge_only_citations": 201,
+      "without_direct_citations": 0
+    },
+    {
+      "derived": false,
+      "distinct_edge_packet_pairs_exclusive_to_edge": 0,
+      "layer": "semantic",
+      "relations": 2550,
+      "with_edge_only_citations": 0,
+      "without_direct_citations": 0
+    },
+    {
+      "derived": true,
+      "distinct_edge_packet_pairs_exclusive_to_edge": 0,
+      "layer": "semantic",
+      "relations": 2981,
+      "with_edge_only_citations": 0,
+      "without_direct_citations": 0
+    }
+  ],
+  "bindings": {
+    "ama_graph_audit_sha256": "261e683993798ea6e52a364a734d120bb56f9a12a859083737d587fbe4398d11",
+    "beam_graph_audit_sha256": "e8dc56c06a636fef3e2fc5d3279f0366a89fcc4d0ead1d5cdf0f42cbeb3275c2",
+    "query_sha256": "686223d2166455e13c386318d061f1d8a117dad36cb80c6e18293912539d5a3b"
+  },
+  "counts_exclude_cached_unrelated": true,
+  "definition": "Edge-only citation means a stored relation cites a packet absent from the union of cited packet positions on its two endpoint nodes.",
+  "row_unit_for_exclusive_citations": "Distinct packet within each relation, summed across relations",
+  "scope": "Read-only, frozen graphs. Counts measure available citations, without determining which paths ranked on a benchmark question."
+}

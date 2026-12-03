@@ -1,0 +1,149 @@
+{
+  "case_selection": "Seeded within four result-set strata. Full Spanish confirmatory and case panels are separate.",
+  "metric": "single_DB_unordered_set_execution_match",
+  "registered_spanish_minus_english_intervention": {
+    "bootstrap_95": [
+      -0.04605263,
+      0.00657895
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.03846154,
+    "delta": -0.01923077,
+    "leave_one_cluster_out": [
+      -0.02702703,
+      -0.01351351
+    ],
+    "n": 156,
+    "seed": 20261127,
+    "treatment": 0.01923077
+  },
+  "report": {
+    "assigned": 156,
+    "both_reference_invalid": 0,
+    "case_panel_before_opening_sql": {
+      "four_correct": {
+        "eligible": 99,
+        "open_slots": 0,
+        "selected": [
+          {
+            "database": "student_transcripts_tracking",
+            "english": "MultiSpider:517:en",
+            "english_effect": 0,
+            "spanish": "MultiSpider:517:es",
+            "spanish_effect": 0,
+            "spanish_minus_english_effect": 0
+          }
+        ]
+      },
+      "four_incorrect": {
+        "eligible": 26,
+        "open_slots": 0,
+        "selected": [
+          {
+            "database": "car_1",
+            "english": "MultiSpider:140:en",
+            "english_effect": 0,
+            "spanish": "MultiSpider:140:es",
+            "spanish_effect": 0,
+            "spanish_minus_english_effect": 0
+          }
+        ]
+      },
+      "larger_english_effect": {
+        "eligible": 9,
+        "open_slots": 0,
+        "selected": [
+          {
+            "database": "car_1",
+            "english": "MultiSpider:98:en",
+            "english_effect": 1,
+            "spanish": "MultiSpider:98:es",
+            "spanish_effect": 0,
+            "spanish_minus_english_effect": -1
+          },
+          {
+            "database": "network_1",
+            "english": "MultiSpider:880:en",
+            "english_effect": 1,
+            "spanish": "MultiSpider:880:es",
+            "spanish_effect": 0,
+            "spanish_minus_english_effect": -1
+          }
+        ]
+      },
+      "larger_spanish_effect": {
+        "eligible": 6,
+        "open_slots": 0,
+        "selected": [
+          {
+            "database": "network_1",
+            "english": "MultiSpider:883:en",
+            "english_effect": -1,
+            "spanish": "MultiSpider:883:es",
+            "spanish_effect": 0,
+            "spanish_minus_english_effect": 1
+          },
+          {
+            "database": "concert_singer",
+            "english": "MultiSpider:36:en",
+            "english_effect": 0,
+            "spanish": "MultiSpider:36:es",
+            "spanish_effect": 1,
+            "spanish_minus_english_effect": 1
+          }
+        ]
+      }
+    },
+    "different_reference_validity": 0,
+    "four_observed_scores": 156,
+    "four_returned_result_sets": 156,
+    "missing_score_by_language_arm_status": {
+      "english_compiled": {},
+      "english_raw": {},
+      "spanish_compiled": {},
+      "spanish_raw": {}
+    },
+    "table_english_rows_spanish_columns": {
+      "gain": {
+        "gain": 5,
+        "loss": 0,
+        "tie": 5
+      },
+      "loss": {
+        "gain": 0,
+        "loss": 1,
+        "tie": 3
+      },
+      "tie": {
+        "gain": 3,
+        "loss": 4,
+        "tie": 135
+      }
+    },
+    "valid_matched": 156
+  },
+  "schema": "multispider-matched-anchor-explanation-v1",
+  "source": {
+    "anchor_databases": 20,
+    "anchors": 156,
+    "cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+    "different_question_strings": 156,
+    "inputs_sha256": "423c9bc4a47586ab6710c9890506d97a3efa4f249e812487fc1a27bbae92bdde",
+    "matched_reference_sql_database_and_evidence": 156,
+    "reference_sha256": "a3cd86fd553723bdddcae7e1de81ad4b117c7b728b30a53e46924360d41423f1"
+  },
+  "source_artifacts": {
+    "ontology": {
+      "generation_journal_sha256": "6d0e15a5508549976f6542ca793a399b3bd84107a0b8fcd342e5a29281920542",
+      "generation_manifest_sha256": "8296c5b83ba4eb652460f06efaf514527c121b944b5507c1e220336c2d5bc81b",
+      "score_sha256": "ff900198aa93403786aabec10f6d365ad5cdcd8bd9915a422d874a7a71dc08c9"
+    },
+    "raw": {
+      "generation_journal_sha256": "f689977304f6114e46b753fb4f0bd677faa9147f347d7ac75e6f1d4f5795de71",
+      "generation_manifest_sha256": "69be3130917ced30e7ffbb7d03db115afd7aaefd88f7da2535dd0567df312d84",
+      "score_sha256": "2f7d4a42b8407174998afaf673a61d5a32bf869a5df0b85b4b6add22679235b3"
+    },
+    "registered_paired_result_sha256": "80592b61687c779b8700fbf0eb3feb25fd72bad17fde779f3a58f14af3492983"
+  }
+}

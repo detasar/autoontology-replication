@@ -1,0 +1,248 @@
+{
+  "pricing_date": "2026-11-27",
+  "price_basis": "https://developers.openai.com/api/docs/pricing",
+  "stages": [
+    {
+      "stage": "raw",
+      "items_by_status": {
+        "ok": 11
+      },
+      "model_receipts_with_unresolved_start": 0,
+      "receipts_by_kind_and_status": [
+        {
+          "kind": "embedding",
+          "status": "ok",
+          "n": 32
+        }
+      ],
+      "model_usage": {},
+      "per_receipt_elapsed_seconds": {
+        "embedding": {
+          "n": 32,
+          "p50": 0.4601,
+          "p95_nearest_rank": 0.6453
+        }
+      },
+      "successful_item_seconds": {
+        "n": 11,
+        "p50": 1.9172,
+        "p95_nearest_rank": 5.7052
+      }
+    },
+    {
+      "stage": "ontology",
+      "items_by_status": {
+        "ok": 11
+      },
+      "model_receipts_with_unresolved_start": 0,
+      "receipts_by_kind_and_status": [
+        {
+          "kind": "embedding",
+          "status": "ok",
+          "n": 273
+        },
+        {
+          "kind": "model",
+          "status": "ok",
+          "n": 404
+        },
+        {
+          "kind": "model",
+          "status": "started",
+          "n": 404
+        },
+        {
+          "kind": "rerank",
+          "status": "ok",
+          "n": 3
+        }
+      ],
+      "model_usage": {
+        "gpt-6.1-sol": {
+          "calls_with_reported_usage": 404,
+          "input_tokens": 288211,
+          "output_tokens": 56443,
+          "cache_read": 0,
+          "reasoning": 975,
+          "total_tokens": 344654,
+          "estimated_usd_excluding_unreported_cache_writes": "1.140852"
+        }
+      },
+      "per_receipt_elapsed_seconds": {
+        "embedding": {
+          "n": 273,
+          "p50": 0.0572,
+          "p95_nearest_rank": 0.4395
+        },
+        "model": {
+          "n": 404,
+          "p50": 2.5925,
+          "p95_nearest_rank": 7.7179
+        },
+        "rerank": {
+          "n": 3,
+          "p50": 0.0576,
+          "p95_nearest_rank": 0.0616
+        }
+      },
+      "successful_item_seconds": {
+        "n": 11,
+        "p50": 57.363,
+        "p95_nearest_rank": 134.1091
+      }
+    },
+    {
+      "stage": "a-raw",
+      "items_by_status": {
+        "ok": 497,
+        "model_error": 1,
+        "budget_exhausted": 2
+      },
+      "model_receipts_with_unresolved_start": 0,
+      "receipts_by_kind_and_status": [
+        {
+          "kind": "embedding",
+          "status": "ok",
+          "n": 3251
+        },
+        {
+          "kind": "model",
+          "status": "ok",
+          "n": 2279
+        },
+        {
+          "kind": "model",
+          "status": "started",
+          "n": 2280
+        },
+        {
+          "kind": "model",
+          "status": "unknown_cost",
+          "n": 1
+        }
+      ],
+      "model_usage": {
+        "gpt-6.1-sol": {
+          "calls_with_reported_usage": 2279,
+          "input_tokens": 3425084,
+          "output_tokens": 185214,
+          "cache_read": 2593224,
+          "reasoning": 6744,
+          "total_tokens": 3610298,
+          "estimated_usd_excluding_unreported_cache_writes": "3.775182"
+        }
+      },
+      "per_receipt_elapsed_seconds": {
+        "embedding": {
+          "n": 3251,
+          "p50": 0.018,
+          "p95_nearest_rank": 0.032
+        },
+        "model": {
+          "n": 2279,
+          "p50": 1.9005,
+          "p95_nearest_rank": 4.9954
+        }
+      },
+      "successful_item_seconds": {
+        "n": 497,
+        "p50": 10.9788,
+        "p95_nearest_rank": 27.8787
+      }
+    },
+    {
+      "stage": "a-ontology",
+      "items_by_status": {
+        "ok": 500
+      },
+      "model_receipts_with_unresolved_start": 0,
+      "receipts_by_kind_and_status": [
+        {
+          "kind": "embedding",
+          "status": "ok",
+          "n": 2343
+        },
+        {
+          "kind": "model",
+          "status": "ok",
+          "n": 1809
+        },
+        {
+          "kind": "model",
+          "status": "started",
+          "n": 1809
+        }
+      ],
+      "model_usage": {
+        "gpt-6.1-sol": {
+          "calls_with_reported_usage": 1809,
+          "input_tokens": 4775544,
+          "output_tokens": 166028,
+          "cache_read": 2875681,
+          "reasoning": 4077,
+          "total_tokens": 4941572,
+          "estimated_usd_excluding_unreported_cache_writes": "5.747574"
+        }
+      },
+      "per_receipt_elapsed_seconds": {
+        "embedding": {
+          "n": 2343,
+          "p50": 0.0181,
+          "p95_nearest_rank": 0.0328
+        },
+        "model": {
+          "n": 1809,
+          "p50": 2.0307,
+          "p95_nearest_rank": 5.2341
+        }
+      },
+      "successful_item_seconds": {
+        "n": 500,
+        "p50": 9.4904,
+        "p95_nearest_rank": 29.6476
+      }
+    },
+    {
+      "stage": "a-schema",
+      "items_by_status": {
+        "ok": 500
+      },
+      "model_receipts_with_unresolved_start": 0,
+      "receipts_by_kind_and_status": [
+        {
+          "kind": "model",
+          "status": "ok",
+          "n": 500
+        },
+        {
+          "kind": "model",
+          "status": "started",
+          "n": 500
+        }
+      ],
+      "model_usage": {
+        "gpt-6.1-sol": {
+          "calls_with_reported_usage": 500,
+          "input_tokens": 468244,
+          "output_tokens": 83385,
+          "cache_read": 0,
+          "reasoning": 18589,
+          "total_tokens": 551629,
+          "estimated_usd_excluding_unreported_cache_writes": "1.770338"
+        }
+      },
+      "per_receipt_elapsed_seconds": {
+        "model": {
+          "n": 500,
+          "p50": 3.3385,
+          "p95_nearest_rank": 7.2106
+        }
+      },
+      "successful_item_seconds": {
+        "n": 500,
+        "p50": 3.3548,
+        "p95_nearest_rank": 7.2214
+      }
+    }
+  ]
+}

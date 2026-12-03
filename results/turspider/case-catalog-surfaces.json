@@ -1,0 +1,254 @@
+{
+  "commandbook_sha256": "7fdb22c06bfa8666d92fd996fe6c8bb3b74037a3fc7bc987375facf7042869b2",
+  "results": {
+    "ontology": {
+      "catalog_queries": 24,
+      "databases": {
+        "araba_1": {
+          "columns": {
+            "araba_isimleri": {
+              "marka": {
+                "sample_exact_values": [
+                  "ford",
+                  "chevrolet",
+                  "plymouth",
+                  "amc",
+                  "dodge"
+                ],
+                "tool_line": "  marka TEXT — Stores the vehicle brand name, such as amc or audi, identifying the manufacturer of the model.; values: 'ford', 'chevrolet', 'plymouth', 'amc', 'dodge'; references main.model_listesi.isim"
+              }
+            },
+            "model_listesi": {
+              "isim": {
+                "sample_exact_values": [
+                  "amc",
+                  "audi",
+                  "bmw",
+                  "buick",
+                  "cadillac"
+                ],
+                "tool_line": "  isim TEXT — The isim column is a text field that stores the brand name of the vehicle, such as amc, audi, or bmw.; values: 'amc', 'audi', 'bmw', 'buick', 'cadillac'"
+              },
+              "model_no": {
+                "sample_exact_values": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "tool_line": "  model_no INTEGER — The model_no column is an integer identifier that assigns a unique sequential number to each vehicle model record.; values: 1, 2, 3, 4, 5"
+              }
+            }
+          },
+          "join_lines": []
+        },
+        "köpek_kulübeleri": {
+          "columns": {
+            "Köpekler": {
+              "köpek_no": {
+                "sample_exact_values": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "tool_line": "  köpek_no INTEGER — The unique integer identifier assigned to each dog record.; values: 1, 2, 3, 4, 5"
+              },
+              "yaş": {
+                "sample_exact_values": [
+                  "9",
+                  "4",
+                  "2",
+                  "8",
+                  "6"
+                ],
+                "tool_line": "  yaş VARCHAR(20) — The age of the dog, stored as a string representation of a number.; values: '9', '4', '2', '8', '6'"
+              }
+            },
+            "Tedaviler": {
+              "köpek_no": {
+                "sample_exact_values": [
+                  14,
+                  10,
+                  2,
+                  15,
+                  4
+                ],
+                "tool_line": "  köpek_no INTEGER — Identifies the unique dog record, serving as the reference for associated treatment entries.; values: 14, 10, 2, 15, 4; references main.Köpekler.köpek_no"
+              }
+            }
+          },
+          "join_lines": [
+            "JOIN main.Köpekler ↔ main.Tedaviler: main.Köpekler.köpek_no = main.Tedaviler.köpek_no"
+          ]
+        },
+        "muharebe_ölüm": {
+          "columns": {
+            "ölüm": {
+              "yaralı": {
+                "sample_exact_values": [
+                  0,
+                  9,
+                  5
+                ],
+                "tool_line": "  yaralı INT — The integer column 'yaralı' records the number of injured individuals associated with each incident.; values: 0, 9, 5"
+              },
+              "öldüren_gemi_no": {
+                "sample_exact_values": [
+                  3,
+                  5,
+                  1,
+                  2,
+                  4
+                ],
+                "tool_line": "  öldüren_gemi_no INT — Sequential identifier for the vessel record, referenced by the attacking vessel number in the death table.; values: 3, 5, 1, 2, 4; references main.gemi.no"
+              }
+            }
+          },
+          "join_lines": []
+        },
+        "uçuş_2": {
+          "columns": {
+            "havaalanları": {
+              "havaalanı_kodu": {
+                "sample_exact_values": [
+                  "APG",
+                  "ABR",
+                  "DYS",
+                  "ABI",
+                  "VJI"
+                ],
+                "tool_line": "  havaalanı_kodu TEXT — The IATA or ICAO code identifying the specific airport.; values: 'APG', 'ABR', 'DYS', 'ABI', 'VJI'"
+              },
+              "şehir": {
+                "sample_exact_values": [
+                  "Albany ",
+                  "Anchorage ",
+                  "Athens ",
+                  "Aberdeen ",
+                  "Abilene "
+                ],
+                "tool_line": "  şehir TEXT — The city name where the airport is located.; values: 'Albany ', 'Anchorage ', 'Athens ', 'Aberdeen ', 'Abilene '"
+              }
+            },
+            "uçuşlar": {
+              "kalkış_limanı": {
+                "sample_exact_values": [
+                  "AAF",
+                  "ASY",
+                  "ARB",
+                  "AKI",
+                  "OTS"
+                ],
+                "tool_line": "  kalkış_limanı TEXT — Identifies the specific airport using its IATA or ICAO code, which is referenced by flight departure and arrival locations.; values: 'AAF', 'ASY', 'ARB', 'AKI', 'OTS'; references main.havaalanları.havaalanı_kodu"
+              },
+              "varış_limanı": {
+                "sample_exact_values": [
+                  "AAF",
+                  "ASY",
+                  "ARB",
+                  "AKI",
+                  "OTS"
+                ],
+                "tool_line": "  varış_limanı TEXT — Identifies the specific airport using its IATA or ICAO code, which is referenced by flight departure and arrival locations.; values: 'AAF', 'ASY', 'ARB', 'AKI', 'OTS'; references main.havaalanları.havaalanı_kodu"
+              }
+            }
+          },
+          "join_lines": [
+            "JOIN main.havaalanları ↔ main.uçuşlar: main.havaalanları.havaalanı_kodu = main.uçuşlar.kalkış_limanı"
+          ]
+        }
+      }
+    },
+    "raw": {
+      "catalog_queries": 20,
+      "databases": {
+        "araba_1": {
+          "columns": {
+            "araba_isimleri": {
+              "marka": {
+                "sample_exact_values": null,
+                "tool_line": "  marka TEXT"
+              }
+            },
+            "model_listesi": {
+              "isim": {
+                "sample_exact_values": null,
+                "tool_line": "  isim TEXT"
+              },
+              "model_no": {
+                "sample_exact_values": null,
+                "tool_line": "  model_no INTEGER"
+              }
+            }
+          },
+          "join_lines": []
+        },
+        "köpek_kulübeleri": {
+          "columns": {
+            "Köpekler": {
+              "köpek_no": {
+                "sample_exact_values": null,
+                "tool_line": "  köpek_no INTEGER"
+              },
+              "yaş": {
+                "sample_exact_values": null,
+                "tool_line": "  yaş VARCHAR(20)"
+              }
+            },
+            "Tedaviler": {
+              "köpek_no": {
+                "sample_exact_values": null,
+                "tool_line": "  köpek_no INTEGER"
+              }
+            }
+          },
+          "join_lines": []
+        },
+        "muharebe_ölüm": {
+          "columns": {
+            "ölüm": {
+              "yaralı": {
+                "sample_exact_values": null,
+                "tool_line": "  yaralı INT"
+              },
+              "öldüren_gemi_no": {
+                "sample_exact_values": null,
+                "tool_line": "  öldüren_gemi_no INT"
+              }
+            }
+          },
+          "join_lines": []
+        },
+        "uçuş_2": {
+          "columns": {
+            "havaalanları": {
+              "havaalanı_kodu": {
+                "sample_exact_values": null,
+                "tool_line": "  havaalanı_kodu TEXT"
+              },
+              "şehir": {
+                "sample_exact_values": null,
+                "tool_line": "  şehir TEXT"
+              }
+            },
+            "uçuşlar": {
+              "kalkış_limanı": {
+                "sample_exact_values": null,
+                "tool_line": "  kalkış_limanı TEXT"
+              },
+              "varış_limanı": {
+                "sample_exact_values": null,
+                "tool_line": "  varış_limanı TEXT"
+              }
+            }
+          },
+          "join_lines": []
+        }
+      }
+    }
+  },
+  "scope": "Selected frozen catalog columns and native tool rendering. No model calls, no write transactions."
+}

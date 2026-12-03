@@ -1,0 +1,135 @@
+{
+  "answer_acceptance_proof_sha256": "416a78b1fa407046230e5a2fe70e96af68d1880eb3501e242f56dea06dcdc69a",
+  "budget_chars": 16000,
+  "cohort_sha256": "0a5c0d113a9726732c096c97dd8c8f1b977496ec6182652f76d02cbd9d28edd5",
+  "independent_check": {
+    "model": "GPT-6.2 Astra",
+    "reasoning_effort": "max",
+    "result": "Reproduced all six group summaries and verified outer-label distinctions across 4,849 packet appearances. Ten target-containing contexts covered seven distinct questions."
+  },
+  "inference_calls": 0,
+  "method": "Count character changes in the outer reader header. Append ', original step N' beside 'source S', or replace that outer 'source S' with 'step N'. The stored packet body, including its original projected-source annotation, is unchanged. Role and part distinguish actions and observations at the same original step. Packet selection is frozen. The replay measures display capacity before generation.",
+  "projection_sha256": "2625a61cc8288486b32f3120add3f17efe7e43ffce28dda7ffe970790a4e0dd2",
+  "published_grade_items_sha256": "acdce1d419cedf3a39a55b043af37786ce27ba3807e4116f04cf546953e07fab",
+  "published_step_observations_sha256": "00e2ce5d1f98e4a0ee30c27852f67aa223c3870a29479bd64f554bc2fa255c0a",
+  "results": {
+    "ontology": {
+      "context_contains_requested_original_step": {
+        "add_original_step_keep_source": {
+          "fits": 7,
+          "max_added_chars": 234,
+          "max_overrun_chars": 0,
+          "median_added_chars": 215,
+          "min_added_chars": 145
+        },
+        "contexts": 7,
+        "replace_displayed_source_with_original_step": {
+          "fits": 7,
+          "max_character_change": -22,
+          "median_character_change": -28,
+          "min_character_change": -32
+        }
+      },
+      "explicit_single_step_saved_contexts": {
+        "add_original_step_keep_source": {
+          "fits": 25,
+          "max_added_chars": 286,
+          "max_overrun_chars": 208,
+          "median_added_chars": 198.5,
+          "min_added_chars": 108
+        },
+        "contexts": 30,
+        "replace_displayed_source_with_original_step": {
+          "fits": 30,
+          "max_character_change": -15,
+          "median_character_change": -26.0,
+          "min_character_change": -41
+        }
+      },
+      "nonblank_saved_contexts": {
+        "add_original_step_keep_source": {
+          "fits": 195,
+          "max_added_chars": 286,
+          "max_overrun_chars": 226,
+          "median_added_chars": 213,
+          "min_added_chars": 72
+        },
+        "contexts": 229,
+        "replace_displayed_source_with_original_step": {
+          "fits": 229,
+          "max_character_change": -10,
+          "median_character_change": -26,
+          "min_character_change": -41
+        }
+      }
+    },
+    "raw": {
+      "context_contains_requested_original_step": {
+        "add_original_step_keep_source": {
+          "fits": 3,
+          "max_added_chars": 198,
+          "max_overrun_chars": 0,
+          "median_added_chars": 197,
+          "min_added_chars": 197
+        },
+        "contexts": 3,
+        "replace_displayed_source_with_original_step": {
+          "fits": 3,
+          "max_character_change": -22,
+          "median_character_change": -28,
+          "min_character_change": -30
+        }
+      },
+      "explicit_single_step_saved_contexts": {
+        "add_original_step_keep_source": {
+          "fits": 29,
+          "max_added_chars": 221,
+          "max_overrun_chars": 193,
+          "median_added_chars": 197.0,
+          "min_added_chars": 0
+        },
+        "contexts": 30,
+        "replace_displayed_source_with_original_step": {
+          "fits": 30,
+          "max_character_change": 0,
+          "median_character_change": -25.0,
+          "min_character_change": -31
+        }
+      },
+      "nonblank_saved_contexts": {
+        "add_original_step_keep_source": {
+          "fits": 214,
+          "max_added_chars": 224,
+          "max_overrun_chars": 197,
+          "median_added_chars": 198,
+          "min_added_chars": 0
+        },
+        "contexts": 227,
+        "replace_displayed_source_with_original_step": {
+          "fits": 227,
+          "max_character_change": 0,
+          "median_character_change": -25,
+          "min_character_change": -36
+        }
+      }
+    }
+  },
+  "schema": "ama-original-step-header-budget-v1",
+  "scope": "Only nonblank saved answers within the accepted 276-pair AMA cohort. Each arm is counted separately.",
+  "verified_arm_receipts": {
+    "ontology": {
+      "answer_event_sha256": "327a712c6e0e499da6a59f01a7beeeeabc98ee930a2e40e14e32dd3d0388c9a1",
+      "answer_manifest_sha256": "12392353d3dd8be21253bb6d2c407c917194ca2a2323e03113d2589573c4b08c",
+      "build_event_sha256": "d4d0bfa84b6e3d54aa100e68cfacc5cef14b5ed6ad26d3cb85ce57ef7a10ed9b",
+      "native_selector_file_sha256": "951d9cb7caeef20071c9d12350f18a165347d05cb42ec0f6b8519943830a8305",
+      "stage_acceptance_sha256": "c015a2ac4f1b7667b8aacffb30a1cf974b3983652c1d14b1065998169470349c"
+    },
+    "raw": {
+      "answer_event_sha256": "d519ffcbd516e121c0545b1cc28de5fe9d5b4c1c17e93b45bd2e32b45209d181",
+      "answer_manifest_sha256": "e45738b6385aa02969261d42d68cdc247bf2c564b46f279f65e1db17e7493e50",
+      "build_event_sha256": "d4d0bfa84b6e3d54aa100e68cfacc5cef14b5ed6ad26d3cb85ce57ef7a10ed9b",
+      "native_selector_file_sha256": "951d9cb7caeef20071c9d12350f18a165347d05cb42ec0f6b8519943830a8305",
+      "stage_acceptance_sha256": "98167ab98559fb193896dbc11f45e0837317d6a7b54bb085bdc62f64af1efd77"
+    }
+  }
+}

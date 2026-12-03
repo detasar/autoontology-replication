@@ -1,0 +1,124 @@
+{
+  "first_window": [
+    0,
+    13
+  ],
+  "fixture": {
+    "scope": "Fictional provider responses injected through in-memory HTTP transport. The pinned extraction function and structured client run unmodified except fixed model dispatch and study's one-attempt setting. No actual model or network call.",
+    "variants": [
+      {
+        "case": "JSON content",
+        "mock_responses": 1,
+        "outcome": "empty validated draft",
+        "request_formats": [
+          {
+            "format": "json_schema",
+            "tools_sent": false
+          }
+        ],
+        "returned_finish_reason": "stop"
+      },
+      {
+        "case": "same JSON only in tool arguments",
+        "mock_responses": 1,
+        "outcome": "native extraction runtime error",
+        "request_formats": [
+          {
+            "format": "json_schema",
+            "tools_sent": false
+          }
+        ],
+        "returned_finish_reason": "tool_calls"
+      },
+      {
+        "case": "same JSON in both content and tool arguments",
+        "mock_responses": 1,
+        "outcome": "empty validated draft",
+        "request_formats": [
+          {
+            "format": "json_schema",
+            "tools_sent": false
+          }
+        ],
+        "returned_finish_reason": "tool_calls"
+      }
+    ],
+    "versions": {
+      "httpx": "0.28.1",
+      "langchain-core": "1.6.1",
+      "langchain-openai": "1.3.4",
+      "openai": "2.44.0"
+    }
+  },
+  "fixture_result_sha256": "8992961110b8f5ac0bcac559c49d6e5c01b37126da21d78a25fc718798546935",
+  "historical_model_reply_finish_reason_counts_first_pass": {
+    "stop": 3470,
+    "tool_calls": 1
+  },
+  "history": "ama-0172",
+  "interpretation": "A reply providing the result only as tool-call arguments can fail the pinned JSON-schema extraction even after a successful transport. JSON in the normal reply body parsed under either finish reason. The historical ledger lacks those responses and the exception detail.",
+  "localization_record_sha256": "1d4ba4ca2d7c9ec48412a698ec9997f4ee7ba57aa863f2ad6e53b0195283a9d1",
+  "observed_attempts": [
+    {
+      "graph_build_error_type": "RuntimeError",
+      "graph_build_state": "infrastructure_error",
+      "model_round_trip_seconds": 19.981,
+      "reply_finish_reason": "tool_calls",
+      "transport_request_status": "succeeded"
+    },
+    {
+      "graph_build_error_type": "RuntimeError",
+      "graph_build_state": "infrastructure_error",
+      "model_round_trip_seconds": 27.099,
+      "reply_finish_reason": "tool_calls",
+      "transport_request_status": "succeeded"
+    }
+  ],
+  "original_experiment_controls": {
+    "reasoning_model_fallback": false,
+    "structured_attempts": 1
+  },
+  "original_receipt_scope_match": {
+    "adjacent_scope_crosscheck": {
+      "following_scope_intake_batch_sizes": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        4
+      ],
+      "following_scope_recorded_packets": 260,
+      "following_successful_history": "ama-0173",
+      "note": "The seven-batch pattern alone is compatible with additional occurrences. The adjacent lengths, serial scope order and elapsed timings link the single unusual receipt to this failure.",
+      "preceding_scope_last_path_embedding_batch": 3,
+      "preceding_successful_history": "ama-0171",
+      "read_only_independent_review": "GPT-6.2 Astra, Codex subscription"
+    },
+    "basis": "The unusual receipt follows the same seven intake batch sizes as the isolated retry. Its timestamp fits the failed scope's interval reconstructed from serial item timings. In the first pass, the next receipt starts intake before another model result.",
+    "seconds_from_first_receipt_to_scope_end_using_serial_recorded_durations": 50534.976,
+    "seconds_from_first_receipt_to_scope_start_using_serial_recorded_durations": 50499.46,
+    "seconds_from_first_receipt_to_unusual_reply": 50534.028
+  },
+  "pinned_runtime_sha256": "1ba1c9142d3ab5b288e41ec57932f66e1efb141333af36a7ce080904740bcc2b",
+  "receipt_sha256": {
+    "amended_events": "d4d0bfa84b6e3d54aa100e68cfacc5cef14b5ed6ad26d3cb85ce57ef7a10ed9b",
+    "amended_receipts": "2323a016388e4e2a484cee64419e616847c24b247a3cbe560e4ce634c778cc77",
+    "first_pass_events": "afaf70f3db54edd285d3b76d0e2497ad4c60d1eefe2e55db659ad17311073844",
+    "first_pass_receipts": "c876858c263234f85b7199bdbd2f5d67387f28c72c7f9678097ad49ae7bc99b4"
+  },
+  "scope": "Two original AMA graph-build attempts, frozen request metadata, and a separate fictional response replay. No new extraction inference or historical response content.",
+  "source_packet_batches_for_two_attempts": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    24
+  ],
+  "windows_configured": 18
+}

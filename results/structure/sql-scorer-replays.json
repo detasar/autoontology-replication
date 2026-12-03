@@ -1,0 +1,34 @@
+{
+  "scope": "Fixed authored SQL and one manually changed variant per case, independent of submitted answers.",
+  "spanish_author_revision": "312228b68ae6b35a033b5ffc967e3022b6076d16",
+  "turkish_author_source_sha256": "d8854846dad5e4e561722aed2fff0b18e888b677062cb8ce5e1a63b7b6712b56",
+  "cases": [
+    {
+      "edition": "MultiSpider Spanish",
+      "position": 185,
+      "changed": "Add one trailing space to the city literal",
+      "original_rows": 0,
+      "changed_rows": 1,
+      "unordered_execution_match": false,
+      "author_structural_match": true
+    },
+    {
+      "edition": "MultiSpider Spanish",
+      "position": 97,
+      "changed": "Add SELECT DISTINCT",
+      "original_rows": 230,
+      "changed_rows": 28,
+      "unordered_execution_match": true,
+      "author_structural_match": true
+    },
+    {
+      "edition": "TURSpider Turkish",
+      "position": 97,
+      "changed": "Add SELECT DISTINCT",
+      "original_rows": 230,
+      "changed_rows": 178,
+      "unordered_execution_match": true,
+      "author_ordered_execution_match": false
+    }
+  ]
+}

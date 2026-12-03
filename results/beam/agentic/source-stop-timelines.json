@@ -1,0 +1,965 @@
+{
+  "pairs": [
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 12,
+          "end": "answer",
+          "end_decision": 21,
+          "first_cumulative": 18,
+          "first_joint": 18,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 31,
+          "end": "answer",
+          "end_decision": 72,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "01",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 2,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 2,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        }
+      },
+      "label": "02",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 3,
+          "end": "answer",
+          "end_decision": 6,
+          "first_cumulative": 6,
+          "first_joint": 6,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 39,
+          "end": "insufficient",
+          "end_decision": 143,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "03",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 6,
+          "end": "answer",
+          "end_decision": 9,
+          "first_cumulative": 9,
+          "first_joint": 9,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 5,
+          "end": "answer",
+          "end_decision": 8,
+          "first_cumulative": 8,
+          "first_joint": 8,
+          "onset": "exact"
+        }
+      },
+      "label": "04",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 5,
+          "end": "answer",
+          "end_decision": 9,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 7,
+          "end": "answer",
+          "end_decision": 13,
+          "first_cumulative": null,
+          "first_joint": 3,
+          "onset": "disputed"
+        }
+      },
+      "label": "05",
+      "reference": "insufficient"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 6,
+          "end": "answer",
+          "end_decision": 8,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 6,
+          "end": "answer",
+          "end_decision": 13,
+          "first_cumulative": 13,
+          "first_joint": 13,
+          "onset": "exact"
+        }
+      },
+      "label": "06",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "disputed",
+          "confirmed_original_pages": 6,
+          "end": "answer",
+          "end_decision": 10,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "disputed"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 9,
+          "end": "answer",
+          "end_decision": 20,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "07",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 12,
+          "end": "answer",
+          "end_decision": 27,
+          "first_cumulative": 14,
+          "first_joint": 14,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 17,
+          "end": "answer",
+          "end_decision": 40,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "08",
+      "reference": "unresolved"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": 3,
+          "first_joint": 3,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": 3,
+          "first_joint": 3,
+          "onset": "exact"
+        }
+      },
+      "label": "09",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 12,
+          "end": "answer",
+          "end_decision": 16,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 24,
+          "end": "answer",
+          "end_decision": 46,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "10",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 8,
+          "end": "answer",
+          "end_decision": 13,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 45,
+          "end": "answer",
+          "end_decision": 103,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "11",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 5,
+          "end": "answer",
+          "end_decision": 7,
+          "first_cumulative": 7,
+          "first_joint": 7,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 5,
+          "end": "answer",
+          "end_decision": 8,
+          "first_cumulative": 7,
+          "first_joint": 7,
+          "onset": "exact"
+        }
+      },
+      "label": "12",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 6,
+          "end": "answer",
+          "end_decision": 55,
+          "first_cumulative": null,
+          "first_joint": 15,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 10,
+          "end": "answer",
+          "end_decision": 64,
+          "first_cumulative": null,
+          "first_joint": 19,
+          "onset": "none_established"
+        }
+      },
+      "label": "13",
+      "reference": "unresolved"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": 3,
+          "first_joint": 3,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 3,
+          "end": "answer",
+          "end_decision": 4,
+          "first_cumulative": 4,
+          "first_joint": 4,
+          "onset": "exact"
+        }
+      },
+      "label": "14",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": 3,
+          "first_joint": 3,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 4,
+          "first_cumulative": 4,
+          "first_joint": 4,
+          "onset": "exact"
+        }
+      },
+      "label": "15",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 5,
+          "end": "answer",
+          "end_decision": 7,
+          "first_cumulative": 5,
+          "first_joint": 5,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 5,
+          "end": "answer",
+          "end_decision": 9,
+          "first_cumulative": 8,
+          "first_joint": 8,
+          "onset": "exact"
+        }
+      },
+      "label": "16",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 8,
+          "end": "answer",
+          "end_decision": 10,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 9,
+          "end": "answer",
+          "end_decision": 12,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        }
+      },
+      "label": "17",
+      "reference": "insufficient"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 4,
+          "first_cumulative": 3,
+          "first_joint": 3,
+          "onset": "exact"
+        }
+      },
+      "label": "18",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": 3,
+          "first_joint": 3,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": 3,
+          "first_joint": 3,
+          "onset": "exact"
+        }
+      },
+      "label": "19",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 4,
+          "end": "answer",
+          "end_decision": 5,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 4,
+          "end": "answer",
+          "end_decision": 5,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        }
+      },
+      "label": "20",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 2,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "21",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 2,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 2,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        }
+      },
+      "label": "22",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 6,
+          "end": "answer",
+          "end_decision": 8,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 9,
+          "end": "answer",
+          "end_decision": 12,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "23",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 3,
+          "end": "answer",
+          "end_decision": 4,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 4,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "24",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 2,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 2,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        }
+      },
+      "label": "25",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 7,
+          "end": "answer",
+          "end_decision": 8,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 7,
+          "end": "answer",
+          "end_decision": 9,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "26",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 6,
+          "end": "insufficient",
+          "end_decision": 14,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 6,
+          "end": "insufficient",
+          "end_decision": 10,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        }
+      },
+      "label": "27",
+      "reference": "insufficient"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 5,
+          "end": "answer",
+          "end_decision": 9,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 7,
+          "end": "answer",
+          "end_decision": 11,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        }
+      },
+      "label": "28",
+      "reference": "unresolved"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 5,
+          "end": "answer",
+          "end_decision": 8,
+          "first_cumulative": 8,
+          "first_joint": 8,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 23,
+          "end": "insufficient",
+          "end_decision": 58,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "29",
+      "reference": "unresolved"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 5,
+          "end": "answer",
+          "end_decision": 6,
+          "first_cumulative": 3,
+          "first_joint": 3,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 6,
+          "end": "answer",
+          "end_decision": 8,
+          "first_cumulative": 3,
+          "first_joint": 3,
+          "onset": "exact"
+        }
+      },
+      "label": "30",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "disputed",
+          "confirmed_original_pages": 4,
+          "end": "answer",
+          "end_decision": 5,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "disputed"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 4,
+          "end": "answer",
+          "end_decision": 6,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "31",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 5,
+          "end": "answer",
+          "end_decision": 6,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 7,
+          "end": "answer",
+          "end_decision": 9,
+          "first_cumulative": 2,
+          "first_joint": 2,
+          "onset": "exact"
+        }
+      },
+      "label": "32",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "33",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 6,
+          "end": "answer",
+          "end_decision": 9,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 15,
+          "end": "insufficient",
+          "end_decision": 42,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "34",
+      "reference": "unresolved"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 3,
+          "end": "answer",
+          "end_decision": 6,
+          "first_cumulative": 6,
+          "first_joint": 6,
+          "onset": "exact"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 7,
+          "end": "answer",
+          "end_decision": 15,
+          "first_cumulative": 15,
+          "first_joint": 15,
+          "onset": "exact"
+        }
+      },
+      "label": "35",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 3,
+          "end": "answer",
+          "end_decision": 4,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 2,
+          "end": "answer",
+          "end_decision": 4,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "36",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 15,
+          "end": "answer",
+          "end_decision": 24,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 34,
+          "end": "answer",
+          "end_decision": 120,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "37",
+      "reference": "unresolved"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 2,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 1,
+          "end": "answer",
+          "end_decision": 3,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "38",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 7,
+          "end": "answer",
+          "end_decision": 10,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        },
+        "vector": {
+          "at_stop": "insufficient",
+          "confirmed_original_pages": 28,
+          "end": "answer",
+          "end_decision": 72,
+          "first_cumulative": null,
+          "first_joint": null,
+          "onset": "none_established"
+        }
+      },
+      "label": "39",
+      "reference": "answerable"
+    },
+    {
+      "episodes": {
+        "graph": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 8,
+          "end": "answer",
+          "end_decision": 10,
+          "first_cumulative": null,
+          "first_joint": 10,
+          "onset": "disputed"
+        },
+        "vector": {
+          "at_stop": "sufficient",
+          "confirmed_original_pages": 4,
+          "end": "answer",
+          "end_decision": 6,
+          "first_cumulative": 5,
+          "first_joint": 5,
+          "onset": "exact"
+        }
+      },
+      "label": "40",
+      "reference": "answerable"
+    }
+  ],
+  "status": "verified"
+}

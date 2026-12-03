@@ -1,0 +1,382 @@
+{
+  "existing_blind_sample": {
+    "about_count": 17,
+    "about_cross_counts": {
+      "direct": {
+        "partial / partial": 7,
+        "partial / supported": 5,
+        "supported / supported": 5
+      },
+      "label_after_supplement": {
+        "partial / partial": 2,
+        "partial / supported": 1,
+        "supported / supported": 14
+      }
+    },
+    "examples": [
+      {
+        "direct_packet_indices": [
+          301
+        ],
+        "endpoint_packet_indices": {
+          "source": [
+            301
+          ],
+          "target": [
+            7
+          ]
+        },
+        "history": "beam-0002",
+        "kind": "Subject identified at the endpoint",
+        "opaque_case": "20fb426dd6720c",
+        "paraphrase": "The request asks for better error handling in a weather app. The request names no person. The subject node cites an earlier first-person introduction by the developer of the weather app, which identifies the speaker.",
+        "reviewer_marks": {
+          "astra": {
+            "direct": "partial",
+            "label_after_supplement": "supported"
+          },
+          "terra": {
+            "direct": "partial",
+            "label_after_supplement": "supported"
+          }
+        }
+      },
+      {
+        "direct_packet_indices": [
+          105
+        ],
+        "endpoint_packet_indices": {
+          "source": [
+            105
+          ],
+          "target": [
+            26,
+            29,
+            274,
+            296,
+            403,
+            406
+          ]
+        },
+        "history": "beam-0014",
+        "kind": "Subject groups different events",
+        "opaque_case": "b9717280e6ecab",
+        "paraphrase": "The source raises a movie-weekend snack budget without stating the date. The target node names an April marathon, and its own citations also describe a May marathon. The available text leaves the event receiving the budget unresolved.",
+        "reviewer_marks": {
+          "astra": {
+            "direct": "partial",
+            "label_after_supplement": "partial"
+          },
+          "terra": {
+            "direct": "partial",
+            "label_after_supplement": "partial"
+          }
+        }
+      }
+    ],
+    "frame_sha256": "3f554badf99cf093953d36b6e5f00d340f0d01ff9f6eb126e0a1d98e57a07322",
+    "other_count": 19,
+    "other_cross_counts": {
+      "direct": {
+        "partial / supported": 3,
+        "supported / supported": 12,
+        "unsupported / partial": 1,
+        "unsupported / supported": 1,
+        "unsupported / unsupported": 2
+      },
+      "label_after_supplement": {
+        "partial / supported": 2,
+        "supported / supported": 13,
+        "unsupported / partial": 1,
+        "unsupported / supported": 1,
+        "unsupported / unsupported": 2
+      }
+    },
+    "parent_aggregate_sha256": "59956bdedd879c30519caeab0291f7901bf107e174b72fa990b8dc94bf343e4e",
+    "private_sample_sha256": "2aad9ee012df3237747c3e2c0634b12eb64b44483227789e2e5486b8c0649144",
+    "reviewer_files": {
+      "astra": {
+        "coder": "gpt-6.2-astra",
+        "sha256": "a5d9f35429cf6614d5fda510efb764b248dae1d7b50932ce445a58a41f426a80"
+      },
+      "terra": {
+        "coder": "gpt-6.1-terra",
+        "sha256": "f1586736e2bf61af6173a55e9725917406d715224194817bbd47488477c9f079"
+      }
+    },
+    "sample_count": 36,
+    "scope": "Unweighted counts within the 17 subject links previously drawn in the history-stratified 36-link sample. The reviewers saw the stored claim and independently judged direct citations, then all direct and endpoint citations. This role subgroup is descriptive.",
+    "sealed_coordinates_sha256": "af6a27803bdcdbd2d23bb9ff9c317068c186b93bd3e5d754199a05d2efdcfd3f"
+  },
+  "frozen_graph": {
+    "by_history": {
+      "beam-0001": {
+        "about_links": 322,
+        "distinct_source_nodes": 322,
+        "distinct_target_nodes": 73,
+        "edge_citations_equal_source_citations": 322,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 57,
+        "source_and_target_same_citations": 16,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 305,
+        "target_and_edge_no_overlap": 207
+      },
+      "beam-0002": {
+        "about_links": 353,
+        "distinct_source_nodes": 353,
+        "distinct_target_nodes": 44,
+        "edge_citations_equal_source_citations": 353,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 65,
+        "source_and_target_same_citations": 9,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 344,
+        "target_and_edge_no_overlap": 249
+      },
+      "beam-0003": {
+        "about_links": 359,
+        "distinct_source_nodes": 359,
+        "distinct_target_nodes": 54,
+        "edge_citations_equal_source_citations": 359,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 55,
+        "source_and_target_same_citations": 12,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 345,
+        "target_and_edge_no_overlap": 255
+      },
+      "beam-0004": {
+        "about_links": 198,
+        "distinct_source_nodes": 198,
+        "distinct_target_nodes": 35,
+        "edge_citations_equal_source_citations": 198,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 51,
+        "source_and_target_same_citations": 9,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 188,
+        "target_and_edge_no_overlap": 147
+      },
+      "beam-0005": {
+        "about_links": 212,
+        "distinct_source_nodes": 212,
+        "distinct_target_nodes": 20,
+        "edge_citations_equal_source_citations": 212,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 100,
+        "source_and_target_same_citations": 2,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 206,
+        "target_and_edge_no_overlap": 174
+      },
+      "beam-0006": {
+        "about_links": 291,
+        "distinct_source_nodes": 291,
+        "distinct_target_nodes": 42,
+        "edge_citations_equal_source_citations": 291,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 127,
+        "source_and_target_same_citations": 26,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 265,
+        "target_and_edge_no_overlap": 232
+      },
+      "beam-0007": {
+        "about_links": 302,
+        "distinct_source_nodes": 302,
+        "distinct_target_nodes": 41,
+        "edge_citations_equal_source_citations": 302,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 122,
+        "source_and_target_same_citations": 11,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 290,
+        "target_and_edge_no_overlap": 242
+      },
+      "beam-0008": {
+        "about_links": 294,
+        "distinct_source_nodes": 294,
+        "distinct_target_nodes": 65,
+        "edge_citations_equal_source_citations": 294,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 99,
+        "source_and_target_same_citations": 34,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 254,
+        "target_and_edge_no_overlap": 216
+      },
+      "beam-0009": {
+        "about_links": 324,
+        "distinct_source_nodes": 324,
+        "distinct_target_nodes": 45,
+        "edge_citations_equal_source_citations": 324,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 127,
+        "source_and_target_same_citations": 37,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 286,
+        "target_and_edge_no_overlap": 249
+      },
+      "beam-0010": {
+        "about_links": 393,
+        "distinct_source_nodes": 393,
+        "distinct_target_nodes": 43,
+        "edge_citations_equal_source_citations": 393,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 171,
+        "source_and_target_same_citations": 15,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 378,
+        "target_and_edge_no_overlap": 316
+      },
+      "beam-0011": {
+        "about_links": 642,
+        "distinct_source_nodes": 642,
+        "distinct_target_nodes": 84,
+        "edge_citations_equal_source_citations": 642,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 105,
+        "source_and_target_same_citations": 24,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 615,
+        "target_and_edge_no_overlap": 486
+      },
+      "beam-0012": {
+        "about_links": 366,
+        "distinct_source_nodes": 366,
+        "distinct_target_nodes": 46,
+        "edge_citations_equal_source_citations": 366,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 221,
+        "source_and_target_same_citations": 18,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 345,
+        "target_and_edge_no_overlap": 318
+      },
+      "beam-0013": {
+        "about_links": 238,
+        "distinct_source_nodes": 238,
+        "distinct_target_nodes": 87,
+        "edge_citations_equal_source_citations": 238,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 21,
+        "source_and_target_same_citations": 30,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 200,
+        "target_and_edge_no_overlap": 79
+      },
+      "beam-0014": {
+        "about_links": 366,
+        "distinct_source_nodes": 366,
+        "distinct_target_nodes": 91,
+        "edge_citations_equal_source_citations": 366,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 87,
+        "source_and_target_same_citations": 19,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 347,
+        "target_and_edge_no_overlap": 212
+      },
+      "beam-0015": {
+        "about_links": 282,
+        "distinct_source_nodes": 282,
+        "distinct_target_nodes": 59,
+        "edge_citations_equal_source_citations": 282,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 121,
+        "source_and_target_same_citations": 8,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 272,
+        "target_and_edge_no_overlap": 200
+      },
+      "beam-0016": {
+        "about_links": 563,
+        "distinct_source_nodes": 563,
+        "distinct_target_nodes": 48,
+        "edge_citations_equal_source_citations": 563,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 312,
+        "source_and_target_same_citations": 14,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 547,
+        "target_and_edge_no_overlap": 477
+      },
+      "beam-0017": {
+        "about_links": 409,
+        "distinct_source_nodes": 409,
+        "distinct_target_nodes": 75,
+        "edge_citations_equal_source_citations": 409,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 112,
+        "source_and_target_same_citations": 55,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 353,
+        "target_and_edge_no_overlap": 268
+      },
+      "beam-0018": {
+        "about_links": 450,
+        "distinct_source_nodes": 450,
+        "distinct_target_nodes": 71,
+        "edge_citations_equal_source_citations": 450,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 228,
+        "source_and_target_same_citations": 22,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 427,
+        "target_and_edge_no_overlap": 344
+      },
+      "beam-0019": {
+        "about_links": 448,
+        "distinct_source_nodes": 448,
+        "distinct_target_nodes": 69,
+        "edge_citations_equal_source_citations": 448,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 84,
+        "source_and_target_same_citations": 14,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 432,
+        "target_and_edge_no_overlap": 335
+      },
+      "beam-0020": {
+        "about_links": 539,
+        "distinct_source_nodes": 539,
+        "distinct_target_nodes": 83,
+        "edge_citations_equal_source_citations": 539,
+        "links_without_citations": 0,
+        "max_incoming_about_links": 158,
+        "source_and_target_same_citations": 26,
+        "source_nodes_with_multiple_subject_routes": 0,
+        "target_adds_at_least_one_passage": 510,
+        "target_and_edge_no_overlap": 402
+      }
+    },
+    "counts": {
+      "about_links": 7351,
+      "distinct_source_nodes": 7351,
+      "distinct_target_nodes": 1175,
+      "edge_citations_equal_source_citations": 7351,
+      "links_without_citations": 0,
+      "max_incoming_about_links": 312,
+      "source_and_target_same_citations": 401,
+      "source_nodes_with_multiple_subject_routes": 0,
+      "target_adds_at_least_one_passage": 6909,
+      "target_and_edge_no_overlap": 5408
+    },
+    "role_mask_record_sha256": "67f86ba4679d511f49dbce6bfef4b91000b47993e21c2286bc9be1e38ec85e7a",
+    "snapshot_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c"
+  },
+  "native": {
+    "evidence": "The stored citation set identifies the source statement's evidence. Additional target evidence is recorded separately on the target node.",
+    "files": {
+      "auto_ontology/conversations/semantic/pipeline.py": "93100e64e97f2c8d508166e5d4257d73fb4b8e8153790e05205ddbcc58b27407",
+      "auto_ontology/conversations/semantic/subjects.py": "d966cfc94632da70a902c8842a67f828a0f2af03b5f952d909efbffd1ba73d15"
+    },
+    "revision": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7",
+    "selection": "After name consolidation, the normal subject pass supplies the known objects and groups statements by the earliest turn they cite, with up to ten contiguous indexed turns per call. Accepted references resolve to a supplied object and a statement in the batch. The edge inherits the source statement's turn indices. An ambiguous duplicate choice can leave the statement without a subject.",
+    "study_memory_adapter_sha256": "951d9cb7caeef20071c9d12350f18a165347d05cb42ec0f6b8519943830a8305",
+    "subject_agent": false,
+    "verify": false
+  },
+  "scope": "Native subject assignment and citation census on the frozen BEAM graph, plus a descriptive role subgroup from two already completed independent source reviews. No model was run for this analysis."
+}

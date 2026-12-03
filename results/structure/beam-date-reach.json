@@ -1,0 +1,214 @@
+{
+  "backward_path_first_three": [],
+  "definition": "For each pair of stored event-kind nodes with two distinct occurred_on dates in one history, count the earlier-to-later direct semantic precedes arrow and any directed precedes path in the full same-history graph. Intermediates may be undated. Each ordered pair counted once. A date-implied order is a structural diagnostic. It is not a source-recall denominator; native derivation deliberately switches to a chain in large histories.",
+  "history_counts": {
+    "beam-0001": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 2,
+      "direct_forward_arrow": 1,
+      "distinct_date_forward_event_pairs": 1,
+      "forward_path_including_direct": 1,
+      "no_forward_path": 0
+    },
+    "beam-0002": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 8,
+      "direct_forward_arrow": 26,
+      "distinct_date_forward_event_pairs": 26,
+      "forward_path_including_direct": 26,
+      "no_forward_path": 0
+    },
+    "beam-0003": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 1,
+      "direct_forward_arrow": 0,
+      "distinct_date_forward_event_pairs": 0,
+      "forward_path_including_direct": 0,
+      "no_forward_path": 0
+    },
+    "beam-0004": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 0,
+      "direct_forward_arrow": 0,
+      "distinct_date_forward_event_pairs": 0,
+      "forward_path_including_direct": 0,
+      "no_forward_path": 0
+    },
+    "beam-0005": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 0,
+      "direct_forward_arrow": 0,
+      "distinct_date_forward_event_pairs": 0,
+      "forward_path_including_direct": 0,
+      "no_forward_path": 0
+    },
+    "beam-0006": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 26,
+      "direct_forward_arrow": 320,
+      "distinct_date_forward_event_pairs": 320,
+      "forward_path_including_direct": 320,
+      "no_forward_path": 0
+    },
+    "beam-0007": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 56,
+      "direct_forward_arrow": 177,
+      "distinct_date_forward_event_pairs": 1510,
+      "forward_path_including_direct": 1023,
+      "no_forward_path": 487
+    },
+    "beam-0008": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 22,
+      "direct_forward_arrow": 229,
+      "distinct_date_forward_event_pairs": 229,
+      "forward_path_including_direct": 229,
+      "no_forward_path": 0
+    },
+    "beam-0009": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 35,
+      "direct_forward_arrow": 582,
+      "distinct_date_forward_event_pairs": 582,
+      "forward_path_including_direct": 582,
+      "no_forward_path": 0
+    },
+    "beam-0010": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 55,
+      "direct_forward_arrow": 43,
+      "distinct_date_forward_event_pairs": 1468,
+      "forward_path_including_direct": 164,
+      "no_forward_path": 1304
+    },
+    "beam-0011": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 55,
+      "direct_forward_arrow": 38,
+      "distinct_date_forward_event_pairs": 1443,
+      "forward_path_including_direct": 350,
+      "no_forward_path": 1093
+    },
+    "beam-0012": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 47,
+      "direct_forward_arrow": 144,
+      "distinct_date_forward_event_pairs": 1064,
+      "forward_path_including_direct": 828,
+      "no_forward_path": 236
+    },
+    "beam-0013": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 32,
+      "direct_forward_arrow": 493,
+      "distinct_date_forward_event_pairs": 493,
+      "forward_path_including_direct": 493,
+      "no_forward_path": 0
+    },
+    "beam-0014": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 9,
+      "direct_forward_arrow": 36,
+      "distinct_date_forward_event_pairs": 36,
+      "forward_path_including_direct": 36,
+      "no_forward_path": 0
+    },
+    "beam-0015": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 18,
+      "direct_forward_arrow": 152,
+      "distinct_date_forward_event_pairs": 152,
+      "forward_path_including_direct": 152,
+      "no_forward_path": 0
+    },
+    "beam-0016": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 41,
+      "direct_forward_arrow": 28,
+      "distinct_date_forward_event_pairs": 804,
+      "forward_path_including_direct": 69,
+      "no_forward_path": 735
+    },
+    "beam-0017": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 35,
+      "direct_forward_arrow": 591,
+      "distinct_date_forward_event_pairs": 591,
+      "forward_path_including_direct": 591,
+      "no_forward_path": 0
+    },
+    "beam-0018": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 50,
+      "direct_forward_arrow": 36,
+      "distinct_date_forward_event_pairs": 1204,
+      "forward_path_including_direct": 129,
+      "no_forward_path": 1075
+    },
+    "beam-0019": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 55,
+      "direct_forward_arrow": 43,
+      "distinct_date_forward_event_pairs": 1472,
+      "forward_path_including_direct": 147,
+      "no_forward_path": 1325
+    },
+    "beam-0020": {
+      "backward_path_across_strictly_dated_events": 0,
+      "dated_event_nodes": 47,
+      "direct_forward_arrow": 36,
+      "distinct_date_forward_event_pairs": 1062,
+      "forward_path_including_direct": 140,
+      "no_forward_path": 922
+    }
+  },
+  "nearest_unconnected_pair_in_first_three_eligible_scopes": [
+    {
+      "days_between": 1,
+      "history": "beam-0018",
+      "source_date": "2024-04-05",
+      "source_node": "f329b2ad-b032-4136-83f8-d62f1f865718",
+      "target_date": "2024-04-06",
+      "target_node": "cf12d6da-1981-4ac7-8cd2-fcde694eabb3"
+    },
+    {
+      "days_between": 1,
+      "history": "beam-0011",
+      "source_date": "2024-09-30",
+      "source_node": "48a46600-e515-4b50-bf09-0ee739e59d31",
+      "target_date": "2024-10-01",
+      "target_node": "0b2b009b-69a2-4462-ac5a-ead394763a63"
+    },
+    {
+      "days_between": 1,
+      "history": "beam-0007",
+      "source_date": "2024-04-01",
+      "source_node": "aeebe6c7-f980-4124-93a2-6eb05013f0df",
+      "target_date": "2024-04-02",
+      "target_node": "5ce13828-b50d-46a7-adbb-6c4d9b7640a3"
+    }
+  ],
+  "pooled": {
+    "backward_path_across_strictly_dated_events": 0,
+    "dated_event_nodes": 594,
+    "direct_forward_arrow": 2975,
+    "distinct_date_forward_event_pairs": 12457,
+    "forward_path_including_direct": 5280,
+    "no_forward_path": 7177
+  },
+  "script_sha256": "86ca10adf32b4b87b1f62f6abe0cfa0fa4551cae5ab0efef180ac6be14403be5",
+  "structure_summary_sha256": "e8dc56c06a636fef3e2fc5d3279f0366a89fcc4d0ead1d5cdf0f42cbeb3275c2",
+  "study": "Coverage of within-history relations implied by stored unequal event dates",
+  "supersedes_source_citation_order": {
+    "derived": {
+      "new_source_entirely_after_old_target": 205,
+      "overlap_or_interleaving": 15
+    },
+    "non_derived": {
+      "new_source_entirely_after_old_target": 479,
+      "overlap_or_interleaving": 28
+    }
+  },
+  "supersedes_source_citation_order_note": "Compares first and last cited packet index on each endpoint. A later mention is distinct from source evidence that the speaker revised the same claim."
+}

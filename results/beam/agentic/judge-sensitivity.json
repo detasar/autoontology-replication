@@ -1,0 +1,163 @@
+{
+  "assigned_pairs": 40,
+  "astra_minus_terra_paired_effect": {
+    "bootstrap_95": [
+      -0.013541666666666665,
+      0.034375
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.04541666666666666,
+    "delta": 0.010416666666666668,
+    "leave_one_cluster_out": [
+      0.004385964912280702,
+      0.01754385964912281
+    ],
+    "n": 40,
+    "seed": 20261127,
+    "treatment": 0.05583333333333333
+  },
+  "condition_marks": {
+    "count": 296,
+    "cross_tab": {
+      "F->F": 134,
+      "F->N": 3,
+      "F->P": 2,
+      "N->F": 5,
+      "N->N": 134,
+      "N->P": 8,
+      "P->N": 1,
+      "P->P": 9
+    },
+    "exact_agreement": 277
+  },
+  "diagnostic_controls": {
+    "astra_correct": 36,
+    "checked": 36,
+    "in_score_denominator": false,
+    "terra_correct": 36
+  },
+  "operational_no_submissions": 0,
+  "paired_directions": {
+    "agree_among_both_non_tied": 16,
+    "all_agree": 36,
+    "all_assigned": 40,
+    "at_least_one_non_tied": 20,
+    "both_non_tied": 16,
+    "cross_tab": [
+      {
+        "astra": "graph_higher",
+        "pairs": 9,
+        "terra": "graph_higher"
+      },
+      {
+        "astra": "tie",
+        "pairs": 1,
+        "terra": "graph_higher"
+      },
+      {
+        "astra": "tie",
+        "pairs": 20,
+        "terra": "tie"
+      },
+      {
+        "astra": "vector_higher",
+        "pairs": 1,
+        "terra": "tie"
+      },
+      {
+        "astra": "tie",
+        "pairs": 2,
+        "terra": "vector_higher"
+      },
+      {
+        "astra": "vector_higher",
+        "pairs": 7,
+        "terra": "vector_higher"
+      }
+    ]
+  },
+  "panel": {
+    "astra": {
+      "better": 9,
+      "bootstrap_95": [
+        -0.044375,
+        0.155
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 20,
+      "control": 0.6183333333333334,
+      "delta": 0.05583333333333333,
+      "leave_one_cluster_out": [
+        0.02587719298245614,
+        0.08508771929824561
+      ],
+      "n": 40,
+      "seed": 20261127,
+      "ties": 23,
+      "treatment": 0.6741666666666666,
+      "worse": 8
+    },
+    "terra": {
+      "better": 10,
+      "bootstrap_95": [
+        -0.05229166666666667,
+        0.14125
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 20,
+      "control": 0.6189583333333333,
+      "delta": 0.04541666666666666,
+      "leave_one_cluster_out": [
+        0.019298245614035082,
+        0.07412280701754385
+      ],
+      "n": 40,
+      "seed": 20261127,
+      "ties": 21,
+      "treatment": 0.6643749999999999,
+      "worse": 9
+    }
+  },
+  "profiles": {
+    "astra": {
+      "effort": "ultra",
+      "model": "gpt-6.2-astra"
+    },
+    "terra": {
+      "effort": "high",
+      "model": "gpt-6.1-terra"
+    }
+  },
+  "receipt": {
+    "additional_model_api_cost_usd": 0,
+    "astra_return_sha256": {
+      "batch-01.json": "594c5234eccadd2f37623dd98c29ab980dd1bf36f9a56a5318e21af4e7cce400",
+      "batch-02.json": "9b8451a7bd0b6c88776725fcafb8121a267508212efc0552736008df622c304a",
+      "batch-03.json": "21d72dd958a172a4b21eb8d2147fcbc536c96397a3b03d1d22642ad4d3c5a32b",
+      "batch-04.json": "f271c750d8861d0df385b5440709072289ae8c8a799396f9f5e978e91f95268d",
+      "batch-05.json": "b134b3f509370347e02f28baac68ee0a2e5a660ea6c3f28d7c9b0e1bfeb1e69b",
+      "batch-06.json": "776e8a22fa24803ba2ec888289c276a9364d3e7816d6855852632a8be276ebc6",
+      "batch-07.json": "e7ffa56fcc0795fdabe9fda43fd482cd13b0e39631ac1217855034acd40fddfe",
+      "batch-08.json": "4f1873cbc572057b95696aab535fbca72461965659b0a71e7789fb078091c33a",
+      "batch-09.json": "1ce9322b89a39e3f0f7c309f71c83bff916cbf5cb83d77eaa83c31cf6c30c788",
+      "batch-10.json": "6d96cd417ae44938541ccc01e1e4e2992d733b20c0beb2320ca19686759a70a4",
+      "batch-11.json": "a538c9e062a86ba625a81a8c60303787ed31cb5844ed5d3c304d2a89af572933",
+      "batch-12.json": "9868231205da33f99e117af90b81ec7443a188854bc7010097b30d699e85bacc",
+      "batch-13.json": "00bdeb070aa4079b14ad70bdef11ac07cd8f045365806d29a0b8e5288c82830d",
+      "batch-14.json": "1183fd9f8a6028059bc8cacc8d2a25ecb56054c5324596a3956f510012d2dcc5",
+      "batch-15.json": "ab34b427a002d374464023ea7d07f0f0c26fd25b43c271a7d8b2e8342affb0b4",
+      "batch-16.json": "1bd36ec3bf47044471bd62da9eded52aec69e9213e27c9a7c53158423710d544",
+      "batch-17.json": "1de603904e8f1cb53764c615e07612a8f052835f3700393d8982110bac491ccf",
+      "batch-18.json": "49c0965e54c29b5742f17dc502a6442b2926187c03842b48c3024dcae4d57a0e"
+    },
+    "dispatch_sha256": "3defa1820b1f815f37a54adf8fea07edbd168db5cc8eff7e5e005dbebf6044da",
+    "distinct_astra_turns": 18
+  },
+  "response_scores": {
+    "exact_score_agreement": 67,
+    "graded": 80
+  },
+  "scope": "Two prespecified questions per history. This panel is distinct from the 200-pair primary estimand.",
+  "status": "complete"
+}

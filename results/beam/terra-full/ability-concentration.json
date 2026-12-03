@@ -1,0 +1,95 @@
+{
+  "analysis_scope": "Descriptive grouping selected after the fixed-reader results. Original question weights, replies and grades are frozen. Intervals describe paired whole-history variation within each group. They do not adjust for the choice of groups after observing the outcomes.",
+  "bootstrap_unit": "complete paired history",
+  "groups": {
+    "dates_and_updates": {
+      "abilities": [
+        "knowledge_update",
+        "temporal_reasoning"
+      ],
+      "better": 22,
+      "bootstrap_95": [
+        0.128125,
+        0.26875
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 20,
+      "contribution_to_400_question_mean_rubric_points": 3.9375,
+      "control": 0.4875,
+      "delta": 0.196875,
+      "generation_patterns": {
+        "both": 79,
+        "neither": 1
+      },
+      "leave_one_cluster_out": [
+        0.18092105263157895,
+        0.21052631578947367
+      ],
+      "n": 80,
+      "seed": 20261127,
+      "ties": 55,
+      "treatment": 0.684375,
+      "worse": 3
+    },
+    "other_abilities": {
+      "abilities": [
+        "abstention",
+        "contradiction_resolution",
+        "event_ordering",
+        "information_extraction",
+        "instruction_following",
+        "multi_session_reasoning",
+        "preference_following",
+        "summarization"
+      ],
+      "better": 78,
+      "bootstrap_95": [
+        0.0036043836805555573,
+        0.04958959573412698
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 20,
+      "contribution_to_400_question_mean_rubric_points": 2.0365079365079364,
+      "control": 0.5964434523809523,
+      "delta": 0.025456349206349205,
+      "generation_patterns": {
+        "both": 309,
+        "neither": 10,
+        "raw only": 1
+      },
+      "leave_one_cluster_out": [
+        0.017777516708437757,
+        0.030060176482873853
+      ],
+      "n": 320,
+      "seed": 20261127,
+      "ties": 187,
+      "treatment": 0.6218998015873016,
+      "worse": 55
+    }
+  },
+  "overall_assigned": {
+    "better": 100,
+    "bootstrap_95": [
+      0.03429546130952381,
+      0.08815926339285714
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.5746547619047618,
+    "delta": 0.059740079365079364,
+    "leave_one_cluster_out": [
+      0.0510641186299081,
+      0.06376148705096073
+    ],
+    "n": 400,
+    "seed": 20261127,
+    "ties": 242,
+    "treatment": 0.6343948412698412,
+    "worse": 58
+  },
+  "source_binding": {
+    "same_frozen_question_score_ledger_sha256": "3e184720291f7a89eb5d2f23605f21a1e24360b8aeb5e5dacff3275102c67849",
+    "summary_sha256": "b183693f504ed5f4031d5fa2f8db654122ea2f269e3de1f195733064c8ae2836"
+  }
+}

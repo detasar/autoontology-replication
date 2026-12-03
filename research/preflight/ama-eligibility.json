@@ -1,0 +1,55 @@
+{
+  "dataset_revision": "a5777378066f53229a94557a7b192435cd027909",
+  "eligible_episode_ids": [
+    141,
+    145,
+    146,
+    148,
+    151,
+    152,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    175,
+    176
+  ],
+  "excluded_by_category": {
+    "sensitive_or_account_control": [
+      142,
+      147,
+      154,
+      155,
+      156
+    ],
+    "possible_credentials_or_sensitive_terms": [
+      143,
+      144,
+      149,
+      153,
+      166
+    ],
+    "offensive_security_lexical_flags": [
+      150,
+      174
+    ]
+  },
+  "source_software_episodes": 36,
+  "source_software_questions": 432,
+  "assigned_episodes": 24,
+  "assigned_questions": 288,
+  "scope": "all eligible histories",
+  "criterion": "Screened task subject and credential-like spans in inert history; public output contains only IDs, categories and aggregate evidence"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "autoontology-local",
+  "plugins": [
+    {
+      "name": "autoontology-replication",
+      "source": {
+        "source": "local",
+        "path": "./plugins/autoontology-replication"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

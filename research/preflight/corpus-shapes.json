@@ -1,0 +1,409 @@
+{
+  "sql_table_counts_by_database": {
+    "bird": {
+      "california_schools": 3,
+      "card_games": 6,
+      "codebase_community": 8,
+      "debit_card_specializing": 5,
+      "european_football_2": 7,
+      "financial": 8,
+      "formula_1": 13,
+      "student_club": 8,
+      "superhero": 10,
+      "thrombosis_prediction": 3,
+      "toxicology": 5
+    },
+    "spanish": {
+      "battle_death": 3,
+      "car_1": 6,
+      "concert_singer": 4,
+      "course_teach": 3,
+      "cre_Doc_Template_Mgt": 4,
+      "dog_kennels": 8,
+      "employee_hire_evaluation": 4,
+      "flight_2": 3,
+      "museum_visit": 3,
+      "network_1": 3,
+      "orchestra": 4,
+      "pets_1": 3,
+      "poker_player": 2,
+      "real_estate_properties": 5,
+      "singer": 2,
+      "student_transcripts_tracking": 11,
+      "tvshow": 3,
+      "voter_1": 3,
+      "world_1": 3,
+      "wta_1": 3
+    },
+    "turkish": {
+      "araba_1": 6,
+      "ağ_1": 3,
+      "cre_Doküman_Şablon_İşletme": 4,
+      "ders_öğret": 3,
+      "dünya_1": 3,
+      "eleman_işe_alım_değerlendirme": 4,
+      "evcil_hayvanlar_1": 3,
+      "gayrimenkuller": 5,
+      "konser_şarkıcı": 4,
+      "ktb_1": 3,
+      "köpek_kulübeleri": 8,
+      "muharebe_ölüm": 3,
+      "müze_ziyareti": 3,
+      "orkestra": 4,
+      "poker_oyuncusu": 2,
+      "seçmen_1": 3,
+      "tvprogramı": 3,
+      "uçuş_2": 3,
+      "öğrenci_transkript_takip": 11,
+      "şarkıcı": 2
+    }
+  },
+  "beam_100k": {
+    "by_conversation": [
+      {
+        "id": "1",
+        "sessions": 3,
+        "messages": 188,
+        "text_characters": 523015,
+        "questions": 20,
+        "rubric_nuggets": 53
+      },
+      {
+        "id": "2",
+        "sessions": 3,
+        "messages": 200,
+        "text_characters": 493172,
+        "questions": 20,
+        "rubric_nuggets": 50
+      },
+      {
+        "id": "3",
+        "sessions": 3,
+        "messages": 194,
+        "text_characters": 507762,
+        "questions": 20,
+        "rubric_nuggets": 48
+      },
+      {
+        "id": "4",
+        "sessions": 3,
+        "messages": 212,
+        "text_characters": 673796,
+        "questions": 20,
+        "rubric_nuggets": 57
+      },
+      {
+        "id": "5",
+        "sessions": 3,
+        "messages": 238,
+        "text_characters": 401167,
+        "questions": 20,
+        "rubric_nuggets": 44
+      },
+      {
+        "id": "6",
+        "sessions": 5,
+        "messages": 258,
+        "text_characters": 589867,
+        "questions": 20,
+        "rubric_nuggets": 62
+      },
+      {
+        "id": "7",
+        "sessions": 5,
+        "messages": 260,
+        "text_characters": 571137,
+        "questions": 20,
+        "rubric_nuggets": 53
+      },
+      {
+        "id": "8",
+        "sessions": 5,
+        "messages": 268,
+        "text_characters": 525432,
+        "questions": 20,
+        "rubric_nuggets": 48
+      },
+      {
+        "id": "9",
+        "sessions": 5,
+        "messages": 270,
+        "text_characters": 585176,
+        "questions": 20,
+        "rubric_nuggets": 55
+      },
+      {
+        "id": "10",
+        "sessions": 5,
+        "messages": 344,
+        "text_characters": 665399,
+        "questions": 20,
+        "rubric_nuggets": 54
+      },
+      {
+        "id": "11",
+        "sessions": 5,
+        "messages": 388,
+        "text_characters": 900933,
+        "questions": 20,
+        "rubric_nuggets": 58
+      },
+      {
+        "id": "12",
+        "sessions": 5,
+        "messages": 392,
+        "text_characters": 899611,
+        "questions": 20,
+        "rubric_nuggets": 61
+      },
+      {
+        "id": "13",
+        "sessions": 5,
+        "messages": 310,
+        "text_characters": 518056,
+        "questions": 20,
+        "rubric_nuggets": 54
+      },
+      {
+        "id": "14",
+        "sessions": 5,
+        "messages": 268,
+        "text_characters": 444986,
+        "questions": 20,
+        "rubric_nuggets": 49
+      },
+      {
+        "id": "15",
+        "sessions": 5,
+        "messages": 272,
+        "text_characters": 433543,
+        "questions": 20,
+        "rubric_nuggets": 48
+      },
+      {
+        "id": "16",
+        "sessions": 5,
+        "messages": 322,
+        "text_characters": 610287,
+        "questions": 20,
+        "rubric_nuggets": 49
+      },
+      {
+        "id": "17",
+        "sessions": 5,
+        "messages": 286,
+        "text_characters": 538502,
+        "questions": 20,
+        "rubric_nuggets": 53
+      },
+      {
+        "id": "18",
+        "sessions": 5,
+        "messages": 362,
+        "text_characters": 768525,
+        "questions": 20,
+        "rubric_nuggets": 47
+      },
+      {
+        "id": "19",
+        "sessions": 5,
+        "messages": 328,
+        "text_characters": 750577,
+        "questions": 20,
+        "rubric_nuggets": 53
+      },
+      {
+        "id": "20",
+        "sessions": 5,
+        "messages": 372,
+        "text_characters": 831128,
+        "questions": 20,
+        "rubric_nuggets": 55
+      }
+    ],
+    "counts_by_ability": {
+      "abstention": 40,
+      "contradiction_resolution": 40,
+      "event_ordering": 40,
+      "information_extraction": 40,
+      "instruction_following": 40,
+      "knowledge_update": 40,
+      "multi_session_reasoning": 40,
+      "preference_following": 40,
+      "summarization": 40,
+      "temporal_reasoning": 40
+    }
+  },
+  "ama_eligible": {
+    "by_episode": [
+      {
+        "id": 141,
+        "events": 83,
+        "length_reported_tokens": 44947,
+        "questions": 12,
+        "trace_characters": 179860
+      },
+      {
+        "id": 145,
+        "events": 100,
+        "length_reported_tokens": 63018,
+        "questions": 12,
+        "trace_characters": 253179
+      },
+      {
+        "id": 146,
+        "events": 104,
+        "length_reported_tokens": 58372,
+        "questions": 12,
+        "trace_characters": 239463
+      },
+      {
+        "id": 148,
+        "events": 78,
+        "length_reported_tokens": 47633,
+        "questions": 12,
+        "trace_characters": 197823
+      },
+      {
+        "id": 151,
+        "events": 47,
+        "length_reported_tokens": 48023,
+        "questions": 12,
+        "trace_characters": 200018
+      },
+      {
+        "id": 152,
+        "events": 125,
+        "length_reported_tokens": 60116,
+        "questions": 12,
+        "trace_characters": 244884
+      },
+      {
+        "id": 157,
+        "events": 90,
+        "length_reported_tokens": 44418,
+        "questions": 12,
+        "trace_characters": 187134
+      },
+      {
+        "id": 158,
+        "events": 150,
+        "length_reported_tokens": 73940,
+        "questions": 12,
+        "trace_characters": 261399
+      },
+      {
+        "id": 159,
+        "events": 208,
+        "length_reported_tokens": 76562,
+        "questions": 12,
+        "trace_characters": 298497
+      },
+      {
+        "id": 160,
+        "events": 87,
+        "length_reported_tokens": 46193,
+        "questions": 12,
+        "trace_characters": 250012
+      },
+      {
+        "id": 161,
+        "events": 47,
+        "length_reported_tokens": 25645,
+        "questions": 12,
+        "trace_characters": 182763
+      },
+      {
+        "id": 162,
+        "events": 64,
+        "length_reported_tokens": 45824,
+        "questions": 12,
+        "trace_characters": 176711
+      },
+      {
+        "id": 163,
+        "events": 77,
+        "length_reported_tokens": 44141,
+        "questions": 12,
+        "trace_characters": 228108
+      },
+      {
+        "id": 164,
+        "events": 130,
+        "length_reported_tokens": 67349,
+        "questions": 12,
+        "trace_characters": 280255
+      },
+      {
+        "id": 165,
+        "events": 173,
+        "length_reported_tokens": 68372,
+        "questions": 12,
+        "trace_characters": 398507
+      },
+      {
+        "id": 167,
+        "events": 206,
+        "length_reported_tokens": 82960,
+        "questions": 12,
+        "trace_characters": 329458
+      },
+      {
+        "id": 168,
+        "events": 94,
+        "length_reported_tokens": 74917,
+        "questions": 12,
+        "trace_characters": 365928
+      },
+      {
+        "id": 169,
+        "events": 100,
+        "length_reported_tokens": 72501,
+        "questions": 12,
+        "trace_characters": 314478
+      },
+      {
+        "id": 170,
+        "events": 66,
+        "length_reported_tokens": 59941,
+        "questions": 12,
+        "trace_characters": 245634
+      },
+      {
+        "id": 171,
+        "events": 90,
+        "length_reported_tokens": 46406,
+        "questions": 12,
+        "trace_characters": 182603
+      },
+      {
+        "id": 172,
+        "events": 63,
+        "length_reported_tokens": 58106,
+        "questions": 12,
+        "trace_characters": 181578
+      },
+      {
+        "id": 173,
+        "events": 94,
+        "length_reported_tokens": 61934,
+        "questions": 12,
+        "trace_characters": 189276
+      },
+      {
+        "id": 175,
+        "events": 88,
+        "length_reported_tokens": 58999,
+        "questions": 12,
+        "trace_characters": 234822
+      },
+      {
+        "id": 176,
+        "events": 82,
+        "length_reported_tokens": 47250,
+        "questions": 12,
+        "trace_characters": 200123
+      }
+    ]
+  }
+}

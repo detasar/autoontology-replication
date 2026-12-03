@@ -1,0 +1,44 @@
+{
+  "comparative_effects_assessed": false,
+  "execution": {
+    "controls_correct": 12,
+    "elapsed_seconds": 3915.338882923126,
+    "generation_calls": 103,
+    "graded_memory_predictions": 24,
+    "memory_pairs": 12,
+    "pilot_sha256": "f085d40bcaf1b33b85acd0eb65e3721a4837cc16b36a09ed27296e8ede6a6960",
+    "sql_pairs": 5,
+    "sql_rows": 10,
+    "status": "PASS"
+  },
+  "installed_plugin_verified": true,
+  "local_judge_route_proof": {
+    "distinct_verified_judge_calls": 36,
+    "verified_calibration_calls": 12,
+    "verified_grading_calls": 24
+  },
+  "no_incremental_metered_model_api_usd": 0,
+  "roles": {
+    "AMA binary judge": "Gemma 4 12B",
+    "AMA graph and answer generation": "GPT-OSS 20B",
+    "SQL generation and catalog compilation": "Qwen3.8 27B Q5_K_S",
+    "embedding": "EmbeddingGemma",
+    "orchestration": "GPT-OSS 20B"
+  },
+  "scope": "End-to-end execution and evaluability of the registered small pilot.",
+  "separate_natural_ama_judge_agreement": {
+    "double_coder_agreement": 21,
+    "input_sha256": "3bc1b9704e6ab0f2d8ae9e8c2f3c008a482160b51560622c7725ebd31802508d",
+    "local_agrees_with_astra": 19,
+    "local_agrees_with_consensus": 19,
+    "local_agrees_with_terra": 22,
+    "local_false_negative_vs_consensus": 0,
+    "local_false_positive_vs_consensus": 2,
+    "total": 24
+  },
+  "single_fresh_codex_turn": true,
+  "skill_and_user_prompt_submit_hook_bound_to_turn": true,
+  "status": "PASS",
+  "tool_result_sha256": "e03ca80a41973414fac5c2044e4bae38e08219bc0c688ea85f09a850f22301f1",
+  "turn_proof_sha256": "88d20102f8bddc8e790d10fa9b574f4912bca4a44febd9c9f672ce6146991436"
+}

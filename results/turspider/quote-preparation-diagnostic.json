@@ -1,0 +1,81 @@
+{
+  "bindings": {
+    "ontology": {
+      "generation_journal": "3479bec5d57fb734caf8f85c23bdfc6760009f740c19a469e9d26d1f02b378ac",
+      "generation_manifest": "4548014b50ac5bcd38ca18ec45d341e3e7593c8e4087e91c43ed2ab753ac761a",
+      "generation_receipt": "27f77a5066aedc3ea72e4260bcd8e70ff7ee0ee90977e0f80133e59888000112",
+      "score": "6a88a44517b525e5398a5a74a748c01f6fba51263ff3dfd2898f358a1898886f",
+      "score_receipt": "1a08c6653706b7f5d07c92e9249100b170e4aeb96596786c829f094cf5923761"
+    },
+    "paired_receipt": "a60186a5e3eece99df236ffcd31d28a424ab9ff892f3981125ba5bad179116ef",
+    "paired_result": "5f2f077bfe32aa00734400dfcb6df8b94adef4afcabd0140c42a148115b61cc0",
+    "raw": {
+      "generation_journal": "6b1d006f892f031b2660bd2e277635ed19382d0694d379629f4ebdb2c5b05c74",
+      "generation_manifest": "00f56d9cfe066eadb56c1e76bb2240f887c1be36982a2238494abfaad4b7704c",
+      "generation_receipt": "0b56f9f85fdd8d06f768161b4ec2a6723b8fcf416d218175fd8cf33131e6895a",
+      "score": "15629a660a8027746663d7798618352de723b8b5c094e056b22e9621dfcc7ef1",
+      "score_receipt": "c7f04468151e69530683dfaad9db0c6081e69b5e0f514295dabcd465e523b4ab"
+    }
+  },
+  "cohort_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+  "counts": {
+    "ontology": {
+      "both_prepare": 1023,
+      "no_sql": 11
+    },
+    "raw": {
+      "both_prepare": 1019,
+      "no_sql": 15
+    },
+    "reference": {
+      "both_prepare": 819,
+      "only_native_prepares": 215
+    }
+  },
+  "counts_by_original_primary_status": {
+    "ontology": {
+      "both_prepare": {
+        "correct": 707,
+        "result_mismatch": 316
+      },
+      "no_sql": {
+        "generation_budget_exhausted": 11
+      }
+    },
+    "raw": {
+      "both_prepare": {
+        "correct": 719,
+        "result_mismatch": 300
+      },
+      "no_sql": {
+        "generation_budget_exhausted": 15
+      }
+    }
+  },
+  "full_preparation_record_sha256": "b1cf3e48c8b9fc44250a0f69b840682b429c8fe83ed86da273142343ab388fdc",
+  "paired_dqs_categories": [
+    {
+      "count": 1014,
+      "ontology": "both_prepare",
+      "raw": "both_prepare"
+    },
+    {
+      "count": 5,
+      "ontology": "no_sql",
+      "raw": "both_prepare"
+    },
+    {
+      "count": 9,
+      "ontology": "both_prepare",
+      "raw": "no_sql"
+    },
+    {
+      "count": 6,
+      "ontology": "no_sql",
+      "raw": "no_sql"
+    }
+  ],
+  "reference_sha256": "2d1889c3f193debc121cea08244ad502e4ed1dbfd3cccb380207a1ead29d1e2d",
+  "schema": "turspider-held-sql-dqs-comparison-v1",
+  "sqlite_version": "3.53.1"
+}

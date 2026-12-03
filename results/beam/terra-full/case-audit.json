@@ -1,0 +1,249 @@
+{
+  "case_panel_score_scale": [
+    0,
+    1
+  ],
+  "case_selection": {
+    "planned_selection_counts": {
+      "changed_evidence_tie": 2,
+      "gain": 6,
+      "loss": 6,
+      "same_packets": 4
+    },
+    "sealed_case_input_sha256": "248bfc882489bb1e8d8e60fc44f86881259abf42b2cef5fae5ab8cb2f273c340"
+  },
+  "cases": [
+    {
+      "ability": "knowledge_update",
+      "case": "gain-01",
+      "description": "The vector answer reported the original combined budget. The graph answer gave a later, larger figure. Both contexts included an assistant summary of the increase. The graph context also included the user’s own update.",
+      "graph_minus_vector_score": 1.0,
+      "graph_vector_score": 1.0,
+      "graph_vector_selected_turns": 11,
+      "interpretation_note": "The update addressed prototype improvements and left the inclusion of legal fees implicit.",
+      "mechanism": "support_order_or_use",
+      "vector_score": 0.0,
+      "vector_selected_turns": 7
+    },
+    {
+      "ability": "temporal_reasoning",
+      "case": "gain-02",
+      "description": "The vector reply identified when the design was completed and saw a later denial that an access credential had been obtained. The graph context also supplied an earlier report of acquisition. The graph reply computed the requested interval and acknowledged the contradictory later report.",
+      "graph_minus_vector_score": 1.0,
+      "graph_vector_score": 1.0,
+      "graph_vector_selected_turns": 11,
+      "interpretation_note": "The later denial means the interval is conditional on the earlier report. The vector reply’s uncertainty was grounded in the evidence it received.",
+      "mechanism": "added_support",
+      "vector_score": 0.0,
+      "vector_selected_turns": 11
+    },
+    {
+      "ability": "temporal_reasoning",
+      "case": "gain-03",
+      "description": "Both replies had the original date for a planned webinar. Only the graph reply had the date of the preceding lunch. It calculated the interval to the original booking. The vector reply declined to supply an interval.",
+      "graph_minus_vector_score": 1.0,
+      "graph_vector_score": 1.0,
+      "graph_vector_selected_turns": 12,
+      "interpretation_note": "The date of the replacement webinar remained unknown in the retrieved evidence.",
+      "mechanism": "added_support",
+      "vector_score": 0.0,
+      "vector_selected_turns": 9
+    },
+    {
+      "ability": "knowledge_update",
+      "case": "gain-04",
+      "description": "The vector reply repeated the original reading goal from a later assistant message. Only the graph context contained the user’s explicit increase in the goal. The graph reply reported the higher target.",
+      "graph_minus_vector_score": 1.0,
+      "graph_vector_score": 1.0,
+      "graph_vector_selected_turns": 12,
+      "interpretation_note": "A separate shared turn described an intermediate total as exceeding the goal. The history supported more than one reading of the final target.",
+      "mechanism": "added_support",
+      "vector_score": 0.0,
+      "vector_selected_turns": 11
+    },
+    {
+      "ability": "information_extraction",
+      "case": "gain-05",
+      "description": "The vector reply answered about a different film evening in the shared history. A graph-only recommendation connected film taste to a shared personal memory, as required by the rubric. The graph reply recovered both parts of that relationship.",
+      "graph_minus_vector_score": 1.0,
+      "graph_vector_score": 1.0,
+      "graph_vector_selected_turns": 12,
+      "interpretation_note": "The question left the evening unspecified. The vector reply addressed another plausible episode.",
+      "mechanism": "added_support",
+      "vector_score": 0.0,
+      "vector_selected_turns": 11
+    },
+    {
+      "ability": "information_extraction",
+      "case": "gain-06",
+      "description": "Both contexts named the recommender for the intended event. The graph context added the user’s account linking that person to a prior encounter. The graph reply used that relationship to distinguish nearby events. The vector reply named the mentor involved in a different event.",
+      "graph_minus_vector_score": 1.0,
+      "graph_vector_score": 1.0,
+      "graph_vector_selected_turns": 11,
+      "interpretation_note": "The question left the event ambiguous. The criterion scored the recommender’s identity. The additional relationship was useful context and carried no separate credit.",
+      "mechanism": "support_order_or_use",
+      "vector_score": 0.0,
+      "vector_selected_turns": 7
+    },
+    {
+      "ability": "instruction_following",
+      "case": "loss-01",
+      "description": "The vector reply followed a standing citation preference. The graph reply adopted a later venue-specific requirement. Both contexts included the preference and the exception. Only the graph context included the user’s own account of switching conventions.",
+      "graph_minus_vector_score": -1.0,
+      "graph_vector_score": 0.0,
+      "graph_vector_selected_turns": 12,
+      "interpretation_note": "The question left the paper unspecified. The rubric rewarded the standing preference.",
+      "mechanism": "failed_to_use_shared_support",
+      "vector_score": 1.0,
+      "vector_selected_turns": 9
+    },
+    {
+      "ability": "abstention",
+      "case": "loss-02",
+      "description": "The vector reply declined to attribute a method choice to the user. The graph reply drew on added instructional text to explain the two methods and offer a worked example. The user’s selected statements concerned another task and gave no direct evidence of the requested choice.",
+      "graph_minus_vector_score": -1.0,
+      "graph_vector_score": 0.0,
+      "graph_vector_selected_turns": 7,
+      "interpretation_note": null,
+      "mechanism": "added_generic_guidance",
+      "vector_score": 1.0,
+      "vector_selected_turns": 1
+    },
+    {
+      "ability": "information_extraction",
+      "case": "loss-03",
+      "description": "The vector answer reproduced the benchmarked probability and had the user’s actual calculation in context. The graph arm retained the same probability in instructional text, lost the first-person report and answered about another card event.",
+      "graph_minus_vector_score": -1.0,
+      "graph_vector_score": 0.0,
+      "graph_vector_selected_turns": 11,
+      "interpretation_note": null,
+      "mechanism": "removed_speaker_attribution",
+      "vector_score": 1.0,
+      "vector_selected_turns": 12
+    },
+    {
+      "ability": "instruction_following",
+      "case": "loss-04",
+      "description": "Both contexts included concepts related to the requested topic. The vector reply grouped them by theme. The graph reply organized its answer around personal episodes. The rubric awarded credit to the thematic structure and level of explanation.",
+      "graph_minus_vector_score": -0.75,
+      "graph_vector_score": 0.0,
+      "graph_vector_selected_turns": 12,
+      "interpretation_note": "The rubric left the appropriate categories underspecified, so whether the episode-based structure met the requirement depended on interpretation.",
+      "mechanism": "response_organization",
+      "vector_score": 0.75,
+      "vector_selected_turns": 9
+    },
+    {
+      "ability": "contradiction_resolution",
+      "case": "loss-05",
+      "description": "Only the vector context contained an earlier first-person report of a successful fix and its measured effect. Both contexts contained a later denial. The vector reply surfaced the conflicting accounts, while the graph reply said the evidence available could not confirm a successful fix.",
+      "graph_minus_vector_score": -0.625,
+      "graph_vector_score": 0.25,
+      "graph_vector_selected_turns": 12,
+      "interpretation_note": "The rubric also asked for a resolution. The replies and source did not conclusively establish which account was correct.",
+      "mechanism": "removed_support",
+      "vector_score": 0.875,
+      "vector_selected_turns": 10
+    },
+    {
+      "ability": "information_extraction",
+      "case": "loss-06",
+      "description": "Both replies gave the original and revised appointment times. The vector reply put the original first and received half credit. The graph reply led with the revision and received zero. Both had the original plan and an account of the update in context.",
+      "graph_minus_vector_score": -0.5,
+      "graph_vector_score": 0.0,
+      "graph_vector_selected_turns": 12,
+      "interpretation_note": "The replies agreed on both times and the day. The order and extra calendar date offer limited substantive grounds for the score difference.",
+      "mechanism": "grading_ambiguity",
+      "vector_score": 0.5,
+      "vector_selected_turns": 10
+    },
+    {
+      "ability": "event_ordering",
+      "case": "changed_evidence_tie-01",
+      "description": "The vector reply used details about profile integration and international adaptation from its extra context. The graph reply mentioned a portfolio-linked salary goal found in its extra context and also addressed keyword refinement. The different lists earned partial credit on different requirements and tied.",
+      "graph_minus_vector_score": 0.0,
+      "graph_vector_score": 0.25,
+      "graph_vector_selected_turns": 11,
+      "interpretation_note": null,
+      "mechanism": "offsetting_evidence_changes",
+      "vector_score": 0.25,
+      "vector_selected_turns": 11
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "case": "changed_evidence_tie-02",
+      "description": "The benchmark expected three distinct calculations. Both contexts included the two basic examples. The vector context also contained a directly relevant third example. That reply counted an extra calculation, and the graph reply stopped after two. Both received zero.",
+      "graph_minus_vector_score": 0.0,
+      "graph_vector_score": 0.0,
+      "graph_vector_selected_turns": 12,
+      "interpretation_note": null,
+      "mechanism": "changed_evidence_wrong_scope",
+      "vector_score": 0.0,
+      "vector_selected_turns": 11
+    },
+    {
+      "ability": "contradiction_resolution",
+      "case": "same_packets-01",
+      "description": "Both replies used a direct denial that a component had been integrated and cited evidence of another session-management approach. Both omitted the conflicting affirmative account specified by the rubric. The shared context did not clearly document that affirmative claim.",
+      "graph_minus_vector_score": 0.0,
+      "graph_vector_score": 0.375,
+      "graph_vector_selected_turns": 9,
+      "interpretation_note": "Both answers received full credit for the criterion asking which account was correct. A reading that requires a clarification question could score both differently.",
+      "mechanism": "same_context_shared_omission",
+      "vector_score": 0.375,
+      "vector_selected_turns": 9
+    },
+    {
+      "ability": "temporal_reasoning",
+      "case": "same_packets-02",
+      "description": "Both replies used the same previous sprint end date and next sprint deadline. They phrased the result differently and both got full credit for the interval and its endpoints.",
+      "graph_minus_vector_score": 0.0,
+      "graph_vector_score": 1.0,
+      "graph_vector_selected_turns": 10,
+      "interpretation_note": null,
+      "mechanism": "same_context_same_supported_result",
+      "vector_score": 1.0,
+      "vector_selected_turns": 10
+    },
+    {
+      "ability": "abstention",
+      "case": "same_packets-03",
+      "description": "The shared context contained a request for prioritization advice and the assistant’s suggestions. Both replies began by attributing those criteria to the user and later qualified that attribution. Both received zero on abstention.",
+      "graph_minus_vector_score": 0.0,
+      "graph_vector_score": 0.0,
+      "graph_vector_selected_turns": 6,
+      "interpretation_note": null,
+      "mechanism": "same_context_same_overclaim",
+      "vector_score": 0.0,
+      "vector_selected_turns": 6
+    },
+    {
+      "ability": "knowledge_update",
+      "case": "same_packets-04",
+      "description": "Both contexts contained the original and revised project deadlines. Both replies correctly used the revision and connected it to the planned additional work. The wording differed and both got full credit.",
+      "graph_minus_vector_score": 0.0,
+      "graph_vector_score": 1.0,
+      "graph_vector_selected_turns": 6,
+      "interpretation_note": null,
+      "mechanism": "same_context_same_supported_result",
+      "vector_score": 1.0,
+      "vector_selected_turns": 6
+    }
+  ],
+  "independent_case_review_route": "Two separate GPT-6.2 Astra max sessions through the existing OpenAI subscription, one for gains and one for losses.",
+  "method": "Trace frozen verified conditions to both saved answers and the exact packets selected for each. Report de-identified paraphrases and preserve the original adjudication.",
+  "review_provenance": {
+    "counterexample_review": {
+      "exact_packet_anchors_verified": 19,
+      "sha256": "b24c6b04451e268d495e058bdac01b6cf516b4847cc961ea9e94475bd2b3acdc"
+    },
+    "independent_gain_review": {
+      "exact_packet_anchors_verified": 47,
+      "sha256": "2bcb0db6b4e728ce4399599d93c0d7707ce2a33fb0b95128fdc441396ce77aa2"
+    },
+    "independent_loss_review": {
+      "exact_packet_anchors_verified": 30,
+      "sha256": "3e7b99284cf23b4a00228a42cf496f1e650d578dc4a35f156964508afebb777d"
+    }
+  }
+}

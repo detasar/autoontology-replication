@@ -1,0 +1,307 @@
+{
+  "accepted_case_audit_sha256": "88aaae319fcfbd3e0698dd53e59f72ef50998a2342bbed0543c6791788b06b06",
+  "accepted_source_artifacts": {
+    "ontology-author": {
+      "artifact_sha256": "0e67fdbcf94bb2bb17e852a80b96bf33858200ff6445d49e8a33d423ae826f0f",
+      "exit_code": 0,
+      "partial_coverage": true,
+      "receipt_sha256": "26ccfc1d317243e51ccc18a194d3c0b0af094738c737bc87e902d802f5d1bc76"
+    },
+    "ontology-score": {
+      "artifact_sha256": "6a88a44517b525e5398a5a74a748c01f6fba51263ff3dfd2898f358a1898886f",
+      "exit_code": 2,
+      "partial_coverage": true,
+      "receipt_sha256": "1a08c6653706b7f5d07c92e9249100b170e4aeb96596786c829f094cf5923761"
+    },
+    "paired": {
+      "artifact_sha256": "5f2f077bfe32aa00734400dfcb6df8b94adef4afcabd0140c42a148115b61cc0",
+      "exit_code": 0,
+      "partial_coverage": true,
+      "receipt_sha256": "a60186a5e3eece99df236ffcd31d28a424ab9ff892f3981125ba5bad179116ef"
+    },
+    "raw-author": {
+      "artifact_sha256": "ac9d30a972400fe308126093707fca6dd40fdf7e6599f7c86724a36b4e23c607",
+      "exit_code": 0,
+      "partial_coverage": true,
+      "receipt_sha256": "acd20bfa2fc547c622f8183af9fabb66a6f59f6206273b427fd31d6df646bd7d"
+    },
+    "raw-score": {
+      "artifact_sha256": "15629a660a8027746663d7798618352de723b8b5c094e056b22e9621dfcc7ef1",
+      "exit_code": 2,
+      "partial_coverage": true,
+      "receipt_sha256": "c7f04468151e69530683dfaad9db0c6081e69b5e0f514295dabcd465e523b4ab"
+    }
+  },
+  "analysis_scope": "Exploratory groups defined by direct locally bound reference equalities before accepted Turkish scores. Smaller groups represent few databases.",
+  "answer_scope": "All 1,034 assigned questions in this edition.",
+  "author_metric": "TURSpider_author_ordered_execution_match",
+  "author_scores": {
+    "no_direct_equality_for_omitted_source_key": {
+      "assigned": 916,
+      "paired": {
+        "bootstrap_95": [
+          -0.04841983822990098,
+          0.016164110040567947
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 20,
+        "control": 0.6637554585152838,
+        "delta": -0.016375545851528384,
+        "leave_one_cluster_out": [
+          -0.02283653846153846,
+          -0.0023923444976076554
+        ],
+        "n": 916,
+        "seed": 20261127,
+        "treatment": 0.6473799126637555
+      },
+      "reference_exclusions": 0,
+      "transitions": {
+        "0->0": 268,
+        "0->1": 40,
+        "1->0": 55,
+        "1->1": 553
+      },
+      "unobserved_scores_counted_as_zero": {
+        "control": 13,
+        "treatment": 11
+      }
+    },
+    "uses_recovered_and_still_absent": {
+      "assigned": 6,
+      "paired": {
+        "bootstrap_95": [
+          -0.25,
+          0.0
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 2,
+        "control": 0.5,
+        "delta": -0.16666666666666666,
+        "leave_one_cluster_out": [
+          -0.25,
+          0.0
+        ],
+        "n": 6,
+        "seed": 20261127,
+        "treatment": 0.3333333333333333
+      },
+      "reference_exclusions": 0,
+      "transitions": {
+        "0->0": 3,
+        "0->1": 0,
+        "1->0": 1,
+        "1->1": 2
+      },
+      "unobserved_scores_counted_as_zero": {
+        "control": 0,
+        "treatment": 0
+      }
+    },
+    "uses_recovered_only": {
+      "assigned": 26,
+      "paired": {
+        "bootstrap_95": [
+          -0.5,
+          0.16666666666666666
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 3,
+        "control": 0.4230769230769231,
+        "delta": 0.07692307692307693,
+        "leave_one_cluster_out": [
+          -0.125,
+          0.125
+        ],
+        "n": 26,
+        "seed": 20261127,
+        "treatment": 0.5
+      },
+      "reference_exclusions": 0,
+      "transitions": {
+        "0->0": 12,
+        "0->1": 3,
+        "1->0": 1,
+        "1->1": 10
+      },
+      "unobserved_scores_counted_as_zero": {
+        "control": 1,
+        "treatment": 0
+      }
+    },
+    "uses_still_absent_only": {
+      "assigned": 86,
+      "paired": {
+        "bootstrap_95": [
+          -0.02564102564102564,
+          0.07142857142857142
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 6,
+        "control": 0.627906976744186,
+        "delta": 0.011627906976744186,
+        "leave_one_cluster_out": [
+          0.0,
+          0.034482758620689655
+        ],
+        "n": 86,
+        "seed": 20261127,
+        "treatment": 0.6395348837209303
+      },
+      "reference_exclusions": 0,
+      "transitions": {
+        "0->0": 28,
+        "0->1": 4,
+        "1->0": 3,
+        "1->1": 51
+      },
+      "unobserved_scores_counted_as_zero": {
+        "control": 1,
+        "treatment": 0
+      }
+    }
+  },
+  "native_completed_sequence": {
+    "exit_code": 2,
+    "partial_stages": [
+      "tr-ontology-answer",
+      "tr-ontology-author",
+      "tr-ontology-score",
+      "tr-paired",
+      "tr-raw-answer",
+      "tr-raw-author",
+      "tr-raw-score"
+    ],
+    "sequence_receipt_sha256": "34ec415e5011e664cbc0d4bca3a4334510c23fbeb52bf11d633cf90c2a11a946",
+    "supervisor_exit_sha256": "04494bfae8138fe3415fe1bf36c2d68ac9eabee6e611e7de940108a01093e7c1"
+  },
+  "primary_sqlite_execution": {
+    "no_direct_equality_for_omitted_source_key": {
+      "assigned": 916,
+      "paired": {
+        "bootstrap_95": [
+          -0.04338853163153863,
+          0.019943197561651423
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 20,
+        "control": 0.6975982532751092,
+        "delta": -0.012008733624454149,
+        "leave_one_cluster_out": [
+          -0.017777777777777778,
+          0.0011961722488038277
+        ],
+        "n": 916,
+        "seed": 20261127,
+        "treatment": 0.6855895196506551
+      },
+      "reference_exclusions": 0,
+      "transitions": {
+        "0->0": 240,
+        "0->1": 37,
+        "1->0": 48,
+        "1->1": 591
+      },
+      "unobserved_scores_counted_as_zero": {
+        "control": 13,
+        "treatment": 11
+      }
+    },
+    "uses_recovered_and_still_absent": {
+      "assigned": 6,
+      "paired": {
+        "bootstrap_95": [
+          -0.5,
+          0.25
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 2,
+        "control": 0.6666666666666666,
+        "delta": 0.0,
+        "leave_one_cluster_out": [
+          -0.5,
+          0.25
+        ],
+        "n": 6,
+        "seed": 20261127,
+        "treatment": 0.6666666666666666
+      },
+      "reference_exclusions": 0,
+      "transitions": {
+        "0->0": 1,
+        "0->1": 1,
+        "1->0": 1,
+        "1->1": 3
+      },
+      "unobserved_scores_counted_as_zero": {
+        "control": 0,
+        "treatment": 0
+      }
+    },
+    "uses_recovered_only": {
+      "assigned": 26,
+      "paired": {
+        "bootstrap_95": [
+          -0.5,
+          0.0
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 3,
+        "control": 0.5384615384615384,
+        "delta": -0.038461538461538464,
+        "leave_one_cluster_out": [
+          -0.125,
+          0.0
+        ],
+        "n": 26,
+        "seed": 20261127,
+        "treatment": 0.5
+      },
+      "reference_exclusions": 0,
+      "transitions": {
+        "0->0": 11,
+        "0->1": 1,
+        "1->0": 2,
+        "1->1": 12
+      },
+      "unobserved_scores_counted_as_zero": {
+        "control": 1,
+        "treatment": 0
+      }
+    },
+    "uses_still_absent_only": {
+      "assigned": 86,
+      "paired": {
+        "bootstrap_95": [
+          -0.07291666666666667,
+          0.16666666666666666
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 6,
+        "control": 0.7209302325581395,
+        "delta": 0.0,
+        "leave_one_cluster_out": [
+          -0.024390243902439025,
+          0.05172413793103448
+        ],
+        "n": 86,
+        "seed": 20261127,
+        "treatment": 0.7209302325581395
+      },
+      "reference_exclusions": 0,
+      "transitions": {
+        "0->0": 19,
+        "0->1": 5,
+        "1->0": 5,
+        "1->1": 57
+      },
+      "unobserved_scores_counted_as_zero": {
+        "control": 1,
+        "treatment": 0
+      }
+    }
+  },
+  "recorded_utc": "2026-12-02T22:29:21.764829+00:00",
+  "source_groups_sha256": "d0f654a5332c189e75cde81434875f6cb856c91b980c3436abff08fddadd62c7",
+  "suite": "tr"
+}

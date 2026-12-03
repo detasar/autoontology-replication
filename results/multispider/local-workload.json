@@ -1,0 +1,278 @@
+{
+  "case_scope": "Raw and compiled answers include both 1,034 Spanish and 156 matched English inputs. Tool and SQL run counts come from terminal answer journals. The calls field groups append-only event IDs. Use native_local_operations for distinct generation and embedding transports and the separately logged wrappers.",
+  "exact_pins": {
+    "embedding": [
+      "embeddinggemma:latest",
+      "sha256:85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+      null,
+      null
+    ],
+    "model": [
+      "aobench-qwen38:local-pilot",
+      "sha256:e659f6ae5a1027f672bdf549b00260aad68c44863192a4a10aea1542e2c52a1b",
+      "none",
+      false
+    ]
+  },
+  "journal_workload": {
+    "all": {
+      "arm_totals": {
+        "ontology": {
+          "median_episode_seconds": 40.33196500048507,
+          "sql_runs": 1767,
+          "sum_episode_seconds": 55498.41859656296,
+          "tool_calls": 3029
+        },
+        "raw": {
+          "median_episode_seconds": 42.41711270849919,
+          "sql_runs": 2431,
+          "sum_episode_seconds": 62045.95535105618,
+          "tool_calls": 3879
+        }
+      },
+      "paired_elapsed_seconds": {
+        "compiled_faster": 574,
+        "compiled_slower": 616,
+        "equal": 0,
+        "median": 1.0367764374968829
+      },
+      "questions": 1190
+    },
+    "en": {
+      "arm_totals": {
+        "ontology": {
+          "median_episode_seconds": 34.843911292016855,
+          "sql_runs": 204,
+          "sum_episode_seconds": 6111.088480375358,
+          "tool_calls": 365
+        },
+        "raw": {
+          "median_episode_seconds": 36.36493579149828,
+          "sql_runs": 293,
+          "sum_episode_seconds": 7183.380733746744,
+          "tool_calls": 466
+        }
+      },
+      "paired_elapsed_seconds": {
+        "compiled_faster": 77,
+        "compiled_slower": 79,
+        "equal": 0,
+        "median": 0.6788701455079718
+      },
+      "questions": 156
+    },
+    "es": {
+      "arm_totals": {
+        "ontology": {
+          "median_episode_seconds": 41.20271164600854,
+          "sql_runs": 1563,
+          "sum_episode_seconds": 49387.3301161876,
+          "tool_calls": 2664
+        },
+        "raw": {
+          "median_episode_seconds": 43.11515320849867,
+          "sql_runs": 2138,
+          "sum_episode_seconds": 54862.57461730944,
+          "tool_calls": 3413
+        }
+      },
+      "paired_elapsed_seconds": {
+        "compiled_faster": 497,
+        "compiled_slower": 537,
+        "equal": 0,
+        "median": 1.0367764374968829
+      },
+      "questions": 1034
+    }
+  },
+  "no_metered_model_transport_in_this_run": true,
+  "receipt_measurement": {
+    "all_model_and_embed_http_endpoints_loopback": true,
+    "all_successful_embedding_calls_share_digest": "sha256:85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "all_successful_generation_calls_share_digest": "sha256:e659f6ae5a1027f672bdf549b00260aad68c44863192a4a10aea1542e2c52a1b",
+    "method": "Both model and transport-embedding records include local attestation and an individual request ID. The embedding wrapper separately records native-call completion and input size; wrapper and transport time overlap.",
+    "source_paths": {
+      "embedding_transport": "aobench/local_inference.py:205",
+      "embedding_wrapper": "aobench/runtime.py:190"
+    },
+    "source_sha256": "2a92aced4eab9c8c3b2a19d5570f44b16d63f413d7b643d5da6ec7c8abb2eecb"
+  },
+  "schema": "multispider-verified-native-cost-record-v1",
+  "stages": {
+    "es-compile": {
+      "aggregate_seconds": 16609.72622687499,
+      "calls": {
+        "embedding": {
+          "loopback_only": true,
+          "start_ids_without_success": 0,
+          "started_unique_ids": 173,
+          "success_rows_per_id": {
+            "1": 346
+          },
+          "successful_ids_without_start": 173,
+          "successful_unique_ids": 346
+        },
+        "model": {
+          "loopback_only": true,
+          "start_ids_without_success": 0,
+          "started_unique_ids": 321,
+          "success_rows_per_id": {
+            "1": 321
+          },
+          "successful_ids_without_start": 0,
+          "successful_unique_ids": 321
+        }
+      },
+      "native_local_operations": {
+        "embedding_transport": {
+          "started_without_success": 0,
+          "status_counts": {
+            "ok": 173,
+            "started": 173
+          },
+          "successful_reported_seconds_sum": 80.04331175195694
+        },
+        "embedding_wrapper": {
+          "status_counts": {
+            "ok": 173
+          },
+          "successful_reported_seconds_sum": 104.8963991660712
+        },
+        "generation": {
+          "started_without_success": 0,
+          "status_counts": {
+            "ok": 321,
+            "started": 321
+          },
+          "successful_reported_seconds_sum": 16428.99556088206
+        },
+        "rerank": {
+          "status_counts": {
+            "ok": 3
+          },
+          "successful_reported_seconds_sum": 1.2947455430112313
+        }
+      },
+      "other_event_rows": {
+        "rerank": 3
+      },
+      "receipts_sha256": "092c4a3cdcf4566376d6ce7d966d8974c95181685af0147165126f3b49254e83"
+    },
+    "es-ontology-answer": {
+      "aggregate_seconds": 55508.37317937502,
+      "calls": {
+        "embedding": {
+          "loopback_only": true,
+          "start_ids_without_success": 0,
+          "started_unique_ids": 7294,
+          "success_rows_per_id": {
+            "1": 14588
+          },
+          "successful_ids_without_start": 7294,
+          "successful_unique_ids": 14588
+        },
+        "model": {
+          "loopback_only": true,
+          "start_ids_without_success": 0,
+          "started_unique_ids": 3018,
+          "success_rows_per_id": {
+            "1": 3018
+          },
+          "successful_ids_without_start": 0,
+          "successful_unique_ids": 3018
+        }
+      },
+      "native_local_operations": {
+        "embedding_transport": {
+          "started_without_success": 0,
+          "status_counts": {
+            "ok": 7294,
+            "started": 7294
+          },
+          "successful_reported_seconds_sum": 138.57329482471687
+        },
+        "embedding_wrapper": {
+          "status_counts": {
+            "ok": 7294
+          },
+          "successful_reported_seconds_sum": 432.0885609817633
+        },
+        "generation": {
+          "started_without_success": 0,
+          "status_counts": {
+            "ok": 3018,
+            "started": 3018
+          },
+          "successful_reported_seconds_sum": 53871.43090357041
+        },
+        "rerank": {
+          "status_counts": {},
+          "successful_reported_seconds_sum": 0
+        }
+      },
+      "other_event_rows": {},
+      "predictions_bytes": 375646,
+      "predictions_sha256": "6d0e15a5508549976f6542ca793a399b3bd84107a0b8fcd342e5a29281920542",
+      "receipts_sha256": "ae0d7a051707445c8b4e348bc8c4e19fab93e7104d100f392c9573fbaf735180",
+      "run_manifest_sha256": "8296c5b83ba4eb652460f06efaf514527c121b944b5507c1e220336c2d5bc81b"
+    },
+    "es-raw-answer": {
+      "aggregate_seconds": 62057.74837487501,
+      "calls": {
+        "embedding": {
+          "loopback_only": true,
+          "start_ids_without_success": 0,
+          "started_unique_ids": 7763,
+          "success_rows_per_id": {
+            "1": 15526
+          },
+          "successful_ids_without_start": 7763,
+          "successful_unique_ids": 15526
+        },
+        "model": {
+          "loopback_only": true,
+          "start_ids_without_success": 0,
+          "started_unique_ids": 3784,
+          "success_rows_per_id": {
+            "1": 3784
+          },
+          "successful_ids_without_start": 0,
+          "successful_unique_ids": 3784
+        }
+      },
+      "native_local_operations": {
+        "embedding_transport": {
+          "started_without_success": 0,
+          "status_counts": {
+            "ok": 7763,
+            "started": 7763
+          },
+          "successful_reported_seconds_sum": 138.68486990619567
+        },
+        "embedding_wrapper": {
+          "status_counts": {
+            "ok": 7763
+          },
+          "successful_reported_seconds_sum": 503.40291170583805
+        },
+        "generation": {
+          "started_without_success": 0,
+          "status_counts": {
+            "ok": 3784,
+            "started": 3784
+          },
+          "successful_reported_seconds_sum": 60626.83887810388
+        },
+        "rerank": {
+          "status_counts": {},
+          "successful_reported_seconds_sum": 0
+        }
+      },
+      "other_event_rows": {},
+      "predictions_bytes": 375621,
+      "predictions_sha256": "f689977304f6114e46b753fb4f0bd677faa9147f347d7ac75e6f1d4f5795de71",
+      "receipts_sha256": "fa0ae495f029fa0a29d75fd4538a1a62d6cf8d343a4fdbb27b9322d6a4fe3222",
+      "run_manifest_sha256": "69be3130917ced30e7ffbb7d03db115afd7aaefd88f7da2535dd0567df312d84"
+    }
+  }
+}

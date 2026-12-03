@@ -1,0 +1,129 @@
+{
+  "beam": {
+    "ability_contributions": {
+      "abstention": {
+        "contribution_points": -0.125,
+        "questions": 40,
+        "within_ability_difference_points": -1.25
+      },
+      "contradiction_resolution": {
+        "contribution_points": 0.84375,
+        "questions": 40,
+        "within_ability_difference_points": 8.4375
+      },
+      "event_ordering": {
+        "contribution_points": 0.0609126984126984,
+        "questions": 40,
+        "within_ability_difference_points": 0.6091269841269843
+      },
+      "information_extraction": {
+        "contribution_points": 0.421875,
+        "questions": 40,
+        "within_ability_difference_points": 4.21875
+      },
+      "instruction_following": {
+        "contribution_points": -0.3125,
+        "questions": 40,
+        "within_ability_difference_points": -3.125
+      },
+      "knowledge_update": {
+        "contribution_points": 1.75,
+        "questions": 40,
+        "within_ability_difference_points": 17.5
+      },
+      "multi_session_reasoning": {
+        "contribution_points": 0.9032738095238095,
+        "questions": 40,
+        "within_ability_difference_points": 9.032738095238095
+      },
+      "preference_following": {
+        "contribution_points": 0.125,
+        "questions": 40,
+        "within_ability_difference_points": 1.25
+      },
+      "summarization": {
+        "contribution_points": 0.11919642857142854,
+        "questions": 40,
+        "within_ability_difference_points": 1.1919642857142854
+      },
+      "temporal_reasoning": {
+        "contribution_points": 2.1875,
+        "questions": 40,
+        "within_ability_difference_points": 21.875
+      }
+    },
+    "assigned": 400,
+    "bootstrap_95_points": [
+      3.4295461309523807,
+      8.815926339285713
+    ],
+    "cluster_unit": "conversation history",
+    "clusters": 20,
+    "control_score": 57.46547619047618,
+    "difference_points": 5.974007936507936,
+    "direction_counts": {
+      "higher": 100,
+      "lower": 58,
+      "same": 242
+    },
+    "higher_score_contribution_points": 10.223462301587302,
+    "lower_score_contribution_points": -4.249454365079365,
+    "metric": "mean per-question rubric score on a 0–100 scale",
+    "ontology_score": 63.43948412698413
+  },
+  "bird": {
+    "assigned": 500,
+    "binary_transitions": {
+      "0->0": 41,
+      "0->1": 22,
+      "1->0": 13,
+      "1->1": 424
+    },
+    "bootstrap_95_points": [
+      0.0,
+      3.0685919999999998
+    ],
+    "cluster_unit": "database",
+    "clusters": 11,
+    "control_score": 87.4,
+    "difference_points": 1.7999999999999998,
+    "direction_counts": {
+      "higher": 22,
+      "lower": 13,
+      "same": 465
+    },
+    "disagreement_channels": {
+      "generation_failure": {
+        "contribution_points": 0.6,
+        "higher": 3,
+        "lower": 0
+      },
+      "result_mismatch": {
+        "contribution_points": 1.8,
+        "higher": 18,
+        "lower": 9
+      },
+      "timeout": {
+        "contribution_points": -0.6,
+        "higher": 1,
+        "lower": 4
+      }
+    },
+    "higher_score_contribution_points": 4.4,
+    "lower_score_contribution_points": -2.6,
+    "metric": "unordered result-set execution accuracy",
+    "ontology_score": 89.2
+  },
+  "contribution_definition": "Sum of the ontology-minus-control question scores for a subset, divided by all assigned questions and multiplied by 100. Subsets partition the nonzero differences.",
+  "scope": "Within-benchmark paired contrasts on the original assigned questions.",
+  "sources": {
+    "public_sha256": {
+      "results/beam/terra-full/summary.json": "b183693f504ed5f4031d5fa2f8db654122ea2f269e3de1f195733064c8ae2836",
+      "results/bird/failure-mechanism-audit.json": "ef6e021e29af29bc50ce805796806435fe599a33bf66320c11f795a05466aedd",
+      "results/bird/outcomes-ontology.json": "8b5a8b8d0a963a06fa24a97bc2934bc426a49a4d08d6e309f46395b90c28e827",
+      "results/bird/outcomes-raw.json": "e937b6ca64ed04bcb6ea5658b8d319ea7e8b9096369ca45af3e12f0a2bbb9634",
+      "results/bird/paired-native.json": "05ed5768bb9cbc05a0bdba67458fbb57ed6832d320603faf8598f25239f52322"
+    },
+    "sealed_beam_question_scores_sha256": "3e184720291f7a89eb5d2f23605f21a1e24360b8aeb5e5dacff3275102c67849"
+  }
+}

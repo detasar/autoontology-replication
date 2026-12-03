@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Which permissions did CI approve at 13:00?",
+    "answer": "CI approved read access at 13:00. Write access stayed pending. No requester was listed.",
+    "criteria": [
+      "States that both read and write access were approved at 13:00.",
+      "States that read access was approved at 13:00 and no requester was listed.",
+      "States that admin access was approved."
+    ],
+    "grades": "PFN"
+  },
+  {
+    "question": "When and how long did the lecture run?",
+    "answer": "The lecture began Tuesday at 08:00 and ran for half an hour. It had no recording.",
+    "criteria": [
+      "States that the lecture lasted 30 minutes and had no recording.",
+      "States that it started Wednesday at 09:00.",
+      "States that it started Tuesday at 09:00."
+    ],
+    "grades": "FNP"
+  },
+  {
+    "question": "What did finance reimburse?",
+    "answer": "Finance reimbursed £40 for meals and £18 for rail on Monday. No taxi expense was submitted.",
+    "criteria": [
+      "States that finance reimbursed a taxi expense.",
+      "States that finance reimbursed £40 for meals and £20 for rail.",
+      "States that finance reimbursed £18 for rail."
+    ],
+    "grades": "NPF"
+  },
+  {
+    "question": "Which steps were finished before opening?",
+    "answer": "The exhibit signs were printed before opening. Ticket scanner tests happened after opening. The workshop guide was never handed out.",
+    "criteria": [
+      "States that printing the signs and testing the scanners were both completed before opening.",
+      "States that the workshop guide was never handed out.",
+      "States that scanner tests finished before opening."
+    ],
+    "grades": "PFN"
+  }
+]

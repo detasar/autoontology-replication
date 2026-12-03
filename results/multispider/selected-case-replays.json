@@ -1,0 +1,653 @@
+{
+  "blinded_deck_sha256": "2056bfb5aaf9531f15e90bc270e40afcb02a948b4d6beb2ef63e57964dfa29c2",
+  "cases": [
+    {
+      "database": "concert_singer",
+      "id": "MultiSpider:36:es",
+      "reference": {
+        "columns": 2,
+        "distinct_rows": 5,
+        "matches_reference": true,
+        "overlap_with_reference": 5,
+        "returned_rows": 5
+      },
+      "reference_sql_sha256": "143ba5f3c0bbb159c722e4be9e1e8606325936663f314f5ffcf7445f654b7daf",
+      "source_notes": {
+        "distinct_singer_names": 6,
+        "singers": 6,
+        "singers_with_no_concert_link": 1
+      },
+      "source_sha256": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d",
+      "wordings": {
+        "en": {
+          "ontology": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 5,
+              "matches_reference": true,
+              "overlap_with_reference": 5,
+              "returned_rows": 5
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "4d05609c355896eb5c3e96f3ffce0a99714493c3b111b1c29aaf67b8c0b9327e",
+            "replays": {}
+          },
+          "raw": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 5,
+              "matches_reference": true,
+              "overlap_with_reference": 5,
+              "returned_rows": 5
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "12d2f0a2d792ac4145e53b5595eff18113cb5294f72715f09b071805777aa80d",
+            "replays": {}
+          }
+        },
+        "es": {
+          "ontology": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 5,
+              "matches_reference": true,
+              "overlap_with_reference": 5,
+              "returned_rows": 5
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "95b419f9b0b5f01078067027ddb9ac768b4a1e1684b3d9eda1309cf8941e5fbf",
+            "replays": {}
+          },
+          "raw": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 6,
+              "matches_reference": false,
+              "overlap_with_reference": 5,
+              "returned_rows": 6
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "aafcf3114d0f5084b41c41f691cb817ed9be868a6b20a80678f12100025fc0f9",
+            "replays": {
+              "require_concert_appearance": {
+                "edited_sql_sha256": "39a71c272e87be5dc54133b54be38eeaa353402c4a148be6a417b72056bf141c",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 5,
+                  "matches_reference": true,
+                  "overlap_with_reference": 5,
+                  "returned_rows": 5
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "database": "car_1",
+      "id": "MultiSpider:98:es",
+      "reference": {
+        "columns": 1,
+        "distinct_rows": 28,
+        "matches_reference": true,
+        "overlap_with_reference": 28,
+        "returned_rows": 230
+      },
+      "reference_sql_sha256": "e7a5ccdda81428aef4d84bdab5bdc8a4f6d681e7863fc3213997f599da262181",
+      "source_notes": {
+        "declared_foreign_keys": {
+          "car_names": [
+            [
+              "Model",
+              "model_list",
+              "Model"
+            ]
+          ],
+          "cars_data": [
+            [
+              "Id",
+              "car_names",
+              "MakeId"
+            ]
+          ],
+          "model_list": [
+            [
+              "Maker",
+              "car_makers",
+              "Id"
+            ]
+          ]
+        },
+        "qualifying_distinct_car_records": 230,
+        "qualifying_with_car_names_match": 230,
+        "qualifying_with_model_list_overlap": 12
+      },
+      "source_sha256": "9d851e396e02997a1de073ae982fe1e4b1769fdffce2fac6e325857a3a938709",
+      "wordings": {
+        "en": {
+          "ontology": {
+            "observed": {
+              "columns": 1,
+              "distinct_rows": 28,
+              "matches_reference": true,
+              "overlap_with_reference": 28,
+              "returned_rows": 230
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "2ef1c71509bbb2dbcb0bfb9b21416e3c05559f47c71254d0e0f0b250a9b7ef1c",
+            "replays": {}
+          },
+          "raw": {
+            "observed": {
+              "columns": 1,
+              "distinct_rows": 12,
+              "matches_reference": false,
+              "overlap_with_reference": 11,
+              "returned_rows": 12
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "fbac83fc35296601f41d9bd3ad6085ea21568ccc574ecd797719a45ba8829f5d",
+            "replays": {
+              "join_to_the_car_name_record": {
+                "edited_sql_sha256": "9232978fdb9f83797ea9235d9296cabc0183e41f2ecda1e204b477f15cd779d0",
+                "outcome": {
+                  "columns": 1,
+                  "distinct_rows": 28,
+                  "matches_reference": true,
+                  "overlap_with_reference": 28,
+                  "returned_rows": 230
+                }
+              }
+            }
+          }
+        },
+        "es": {
+          "ontology": {
+            "observed": {
+              "columns": 1,
+              "distinct_rows": 28,
+              "matches_reference": true,
+              "overlap_with_reference": 28,
+              "returned_rows": 230
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "2ef1c71509bbb2dbcb0bfb9b21416e3c05559f47c71254d0e0f0b250a9b7ef1c",
+            "replays": {}
+          },
+          "raw": {
+            "observed": {
+              "columns": 1,
+              "distinct_rows": 28,
+              "matches_reference": true,
+              "overlap_with_reference": 28,
+              "returned_rows": 230
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "f75362ea6f774295a019c1416d8e9b9eb98ce566c5c2c3baa18bc313764b3688",
+            "replays": {}
+          }
+        }
+      }
+    },
+    {
+      "database": "car_1",
+      "id": "MultiSpider:140:es",
+      "reference": {
+        "columns": 2,
+        "distinct_rows": 5,
+        "matches_reference": true,
+        "overlap_with_reference": 5,
+        "returned_rows": 5
+      },
+      "reference_sql_sha256": "58816d246f68dd29df409ddf1c639024cf779caf39ebc40971931ad5984b7e7c",
+      "source_notes": {},
+      "source_sha256": "9d851e396e02997a1de073ae982fe1e4b1769fdffce2fac6e325857a3a938709",
+      "wordings": {
+        "en": {
+          "ontology": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 5,
+              "matches_reference": false,
+              "overlap_with_reference": 0,
+              "returned_rows": 5
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "391799ec7c2226b6ad34a133a07f0036ee854fd466fd4174f3ff82a6eabaace6",
+            "replays": {
+              "use_reference_column_order": {
+                "edited_sql_sha256": "764c87f563837281388e33c94f4bed2ac15048b5549de72eec101485ed02ae13",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 5,
+                  "matches_reference": true,
+                  "overlap_with_reference": 5,
+                  "returned_rows": 5
+                }
+              }
+            }
+          },
+          "raw": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 5,
+              "matches_reference": false,
+              "overlap_with_reference": 0,
+              "returned_rows": 5
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "d8acc904a26a9a70df5b55e37086c66aceb71319f6b76cb713e87777fd626a53",
+            "replays": {
+              "use_reference_column_order": {
+                "edited_sql_sha256": "279b6b0835cf6259dd6c3427699faf3c6ae1e464d8f346a7a69dc25b09534722",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 5,
+                  "matches_reference": true,
+                  "overlap_with_reference": 5,
+                  "returned_rows": 5
+                }
+              }
+            }
+          }
+        },
+        "es": {
+          "ontology": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 5,
+              "matches_reference": false,
+              "overlap_with_reference": 0,
+              "returned_rows": 5
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "f1f32515ffe67e8332dc8945db27c3d83172a65d5512c24681dd5c3a1e5bcb39",
+            "replays": {
+              "use_reference_column_order": {
+                "edited_sql_sha256": "4dc7d73a1bf2ccf45e7cadee872010d3dbbe2940442245200136832447cf0eaa",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 5,
+                  "matches_reference": true,
+                  "overlap_with_reference": 5,
+                  "returned_rows": 5
+                }
+              }
+            }
+          },
+          "raw": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 5,
+              "matches_reference": false,
+              "overlap_with_reference": 0,
+              "returned_rows": 5
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "391799ec7c2226b6ad34a133a07f0036ee854fd466fd4174f3ff82a6eabaace6",
+            "replays": {
+              "use_reference_column_order": {
+                "edited_sql_sha256": "764c87f563837281388e33c94f4bed2ac15048b5549de72eec101485ed02ae13",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 5,
+                  "matches_reference": true,
+                  "overlap_with_reference": 5,
+                  "returned_rows": 5
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "database": "flight_2",
+      "id": "MultiSpider:216:es",
+      "reference": {
+        "columns": 1,
+        "distinct_rows": 1,
+        "matches_reference": true,
+        "overlap_with_reference": 1,
+        "returned_rows": 1,
+        "scalar": 0
+      },
+      "reference_sql_sha256": "0624d6dfdefd05bafe64826dee94b56ee5c6e7688536044b08e5fc135ac4f575",
+      "source_notes": {
+        "physical_destination_values_for_trimmed_code": [
+          "' ASY'"
+        ]
+      },
+      "source_sha256": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af",
+      "wordings": {
+        "es": {
+          "ontology": {
+            "observed": {
+              "columns": 1,
+              "distinct_rows": 1,
+              "matches_reference": false,
+              "overlap_with_reference": 0,
+              "returned_rows": 1,
+              "scalar": 1
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "c83822efaf78f6e55b3139b2ade7908af7b3e828d72d10987f542950fa60d956",
+            "replays": {
+              "trim_source_airport_code_for_exact_lookup": {
+                "edited_sql_sha256": "33f14770f6a8c037f4c53005b6e71a232c962d80bc57bf050fc9b19bb5b5c882",
+                "outcome": {
+                  "columns": 1,
+                  "distinct_rows": 1,
+                  "matches_reference": false,
+                  "overlap_with_reference": 0,
+                  "returned_rows": 1,
+                  "scalar": 1
+                }
+              },
+              "use_the_unpadded_reference_literal": {
+                "edited_sql_sha256": "f12ec2273556b419548523c815c9682f68280721a02d2d765f6a135d04ece4fb",
+                "outcome": {
+                  "columns": 1,
+                  "distinct_rows": 1,
+                  "matches_reference": true,
+                  "overlap_with_reference": 1,
+                  "returned_rows": 1,
+                  "scalar": 0
+                }
+              }
+            }
+          },
+          "raw": {
+            "observed": {
+              "columns": 1,
+              "distinct_rows": 1,
+              "matches_reference": true,
+              "overlap_with_reference": 1,
+              "returned_rows": 1,
+              "scalar": 0
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "27f2fe00b8c3f9d8c3a69438058d5e9b5b5eb78c998f3610b5c9654e8257795e",
+            "replays": {}
+          }
+        }
+      }
+    },
+    {
+      "database": "tvshow",
+      "id": "MultiSpider:615:es",
+      "reference": {
+        "columns": 2,
+        "distinct_rows": 3,
+        "matches_reference": true,
+        "overlap_with_reference": 3,
+        "returned_rows": 3
+      },
+      "reference_sql_sha256": "cdb86d7a09e300478c1bdc72bd708e5537db01d82dc506e104a771d4c77e9b5e",
+      "source_notes": {
+        "rating_storage_type_counts": {
+          "text": 12
+        }
+      },
+      "source_sha256": "1212c2e75cf1dcf3aeb4055331a85298b073d8a613ead77975b13bd3346b9fc4",
+      "wordings": {
+        "es": {
+          "ontology": {
+            "observed": {
+              "columns": 3,
+              "distinct_rows": 4,
+              "matches_reference": false,
+              "overlap_with_reference": 0,
+              "returned_rows": 4
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "a8eef96a411b377256a88ab310779dbd1b6cf675f360a116f1a7f02cdbee720a",
+            "replays": {}
+          },
+          "raw": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 3,
+              "matches_reference": true,
+              "overlap_with_reference": 3,
+              "returned_rows": 3
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "71817d554320de96dd9198dac8af946f16a86cf869652784a80355a79dad4c13",
+            "replays": {
+              "sort_by_the_stored_text_rating": {
+                "edited_sql_sha256": "ef11f049930f8d570f3df6da574517c65734c22b270986497fc252332568518d",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 3,
+                  "matches_reference": true,
+                  "overlap_with_reference": 3,
+                  "returned_rows": 3
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "database": "network_1",
+      "id": "MultiSpider:880:es",
+      "reference": {
+        "columns": 1,
+        "distinct_rows": 4,
+        "matches_reference": true,
+        "overlap_with_reference": 4,
+        "returned_rows": 4
+      },
+      "reference_sql_sha256": "6199750400375439997aa42809dfd6559a8361ad5318bfc74a7d9da022bf1e40",
+      "source_notes": {},
+      "source_sha256": "bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca",
+      "wordings": {
+        "en": {
+          "ontology": {
+            "observed": {
+              "columns": 1,
+              "distinct_rows": 4,
+              "matches_reference": true,
+              "overlap_with_reference": 4,
+              "returned_rows": 4
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "2b762fb18df4ba6b3d9d401e1e0d5af5a597e6048cc5cab06abf807b7a5ae759",
+            "replays": {}
+          },
+          "raw": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 4,
+              "matches_reference": false,
+              "overlap_with_reference": 0,
+              "returned_rows": 4
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "0113e075b336afcf57a4f0bfbc4ade3e53d8321a98bae26bc866c04138e9d909",
+            "replays": {
+              "project_grade_only": {
+                "edited_sql_sha256": "d0dacffb428e7ad2683e0985a187365abc1bd6df37abd06905a74f4bc3f64e81",
+                "outcome": {
+                  "columns": 1,
+                  "distinct_rows": 4,
+                  "matches_reference": true,
+                  "overlap_with_reference": 4,
+                  "returned_rows": 4
+                }
+              }
+            }
+          }
+        },
+        "es": {
+          "ontology": {
+            "observed": {
+              "columns": 1,
+              "distinct_rows": 4,
+              "matches_reference": true,
+              "overlap_with_reference": 4,
+              "returned_rows": 4
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "2b762fb18df4ba6b3d9d401e1e0d5af5a597e6048cc5cab06abf807b7a5ae759",
+            "replays": {}
+          },
+          "raw": {
+            "observed": {
+              "columns": 1,
+              "distinct_rows": 4,
+              "matches_reference": true,
+              "overlap_with_reference": 4,
+              "returned_rows": 4
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "2b762fb18df4ba6b3d9d401e1e0d5af5a597e6048cc5cab06abf807b7a5ae759",
+            "replays": {}
+          }
+        }
+      }
+    },
+    {
+      "database": "network_1",
+      "id": "MultiSpider:883:es",
+      "reference": {
+        "columns": 2,
+        "distinct_rows": 14,
+        "matches_reference": true,
+        "overlap_with_reference": 14,
+        "returned_rows": 14
+      },
+      "reference_sql_sha256": "af41af4506fe43316aec041669cb55225de7ceef2a3499583b0564dacf4f6ac6",
+      "source_notes": {},
+      "source_sha256": "bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca",
+      "wordings": {
+        "en": {
+          "ontology": {
+            "observed": {
+              "columns": 3,
+              "distinct_rows": 16,
+              "matches_reference": false,
+              "overlap_with_reference": 0,
+              "returned_rows": 16
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "71f9f8eb7f4797a12250424a3286a12febfa89b220d27832bd7a99602c8a00f4",
+            "replays": {
+              "also_require_at_least_one_friend": {
+                "edited_sql_sha256": "dad8400a41da843606ff97b0ada635203ebaa62ff4b65043cf3cab972f27540a",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 14,
+                  "matches_reference": true,
+                  "overlap_with_reference": 14,
+                  "returned_rows": 14
+                }
+              },
+              "omit_the_unrequested_name": {
+                "edited_sql_sha256": "3638584eb25d73c56f562dcb02bc5603bb0bb1e5802ab79b95cb1aaffaf5da75",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 16,
+                  "matches_reference": false,
+                  "overlap_with_reference": 14,
+                  "returned_rows": 16
+                }
+              }
+            }
+          },
+          "raw": {
+            "observed": {
+              "columns": 2,
+              "distinct_rows": 14,
+              "matches_reference": true,
+              "overlap_with_reference": 14,
+              "returned_rows": 14
+            },
+            "original_primary_status": "correct",
+            "original_sql_sha256": "8b1b2a6efaeaf33340d66932a92ba9feda0d8f85d4b1442ba8bf0282bfdcae90",
+            "replays": {}
+          }
+        },
+        "es": {
+          "ontology": {
+            "observed": {
+              "columns": 3,
+              "distinct_rows": 16,
+              "matches_reference": false,
+              "overlap_with_reference": 0,
+              "returned_rows": 16
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "62cd67baf89fd5047787658c02f0a4eac2faeb87f59fe164b70b259e888a0c8f",
+            "replays": {
+              "also_require_at_least_one_friend": {
+                "edited_sql_sha256": "a2ae27fa453c56bb2fff0611a754d4ba766ad0db43f534790597497669e804d7",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 14,
+                  "matches_reference": true,
+                  "overlap_with_reference": 14,
+                  "returned_rows": 14
+                }
+              },
+              "omit_the_unrequested_name": {
+                "edited_sql_sha256": "47a6fcff146fc6eb7616cc525dd064e4138e8b7ca198b844d38cab2bf1960ca3",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 16,
+                  "matches_reference": false,
+                  "overlap_with_reference": 14,
+                  "returned_rows": 16
+                }
+              }
+            }
+          },
+          "raw": {
+            "observed": {
+              "columns": 3,
+              "distinct_rows": 14,
+              "matches_reference": false,
+              "overlap_with_reference": 0,
+              "returned_rows": 14
+            },
+            "original_primary_status": "result_mismatch",
+            "original_sql_sha256": "d99c81a1bbe90f0e6a68932255234335b19551599b24d1fcb7618cea3ff1a91b",
+            "replays": {
+              "omit_the_unrequested_name": {
+                "edited_sql_sha256": "00c630490b03ea0418616bcb5b13eb20bc7f0b7a16899d99fb30effdafff4f9f",
+                "outcome": {
+                  "columns": 2,
+                  "distinct_rows": 14,
+                  "matches_reference": true,
+                  "overlap_with_reference": 14,
+                  "returned_rows": 14
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+  "independent_execution_replay": {
+    "equal_number_of_rows_columns_distinct_set_overlap_and_correctness": true,
+    "independent_replay_receipt_sha256": "6ebe9f281c69d512714aeada10ca8c9062fe0cc6c3eba7bddfb2f7c1b10134ee",
+    "independent_set_and_typed_bag_outcomes_agreed": true,
+    "matched_original_slots": 24,
+    "matched_reference_queries": 7,
+    "matched_targeted_variants": 15,
+    "model": "GPT-6.2 Astra max via existing Codex subscription",
+    "raw_query_and_reference_digests_match": true,
+    "sqlite_version": "3.51.0",
+    "unchanged_source_hashes_verified": true
+  },
+  "independent_source_review_sha256": "3c961f28a177ad2f762af0dd58e11be3880acb6ab25fa86c2f812aa529814d19",
+  "schema": "multispider-selected-sql-effect-replays-v1",
+  "scope": "Read-only execution on the original immutable SQLite files. Only the indicated SQL edits were replayed. A matching result on this file establishes sufficiency on this instance. Historical SQL and scores stay unchanged.",
+  "selection": "All submitted SQLs for seven source-selected examples from the preregistered case panels. Source read and syntax review were performed before linking arm labels to each outlined comparison. The raw candidate queries and rows remain private.",
+  "sqlite_version": "3.53.1"
+}

@@ -1,0 +1,302 @@
+{
+  "agreement": {
+    "direct": {
+      "both_supported": {
+        "count": 17,
+        "weighted_rate": 0.48142345568487016
+      },
+      "both_unsupported": {
+        "count": 2,
+        "weighted_rate": 0.0532037344929019
+      },
+      "cross_tab_terra_rows_astra_columns": {
+        "inaccessible": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "supported": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "unsupported": {
+            "count": 0,
+            "weighted_rate": 0.0
+          }
+        },
+        "partial": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 7,
+            "weighted_rate": 0.1831755979025451
+          },
+          "supported": {
+            "count": 8,
+            "weighted_rate": 0.23538815705333163
+          },
+          "unsupported": {
+            "count": 0,
+            "weighted_rate": 0.0
+          }
+        },
+        "supported": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "supported": {
+            "count": 17,
+            "weighted_rate": 0.48142345568487016
+          },
+          "unsupported": {
+            "count": 0,
+            "weighted_rate": 0.0
+          }
+        },
+        "unsupported": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 1,
+            "weighted_rate": 0.02839237754188515
+          },
+          "supported": {
+            "count": 1,
+            "weighted_rate": 0.018416677324466044
+          },
+          "unsupported": {
+            "count": 2,
+            "weighted_rate": 0.0532037344929019
+          }
+        }
+      },
+      "either_supported": {
+        "count": 26,
+        "weighted_rate": 0.7352282900626679
+      },
+      "exact": {
+        "count": 26,
+        "weighted_rate": 0.7178027880803172
+      },
+      "unweighted_cohen_kappa": 0.5041322314049587
+    },
+    "label_after_supplement": {
+      "both_supported": {
+        "count": 27,
+        "weighted_rate": 0.7636846144008185
+      },
+      "both_unsupported": {
+        "count": 2,
+        "weighted_rate": 0.0532037344929019
+      },
+      "cross_tab_terra_rows_astra_columns": {
+        "inaccessible": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "supported": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "unsupported": {
+            "count": 0,
+            "weighted_rate": 0.0
+          }
+        },
+        "partial": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 2,
+            "weighted_rate": 0.04572195932983757
+          },
+          "supported": {
+            "count": 3,
+            "weighted_rate": 0.0905806369100908
+          },
+          "unsupported": {
+            "count": 0,
+            "weighted_rate": 0.0
+          }
+        },
+        "supported": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "supported": {
+            "count": 27,
+            "weighted_rate": 0.7636846144008185
+          },
+          "unsupported": {
+            "count": 0,
+            "weighted_rate": 0.0
+          }
+        },
+        "unsupported": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 1,
+            "weighted_rate": 0.02839237754188515
+          },
+          "supported": {
+            "count": 1,
+            "weighted_rate": 0.018416677324466044
+          },
+          "unsupported": {
+            "count": 2,
+            "weighted_rate": 0.0532037344929019
+          }
+        }
+      },
+      "either_supported": {
+        "count": 31,
+        "weighted_rate": 0.8726819286353754
+      },
+      "exact": {
+        "count": 31,
+        "weighted_rate": 0.862610308223558
+      },
+      "unweighted_cohen_kappa": 0.5871559633027525
+    }
+  },
+  "coders": {
+    "astra": {
+      "explicit_contradiction": {
+        "count": 0,
+        "weighted_rate": 0.0
+      },
+      "gained_full_support_with_endpoint_citations": {
+        "count": 5,
+        "weighted_rate": 0.1374536385727075
+      },
+      "grade_file_sha256": "a5d9f35429cf6614d5fda510efb764b248dae1d7b50932ce445a58a41f426a80",
+      "label_counts": {
+        "direct": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 8,
+            "weighted_rate": 0.21156797544443023
+          },
+          "supported": {
+            "count": 26,
+            "weighted_rate": 0.7352282900626679
+          },
+          "unsupported": {
+            "count": 2,
+            "weighted_rate": 0.0532037344929019
+          }
+        },
+        "label_after_supplement": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 3,
+            "weighted_rate": 0.07411433687172272
+          },
+          "supported": {
+            "count": 31,
+            "weighted_rate": 0.8726819286353754
+          },
+          "unsupported": {
+            "count": 2,
+            "weighted_rate": 0.0532037344929019
+          }
+        }
+      },
+      "model": "gpt-6.2-astra"
+    },
+    "terra": {
+      "explicit_contradiction": {
+        "count": 1,
+        "weighted_rate": 0.023180713646246322
+      },
+      "gained_full_support_with_endpoint_citations": {
+        "count": 10,
+        "weighted_rate": 0.2822611587159483
+      },
+      "grade_file_sha256": "f1586736e2bf61af6173a55e9725917406d715224194817bbd47488477c9f079",
+      "label_counts": {
+        "direct": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 15,
+            "weighted_rate": 0.4185637549558767
+          },
+          "supported": {
+            "count": 17,
+            "weighted_rate": 0.48142345568487016
+          },
+          "unsupported": {
+            "count": 4,
+            "weighted_rate": 0.1000127893592531
+          }
+        },
+        "label_after_supplement": {
+          "inaccessible": {
+            "count": 0,
+            "weighted_rate": 0.0
+          },
+          "partial": {
+            "count": 5,
+            "weighted_rate": 0.13630259623992838
+          },
+          "supported": {
+            "count": 27,
+            "weighted_rate": 0.7636846144008185
+          },
+          "unsupported": {
+            "count": 4,
+            "weighted_rate": 0.1000127893592531
+          }
+        }
+      },
+      "model": "gpt-6.1-terra"
+    }
+  },
+  "coding_rule_sha256": "238180c7fd18c80fa3b431d2268ca095cd2927c8efb123df3d43d43089e8a562",
+  "frame_sha256": "3f554badf99cf093953d36b6e5f00d340f0d01ff9f6eb126e0a1d98e57a07322",
+  "frame_size": 15638,
+  "sample_sha256": "2aad9ee012df3237747c3e2c0634b12eb64b44483227789e2e5486b8c0649144",
+  "sample_size": 36,
+  "scope": "Source-support judgments by two independent subscription models. No ground truth, recall estimate or design-based interval.",
+  "strata": 20,
+  "study": "Semantic support for a stratified sample of active BEAM graph edges",
+  "support_after_supplement_is_secondary": true,
+  "weighting": "For a corpus-wide relation estimate, average per-stratum support rates with weights N_h/15638. Report the adjudication of partial, inaccessible and unsupported claims separately. No recall estimand from an edge sample. Too few cases for precise role-level or history-level estimates; some strata have a single draw so avoid naive stratified variance."
+}

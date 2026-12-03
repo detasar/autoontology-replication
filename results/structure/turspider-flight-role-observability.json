@@ -1,0 +1,846 @@
+{
+  "aberdeen_city_padding": {
+    "by_question": [
+      {
+        "both_original_results_empty": true,
+        "id": "TURSpider:251:tr",
+        "normalized_distinct_values": 21,
+        "normalized_rows": 21,
+        "normalized_swapped_distinct_values": 21,
+        "normalized_swapped_rows": 21,
+        "role": "kalkış_limanı",
+        "same_normalized_sets": false,
+        "shared_normalized_distinct_values": 2
+      },
+      {
+        "both_original_results_empty": true,
+        "id": "TURSpider:252:tr",
+        "normalized_distinct_values": 21,
+        "normalized_rows": 21,
+        "normalized_swapped_distinct_values": 21,
+        "normalized_swapped_rows": 21,
+        "role": "kalkış_limanı",
+        "same_normalized_sets": false,
+        "shared_normalized_distinct_values": 2
+      },
+      {
+        "both_original_results_empty": true,
+        "id": "TURSpider:253:tr",
+        "normalized_distinct_values": 21,
+        "normalized_rows": 21,
+        "normalized_swapped_distinct_values": 21,
+        "normalized_swapped_rows": 21,
+        "role": "varış_limanı",
+        "same_normalized_sets": false,
+        "shared_normalized_distinct_values": 2
+      },
+      {
+        "both_original_results_empty": true,
+        "id": "TURSpider:254:tr",
+        "normalized_distinct_values": 21,
+        "normalized_rows": 21,
+        "normalized_swapped_distinct_values": 21,
+        "normalized_swapped_rows": 21,
+        "role": "varış_limanı",
+        "same_normalized_sets": false,
+        "shared_normalized_distinct_values": 2
+      }
+    ],
+    "matched_physical_values": [
+      [
+        "Aberdeen ",
+        "APG"
+      ],
+      [
+        "Aberdeen ",
+        "ABR"
+      ]
+    ],
+    "scope": "Source-only rerun of four Aberdeen flight-number questions. Change only the city predicate to rtrim(column) or swap only the join role. Original benchmark is unchanged.",
+    "source_sha256": "48074c278f0888cc60ba1ccfde796040d8eb9cbbbba2c0794882478adcd3f200"
+  },
+  "all_compiled_join_default_groups": {
+    "alignment_sha256": "4b55a85ffb092d2469269680741d1b01537746eaf741c5ff85fb701f2b88c70e",
+    "by_edition": {
+      "es": {
+        "database_count": 20,
+        "matches_native_fallback": 3,
+        "multi_role_group_count": 5,
+        "multirole_groups": [
+          {
+            "database": "flight_2",
+            "default": "DestAirport",
+            "default_matches_fallback": true,
+            "enabled_by_role": {
+              "DestAirport": true,
+              "SourceAirport": false
+            },
+            "name_order_fallback": "DestAirport",
+            "source_table": "flights",
+            "target_column": "AirportCode",
+            "target_table": "airports"
+          },
+          {
+            "database": "wta_1",
+            "default": "winner_id",
+            "default_matches_fallback": false,
+            "enabled_by_role": {
+              "loser_id": false,
+              "winner_id": true
+            },
+            "name_order_fallback": "loser_id",
+            "source_table": "matches",
+            "target_column": "player_id",
+            "target_table": "players"
+          },
+          {
+            "database": "student_transcripts_tracking",
+            "default": "current_address_id",
+            "default_matches_fallback": true,
+            "enabled_by_role": {
+              "current_address_id": true,
+              "permanent_address_id": false
+            },
+            "name_order_fallback": "current_address_id",
+            "source_table": "Students",
+            "target_column": "address_id",
+            "target_table": "Addresses"
+          },
+          {
+            "database": "network_1",
+            "default": "student_id",
+            "default_matches_fallback": false,
+            "enabled_by_role": {
+              "friend_id": false,
+              "student_id": true
+            },
+            "name_order_fallback": "friend_id",
+            "source_table": "Friend",
+            "target_column": "ID",
+            "target_table": "Highschooler"
+          },
+          {
+            "database": "network_1",
+            "default": "liked_id",
+            "default_matches_fallback": true,
+            "enabled_by_role": {
+              "liked_id": true,
+              "student_id": false
+            },
+            "name_order_fallback": "liked_id",
+            "source_table": "Likes",
+            "target_column": "ID",
+            "target_table": "Highschooler"
+          }
+        ],
+        "number_of_semantic_fk_groups_by_candidate_count": {
+          "1": 54,
+          "2": 5
+        },
+        "read_only_catalog_queries": 20
+      },
+      "tr": {
+        "database_count": 20,
+        "matches_native_fallback": 2,
+        "multi_role_group_count": 2,
+        "multirole_groups": [
+          {
+            "database": "uçuş_2",
+            "default": "kalkış_limanı",
+            "default_matches_fallback": true,
+            "enabled_by_role": {
+              "kalkış_limanı": true,
+              "varış_limanı": false
+            },
+            "name_order_fallback": "kalkış_limanı",
+            "source_table": "uçuşlar",
+            "target_column": "havaalanı_kodu",
+            "target_table": "havaalanları"
+          },
+          {
+            "database": "öğrenci_transkript_takip",
+            "default": "ikametgah_no",
+            "default_matches_fallback": true,
+            "enabled_by_role": {
+              "ikametgah_no": true,
+              "oturma_yeri_no": false
+            },
+            "name_order_fallback": "ikametgah_no",
+            "source_table": "öğrenciler",
+            "target_column": "adres_no",
+            "target_table": "Adresler"
+          }
+        ],
+        "number_of_semantic_fk_groups_by_candidate_count": {
+          "1": 48,
+          "2": 2
+        },
+        "read_only_catalog_queries": 20
+      }
+    },
+    "commandbook_sha256": "7fdb22c06bfa8666d92fd996fe6c8bb3b74037a3fc7bc987375facf7042869b2",
+    "scope": "Read-only inventory of every compiled Spanish and Turkish database. Each group consists of source-table columns referencing the same semantic attribute. The fallback runs on the final stored group. Matching the fallback leaves the historical choice route open."
+  },
+  "all_flight_reference_relationships": {
+    "all_distinct_reference_sql": 43,
+    "all_reference_assignments": 80,
+    "equal_ordered_row_sequences": 28,
+    "question_counts_by_number_of_physical_equalities": {
+      "0": 58,
+      "1": 16,
+      "2": 6
+    },
+    "scope": "Scan all frozen references on this database for visible alias-resolved physical column equality. Replace one endpoint only. The reported matches preserve the full ordered row sequence on both SQLite versions.",
+    "single_role": {
+      "kalkış_limanı": {
+        "assignments": 7,
+        "distinct_reference_sql": 3,
+        "same_ordered_rows": 7,
+        "same_set": 7
+      },
+      "varış_limanı": {
+        "assignments": 9,
+        "distinct_reference_sql": 5,
+        "same_ordered_rows": 9,
+        "same_set": 9
+      }
+    },
+    "single_role_equalities_by_question": [
+      {
+        "id": "TURSpider:207:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "kalkış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "08a80788c9ce808c03c6d962237d936b3a9f9b6d03c8cf3064c9699155b776bf",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:208:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "kalkış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "08a80788c9ce808c03c6d962237d936b3a9f9b6d03c8cf3064c9699155b776bf",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:209:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "kalkış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "08a80788c9ce808c03c6d962237d936b3a9f9b6d03c8cf3064c9699155b776bf",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:210:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "varış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "12c5b975bb3e22363411a1ae2c5307002558d2f9db83106a4eb147f6b8411d29",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:219:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "varış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "4ec5aa74ab0e50c8d70c64510e223f3d30f44ea785ad2bf75b7ae04dc4cb3988",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:220:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "varış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "4ec5aa74ab0e50c8d70c64510e223f3d30f44ea785ad2bf75b7ae04dc4cb3988",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:221:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "varış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "4c4216a98f53bc01c063d8f147d8fa0543b687a67fdcaad93aabba9f122d3d58",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:222:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "varış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "4c4216a98f53bc01c063d8f147d8fa0543b687a67fdcaad93aabba9f122d3d58",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:223:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "kalkış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "88d984428d9dba114bec246b3189d95c6319c93b7cab161908b80607a40dd6c1",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:224:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "kalkış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "88d984428d9dba114bec246b3189d95c6319c93b7cab161908b80607a40dd6c1",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:251:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 0,
+        "role": "kalkış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "c2de55e7754b38939cb7de8b0a401dc374de596d84cb39a51cdce7f7c1900440",
+        "swapped_returned_rows": 0
+      },
+      {
+        "id": "TURSpider:252:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 0,
+        "role": "kalkış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "c2de55e7754b38939cb7de8b0a401dc374de596d84cb39a51cdce7f7c1900440",
+        "swapped_returned_rows": 0
+      },
+      {
+        "id": "TURSpider:253:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 0,
+        "role": "varış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "fe32e131f9187cfccd85f1e70f683a99c69e8ae0f797da1e46e8f78b4f977e93",
+        "swapped_returned_rows": 0
+      },
+      {
+        "id": "TURSpider:254:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 0,
+        "role": "varış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "fe32e131f9187cfccd85f1e70f683a99c69e8ae0f797da1e46e8f78b4f977e93",
+        "swapped_returned_rows": 0
+      },
+      {
+        "id": "TURSpider:255:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "varış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "cf02ff4d06d40b40279b6c1e08048cf76cf7a5fd0fdec80895b41c1795e25a9c",
+        "swapped_returned_rows": 1
+      },
+      {
+        "id": "TURSpider:256:tr",
+        "ordered_equal": true,
+        "original_returned_rows": 1,
+        "role": "varış_limanı",
+        "set_equal": true,
+        "source_sql_sha256": "cf02ff4d06d40b40279b6c1e08048cf76cf7a5fd0fdec80895b41c1795e25a9c",
+        "swapped_returned_rows": 1
+      }
+    ],
+    "two_role_equalities_by_question": [
+      {
+        "id": "TURSpider:211:tr",
+        "original_rows": 1,
+        "remove_role": {
+          "kalkış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          },
+          "varış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          }
+        },
+        "source_sql_sha256": "31e8723f7e0eab2fe54a4e300e7071b0c70e9b88cc7f502878d0121d4081ffae"
+      },
+      {
+        "id": "TURSpider:212:tr",
+        "original_rows": 1,
+        "remove_role": {
+          "kalkış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          },
+          "varış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          }
+        },
+        "source_sql_sha256": "31e8723f7e0eab2fe54a4e300e7071b0c70e9b88cc7f502878d0121d4081ffae"
+      },
+      {
+        "id": "TURSpider:225:tr",
+        "original_rows": 1,
+        "remove_role": {
+          "kalkış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          },
+          "varış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          }
+        },
+        "source_sql_sha256": "d4add9ffc4be561ce8718c58e879072a7485d6fe9bf2fc499f33a1c142ead9d6"
+      },
+      {
+        "id": "TURSpider:226:tr",
+        "original_rows": 1,
+        "remove_role": {
+          "kalkış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          },
+          "varış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          }
+        },
+        "source_sql_sha256": "d4add9ffc4be561ce8718c58e879072a7485d6fe9bf2fc499f33a1c142ead9d6"
+      },
+      {
+        "id": "TURSpider:227:tr",
+        "original_rows": 1,
+        "remove_role": {
+          "kalkış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          },
+          "varış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          }
+        },
+        "source_sql_sha256": "9117b5e7ca48720f8db5b8b4a43f1037e95fbb688b5e641ae4f5634f694018b8"
+      },
+      {
+        "id": "TURSpider:228:tr",
+        "original_rows": 1,
+        "remove_role": {
+          "kalkış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          },
+          "varış_limanı": {
+            "ordered_equal": true,
+            "set_equal": true,
+            "swapped_rows": 1
+          }
+        },
+        "source_sql_sha256": "9117b5e7ca48720f8db5b8b4a43f1037e95fbb688b5e641ae4f5634f694018b8"
+      }
+    ],
+    "two_roles": {
+      "by_role_removed": {
+        "kalkış_limanı": {
+          "same_ordered_rows": 6,
+          "same_set": 6
+        },
+        "varış_limanı": {
+          "same_ordered_rows": 6,
+          "same_set": 6
+        }
+      },
+      "distinct_reference_sql": 3,
+      "n": 6
+    }
+  },
+  "cases": [
+    {
+      "id": "TURSpider:221:tr",
+      "original_output": [
+        [
+          "Albany "
+        ]
+      ],
+      "role": "varış_limanı",
+      "swap_only_output": [
+        [
+          "Albany "
+        ]
+      ]
+    },
+    {
+      "id": "TURSpider:222:tr",
+      "original_output": [
+        [
+          "Albany "
+        ]
+      ],
+      "role": "varış_limanı",
+      "swap_only_output": [
+        [
+          "Albany "
+        ]
+      ]
+    },
+    {
+      "id": "TURSpider:223:tr",
+      "original_output": [
+        [
+          "Albany "
+        ]
+      ],
+      "role": "kalkış_limanı",
+      "swap_only_output": [
+        [
+          "Albany "
+        ]
+      ]
+    },
+    {
+      "id": "TURSpider:224:tr",
+      "original_output": [
+        [
+          "Albany "
+        ]
+      ],
+      "role": "kalkış_limanı",
+      "swap_only_output": [
+        [
+          "Albany "
+        ]
+      ]
+    }
+  ],
+  "catalog_surfaces": {
+    "ontology": {
+      "catalog_selects": 15,
+      "role_columns": {
+        "kalkış_limanı": "  kalkış_limanı TEXT — Identifies the specific airport using its IATA or ICAO code, which is referenced by flight departure and arrival locations.; values: 'AAF', 'ASY', 'ARB', 'AKI', 'OTS'; references main.havaalanları.havaalanı_kodu",
+        "varış_limanı": "  varış_limanı TEXT — Identifies the specific airport using its IATA or ICAO code, which is referenced by flight departure and arrival locations.; values: 'AAF', 'ASY', 'ARB', 'AKI', 'OTS'; references main.havaalanları.havaalanı_kodu"
+      },
+      "role_fields_sorted_by_native_id": [
+        "kalkış_limanı",
+        "varış_limanı"
+      ],
+      "routes": [
+        {
+          "route": [
+            "JOIN main.uçuşlar ↔ main.havaalanları: main.uçuşlar.kalkış_limanı = main.havaalanları.havaalanı_kodu"
+          ],
+          "table_order": [
+            "uçuşlar",
+            "havaalanları"
+          ]
+        },
+        {
+          "route": [
+            "JOIN main.havaalanları ↔ main.uçuşlar: main.havaalanları.havaalanı_kodu = main.uçuşlar.kalkış_limanı"
+          ],
+          "table_order": [
+            "havaalanları",
+            "uçuşlar"
+          ]
+        }
+      ]
+    },
+    "raw": {
+      "catalog_selects": 11,
+      "role_columns": {
+        "kalkış_limanı": "  kalkış_limanı TEXT",
+        "varış_limanı": "  varış_limanı TEXT"
+      },
+      "role_fields_sorted_by_native_id": [
+        "kalkış_limanı",
+        "varış_limanı"
+      ],
+      "routes": [
+        {
+          "route": [],
+          "table_order": [
+            "uçuşlar",
+            "havaalanları"
+          ]
+        },
+        {
+          "route": [],
+          "table_order": [
+            "havaalanları",
+            "uçuşlar"
+          ]
+        }
+      ]
+    }
+  },
+  "controlled_redirect": {
+    "departure_keys_fixed": true,
+    "fewest_redirects_from_leader_to_runner_for_a_strict_flip": 11,
+    "leader_city": "Albany ",
+    "observations": [
+      {
+        "redirected_arrival_rows": 0,
+        "reference_results": {
+          "TURSpider:221:tr": [
+            [
+              "Albany "
+            ]
+          ],
+          "TURSpider:222:tr": [
+            [
+              "Albany "
+            ]
+          ],
+          "TURSpider:223:tr": [
+            [
+              "Albany "
+            ]
+          ],
+          "TURSpider:224:tr": [
+            [
+              "Albany "
+            ]
+          ]
+        }
+      },
+      {
+        "redirected_arrival_rows": 10,
+        "reference_results": {
+          "TURSpider:221:tr": [
+            [
+              "Albany "
+            ]
+          ],
+          "TURSpider:222:tr": [
+            [
+              "Albany "
+            ]
+          ],
+          "TURSpider:223:tr": [
+            [
+              "Albany "
+            ]
+          ],
+          "TURSpider:224:tr": [
+            [
+              "Albany "
+            ]
+          ]
+        }
+      },
+      {
+        "redirected_arrival_rows": 11,
+        "reference_results": {
+          "TURSpider:221:tr": [
+            [
+              "Anchorage "
+            ]
+          ],
+          "TURSpider:222:tr": [
+            [
+              "Anchorage "
+            ]
+          ],
+          "TURSpider:223:tr": [
+            [
+              "Albany "
+            ]
+          ],
+          "TURSpider:224:tr": [
+            [
+              "Albany "
+            ]
+          ]
+        }
+      }
+    ],
+    "runner_up_city": "Anchorage ",
+    "verified_existing_arrival_airport": "ANC"
+  },
+  "database": "uçuş_2",
+  "default_path_isolation": {
+    "compiler_decision_source_sha256": "6bb0fdc315577bd266c2ff101518f35a2fd9be222465602a3b360861dd633326",
+    "displayed_join_by_replay": {
+      "enable_arrival_instead": [
+        [
+          "JOIN main.uçuşlar ↔ main.havaalanları: main.uçuşlar.varış_limanı = main.havaalanları.havaalanı_kodu"
+        ],
+        [
+          "JOIN main.havaalanları ↔ main.uçuşlar: main.havaalanları.havaalanı_kodu = main.uçuşlar.varış_limanı"
+        ]
+      ],
+      "mask_departure": [
+        [],
+        []
+      ],
+      "original_order": [
+        [
+          "JOIN main.uçuşlar ↔ main.havaalanları: main.uçuşlar.kalkış_limanı = main.havaalanları.havaalanı_kodu"
+        ],
+        [
+          "JOIN main.havaalanları ↔ main.uçuşlar: main.havaalanları.havaalanı_kodu = main.uçuşlar.kalkış_limanı"
+        ]
+      ],
+      "reverse_return_order": [
+        [
+          "JOIN main.uçuşlar ↔ main.havaalanları: main.uçuşlar.kalkış_limanı = main.havaalanları.havaalanı_kodu"
+        ],
+        [
+          "JOIN main.havaalanları ↔ main.uçuşlar: main.havaalanları.havaalanı_kodu = main.uçuşlar.kalkış_limanı"
+        ]
+      ]
+    },
+    "recorded_choice_route": "unresolved between structured model selection and matching deterministic fallback",
+    "recorded_semantic_role_flags_and_replayed_fallback": {
+      "es": {
+        "native_deterministic_fallback": "DestAirport",
+        "role_flags": {
+          "DestAirport": true,
+          "SourceAirport": false
+        },
+        "target_attribute": "Airport Code",
+        "target_column": "AirportCode"
+      },
+      "tr": {
+        "native_deterministic_fallback": "kalkış_limanı",
+        "role_flags": {
+          "kalkış_limanı": true,
+          "varış_limanı": false
+        },
+        "target_attribute": "Airport Code",
+        "target_column": "havaalanı_kodu"
+      }
+    },
+    "route_source_sha256": "b7a138d2893b4a1a1f852aa5a680a8f01c0e4446986bc56ea35d54dd3a88bdbd",
+    "scope": "Pinned native search on accepted compiled catalogs. Reorder the eligible edge rows, mask the enabled edge, and substitute the known other role only in memory. PostgreSQL transactions remain read-only. No model calls.",
+    "successful_catalog_queries": 49
+  },
+  "original": {
+    "airport_code_counts_differ": 0,
+    "city_counts_equal": 85,
+    "directed_route_pairs": 1136,
+    "directed_route_pairs_with_reversed_count_difference": 0,
+    "distinct_airport_codes_by_edition_role": [
+      100,
+      100
+    ],
+    "flights": 1200,
+    "identical_airport_code_per_flight": 0,
+    "identical_city_per_flight": 2,
+    "reverse_route_count_l1": 0,
+    "top_margin_per_role": 21
+  },
+  "rankings": {
+    "kalkış_limanı": {
+      "joined_rows": 1200,
+      "top_city_and_counts": [
+        [
+          "Albany ",
+          57
+        ],
+        [
+          "Anchorage ",
+          36
+        ],
+        [
+          "Athens ",
+          29
+        ],
+        [
+          "Abilene ",
+          26
+        ],
+        [
+          "Altus ",
+          26
+        ]
+      ],
+      "top_ties": 1
+    },
+    "varış_limanı": {
+      "joined_rows": 1200,
+      "top_city_and_counts": [
+        [
+          "Albany ",
+          57
+        ],
+        [
+          "Anchorage ",
+          36
+        ],
+        [
+          "Athens ",
+          29
+        ],
+        [
+          "Abilene ",
+          26
+        ],
+        [
+          "Altus ",
+          26
+        ]
+      ],
+      "top_ties": 1
+    }
+  },
+  "raw_coverage": {
+    "admitted_tool_dispatches": 3,
+    "counted_duplicate_refusals_per_episode": 8,
+    "episodes": 4,
+    "native_tool_attempts": 11,
+    "source_query_pairs": 2,
+    "sqlite_executions": 0
+  },
+  "scope": "A diagnostic on four accepted raw-arm budget stops and the held source. The tool replay receives both known tables, and generated compiled answers are outside this record. The counterfactual changes a temporary in-memory copy and never contributes benchmark scores.",
+  "scripted_compiler_selection": {
+    "prompt_scope": [
+      "table names",
+      "table descriptions",
+      "target column name and description",
+      "target semantic attribute",
+      "candidate column IDs, names and descriptions"
+    ],
+    "same_candidate_prompt_sha256": "bf679e7e18faa0f6d4e0e1174c23321c816179f9117b0441730ec828f7d4495e",
+    "scope": "Pinned compiler selection replay with the frozen two-role group and scripted structured replies. No generation request and no catalog write.",
+    "synthetic_reply_cases_and_enabled_column": {
+      "structured_arrival": "varış_limanı",
+      "structured_null": "kalkış_limanı"
+    }
+  },
+  "source_sha256": "48074c278f0888cc60ba1ccfde796040d8eb9cbbbba2c0794882478adcd3f200",
+  "sqlite_versions": [
+    "3.53.1",
+    "3.51.0"
+  ],
+  "witness_sha256": {
+    "all-flight-reference-roles.json": "3e755779c686f80546f37a71c5a42d5f96a6f35c3f9e9bc78591d84fbc842292",
+    "budget-counter-replay.json": "5e5545b2d59745f6d19d8b3d274ca8dccc59287167e884f97dc892f3650d6505",
+    "compiled-join-default-group-census.json": "183f3bf26bba851eb66cdcbf65a15529b09fb1bcb5bb5215a2c409bda5d60c29",
+    "flight-native-default-choice-fixture.json": "e681efabbc7682f40a927ca99c11b090e28e9166a918096df3bdda22595cde7f",
+    "flight-native-path-precedence.json": "0128e09196a4e1e0dc0b428c72ec70038168abe54db21d69e0c7d0a0cb123459",
+    "flight-role-city-padding.json": "edf0a69899052392fefefc8f97ef9b15497f70b80664f41033daa38ccfde252b",
+    "flight-role-counterfactual.json": "36d272ca152b5396e801e6ecbd0ad801ee7761e9840b3bbd0f40af4700b7eeae",
+    "four-flight-query-roles.json": "8ef725a036053de51dbac6d963f821280378a9661baccf99d0b0f6fcde42287f",
+    "mixed-flight-reference-roles.json": "f74d312812e1b993f01ead3f4632f2226236225894add1ad3cab3098255afd42",
+    "raw-coverage.json": "f7ddc981b00c5bb148f308a00163fbd8212f91e49c9dca0788940eee0327b70c",
+    "sqlite-351/all-flight-reference-roles.json": "eb3f1439bf6be7528a2ceb101e99823a9a98f65c6d5814075c22fdaa665532bf",
+    "sqlite-351/flight-role-city-padding.json": "bdde5e29c857dc8921b59bf87d8bcd69270074c8c70069d8a87bf627f488d232",
+    "sqlite-351/flight-role-counterfactual.json": "564a846215020953abc1b75b0cbe06d04bffbf4c30fb7ed42a30b79bf346240e"
+  }
+}

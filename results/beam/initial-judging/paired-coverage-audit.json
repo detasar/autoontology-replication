@@ -1,0 +1,107 @@
+{
+  "assigned_questions": 400,
+  "bound_endpoints_as_exact_fractions": [
+    "-22213/24000",
+    "877/960"
+  ],
+  "coverage_by_ability": {
+    "abstention": {
+      "assigned": 40,
+      "ontology_fully_judged": 0,
+      "paired_fully_judged": 0,
+      "raw_fully_judged": 2
+    },
+    "contradiction_resolution": {
+      "assigned": 40,
+      "ontology_fully_judged": 2,
+      "paired_fully_judged": 2,
+      "raw_fully_judged": 2
+    },
+    "event_ordering": {
+      "assigned": 40,
+      "ontology_fully_judged": 1,
+      "paired_fully_judged": 1,
+      "raw_fully_judged": 1
+    },
+    "information_extraction": {
+      "assigned": 40,
+      "ontology_fully_judged": 2,
+      "paired_fully_judged": 2,
+      "raw_fully_judged": 2
+    },
+    "instruction_following": {
+      "assigned": 40,
+      "ontology_fully_judged": 1,
+      "paired_fully_judged": 1,
+      "raw_fully_judged": 2
+    },
+    "knowledge_update": {
+      "assigned": 40,
+      "ontology_fully_judged": 2,
+      "paired_fully_judged": 2,
+      "raw_fully_judged": 5
+    },
+    "multi_session_reasoning": {
+      "assigned": 40,
+      "ontology_fully_judged": 0,
+      "paired_fully_judged": 0,
+      "raw_fully_judged": 2
+    },
+    "preference_following": {
+      "assigned": 40,
+      "ontology_fully_judged": 0,
+      "paired_fully_judged": 0,
+      "raw_fully_judged": 1
+    },
+    "summarization": {
+      "assigned": 40,
+      "ontology_fully_judged": 0,
+      "paired_fully_judged": 0,
+      "raw_fully_judged": 0
+    },
+    "temporal_reasoning": {
+      "assigned": 40,
+      "ontology_fully_judged": 1,
+      "paired_fully_judged": 0,
+      "raw_fully_judged": 0
+    }
+  },
+  "coverage_by_arm": {
+    "ontology": {
+      "any_atom_graded": 25,
+      "fully_judged": 9,
+      "generated": 388,
+      "scored_atoms": 57,
+      "skipped_atoms": 26,
+      "unreturned_atoms": 968
+    },
+    "raw": {
+      "any_atom_graded": 33,
+      "fully_judged": 17,
+      "generated": 389,
+      "scored_atoms": 57,
+      "skipped_atoms": 25,
+      "unreturned_atoms": 969
+    }
+  },
+  "fully_judged_pair_coverage": {
+    "both": 8,
+    "neither": 382,
+    "ontology_only": 1,
+    "raw_only": 9
+  },
+  "pairs_with_any_graded_atom_in_both_arms": 16,
+  "pairs_with_generated_answers_in_both_arms": 388,
+  "published_bounds_recomputed_from_atomic_events": true,
+  "scope": "Initial BEAM adjudication cutoff before recovery",
+  "source_artifacts": {
+    "ontology": {
+      "judge_events_sha256": "087cd54377b409707432aac58e88f89a053228f831370bce6bc434ef2ae8a3ed",
+      "judge_outcomes_sha256": "8fe45f4ed857f2d373da101e4ae94ad3220a8e9bbd147044cb5a2cafccd3dd66"
+    },
+    "raw": {
+      "judge_events_sha256": "50c2f82085eecdffffa9adb6b3f75f5bac507be972f41308757a1c2a28283f02",
+      "judge_outcomes_sha256": "51994fe7ca09b66b6998a2a2a2bb780db8295cf431dbdf9483f79fd7de509af9"
+    }
+  }
+}

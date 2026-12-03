@@ -1,0 +1,75 @@
+{
+  "scope": "Offline verification of the agent-controlled BEAM instrument. The local-model benchmark outcomes are pending.",
+  "cohort_questions": 200,
+  "registered_arm_assignments": 400,
+  "evidence_candidate_sha256": "c9273b0d3908032f74840e0f9d5c951f1bf7e68812641919ba92c97c15effe0e",
+  "reviewed_core_candidate_sha256": "f2173a60f58cca964b4ce154399b484c0ebda462677f028b146c250618a9284a",
+  "review_route": "Independent GPT-6.2 Astra via the existing Codex subscription",
+  "focused_tests": {
+    "count": 94,
+    "python": "3.12",
+    "exit_code": 0
+  },
+  "offline_cohort_workflow": {
+    "question_embeddings_stubbed": 200,
+    "decisions_stubbed": 400,
+    "model_inference_calls": 0,
+    "computed_benchmark_scores": 0
+  },
+  "acceptance": "Only the separately verified journal and receipt ledger may enter grading.",
+  "verified_behaviors": [
+    "four shared initial candidates",
+    "native typed edge citations opened directly",
+    "recorded source pages and exact preceding context",
+    "matched receipt windows through the final action",
+    "properly distinguished interruption and malformed responses"
+  ],
+  "additional_metered_model_api_usd": 0,
+  "answer_grading": {
+    "scope": "The offline preparation fixture used the registered question and rubric shapes with fictional replies. It computed no benchmark grade.",
+    "tool_sha256": "5b08f2a0fd728fe389ae86f9f560b1a42362e5fe609ff0a644d838887e7d48e9",
+    "test_sha256": "5823cd72884dda8898b532d20dba0ed49a2b6261e1804e16e95bf71687546149",
+    "offline_tests": 18,
+    "offline_test_exit_code": 0,
+    "fixture_arms": 400,
+    "fixture_original_criterion_jobs": 1066,
+    "fixture_blinded_batches": 18,
+    "max_real_jobs_in_fixture_batch": 60,
+    "max_jobs_with_same_question_per_batch": 1,
+    "model_inference_calls": 0,
+    "review_route": "Independent GPT-6.2 Astra through the existing Codex subscription",
+    "review": "Pass for the documented private-attempt publication procedure."
+  },
+  "stop_source_packets": {
+    "candidate_sha256": "0123ae8a8b17db02fec7fee12246d2ef1eac67d4826eeb0f2318a297a38ca273",
+    "source_sha256": {
+      "analysis/agentic_beam_stop_packets.py": "603c2b0f812888869378decd60d1072edb12a5c4364b3cb8feca32cb6ce63d7a",
+      "tests/test_agentic_beam_stop_packets.py": "7513a8963aceb42f132a268cfc07f0c1dc560b37599612d9d712046b20c2d9dc"
+    },
+    "offline_tests": 19,
+    "offline_test_exit_code": 0,
+    "review_route": "Independent GPT-6.2 Astra through the existing Codex subscription",
+    "review": "Pass for the documented operator-owned private parent and verified receipt route.",
+    "fixture_and_registration": {
+      "assigned_pairs": 40,
+      "planned_blind_trace_packets": 80,
+      "protected_reference_questions_validated_offline": 40,
+      "model_inference_calls": 0
+    }
+  },
+  "effort_analysis": {
+    "candidate_sha256": "1da3ca19eba3ce37770b76ab60e099e7a4ef933254f12891b6c023f9d558d75a",
+    "review_package_sha256": "aebf51919c6281fbde11673d8a1e12e3dc2e0218ba4cdf3fd7f519171d7992e4",
+    "source_sha256": {
+      "analysis/agentic_beam_effort.py": "a0ac50d96b99fc998f880e0a747ea3762493f3490eac09841efe7e8f04775ddf",
+      "tests/test_agentic_beam_effort.py": "2c34be51914800b42b1f532300a9de31733438228310c054b5e5ea04ecdafd5f"
+    },
+    "offline_tests": 19,
+    "offline_test_exit_code": 0,
+    "review_route": "Independent GPT-6.2 Astra through the existing Codex subscription",
+    "review": "Pass on exact package and scope-preserving aggregate.",
+    "model_inference_calls": 0
+  },
+  "integrated_offline_test_count": 364,
+  "integrated_offline_test_exit_code": 0
+}

@@ -1,0 +1,288 @@
+{
+  "additional_metered_model_api_usd": 0,
+  "dated_gpt5_interrupted_prefix": {
+    "direction_agreement_including_ties": 26,
+    "exact": 92,
+    "matrix_reference_rows_current_columns": [
+      [
+        31,
+        6,
+        4
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        3,
+        2,
+        57
+      ]
+    ],
+    "mean_atom_paired_delta_legacy": 0.0,
+    "mean_atom_paired_delta_terra": 0.0,
+    "n": 114,
+    "paired_atoms": 30,
+    "score_order": [
+      0,
+      0.5,
+      1
+    ]
+  },
+  "evidence_case_panel": {
+    "planned_selection_counts": {
+      "changed_evidence_tie": 2,
+      "gain": 6,
+      "loss": 6,
+      "same_packets": 4
+    },
+    "sealed_case_input_sha256": "248bfc882489bb1e8d8e60fc44f86881259abf42b2cef5fae5ab8cb2f273c340"
+  },
+  "exclude_pilot_questions": {
+    "better": 87,
+    "bootstrap_95": [
+      0.02900604302244836,
+      0.08232463118076716
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.5795047230848861,
+    "delta": 0.05425778554175293,
+    "leave_one_cluster_out": [
+      0.046225636503414276,
+      0.058619614512471656
+    ],
+    "n": 368,
+    "seed": 20261127,
+    "ties": 228,
+    "treatment": 0.6337625086266391,
+    "worse": 53
+  },
+  "fabricated_control_exact_vector": 64,
+  "fabricated_control_grade_agreement": {
+    "exact": 64,
+    "matrix_reference_rows_current_columns": [
+      [
+        20,
+        0,
+        0
+      ],
+      [
+        1,
+        30,
+        0
+      ],
+      [
+        0,
+        3,
+        14
+      ]
+    ],
+    "n": 68,
+    "score_order": [
+      0,
+      0.5,
+      1
+    ]
+  },
+  "frozen_context_verification": {
+    "answer_snapshots": {
+      "ontology": {
+        "predictions_bytes": 496947,
+        "predictions_sha256": "3ea350b661ed5799c155a4122b80b7938085dea719821cadd9a7a7b750ff33a9",
+        "run_manifest_sha256": "38df1c4aced48e0853a5ec8f1a08c4ad87db38c41a2ae2549680e6aa127e1513"
+      },
+      "raw": {
+        "predictions_bytes": 495003,
+        "predictions_sha256": "b95f60d4bb5b7fc602a35df0c1f4f6594934d17b6546deaa6d6b8fb56dd3102f",
+        "run_manifest_sha256": "c3e78767bfc973932977c373b1e8d90ae0f492a04d55ed2e7f7fca1a8e7c96a0"
+      }
+    },
+    "build_snapshot": {
+      "predictions_bytes": 876288,
+      "predictions_sha256": "1d24d65c98aa83a94684ac56308df3dba487e8e9d87672e48bcf71244d0e437c",
+      "run_manifest_sha256": "92cc4c6d3e4201a8a6deaf6be7d9e8f98ffd2c01037b3e5073db18549c7deb1f"
+    },
+    "cohort_sha256": "1adb5286e012dd4424eea038638e4c195468e7f539aea0426be2a2378be5e0be",
+    "histories": 20,
+    "method": "Reproduce pinned packet construction from sealed transcripts and build mappings, then require exact stored context character count for every successful answer.",
+    "packet_count": 12368,
+    "reconstructed_contexts": {
+      "ontology": 388,
+      "raw": 389
+    }
+  },
+  "identical_saved_answers": {
+    "atom_grade_agreement": {
+      "exact": 26,
+      "matrix_reference_rows_current_columns": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24
+        ]
+      ],
+      "n": 26,
+      "score_order": [
+        0,
+        0.5,
+        1
+      ]
+    },
+    "quality_differences": 0,
+    "question_pairs": 20
+  },
+  "sealed_batch_assignment_check": {
+    "accepted_real_judgments": 2051,
+    "batch_count": 34,
+    "maximum_real_assignments_per_question_in_any_batch": 1,
+    "method": "Count original question assignments against the sealed unblinding key after accepting the full set of verdicts.",
+    "within_batch_duplicate_question_assignments": 0
+  },
+  "shared_generated_retrieval_strata": {
+    "changed_packet_list": {
+      "better": 100,
+      "bootstrap_95": [
+        0.03608649268689906,
+        0.09092073516807544
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 20,
+      "control": 0.592413814484127,
+      "delta": 0.06222924933862434,
+      "leave_one_cluster_out": [
+        0.05330869527298098,
+        0.06656418977847549
+      ],
+      "n": 384,
+      "seed": 20261127,
+      "ties": 226,
+      "treatment": 0.6546430638227513,
+      "worse": 58
+    },
+    "graph_supplied_user_turn_when_raw_had_none": {
+      "better": 39,
+      "bootstrap_95": [
+        0.017394339826839824,
+        0.1325515335329943
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 19,
+      "control": 0.5092352092352092,
+      "delta": 0.07491883116883116,
+      "leave_one_cluster_out": [
+        0.05756245120999219,
+        0.08507254464285714
+      ],
+      "n": 132,
+      "seed": 20261127,
+      "ties": 72,
+      "treatment": 0.5841540404040404,
+      "worse": 21
+    },
+    "more_user_turns": {
+      "better": 92,
+      "bootstrap_95": [
+        0.03847406355511543,
+        0.09868098182486292
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 20,
+      "control": 0.5864929401993355,
+      "delta": 0.06776947212993725,
+      "leave_one_cluster_out": [
+        0.05808960415441897,
+        0.07298157946306094
+      ],
+      "n": 344,
+      "seed": 20261127,
+      "ties": 200,
+      "treatment": 0.6542624123292728,
+      "worse": 52
+    },
+    "same_or_fewer_user_turns": {
+      "better": 8,
+      "bootstrap_95": [
+        -0.05850348993764172,
+        0.08223684210526316
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 16,
+      "control": 0.6388257575757575,
+      "delta": 0.013257575757575756,
+      "leave_one_cluster_out": [
+        -0.0072916666666666685,
+        0.0509009009009009
+      ],
+      "n": 44,
+      "seed": 20261127,
+      "ties": 30,
+      "treatment": 0.6520833333333333,
+      "worse": 6
+    },
+    "same_packet_list": {
+      "better": 0,
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 2,
+      "control": 0.59375,
+      "delta": 0.0,
+      "leave_one_cluster_out": [
+        0.0,
+        0.0
+      ],
+      "n": 4,
+      "seed": 20261127,
+      "ties": 4,
+      "treatment": 0.59375,
+      "worse": 0
+    }
+  },
+  "source_hashes": {
+    "controls": "403c3d9bbd6254a840fadd7815082accbe81d23304bc75fe8d76877c716ac3d6",
+    "offline_summary": "7fabf525ed806fdcce59d435ab80bb420d3e269035d810342cbe90b5ee3cbc98",
+    "pilot_score_map": "ff0a3b3effeb6225429d3b9409cd13ee5348b14a14c2b2fffc6037ec323e30fb",
+    "summary": "b183693f504ed5f4031d5fa2f8db654122ea2f269e3de1f195733064c8ae2836"
+  },
+  "terra_pilot_reassessment": {
+    "exact": 61,
+    "identical_vectors": 60,
+    "matrix_reference_rows_current_columns": [
+      [
+        22,
+        3,
+        0
+      ],
+      [
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        29
+      ]
+    ],
+    "n": 64,
+    "score_order": [
+      0,
+      0.5,
+      1
+    ]
+  }
+}

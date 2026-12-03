@@ -1,0 +1,89 @@
+{
+  "fixed_reader_full_cohort": {
+    "better": 100,
+    "bootstrap_95": [
+      0.03429546130952381,
+      0.08815926339285714
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.5746547619047618,
+    "delta": 0.059740079365079364,
+    "generation_patterns": {
+      "both": 388,
+      "neither": 11,
+      "raw only": 1
+    },
+    "leave_one_cluster_out": [
+      0.0510641186299081,
+      0.06376148705096073
+    ],
+    "n": 400,
+    "seed": 20261127,
+    "ties": 242,
+    "treatment": 0.6343948412698412,
+    "worse": 58
+  },
+  "fixed_reader_on_navigation_questions": {
+    "better": 52,
+    "bootstrap_95": [
+      0.034110218253968254,
+      0.09714335317460317
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.5840138888888888,
+    "delta": 0.06619246031746032,
+    "generation_patterns": {
+      "both": 194,
+      "neither": 6
+    },
+    "leave_one_cluster_out": [
+      0.05906223893065997,
+      0.07559732664995822
+    ],
+    "n": 200,
+    "seed": 20261127,
+    "ties": 127,
+    "treatment": 0.6502063492063492,
+    "worse": 21
+  },
+  "fixed_reader_on_other_questions": {
+    "better": 48,
+    "bootstrap_95": [
+      0.01187393353174603,
+      0.09852986111111109
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.565295634920635,
+    "delta": 0.053287698412698405,
+    "generation_patterns": {
+      "both": 194,
+      "neither": 5,
+      "raw only": 1
+    },
+    "leave_one_cluster_out": [
+      0.04161862990810359,
+      0.061355472013366746
+    ],
+    "n": 200,
+    "seed": 20261127,
+    "ties": 115,
+    "treatment": 0.6185833333333334,
+    "worse": 37
+  },
+  "pair_balance": {
+    "abilities": 10,
+    "histories": 20,
+    "questions_per_history_ability_per_group": 1
+  },
+  "scope": "Historical fixed-reader answers and blinded grades only. Same questions as navigation in the matched subgroup. The model, tools and context selection differ between studies.",
+  "selection_recorded_before_navigation_outcomes": true,
+  "source_binding": {
+    "frozen_navigation_selection_sha256": "335c7d401648c357c80e5aefd118c2e1ed19cbefa82ea88578fd8be9b2224600",
+    "same_frozen_question_score_ledger_sha256": "3e184720291f7a89eb5d2f23605f21a1e24360b8aeb5e5dacff3275102c67849",
+    "summary_sha256": "b183693f504ed5f4031d5fa2f8db654122ea2f269e3de1f195733064c8ae2836"
+  },
+  "reaggregation_before_opening_navigation_replies": true
+}

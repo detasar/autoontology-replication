@@ -1,0 +1,25 @@
+{
+  "model": "gpt-oss:20b",
+  "model_digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+  "backend": "Ollama 0.40.18 fixed loopback, cloud disabled, low reasoning, no tools",
+  "config_sha256": "aea9a0551e19395c24071ba9f59e0d8921df3aaf55933e087ad7b611ae6ae186",
+  "immutable_operator_sha256": "987bea4cf356efd81bbbe0a1c8da79c9867f78a120c6ae4e22cbf3a5aa07fcdf",
+  "synthetic_sha256": "616eaee93a77f77e152b061cf9b761d444a43678b405ec72e16f8a2a12fd2ca2",
+  "question_selection": "Use the same locked reference panels as the Gemma calibration. Reused historical scores provide a head-to-head calibration comparison.",
+  "initial_screen": {
+    "available_legacy_labels": 24,
+    "half_labels": 8,
+    "exact_minimum": 18,
+    "half_minimum": 6,
+    "non_half_to_half_maximum": 2
+  },
+  "fresh_synthetic_screen": {
+    "min_total_exact": 10,
+    "half_correct": 4,
+    "maximum_zero_full_reversals": 0,
+    "all_12_required": true
+  },
+  "full_admission": "After the 24 singleton screen, the preregistered 60 and 41 thresholds for the chosen mode still apply. Adding groups requires 22/24 identical with zero endpoint reversals. Record every failed or admitted candidate.",
+  "external_api_calls_authorized": 0,
+  "revision_note": "Exact decimal parser, revised before any GPT-OSS inference or benchmark grading."
+}

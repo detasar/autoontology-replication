@@ -1,0 +1,850 @@
+{
+  "cohort_hashes": {
+    "ama": {
+      "cohort.json": "0a5c0d113a9726732c096c97dd8c8f1b977496ec6182652f76d02cbd9d28edd5",
+      "gold.jsonl": "d45bd3d94989a44246abd4060768dc46d63c188b37546b7b71eca3eb1a6f64a6",
+      "queries.jsonl": "f45a7512bdeb9136ac1e7bad045b15fc0f5aef4ffdddff24034462c2148250d3",
+      "transcripts.jsonl": "2625a61cc8288486b32f3120add3f17efe7e43ffce28dda7ffe970790a4e0dd2"
+    },
+    "es": {
+      "cohort.json": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+      "gold.jsonl": "a3cd86fd553723bdddcae7e1de81ad4b117c7b728b30a53e46924360d41423f1",
+      "inputs.jsonl": "423c9bc4a47586ab6710c9890506d97a3efa4f249e812487fc1a27bbae92bdde"
+    },
+    "tr": {
+      "cohort.json": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+      "gold.jsonl": "2d1889c3f193debc121cea08244ad502e4ed1dbfd3cccb380207a1ead29d1e2d",
+      "inputs.jsonl": "956a1363002172cc8c7c1295e9e6095c90ae7d22f5fe859571ab54d6ae5d40b0"
+    }
+  },
+  "description": "Portable description of the registered full run; interpolate the local paths before use.",
+  "original_private_commandbook_sha256": "148ce11251122be820df6f9fb7410694f5a90bbdce10b42cec3e81a26381a28c",
+  "registered_instrument_sha256": "7a36f467825649ec63f0d7b29e6e5ca22dfbf81df40d18c302b0521f85df2cbb",
+  "steps": [
+    {
+      "database": "{FRESH_DB_PREFIX}_ama",
+      "name": "create-ama",
+      "operation": "create_catalog",
+      "template": null
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "alembic",
+        "upgrade",
+        "head"
+      ],
+      "cwd": "{NVIDIA_CHECKOUT}",
+      "database": "{FRESH_DB_PREFIX}_ama",
+      "metric_inputs_only": false,
+      "name": "migrate-ama"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.memory",
+        "build",
+        "--cohort",
+        "{AMA_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/ama-build",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/memory_generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_ama",
+      "metric_inputs_only": false,
+      "name": "ama-build"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.memory",
+        "answer",
+        "--cohort",
+        "{AMA_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/ama-raw-answer",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/memory_generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
+        "--arm",
+        "raw",
+        "--build-run",
+        "{RUN_OUTPUT}/ama-build"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_ama",
+      "metric_inputs_only": false,
+      "name": "ama-raw-answer"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.memory",
+        "answer",
+        "--cohort",
+        "{AMA_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/ama-ontology-answer",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/memory_generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
+        "--arm",
+        "ontology",
+        "--build-run",
+        "{RUN_OUTPUT}/ama-build"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_ama",
+      "metric_inputs_only": false,
+      "name": "ama-ontology-answer"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.memory",
+        "judge",
+        "--cohort",
+        "{AMA_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/ama-raw-judge",
+        "--run",
+        "{RUN_OUTPUT}/ama-raw-answer",
+        "--workers",
+        "1",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/judge.json",
+        "--ama-reference",
+        "{AMA_AUTHOR_CHECKOUT}"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_ama",
+      "metric_inputs_only": false,
+      "name": "ama-raw-judge"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.memory",
+        "judge",
+        "--cohort",
+        "{AMA_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/ama-ontology-judge",
+        "--run",
+        "{RUN_OUTPUT}/ama-ontology-answer",
+        "--workers",
+        "1",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/judge.json",
+        "--ama-reference",
+        "{AMA_AUTHOR_CHECKOUT}"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_ama",
+      "metric_inputs_only": false,
+      "name": "ama-ontology-judge"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.compare",
+        "--control",
+        "{RUN_OUTPUT}/ama-raw-judge/outcomes.json",
+        "--treatment",
+        "{RUN_OUTPUT}/ama-ontology-judge/outcomes.json",
+        "--assignment",
+        "{AMA_COHORT}/cohort.json",
+        "--output",
+        "{RUN_OUTPUT}/ama-paired.json"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_ama",
+      "metric_inputs_only": false,
+      "name": "ama-paired"
+    },
+    {
+      "database": "{FRESH_DB_PREFIX}_es_raw",
+      "name": "create-es_raw",
+      "operation": "create_catalog",
+      "template": null
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "alembic",
+        "upgrade",
+        "head"
+      ],
+      "cwd": "{NVIDIA_CHECKOUT}",
+      "database": "{FRESH_DB_PREFIX}_es_raw",
+      "metric_inputs_only": false,
+      "name": "migrate-es_raw"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "ingest",
+        "--cohort",
+        "{MULTISPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/es-ingest",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
+        "--sql-timeout",
+        "30",
+        "--max-rows",
+        "100000"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_es_raw",
+      "metric_inputs_only": false,
+      "name": "es-ingest"
+    },
+    {
+      "database": "{FRESH_DB_PREFIX}_es_ontology",
+      "name": "clone-es_ontology",
+      "operation": "create_catalog",
+      "template": "{FRESH_DB_PREFIX}_es_raw"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "compile",
+        "--cohort",
+        "{MULTISPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/es-compile",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
+        "--sql-timeout",
+        "30",
+        "--max-rows",
+        "100000",
+        "--raw-run",
+        "{RUN_OUTPUT}/es-ingest"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_es_ontology",
+      "metric_inputs_only": false,
+      "name": "es-compile"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "answer",
+        "--cohort",
+        "{MULTISPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/es-raw-answer",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
+        "--sql-timeout",
+        "30",
+        "--max-rows",
+        "100000",
+        "--arm",
+        "raw",
+        "--catalog-run",
+        "{RUN_OUTPUT}/es-ingest"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_es_raw",
+      "metric_inputs_only": false,
+      "name": "es-raw-answer"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "answer",
+        "--cohort",
+        "{MULTISPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/es-ontology-answer",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
+        "--sql-timeout",
+        "30",
+        "--max-rows",
+        "100000",
+        "--arm",
+        "ontology",
+        "--catalog-run",
+        "{RUN_OUTPUT}/es-compile"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_es_ontology",
+      "metric_inputs_only": false,
+      "name": "es-ontology-answer"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "score",
+        "--cohort",
+        "{MULTISPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/es-raw-score.json",
+        "--run",
+        "{RUN_OUTPUT}/es-raw-answer",
+        "--seconds",
+        "30",
+        "--max-rows",
+        "100000"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_es_raw",
+      "metric_inputs_only": false,
+      "name": "es-raw-score"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.author_metrics",
+        "--cohort",
+        "{MULTISPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/es-raw-author.json",
+        "--run",
+        "{RUN_OUTPUT}/es-raw-answer",
+        "--source",
+        "{DATA_ROOT}/spider/dev_es.json",
+        "--english",
+        "{DATA_ROOT}/spider/dev_en.json",
+        "--tables",
+        "{DATA_ROOT}/spider/tables_es.json",
+        "--reference",
+        "{MULTISPIDER_AUTHOR_CHECKOUT}"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_es_raw",
+      "metric_inputs_only": true,
+      "name": "es-raw-author"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "score",
+        "--cohort",
+        "{MULTISPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/es-ontology-score.json",
+        "--run",
+        "{RUN_OUTPUT}/es-ontology-answer",
+        "--seconds",
+        "30",
+        "--max-rows",
+        "100000"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_es_ontology",
+      "metric_inputs_only": false,
+      "name": "es-ontology-score"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.author_metrics",
+        "--cohort",
+        "{MULTISPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/es-ontology-author.json",
+        "--run",
+        "{RUN_OUTPUT}/es-ontology-answer",
+        "--source",
+        "{DATA_ROOT}/spider/dev_es.json",
+        "--english",
+        "{DATA_ROOT}/spider/dev_en.json",
+        "--tables",
+        "{DATA_ROOT}/spider/tables_es.json",
+        "--reference",
+        "{MULTISPIDER_AUTHOR_CHECKOUT}"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_es_ontology",
+      "metric_inputs_only": true,
+      "name": "es-ontology-author"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.compare",
+        "--control",
+        "{RUN_OUTPUT}/es-raw-score.json",
+        "--treatment",
+        "{RUN_OUTPUT}/es-ontology-score.json",
+        "--assignment",
+        "{MULTISPIDER_COHORT}/cohort.json",
+        "--output",
+        "{RUN_OUTPUT}/es-paired.json"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_es_raw",
+      "metric_inputs_only": false,
+      "name": "es-paired"
+    },
+    {
+      "database": "{FRESH_DB_PREFIX}_tr_raw",
+      "name": "create-tr_raw",
+      "operation": "create_catalog",
+      "template": null
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "alembic",
+        "upgrade",
+        "head"
+      ],
+      "cwd": "{NVIDIA_CHECKOUT}",
+      "database": "{FRESH_DB_PREFIX}_tr_raw",
+      "metric_inputs_only": false,
+      "name": "migrate-tr_raw"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "ingest",
+        "--cohort",
+        "{TURSPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/tr-ingest",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
+        "--sql-timeout",
+        "30",
+        "--max-rows",
+        "100000"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_tr_raw",
+      "metric_inputs_only": false,
+      "name": "tr-ingest"
+    },
+    {
+      "database": "{FRESH_DB_PREFIX}_tr_ontology",
+      "name": "clone-tr_ontology",
+      "operation": "create_catalog",
+      "template": "{FRESH_DB_PREFIX}_tr_raw"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "compile",
+        "--cohort",
+        "{TURSPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/tr-compile",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
+        "--sql-timeout",
+        "30",
+        "--max-rows",
+        "100000",
+        "--raw-run",
+        "{RUN_OUTPUT}/tr-ingest"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_tr_ontology",
+      "metric_inputs_only": false,
+      "name": "tr-compile"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "answer",
+        "--cohort",
+        "{TURSPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/tr-raw-answer",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
+        "--sql-timeout",
+        "30",
+        "--max-rows",
+        "100000",
+        "--arm",
+        "raw",
+        "--catalog-run",
+        "{RUN_OUTPUT}/tr-ingest"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_tr_raw",
+      "metric_inputs_only": false,
+      "name": "tr-raw-answer"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "answer",
+        "--cohort",
+        "{TURSPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/tr-ontology-answer",
+        "--local-profile",
+        "{VERIFIED_PILOT_OUTPUT}/profiles/generation.json",
+        "--upstream",
+        "{NVIDIA_CHECKOUT}",
+        "--workers",
+        "1",
+        "--embedding-digest",
+        "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "--database-image",
+        "pgvector/pgvector@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
+        "--sql-timeout",
+        "30",
+        "--max-rows",
+        "100000",
+        "--arm",
+        "ontology",
+        "--catalog-run",
+        "{RUN_OUTPUT}/tr-compile"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_tr_ontology",
+      "metric_inputs_only": false,
+      "name": "tr-ontology-answer"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "score",
+        "--cohort",
+        "{TURSPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/tr-raw-score.json",
+        "--run",
+        "{RUN_OUTPUT}/tr-raw-answer",
+        "--seconds",
+        "30",
+        "--max-rows",
+        "100000"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_tr_raw",
+      "metric_inputs_only": false,
+      "name": "tr-raw-score"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.author_metrics",
+        "--cohort",
+        "{TURSPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/tr-raw-author.json",
+        "--run",
+        "{RUN_OUTPUT}/tr-raw-answer",
+        "--source",
+        "{DATA_ROOT}/turspider/dev.csv",
+        "--reference",
+        "{TURSPIDER_AUTHOR_CHECKOUT}"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_tr_raw",
+      "metric_inputs_only": true,
+      "name": "tr-raw-author"
+    },
+    {
+      "accept_exit_codes": [
+        0,
+        2
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench",
+        "score",
+        "--cohort",
+        "{TURSPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/tr-ontology-score.json",
+        "--run",
+        "{RUN_OUTPUT}/tr-ontology-answer",
+        "--seconds",
+        "30",
+        "--max-rows",
+        "100000"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_tr_ontology",
+      "metric_inputs_only": false,
+      "name": "tr-ontology-score"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.author_metrics",
+        "--cohort",
+        "{TURSPIDER_COHORT}",
+        "--output",
+        "{RUN_OUTPUT}/tr-ontology-author.json",
+        "--run",
+        "{RUN_OUTPUT}/tr-ontology-answer",
+        "--source",
+        "{DATA_ROOT}/turspider/dev.csv",
+        "--reference",
+        "{TURSPIDER_AUTHOR_CHECKOUT}"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_tr_ontology",
+      "metric_inputs_only": true,
+      "name": "tr-ontology-author"
+    },
+    {
+      "accept_exit_codes": [
+        0
+      ],
+      "argv": [
+        "{UPSTREAM_PYTHON}",
+        "-B",
+        "-m",
+        "aobench.compare",
+        "--control",
+        "{RUN_OUTPUT}/tr-raw-score.json",
+        "--treatment",
+        "{RUN_OUTPUT}/tr-ontology-score.json",
+        "--assignment",
+        "{TURSPIDER_COHORT}/cohort.json",
+        "--output",
+        "{RUN_OUTPUT}/tr-paired.json"
+      ],
+      "cwd": "{REPOSITORY}",
+      "database": "{FRESH_DB_PREFIX}_tr_raw",
+      "metric_inputs_only": false,
+      "name": "tr-paired"
+    }
+  ],
+  "suite_order": [
+    "AMA-Bench",
+    "MultiSpider",
+    "TURSpider"
+  ]
+}

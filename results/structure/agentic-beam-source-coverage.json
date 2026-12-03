@@ -1,0 +1,893 @@
+{
+  "bound_interpretation": "A graph episode can add at most four records without a stored citation through its initial candidates. The total of 8,224 sums one episode ceiling per history. A union across multiple questions can include different initial candidates. Actual search choices and context constraints decide realized exposure. A generated node description may carry information before any original passage is opened.",
+  "by_source_role": {
+    "assistant": {
+      "graph_cited": 5395,
+      "indexed": 9409,
+      "link_cited_without_any_node_citation": 9,
+      "node_cited": 5386
+    },
+    "user": {
+      "graph_cited": 2749,
+      "indexed": 2959,
+      "link_cited_without_any_node_citation": 1,
+      "node_cited": 2748
+    }
+  },
+  "common_ranked_seed_candidates": 4,
+  "count_unit": "Indexed original passage records scoped to one history. A long original turn may produce multiple records.",
+  "histories": [
+    {
+      "best_case_cap_after_four_common_seeds": 274,
+      "cited_by_at_least_one_link": 246,
+      "cited_by_at_least_one_node": 270,
+      "cited_by_node_or_link": 270,
+      "history": "beam-0001",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 7,
+      "link_passage_pairs_exclusive_to_their_endpoints": 10,
+      "no_node_or_link_citation": 94,
+      "stored_passage_records": 364
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 354,
+      "cited_by_at_least_one_link": 329,
+      "cited_by_at_least_one_node": 350,
+      "cited_by_node_or_link": 350,
+      "history": "beam-0002",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 15,
+      "link_passage_pairs_exclusive_to_their_endpoints": 18,
+      "no_node_or_link_citation": 98,
+      "stored_passage_records": 448
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 372,
+      "cited_by_at_least_one_link": 323,
+      "cited_by_at_least_one_node": 367,
+      "cited_by_node_or_link": 368,
+      "history": "beam-0003",
+      "link_cited_without_any_node_citation": 1,
+      "link_only_relative_to_its_endpoints_distinct_passages": 18,
+      "link_passage_pairs_exclusive_to_their_endpoints": 29,
+      "no_node_or_link_citation": 99,
+      "stored_passage_records": 467
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 283,
+      "cited_by_at_least_one_link": 232,
+      "cited_by_at_least_one_node": 279,
+      "cited_by_node_or_link": 279,
+      "history": "beam-0004",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 1,
+      "link_passage_pairs_exclusive_to_their_endpoints": 2,
+      "no_node_or_link_citation": 340,
+      "stored_passage_records": 619
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 310,
+      "cited_by_at_least_one_link": 235,
+      "cited_by_at_least_one_node": 306,
+      "cited_by_node_or_link": 306,
+      "history": "beam-0005",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 4,
+      "link_passage_pairs_exclusive_to_their_endpoints": 4,
+      "no_node_or_link_citation": 130,
+      "stored_passage_records": 436
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 402,
+      "cited_by_at_least_one_link": 321,
+      "cited_by_at_least_one_node": 398,
+      "cited_by_node_or_link": 398,
+      "history": "beam-0006",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 4,
+      "link_passage_pairs_exclusive_to_their_endpoints": 5,
+      "no_node_or_link_citation": 191,
+      "stored_passage_records": 589
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 375,
+      "cited_by_at_least_one_link": 303,
+      "cited_by_at_least_one_node": 369,
+      "cited_by_node_or_link": 371,
+      "history": "beam-0007",
+      "link_cited_without_any_node_citation": 2,
+      "link_only_relative_to_its_endpoints_distinct_passages": 8,
+      "link_passage_pairs_exclusive_to_their_endpoints": 13,
+      "no_node_or_link_citation": 209,
+      "stored_passage_records": 580
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 315,
+      "cited_by_at_least_one_link": 251,
+      "cited_by_at_least_one_node": 310,
+      "cited_by_node_or_link": 311,
+      "history": "beam-0008",
+      "link_cited_without_any_node_citation": 1,
+      "link_only_relative_to_its_endpoints_distinct_passages": 17,
+      "link_passage_pairs_exclusive_to_their_endpoints": 21,
+      "no_node_or_link_citation": 240,
+      "stored_passage_records": 551
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 344,
+      "cited_by_at_least_one_link": 312,
+      "cited_by_at_least_one_node": 339,
+      "cited_by_node_or_link": 340,
+      "history": "beam-0009",
+      "link_cited_without_any_node_citation": 1,
+      "link_only_relative_to_its_endpoints_distinct_passages": 5,
+      "link_passage_pairs_exclusive_to_their_endpoints": 5,
+      "no_node_or_link_citation": 263,
+      "stored_passage_records": 603
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 475,
+      "cited_by_at_least_one_link": 322,
+      "cited_by_at_least_one_node": 471,
+      "cited_by_node_or_link": 471,
+      "history": "beam-0010",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 10,
+      "link_passage_pairs_exclusive_to_their_endpoints": 12,
+      "no_node_or_link_citation": 241,
+      "stored_passage_records": 712
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 630,
+      "cited_by_at_least_one_link": 539,
+      "cited_by_at_least_one_node": 626,
+      "cited_by_node_or_link": 626,
+      "history": "beam-0011",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 15,
+      "link_passage_pairs_exclusive_to_their_endpoints": 16,
+      "no_node_or_link_citation": 282,
+      "stored_passage_records": 908
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 444,
+      "cited_by_at_least_one_link": 335,
+      "cited_by_at_least_one_node": 440,
+      "cited_by_node_or_link": 440,
+      "history": "beam-0012",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 8,
+      "link_passage_pairs_exclusive_to_their_endpoints": 10,
+      "no_node_or_link_citation": 462,
+      "stored_passage_records": 902
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 431,
+      "cited_by_at_least_one_link": 289,
+      "cited_by_at_least_one_node": 427,
+      "cited_by_node_or_link": 427,
+      "history": "beam-0013",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 15,
+      "link_passage_pairs_exclusive_to_their_endpoints": 18,
+      "no_node_or_link_citation": 154,
+      "stored_passage_records": 581
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 413,
+      "cited_by_at_least_one_link": 289,
+      "cited_by_at_least_one_node": 409,
+      "cited_by_node_or_link": 409,
+      "history": "beam-0014",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 10,
+      "link_passage_pairs_exclusive_to_their_endpoints": 31,
+      "no_node_or_link_citation": 87,
+      "stored_passage_records": 496
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 363,
+      "cited_by_at_least_one_link": 284,
+      "cited_by_at_least_one_node": 354,
+      "cited_by_node_or_link": 359,
+      "history": "beam-0015",
+      "link_cited_without_any_node_citation": 5,
+      "link_only_relative_to_its_endpoints_distinct_passages": 33,
+      "link_passage_pairs_exclusive_to_their_endpoints": 45,
+      "no_node_or_link_citation": 138,
+      "stored_passage_records": 497
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 450,
+      "cited_by_at_least_one_link": 404,
+      "cited_by_at_least_one_node": 446,
+      "cited_by_node_or_link": 446,
+      "history": "beam-0016",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 5,
+      "link_passage_pairs_exclusive_to_their_endpoints": 6,
+      "no_node_or_link_citation": 209,
+      "stored_passage_records": 655
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 379,
+      "cited_by_at_least_one_link": 306,
+      "cited_by_at_least_one_node": 375,
+      "cited_by_node_or_link": 375,
+      "history": "beam-0017",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 5,
+      "link_passage_pairs_exclusive_to_their_endpoints": 8,
+      "no_node_or_link_citation": 201,
+      "stored_passage_records": 576
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 516,
+      "cited_by_at_least_one_link": 395,
+      "cited_by_at_least_one_node": 512,
+      "cited_by_node_or_link": 512,
+      "history": "beam-0018",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 4,
+      "link_passage_pairs_exclusive_to_their_endpoints": 5,
+      "no_node_or_link_citation": 283,
+      "stored_passage_records": 795
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 536,
+      "cited_by_at_least_one_link": 410,
+      "cited_by_at_least_one_node": 532,
+      "cited_by_node_or_link": 532,
+      "history": "beam-0019",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 5,
+      "link_passage_pairs_exclusive_to_their_endpoints": 7,
+      "no_node_or_link_citation": 220,
+      "stored_passage_records": 752
+    },
+    {
+      "best_case_cap_after_four_common_seeds": 558,
+      "cited_by_at_least_one_link": 442,
+      "cited_by_at_least_one_node": 554,
+      "cited_by_node_or_link": 554,
+      "history": "beam-0020",
+      "link_cited_without_any_node_citation": 0,
+      "link_only_relative_to_its_endpoints_distinct_passages": 3,
+      "link_passage_pairs_exclusive_to_their_endpoints": 3,
+      "no_node_or_link_citation": 283,
+      "stored_passage_records": 837
+    }
+  ],
+  "original_turn_coverage": {
+    "by_history": [
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 63,
+            "cited_passages": 162,
+            "every_passage_cited": 26,
+            "indexed_passages": 240,
+            "indexed_turns": 94,
+            "split_over_multiple_passages": 65
+          },
+          "user": {
+            "at_least_one_cited_passage": 83,
+            "cited_passages": 108,
+            "every_passage_cited": 78,
+            "indexed_passages": 124,
+            "indexed_turns": 94,
+            "split_over_multiple_passages": 21
+          }
+        },
+        "history": "beam-0001"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 90,
+            "cited_passages": 244,
+            "every_passage_cited": 44,
+            "indexed_passages": 323,
+            "indexed_turns": 100,
+            "split_over_multiple_passages": 90
+          },
+          "user": {
+            "at_least_one_cited_passage": 93,
+            "cited_passages": 106,
+            "every_passage_cited": 81,
+            "indexed_passages": 125,
+            "indexed_turns": 100,
+            "split_over_multiple_passages": 20
+          }
+        },
+        "history": "beam-0002"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 92,
+            "cited_passages": 258,
+            "every_passage_cited": 45,
+            "indexed_passages": 341,
+            "indexed_turns": 97,
+            "split_over_multiple_passages": 94
+          },
+          "user": {
+            "at_least_one_cited_passage": 92,
+            "cited_passages": 110,
+            "every_passage_cited": 82,
+            "indexed_passages": 126,
+            "indexed_turns": 97,
+            "split_over_multiple_passages": 24
+          }
+        },
+        "history": "beam-0003"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 98,
+            "cited_passages": 200,
+            "every_passage_cited": 58,
+            "indexed_passages": 511,
+            "indexed_turns": 106,
+            "split_over_multiple_passages": 91
+          },
+          "user": {
+            "at_least_one_cited_passage": 78,
+            "cited_passages": 79,
+            "every_passage_cited": 77,
+            "indexed_passages": 108,
+            "indexed_turns": 106,
+            "split_over_multiple_passages": 1
+          }
+        },
+        "history": "beam-0004"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 110,
+            "cited_passages": 211,
+            "every_passage_cited": 72,
+            "indexed_passages": 312,
+            "indexed_turns": 119,
+            "split_over_multiple_passages": 111
+          },
+          "user": {
+            "at_least_one_cited_passage": 91,
+            "cited_passages": 95,
+            "every_passage_cited": 90,
+            "indexed_passages": 124,
+            "indexed_turns": 119,
+            "split_over_multiple_passages": 3
+          }
+        },
+        "history": "beam-0005"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 110,
+            "cited_passages": 274,
+            "every_passage_cited": 45,
+            "indexed_passages": 460,
+            "indexed_turns": 129,
+            "split_over_multiple_passages": 127
+          },
+          "user": {
+            "at_least_one_cited_passage": 124,
+            "cited_passages": 124,
+            "every_passage_cited": 124,
+            "indexed_passages": 129,
+            "indexed_turns": 129,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0006"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 103,
+            "cited_passages": 243,
+            "every_passage_cited": 35,
+            "indexed_passages": 449,
+            "indexed_turns": 130,
+            "split_over_multiple_passages": 130
+          },
+          "user": {
+            "at_least_one_cited_passage": 127,
+            "cited_passages": 128,
+            "every_passage_cited": 127,
+            "indexed_passages": 131,
+            "indexed_turns": 130,
+            "split_over_multiple_passages": 1
+          }
+        },
+        "history": "beam-0007"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 92,
+            "cited_passages": 183,
+            "every_passage_cited": 23,
+            "indexed_passages": 417,
+            "indexed_turns": 134,
+            "split_over_multiple_passages": 129
+          },
+          "user": {
+            "at_least_one_cited_passage": 128,
+            "cited_passages": 128,
+            "every_passage_cited": 128,
+            "indexed_passages": 134,
+            "indexed_turns": 134,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0008"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 84,
+            "cited_passages": 206,
+            "every_passage_cited": 29,
+            "indexed_passages": 467,
+            "indexed_turns": 135,
+            "split_over_multiple_passages": 135
+          },
+          "user": {
+            "at_least_one_cited_passage": 133,
+            "cited_passages": 134,
+            "every_passage_cited": 133,
+            "indexed_passages": 136,
+            "indexed_turns": 135,
+            "split_over_multiple_passages": 1
+          }
+        },
+        "history": "beam-0009"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 142,
+            "cited_passages": 303,
+            "every_passage_cited": 44,
+            "indexed_passages": 540,
+            "indexed_turns": 172,
+            "split_over_multiple_passages": 171
+          },
+          "user": {
+            "at_least_one_cited_passage": 168,
+            "cited_passages": 168,
+            "every_passage_cited": 168,
+            "indexed_passages": 172,
+            "indexed_turns": 172,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0010"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 175,
+            "cited_passages": 455,
+            "every_passage_cited": 56,
+            "indexed_passages": 714,
+            "indexed_turns": 194,
+            "split_over_multiple_passages": 191
+          },
+          "user": {
+            "at_least_one_cited_passage": 171,
+            "cited_passages": 171,
+            "every_passage_cited": 171,
+            "indexed_passages": 194,
+            "indexed_turns": 194,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0011"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 118,
+            "cited_passages": 251,
+            "every_passage_cited": 19,
+            "indexed_passages": 706,
+            "indexed_turns": 196,
+            "split_over_multiple_passages": 195
+          },
+          "user": {
+            "at_least_one_cited_passage": 189,
+            "cited_passages": 189,
+            "every_passage_cited": 189,
+            "indexed_passages": 196,
+            "indexed_turns": 196,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0012"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 128,
+            "cited_passages": 276,
+            "every_passage_cited": 64,
+            "indexed_passages": 426,
+            "indexed_turns": 155,
+            "split_over_multiple_passages": 147
+          },
+          "user": {
+            "at_least_one_cited_passage": 151,
+            "cited_passages": 151,
+            "every_passage_cited": 151,
+            "indexed_passages": 155,
+            "indexed_turns": 155,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0013"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 128,
+            "cited_passages": 277,
+            "every_passage_cited": 76,
+            "indexed_passages": 362,
+            "indexed_turns": 134,
+            "split_over_multiple_passages": 130
+          },
+          "user": {
+            "at_least_one_cited_passage": 132,
+            "cited_passages": 132,
+            "every_passage_cited": 132,
+            "indexed_passages": 134,
+            "indexed_turns": 134,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0014"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 117,
+            "cited_passages": 231,
+            "every_passage_cited": 50,
+            "indexed_passages": 361,
+            "indexed_turns": 136,
+            "split_over_multiple_passages": 134
+          },
+          "user": {
+            "at_least_one_cited_passage": 128,
+            "cited_passages": 128,
+            "every_passage_cited": 128,
+            "indexed_passages": 136,
+            "indexed_turns": 136,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0015"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 135,
+            "cited_passages": 289,
+            "every_passage_cited": 42,
+            "indexed_passages": 494,
+            "indexed_turns": 161,
+            "split_over_multiple_passages": 160
+          },
+          "user": {
+            "at_least_one_cited_passage": 157,
+            "cited_passages": 157,
+            "every_passage_cited": 157,
+            "indexed_passages": 161,
+            "indexed_turns": 161,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0016"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 118,
+            "cited_passages": 233,
+            "every_passage_cited": 32,
+            "indexed_passages": 433,
+            "indexed_turns": 143,
+            "split_over_multiple_passages": 136
+          },
+          "user": {
+            "at_least_one_cited_passage": 142,
+            "cited_passages": 142,
+            "every_passage_cited": 142,
+            "indexed_passages": 143,
+            "indexed_turns": 143,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0017"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 145,
+            "cited_passages": 334,
+            "every_passage_cited": 40,
+            "indexed_passages": 614,
+            "indexed_turns": 181,
+            "split_over_multiple_passages": 177
+          },
+          "user": {
+            "at_least_one_cited_passage": 178,
+            "cited_passages": 178,
+            "every_passage_cited": 178,
+            "indexed_passages": 181,
+            "indexed_turns": 181,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0018"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 148,
+            "cited_passages": 381,
+            "every_passage_cited": 38,
+            "indexed_passages": 588,
+            "indexed_turns": 164,
+            "split_over_multiple_passages": 162
+          },
+          "user": {
+            "at_least_one_cited_passage": 151,
+            "cited_passages": 151,
+            "every_passage_cited": 151,
+            "indexed_passages": 164,
+            "indexed_turns": 164,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0019"
+      },
+      {
+        "by_role": {
+          "assistant": {
+            "at_least_one_cited_passage": 159,
+            "cited_passages": 384,
+            "every_passage_cited": 45,
+            "indexed_passages": 651,
+            "indexed_turns": 186,
+            "split_over_multiple_passages": 184
+          },
+          "user": {
+            "at_least_one_cited_passage": 170,
+            "cited_passages": 170,
+            "every_passage_cited": 170,
+            "indexed_passages": 186,
+            "indexed_turns": 186,
+            "split_over_multiple_passages": 0
+          }
+        },
+        "history": "beam-0020"
+      }
+    ],
+    "by_role": {
+      "assistant": {
+        "at_least_one_cited_passage": 2355,
+        "cited_passages": 5395,
+        "every_passage_cited": 883,
+        "indexed_passages": 9409,
+        "indexed_turns": 2866,
+        "split_over_multiple_passages": 2759
+      },
+      "user": {
+        "at_least_one_cited_passage": 2686,
+        "cited_passages": 2749,
+        "every_passage_cited": 2657,
+        "indexed_passages": 2959,
+        "indexed_turns": 2866,
+        "split_over_multiple_passages": 71
+      }
+    },
+    "by_role_and_number_of_passages": {
+      "assistant": {
+        "one passage": {
+          "at_least_one_cited_passage": 39,
+          "cited_passages": 39,
+          "every_passage_cited": 39,
+          "indexed_passages": 107,
+          "indexed_turns": 107,
+          "split_over_multiple_passages": 0
+        },
+        "two or more passages": {
+          "at_least_one_cited_passage": 2316,
+          "cited_passages": 5356,
+          "every_passage_cited": 844,
+          "indexed_passages": 9302,
+          "indexed_turns": 2759,
+          "split_over_multiple_passages": 2759
+        }
+      },
+      "user": {
+        "one passage": {
+          "at_least_one_cited_passage": 2615,
+          "cited_passages": 2615,
+          "every_passage_cited": 2615,
+          "indexed_passages": 2795,
+          "indexed_turns": 2795,
+          "split_over_multiple_passages": 0
+        },
+        "two or more passages": {
+          "at_least_one_cited_passage": 71,
+          "cited_passages": 134,
+          "every_passage_cited": 42,
+          "indexed_passages": 164,
+          "indexed_turns": 71,
+          "split_over_multiple_passages": 71
+        }
+      }
+    },
+    "count_unit": "Original turn positions with at least one indexed passage.",
+    "history_level_role_differences": {
+      "at_least_one_cited_passage": {
+        "histories_tied": 1,
+        "histories_with_higher_user_coverage": 16,
+        "user_minus_assistant_group_range_percentage_points": [
+          -18.867924528301895,
+          36.29629629629629
+        ]
+      },
+      "cited_passages": {
+        "histories_tied": 0,
+        "histories_with_higher_user_coverage": 20,
+        "user_minus_assistant_group_range_percentage_points": [
+          8.984698097601317,
+          60.876163496560096
+        ]
+      },
+      "every_passage_cited": {
+        "histories_tied": 0,
+        "histories_with_higher_user_coverage": 20,
+        "user_minus_assistant_group_range_percentage_points": [
+          15.126050420168069,
+          86.73469387755102
+        ]
+      }
+    },
+    "scope": "Node-or-link citation coverage, reduced at registered source_turn coordinates within one history. Full coverage means all indexed pieces of the turn are cited somewhere in its graph.",
+    "snapshot_manifest_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c",
+    "totals": {
+      "at_least_one_cited_passage": 5041,
+      "every_passage_cited": 3540,
+      "indexed_turns": 5732
+    }
+  },
+  "paired_question_count": 200,
+  "previously_replayed_deadline_passage": {
+    "citing_links": 8,
+    "citing_nodes": 2,
+    "history": "beam-0007",
+    "position": 493,
+    "scope": "The replayed relation is a verified route to this original passage. Other nodes in its history also cite it."
+  },
+  "registered_agent_core_sha256": "965251237d3a571f0e2188855e8b697bdadb9909dcecf509f6ca7ff66528c191",
+  "roles_of_node_citations": {
+    "by_kind": [
+      {
+        "assistant_only": 11,
+        "both_roles": 43,
+        "includes_other_role": 0,
+        "kind": "event",
+        "no_citations": 0,
+        "tagged_nodes": 680,
+        "unmatched_citation_nodes": 0,
+        "user_only": 626
+      },
+      {
+        "assistant_only": 552,
+        "both_roles": 179,
+        "includes_other_role": 0,
+        "kind": "fact",
+        "no_citations": 0,
+        "tagged_nodes": 2469,
+        "unmatched_citation_nodes": 0,
+        "user_only": 1738
+      },
+      {
+        "assistant_only": 964,
+        "both_roles": 1177,
+        "includes_other_role": 0,
+        "kind": "object",
+        "no_citations": 0,
+        "tagged_nodes": 3597,
+        "unmatched_citation_nodes": 0,
+        "user_only": 1456
+      },
+      {
+        "assistant_only": 0,
+        "both_roles": 2,
+        "includes_other_role": 0,
+        "kind": "preference",
+        "no_citations": 0,
+        "tagged_nodes": 421,
+        "unmatched_citation_nodes": 0,
+        "user_only": 419
+      },
+      {
+        "assistant_only": 2814,
+        "both_roles": 35,
+        "includes_other_role": 0,
+        "kind": "proposed",
+        "no_citations": 0,
+        "tagged_nodes": 3160,
+        "unmatched_citation_nodes": 0,
+        "user_only": 311
+      },
+      {
+        "assistant_only": 0,
+        "both_roles": 0,
+        "includes_other_role": 0,
+        "kind": "request",
+        "no_citations": 0,
+        "tagged_nodes": 365,
+        "unmatched_citation_nodes": 0,
+        "user_only": 365
+      },
+      {
+        "assistant_only": 115,
+        "both_roles": 138,
+        "includes_other_role": 0,
+        "kind": "state",
+        "no_citations": 0,
+        "tagged_nodes": 824,
+        "unmatched_citation_nodes": 0,
+        "user_only": 571
+      },
+      {
+        "assistant_only": 112,
+        "both_roles": 33,
+        "includes_other_role": 0,
+        "kind": "target",
+        "no_citations": 0,
+        "tagged_nodes": 404,
+        "unmatched_citation_nodes": 0,
+        "user_only": 259
+      }
+    ],
+    "histories": 20,
+    "interpretation": "The roles identify original passages cited by each node. A tag may coexist with other tags. These counts describe provenance and do not rate the semantic accuracy of the node.",
+    "native_revision": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7",
+    "nodes": 11601,
+    "query_sha256": "e4e26d8a3072a1cfeefb54a81e920c28badaa47b810e569395b0174af042eac4",
+    "read_only": "on",
+    "source_packet_roles": {
+      "assistant": 9409,
+      "user": 2959
+    },
+    "unmatched_node_citations": 0
+  },
+  "scope": "Before model search. Counts of source passage positions in the registered frozen BEAM navigation snapshot.",
+  "snapshot_manifest_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c",
+  "source_open_rule": "Open requires a passage ID already exposed to that episode. Graph search can add stored node and link citations to the episode's common four candidates. Vector search and expansion rank all stored passages within the history.",
+  "totals_over_20_histories": {
+    "best_case_cap_after_four_common_seeds": 8224,
+    "cited_by_at_least_one_link": 6567,
+    "cited_by_at_least_one_node": 8134,
+    "cited_by_node_or_link": 8144,
+    "link_cited_without_any_node_citation": 10,
+    "link_only_relative_to_its_endpoints_distinct_passages": 192,
+    "link_passage_pairs_exclusive_to_their_endpoints": 268,
+    "no_node_or_link_citation": 4224,
+    "stored_passage_records": 12368
+  }
+}

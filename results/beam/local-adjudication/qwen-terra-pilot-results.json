@@ -1,0 +1,456 @@
+{
+  "additional_metered_model_api_usd": 0,
+  "analysis_date_europe_madrid": "2026-11-28",
+  "between_judge_exact_condition_vectors": 54,
+  "candidates": {
+    "gpt_6_1_terra_subscription": {
+      "balanced": {
+        "all_vectors_exact": 22,
+        "endpoints_as_half": 0,
+        "exact": 22,
+        "exact_by_grade": [
+          8,
+          6,
+          8
+        ],
+        "half_exact": 6,
+        "half_vectors_exact": 6,
+        "matrix_ref_rows_model_cols": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            2,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            8
+          ]
+        ],
+        "n": 24,
+        "natural_half_eligible": 8,
+        "reference_counts": [
+          8,
+          8,
+          8
+        ]
+      },
+      "gate": {
+        "balanced_support": true,
+        "endpoints": true,
+        "exact_at_every_grade": true,
+        "half_vector": true,
+        "non_tied_direction": true,
+        "non_tied_support": true,
+        "paired_direction": true,
+        "paired_support": true
+      },
+      "natural_determinate": {
+        "all_vectors_exact": 59,
+        "endpoints_as_half": 0,
+        "exact": 59,
+        "exact_by_grade": [
+          21,
+          10,
+          28
+        ],
+        "half_exact": 10,
+        "half_vectors_exact": 10,
+        "matrix_ref_rows_model_cols": [
+          [
+            21,
+            0,
+            1
+          ],
+          [
+            2,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            28
+          ]
+        ],
+        "n": 62,
+        "natural_half_eligible": 12,
+        "reference_counts": [
+          22,
+          12,
+          28
+        ]
+      },
+      "pairs": {
+        "exact_non_tied_sign": 9,
+        "exact_sign_including_ties": 29,
+        "n": 31,
+        "non_tied_reference": 10,
+        "sign_matrix_ref_rows_model_cols": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            20,
+            0
+          ],
+          [
+            0,
+            1,
+            7
+          ]
+        ],
+        "sign_order": [
+          -1,
+          0,
+          1
+        ]
+      },
+      "per_mode": {
+        "conjunction": {
+          "all_vectors_exact": 31,
+          "endpoints_as_half": 0,
+          "exact": 31,
+          "exact_by_grade": [
+            15,
+            7,
+            9
+          ],
+          "half_exact": 7,
+          "half_vectors_exact": 7,
+          "matrix_ref_rows_model_cols": [
+            [
+              15,
+              0,
+              0
+            ],
+            [
+              1,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              9
+            ]
+          ],
+          "n": 32,
+          "natural_half_eligible": 8,
+          "reference_counts": [
+            15,
+            8,
+            9
+          ]
+        },
+        "retained": {
+          "all_vectors_exact": 28,
+          "endpoints_as_half": 0,
+          "exact": 28,
+          "exact_by_grade": [
+            6,
+            3,
+            19
+          ],
+          "half_exact": 3,
+          "half_vectors_exact": 3,
+          "matrix_ref_rows_model_cols": [
+            [
+              6,
+              0,
+              1
+            ],
+            [
+              1,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              19
+            ]
+          ],
+          "n": 30,
+          "natural_half_eligible": 4,
+          "reference_counts": [
+            7,
+            4,
+            19
+          ]
+        }
+      },
+      "qualification": "PASS",
+      "verdicts_valid": 64
+    },
+    "qwen38_q6_local": {
+      "balanced": {
+        "all_vectors_exact": 19,
+        "endpoints_as_half": 1,
+        "exact": 20,
+        "exact_by_grade": [
+          8,
+          5,
+          7
+        ],
+        "half_exact": 5,
+        "half_vectors_exact": 4,
+        "matrix_ref_rows_model_cols": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            3,
+            5,
+            0
+          ],
+          [
+            0,
+            1,
+            7
+          ]
+        ],
+        "n": 24,
+        "natural_half_eligible": 8,
+        "reference_counts": [
+          8,
+          8,
+          8
+        ]
+      },
+      "fresh_fabricated_controls": {
+        "assigned": 9,
+        "exact_vectors": 7,
+        "missed_case_numbers": [
+          3,
+          4
+        ],
+        "run_report_sha256": "1626c97e9ac7f2ad753dbe5b362d41a0e934e7722cf3e75eb00fb502911a1890",
+        "valid": 9
+      },
+      "gate": {
+        "balanced_support": true,
+        "endpoints": true,
+        "exact_at_every_grade": false,
+        "half_vector": false,
+        "non_tied_direction": false,
+        "non_tied_support": true,
+        "paired_direction": true,
+        "paired_support": true
+      },
+      "median_seconds_per_verdict": 15.053813874488696,
+      "natural_determinate": {
+        "all_vectors_exact": 50,
+        "endpoints_as_half": 4,
+        "exact": 51,
+        "exact_by_grade": [
+          18,
+          8,
+          25
+        ],
+        "half_exact": 8,
+        "half_vectors_exact": 7,
+        "matrix_ref_rows_model_cols": [
+          [
+            18,
+            1,
+            3
+          ],
+          [
+            4,
+            8,
+            0
+          ],
+          [
+            0,
+            3,
+            25
+          ]
+        ],
+        "n": 62,
+        "natural_half_eligible": 12,
+        "reference_counts": [
+          22,
+          12,
+          28
+        ]
+      },
+      "pairs": {
+        "exact_non_tied_sign": 7,
+        "exact_sign_including_ties": 26,
+        "n": 31,
+        "non_tied_reference": 10,
+        "sign_matrix_ref_rows_model_cols": [
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            19,
+            1
+          ],
+          [
+            0,
+            1,
+            7
+          ]
+        ],
+        "sign_order": [
+          -1,
+          0,
+          1
+        ]
+      },
+      "per_mode": {
+        "conjunction": {
+          "all_vectors_exact": 26,
+          "endpoints_as_half": 3,
+          "exact": 27,
+          "exact_by_grade": [
+            13,
+            7,
+            7
+          ],
+          "half_exact": 7,
+          "half_vectors_exact": 6,
+          "matrix_ref_rows_model_cols": [
+            [
+              13,
+              1,
+              1
+            ],
+            [
+              1,
+              7,
+              0
+            ],
+            [
+              0,
+              2,
+              7
+            ]
+          ],
+          "n": 32,
+          "natural_half_eligible": 8,
+          "reference_counts": [
+            15,
+            8,
+            9
+          ]
+        },
+        "retained": {
+          "all_vectors_exact": 24,
+          "endpoints_as_half": 1,
+          "exact": 24,
+          "exact_by_grade": [
+            5,
+            1,
+            18
+          ],
+          "half_exact": 1,
+          "half_vectors_exact": 1,
+          "matrix_ref_rows_model_cols": [
+            [
+              5,
+              0,
+              2
+            ],
+            [
+              3,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              18
+            ]
+          ],
+          "n": 30,
+          "natural_half_eligible": 4,
+          "reference_counts": [
+            7,
+            4,
+            19
+          ]
+        }
+      },
+      "qualification": "FAIL",
+      "verdicts_valid": 64
+    }
+  },
+  "cohort_sha256": "1adb5286e012dd4424eea038638e4c195468e7f539aea0426be2a2378be5e0be",
+  "decision": "LOCAL_COHORT_UNQUALIFIED",
+  "grade_order": [
+    0,
+    0.5,
+    1
+  ],
+  "method": "Same arm-blind answers, original rubrics and verified conditions. Qwen had isolated requests. Terra scored the same assignments in a fresh subscription agent with no reference access.",
+  "provenance": {
+    "local_engine": "Ollama 0.40.18, Apple Metal",
+    "local_judge_source_sha256": "c310fa6c7b51d9beb8838a9448be6cbbd53e58e58e96d653df16244076fc75c9",
+    "local_model_sha256": "ba5d8d5d5c6f694b40c423e4affdc2e169b0c3b3e3a0dd93ecfda711f6640ca7",
+    "local_run_report_sha256": "99916a520ba3be80ad405f1845a67962e265f1146213af30ba9892e061122e61",
+    "natural_blind_plan_sha256": "9228cfecee870174c2a4aad40ada191aca43a05c43d8300efe9bf5518a79eb91",
+    "prospective_protocol_sha256": "39b1b6931c6731f8089690f9bb951a2e276fcf5d353c4b23d536c462d355e7a8",
+    "sealed_reference_sha256": "cf55647a7e0493b071e4fb3ea291bb182753077a3a1bc8a02d389520be07c817",
+    "source_equivalence_private_sha256": "76fd8085034fa20fdb3125da0b4feec1dcc5377e54c94f5d2680132e6634e035",
+    "subscription_agent_runtime": "gpt-6.1-terra, high",
+    "terra_blinded_verdicts_sha256": "ff0a3b3effeb6225429d3b9409cd13ee5348b14a14c2b2fffc6037ec323e30fb"
+  },
+  "references": {
+    "determinate": 62,
+    "initial_exact_no_uncertainty": 57,
+    "n": 64,
+    "two_arm_blind_subscription_research_assessments": true
+  },
+  "source_equivalence_audit": {
+    "abilities": 10,
+    "conditions": 54,
+    "histories": 14,
+    "modes": {
+      "conjunction": 17,
+      "retained": 15
+    },
+    "proposals": {
+      "accept": 11,
+      "repair": 6,
+      "retain": 15
+    },
+    "rubrics": 32
+  },
+  "qwen_evidence_review": {
+    "observed_vector_disagreements": 12,
+    "observed_grade_disagreements": 11,
+    "half_to_zero": 4,
+    "half_to_full": 0,
+    "same_half_grade_with_incorrect_condition_set": 1,
+    "examples": [
+      "An intention to seek guidance was credited as a plan to carry out the action.",
+      "Tool names proposed as recommendations were credited for recalled use or customization.",
+      "A concept practiced in a related exercise was credited as practiced under the specific rule."
+    ]
+  },
+  "execution_verification": {
+    "local_original_cohort_adjudication_started": false,
+    "local_code_independent_review": "GPT-6.2 Astra in the existing OpenAI subscription",
+    "reviewed_candidate_sha256": "cb64421f621386de6ebd3576da743ccdf73721d759602b7abf2eb04e6b5b0bbd",
+    "connector_tests_passed": 30,
+    "repository_suite_collected": 153,
+    "repository_suite_skipped": 3,
+    "repository_suite_failures": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "additional_metered_model_API_dollars": 0,
+  "collector_profile": "GPT-6.1 Terra, low, existing Codex subscription",
+  "evaluation": {
+    "actual_model": "GPT-6.1 Terra",
+    "manifest_sha256": "dc66d584ba1b5d099fb6b712e8d29a0ff416eb9fed48d0adc4b00b6d1e95c97e",
+    "original_criteria_graded": 1032,
+    "reasoning_effort": "high",
+    "score_summary_sha256": "fa570db8a33122d46c78707e1e3f247d592c11a755f82031119c0d0d1a426150",
+    "subscription": "existing Codex",
+    "synthetic_diagnostic_controls": {
+      "checks": 36,
+      "included_in_denominator": false,
+      "matches": 36,
+      "mismatches": 0
+    },
+    "verified_fresh_batches": 18
+  },
+  "evidence": {
+    "embedding_attempts": 3702,
+    "embedding_binding": "ordered attempts; no per-output call-ID or byte-offset binding",
+    "embedding_receipt_pairs": 3702,
+    "embedding_unacknowledged_receipts": 0,
+    "evidence_sha256": "7a5efa3487eb92938e51829324aa0bdcfa45e5f7d29258814ca88d6ff0647992",
+    "files_sha256": {
+      "audit.sqlite3": "c79dfa610e30e7edf3426c0f6d9dd780cf57e1c5e6bb1b95d9a44ee0b9e6cd3a",
+      "receipts.jsonl": "285b390021e6b2fb5688c8f6fcf54bcc257c501a4c3be4388cb5b6039ac93e41"
+    },
+    "python": "3.12",
+    "recorded_status": "complete_with_operational_failures",
+    "recursion_limit": 1000,
+    "scheduled": 400,
+    "status": "verified",
+    "statuses": {
+      "answered": 342,
+      "decision_error": 8,
+      "insufficient": 50
+    }
+  },
+  "offline_reconciliation": {
+    "collector_byte_sha256": "3d88fb48d03d5838940dcae7adac39abd2c7cad439774902dc87907327007e5f",
+    "corrected_verifier_exit": 0,
+    "correction_sha256": "8b2e63fc013b1a424720578c27e5811ede0d71adfd73cc7a2cec0d2c9456ad0d",
+    "independent_review_route": "GPT-6.2 Astra ultra, independent existing Codex subscription review",
+    "operational_endings": {
+      "discarded_recovered_cli_completion": 1,
+      "ordinary_timeouts": 2,
+      "routing_failures": 5
+    },
+    "original_verifier_exit": 1,
+    "scope": "Recognize original failed JSONL envelopes. Source journals, collection model, recorded endings and assigned zeros are fixed.",
+    "tested_cases": 161
+  },
+  "sealed_before_adjudication": true
+}

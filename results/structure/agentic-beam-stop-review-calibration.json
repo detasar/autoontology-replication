@@ -1,0 +1,45 @@
+{
+  "scope": "Source-only reviewer rehearsal on six invented packets. No actual navigation replies or source packets had been opened.",
+  "recorded_utc": "2026-12-03T00:41:41Z",
+  "decisions_compared_per_reviewer": {
+    "all_seen": 6,
+    "visible_sets": 15,
+    "earliest_sufficient_prefix": 6,
+    "earlier_prefixes_resolved": 6
+  },
+  "matched_the_fictional_key": {
+    "gpt-6.1-terra-high": {
+      "all_seen": 6,
+      "visible_sets": 15,
+      "earliest_sufficient_prefix": 6,
+      "earlier_prefixes_resolved": 6
+    },
+    "gpt-6.2-astra-ultra": {
+      "all_seen": 6,
+      "visible_sets": 15,
+      "earliest_sufficient_prefix": 6,
+      "earlier_prefixes_resolved": 6
+    }
+  },
+  "fixture_concepts": [
+    "co-visible proof",
+    "proof previously visible but lost from the current input",
+    "later conflicting evidence",
+    "cumulative evidence shown in separate inputs",
+    "alternative complete proof",
+    "no opened source pages"
+  ],
+  "fixture_caveat": "The wording in the disjoint-input fixture calls a person a mechanic. The source identifies the person as the closer of the work order but supplies no separate occupation label. The Terra reviewer explicitly used the question's premise.",
+  "live_stop_review_routes_fixed_before_unblinding": [
+    "GPT-6.1 Terra high through the existing Codex subscription",
+    "GPT-6.2 Astra ultra through the existing Codex subscription"
+  ],
+  "extra_metered_model_api_calls": 0,
+  "evidence_sha256": {
+    "blind_packets": "567b9728018f971285a30e371375014fc559345faad6f19746af8f46dbf889b5",
+    "sealed_fictional_key": "5a31db872fea7744437714015009dd7ac04ec95f4c10499b0cf7eefb364e76af",
+    "returns_terra": "ae118ee89f026ddddccc910955563fbe12f1db2e8037c87639ee6ea5733bfba9",
+    "returns_astra": "568b6c17f86c85520eb0ac0cf5b55b6cf9f8e91e451bc9d5da18a4bcfd427343",
+    "fixture_reconciliation": "3372f45e0f78dc96292d69313d4c277649fb7722611d3ed43e8010cbd8fbdf3f"
+  }
+}

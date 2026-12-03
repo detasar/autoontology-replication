@@ -1,0 +1,110 @@
+{
+  "scope": "Paraphrases of selected passages in two synthetic BEAM conversations and two scored BEAM cases. Packet numbers locate passages within the relevant conversation. Event dates come from the text of the passage. A model's recorded answer and its rubric score belong to the whole question.",
+  "source_sha256": {
+    "blinded_edge_cases": "2aad9ee012df3237747c3e2c0634b12eb64b44483227789e2e5486b8c0649144",
+    "gain_evidence": "ca466237616880fb1bb9bc6c38c2d5a8053fa51962400b5bb4c92fdad04869b7",
+    "loss_evidence": "9e4054ddc44b9410cf6c6695ac8ada13e3aba684b03f970610b327a076970c6b"
+  },
+  "edges": [
+    {
+      "id": "1c7c2859669c63",
+      "history": "beam-0017",
+      "role": "precedes",
+      "question": "Did Pilates start before summer camp?",
+      "passages": [
+        {
+          "index": 216,
+          "role": "user",
+          "summary": "The user said their Pilates classes started on April 22, 2024."
+        },
+        {
+          "index": 278,
+          "role": "user",
+          "summary": "The user said the children’s summer camp started on June 15, 2024."
+        }
+      ],
+      "judgment": "Both reviewers agreed that the dates support the order."
+    },
+    {
+      "id": "260892aad2f075",
+      "history": "beam-0010",
+      "role": "supersedes",
+      "question": "Did hourly breaks replace the earlier writing schedule?",
+      "passages": [
+        {
+          "index": 48,
+          "role": "assistant",
+          "summary": "The assistant suggested writing for 45 minutes, taking 15 minutes off, then writing for 45 more."
+        },
+        {
+          "index": 251,
+          "role": "assistant",
+          "summary": "The assistant later recommended short breaks every hour."
+        },
+        {
+          "index": 255,
+          "role": "assistant",
+          "summary": "The assistant repeated the hourly-break suggestion."
+        },
+        {
+          "index": 272,
+          "role": "assistant",
+          "summary": "The assistant suggested short hourly breaks and longer weekend breaks."
+        }
+      ],
+      "judgment": "Both reviewers found the replacement claim unsupported. The passages give advice at different times without withdrawing the earlier schedule."
+    }
+  ],
+  "answer_cases": [
+    {
+      "id": "gain-03",
+      "question": "How many days separated lunch and the original webinar booking?",
+      "passages": [
+        {
+          "index": 184,
+          "role": "assistant",
+          "available": "both",
+          "summary": "The assistant gave March 20 as the original webinar date. The new date was unknown."
+        },
+        {
+          "index": 39,
+          "role": "user",
+          "available": "graph",
+          "summary": "The user recalled discussing AI in hiring with a friend over lunch on March 1."
+        }
+      ],
+      "answers": {
+        "vector": "The model gave no interval because the lunch date was missing.",
+        "graph": "The model calculated 19 days from March 1 to March 20."
+      }
+    },
+    {
+      "id": "loss-03",
+      "question": "Which probability had the user mentioned for a single card draw?",
+      "passages": [
+        {
+          "index": 134,
+          "role": "assistant",
+          "available": "both",
+          "summary": "In a two-ace tutorial, the assistant used 4/52 for an ace on the first draw."
+        },
+        {
+          "index": 243,
+          "role": "user",
+          "available": "vector",
+          "summary": "The user’s own calculation used 4/52 for an ace on the first draw."
+        },
+        {
+          "index": 90,
+          "role": "assistant",
+          "available": "graph",
+          "summary": "The assistant calculated 7/13 for a different event, drawing a red card or a king."
+        }
+      ],
+      "answers": {
+        "vector": "The model answered 4/52 for an ace on the first draw.",
+        "graph": "The model answered 7/13 for a red card or a king."
+      }
+    }
+  ]
+}

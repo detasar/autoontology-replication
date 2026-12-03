@@ -1,0 +1,25 @@
+{
+  "grouped_source": "gemma-grouped-calibration.json",
+  "singleton_source": "gemma-singleton-sensitivity.json",
+  "matching_grades": 20,
+  "items": 24,
+  "zero_full_reversals": 2,
+  "transition_counts": {
+    "F->F": 9,
+    "F->N": 1,
+    "N->F": 1,
+    "N->N": 8,
+    "N->P": 1,
+    "P->N": 1,
+    "P->P": 3
+  },
+  "scale": {
+    "N": 0,
+    "P": 0.5,
+    "F": 1
+  },
+  "prespecified_minimum_matches": 22,
+  "prespecified_zero_full_reversals": 0,
+  "admitted": false,
+  "interpretation": "Changing how many rubric items were shown can also alter the conditions proposed by the model."
+}

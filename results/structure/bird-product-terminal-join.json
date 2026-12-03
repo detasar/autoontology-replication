@@ -1,0 +1,47 @@
+{
+  "columns": [
+    "transactions_1k.ProductID",
+    "products.ProductID"
+  ],
+  "compiled_only": [],
+  "raw_only": [],
+  "scope": "Explicit ProductID equality in terminal SQL for the debit-card BIRD database.",
+  "scope_matched_by": "SQLGlot 30.17.0, SQLite AST and physical alias resolution",
+  "status": {
+    "gold": {
+      "assigned": 14,
+      "correct_with_join": null,
+      "explicit_join_count": 0,
+      "explicit_join_ids": [],
+      "ledger_sha256": "5f3aa85f2d5881f3b77de823784a7acaf0b69388c308f2e494298240b8ece7bd",
+      "predictions": 14
+    },
+    "ontology": {
+      "assigned": 14,
+      "correct_with_join": 0,
+      "explicit_join_count": 0,
+      "explicit_join_ids": [],
+      "ledger_sha256": "2abc26294a56ab4c3ab38baad52382106696fcb185f136b53aff327ac250b3cc",
+      "predictions": 14
+    },
+    "raw": {
+      "assigned": 14,
+      "correct_with_join": 0,
+      "explicit_join_count": 0,
+      "explicit_join_ids": [],
+      "ledger_sha256": "65bad6acfdc940c157cc581f0950ca70e1edbb2d5d98d5ac27354807d84ad5aa",
+      "predictions": 14
+    },
+    "schema": {
+      "assigned": 14,
+      "correct_with_join": 0,
+      "explicit_join_count": 1,
+      "explicit_join_ids": [
+        "BIRD:162:en"
+      ],
+      "ledger_sha256": "409e426ff96cf0e375d2dbf280ca0d692e9aceb9572e76390d627614e7eabd7c",
+      "predictions": 14
+    }
+  },
+  "substitution": "Terminal trace confirms executed column operation. It cannot identify the compiler entry that prompted it."
+}

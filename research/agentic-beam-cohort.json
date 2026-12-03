@@ -1,0 +1,1066 @@
+{
+  "audit_rule": "Two selected questions per history by lowest SHA-256 of UTF-8 20261130:agentic-beam:stop-audit:<public question ID>, one among four path-focused abilities and one among all other abilities.",
+  "historical_manifest_sha256": {
+    "a-ontology": "38df1c4aced48e0853a5ec8f1a08c4ad87db38c41a2ae2549680e6aa127e1513",
+    "a-raw": "c3e78767bfc973932977c373b1e8d90ae0f492a04d55ed2e7f7fca1a8e7c96a0",
+    "build": "92cc4c6d3e4201a8a6deaf6be7d9e8f98ffd2c01037b3e5073db18549c7deb1f"
+  },
+  "question_rule": "Select the lowest SHA-256 of UTF-8 20261130:agentic-beam:<public question ID> in each history and ability.",
+  "questions": [
+    {
+      "ability": "abstention",
+      "history": "beam-0001",
+      "id": "beam-0001:q01"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0001",
+      "id": "beam-0001:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0001",
+      "id": "beam-0001:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0001",
+      "id": "beam-0001:q06"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0001",
+      "id": "beam-0001:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0001",
+      "id": "beam-0001:q10"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0001",
+      "id": "beam-0001:q13"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0001",
+      "id": "beam-0001:q14"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0001",
+      "id": "beam-0001:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0001",
+      "id": "beam-0001:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0002",
+      "id": "beam-0002:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0002",
+      "id": "beam-0002:q02"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0002",
+      "id": "beam-0002:q05"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0002",
+      "id": "beam-0002:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0002",
+      "id": "beam-0002:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0002",
+      "id": "beam-0002:q10"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0002",
+      "id": "beam-0002:q13"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0002",
+      "id": "beam-0002:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0002",
+      "id": "beam-0002:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0002",
+      "id": "beam-0002:q19"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0003",
+      "id": "beam-0003:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0003",
+      "id": "beam-0003:q02"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0003",
+      "id": "beam-0003:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0003",
+      "id": "beam-0003:q06"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0003",
+      "id": "beam-0003:q08"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0003",
+      "id": "beam-0003:q10"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0003",
+      "id": "beam-0003:q13"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0003",
+      "id": "beam-0003:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0003",
+      "id": "beam-0003:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0003",
+      "id": "beam-0003:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0004",
+      "id": "beam-0004:q01"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0004",
+      "id": "beam-0004:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0004",
+      "id": "beam-0004:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0004",
+      "id": "beam-0004:q06"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0004",
+      "id": "beam-0004:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0004",
+      "id": "beam-0004:q10"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0004",
+      "id": "beam-0004:q13"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0004",
+      "id": "beam-0004:q14"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0004",
+      "id": "beam-0004:q17"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0004",
+      "id": "beam-0004:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0005",
+      "id": "beam-0005:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0005",
+      "id": "beam-0005:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0005",
+      "id": "beam-0005:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0005",
+      "id": "beam-0005:q06"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0005",
+      "id": "beam-0005:q08"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0005",
+      "id": "beam-0005:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0005",
+      "id": "beam-0005:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0005",
+      "id": "beam-0005:q14"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0005",
+      "id": "beam-0005:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0005",
+      "id": "beam-0005:q19"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0006",
+      "id": "beam-0006:q01"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0006",
+      "id": "beam-0006:q02"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0006",
+      "id": "beam-0006:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0006",
+      "id": "beam-0006:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0006",
+      "id": "beam-0006:q08"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0006",
+      "id": "beam-0006:q10"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0006",
+      "id": "beam-0006:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0006",
+      "id": "beam-0006:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0006",
+      "id": "beam-0006:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0006",
+      "id": "beam-0006:q19"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0007",
+      "id": "beam-0007:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0007",
+      "id": "beam-0007:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0007",
+      "id": "beam-0007:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0007",
+      "id": "beam-0007:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0007",
+      "id": "beam-0007:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0007",
+      "id": "beam-0007:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0007",
+      "id": "beam-0007:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0007",
+      "id": "beam-0007:q14"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0007",
+      "id": "beam-0007:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0007",
+      "id": "beam-0007:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0008",
+      "id": "beam-0008:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0008",
+      "id": "beam-0008:q02"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0008",
+      "id": "beam-0008:q05"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0008",
+      "id": "beam-0008:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0008",
+      "id": "beam-0008:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0008",
+      "id": "beam-0008:q10"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0008",
+      "id": "beam-0008:q13"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0008",
+      "id": "beam-0008:q14"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0008",
+      "id": "beam-0008:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0008",
+      "id": "beam-0008:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0009",
+      "id": "beam-0009:q01"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0009",
+      "id": "beam-0009:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0009",
+      "id": "beam-0009:q05"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0009",
+      "id": "beam-0009:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0009",
+      "id": "beam-0009:q08"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0009",
+      "id": "beam-0009:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0009",
+      "id": "beam-0009:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0009",
+      "id": "beam-0009:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0009",
+      "id": "beam-0009:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0009",
+      "id": "beam-0009:q19"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0010",
+      "id": "beam-0010:q01"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0010",
+      "id": "beam-0010:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0010",
+      "id": "beam-0010:q05"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0010",
+      "id": "beam-0010:q06"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0010",
+      "id": "beam-0010:q08"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0010",
+      "id": "beam-0010:q10"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0010",
+      "id": "beam-0010:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0010",
+      "id": "beam-0010:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0010",
+      "id": "beam-0010:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0010",
+      "id": "beam-0010:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0011",
+      "id": "beam-0011:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0011",
+      "id": "beam-0011:q02"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0011",
+      "id": "beam-0011:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0011",
+      "id": "beam-0011:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0011",
+      "id": "beam-0011:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0011",
+      "id": "beam-0011:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0011",
+      "id": "beam-0011:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0011",
+      "id": "beam-0011:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0011",
+      "id": "beam-0011:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0011",
+      "id": "beam-0011:q19"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0012",
+      "id": "beam-0012:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0012",
+      "id": "beam-0012:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0012",
+      "id": "beam-0012:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0012",
+      "id": "beam-0012:q06"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0012",
+      "id": "beam-0012:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0012",
+      "id": "beam-0012:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0012",
+      "id": "beam-0012:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0012",
+      "id": "beam-0012:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0012",
+      "id": "beam-0012:q17"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0012",
+      "id": "beam-0012:q19"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0013",
+      "id": "beam-0013:q01"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0013",
+      "id": "beam-0013:q02"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0013",
+      "id": "beam-0013:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0013",
+      "id": "beam-0013:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0013",
+      "id": "beam-0013:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0013",
+      "id": "beam-0013:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0013",
+      "id": "beam-0013:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0013",
+      "id": "beam-0013:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0013",
+      "id": "beam-0013:q17"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0013",
+      "id": "beam-0013:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0014",
+      "id": "beam-0014:q01"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0014",
+      "id": "beam-0014:q02"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0014",
+      "id": "beam-0014:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0014",
+      "id": "beam-0014:q06"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0014",
+      "id": "beam-0014:q08"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0014",
+      "id": "beam-0014:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0014",
+      "id": "beam-0014:q13"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0014",
+      "id": "beam-0014:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0014",
+      "id": "beam-0014:q17"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0014",
+      "id": "beam-0014:q19"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0015",
+      "id": "beam-0015:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0015",
+      "id": "beam-0015:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0015",
+      "id": "beam-0015:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0015",
+      "id": "beam-0015:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0015",
+      "id": "beam-0015:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0015",
+      "id": "beam-0015:q10"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0015",
+      "id": "beam-0015:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0015",
+      "id": "beam-0015:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0015",
+      "id": "beam-0015:q17"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0015",
+      "id": "beam-0015:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0016",
+      "id": "beam-0016:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0016",
+      "id": "beam-0016:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0016",
+      "id": "beam-0016:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0016",
+      "id": "beam-0016:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0016",
+      "id": "beam-0016:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0016",
+      "id": "beam-0016:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0016",
+      "id": "beam-0016:q13"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0016",
+      "id": "beam-0016:q14"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0016",
+      "id": "beam-0016:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0016",
+      "id": "beam-0016:q19"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0017",
+      "id": "beam-0017:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0017",
+      "id": "beam-0017:q02"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0017",
+      "id": "beam-0017:q05"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0017",
+      "id": "beam-0017:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0017",
+      "id": "beam-0017:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0017",
+      "id": "beam-0017:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0017",
+      "id": "beam-0017:q13"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0017",
+      "id": "beam-0017:q15"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0017",
+      "id": "beam-0017:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0017",
+      "id": "beam-0017:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0018",
+      "id": "beam-0018:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0018",
+      "id": "beam-0018:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0018",
+      "id": "beam-0018:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0018",
+      "id": "beam-0018:q06"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0018",
+      "id": "beam-0018:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0018",
+      "id": "beam-0018:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0018",
+      "id": "beam-0018:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0018",
+      "id": "beam-0018:q14"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0018",
+      "id": "beam-0018:q16"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0018",
+      "id": "beam-0018:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0019",
+      "id": "beam-0019:q00"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0019",
+      "id": "beam-0019:q02"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0019",
+      "id": "beam-0019:q05"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0019",
+      "id": "beam-0019:q06"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0019",
+      "id": "beam-0019:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0019",
+      "id": "beam-0019:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0019",
+      "id": "beam-0019:q12"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0019",
+      "id": "beam-0019:q14"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0019",
+      "id": "beam-0019:q17"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0019",
+      "id": "beam-0019:q18"
+    },
+    {
+      "ability": "abstention",
+      "history": "beam-0020",
+      "id": "beam-0020:q01"
+    },
+    {
+      "ability": "contradiction_resolution",
+      "history": "beam-0020",
+      "id": "beam-0020:q03"
+    },
+    {
+      "ability": "event_ordering",
+      "history": "beam-0020",
+      "id": "beam-0020:q04"
+    },
+    {
+      "ability": "information_extraction",
+      "history": "beam-0020",
+      "id": "beam-0020:q07"
+    },
+    {
+      "ability": "instruction_following",
+      "history": "beam-0020",
+      "id": "beam-0020:q09"
+    },
+    {
+      "ability": "knowledge_update",
+      "history": "beam-0020",
+      "id": "beam-0020:q11"
+    },
+    {
+      "ability": "multi_session_reasoning",
+      "history": "beam-0020",
+      "id": "beam-0020:q13"
+    },
+    {
+      "ability": "preference_following",
+      "history": "beam-0020",
+      "id": "beam-0020:q14"
+    },
+    {
+      "ability": "summarization",
+      "history": "beam-0020",
+      "id": "beam-0020:q17"
+    },
+    {
+      "ability": "temporal_reasoning",
+      "history": "beam-0020",
+      "id": "beam-0020:q18"
+    }
+  ],
+  "registered_utc": "2026-11-30T01:59:20.463892+00:00",
+  "source_cohort_sha256": "1adb5286e012dd4424eea038638e4c195468e7f539aea0426be2a2378be5e0be",
+  "source_projection_sha256": {
+    "gold": "f8aa8eac5eb181b76eb7e7d3b5eb28be49f44e3e3d28de02b0f904688aed512b",
+    "queries": "d8e9266aa0f0f2ba4b9d2b0ee91f4e49a6d05b5625959faba971c46767e666ec",
+    "transcripts": "7edf42b25d14fdfa5462dcf31ee0870159dba8ea6e40972fcaf26f7609ccc84a"
+  },
+  "stop_audit_ids": [
+    "beam-0001:q06",
+    "beam-0001:q10",
+    "beam-0002:q00",
+    "beam-0002:q02",
+    "beam-0003:q06",
+    "beam-0003:q18",
+    "beam-0004:q01",
+    "beam-0004:q13",
+    "beam-0005:q11",
+    "beam-0005:q14",
+    "beam-0006:q07",
+    "beam-0006:q19",
+    "beam-0007:q04",
+    "beam-0007:q12",
+    "beam-0008:q09",
+    "beam-0008:q18",
+    "beam-0009:q12",
+    "beam-0009:q15",
+    "beam-0010:q12",
+    "beam-0010:q15",
+    "beam-0011:q04",
+    "beam-0011:q19",
+    "beam-0012:q00",
+    "beam-0012:q12",
+    "beam-0013:q02",
+    "beam-0013:q15",
+    "beam-0014:q06",
+    "beam-0014:q19",
+    "beam-0015:q12",
+    "beam-0015:q17",
+    "beam-0016:q03",
+    "beam-0016:q14",
+    "beam-0017:q13",
+    "beam-0017:q16",
+    "beam-0018:q06",
+    "beam-0018:q18",
+    "beam-0019:q02",
+    "beam-0019:q14",
+    "beam-0020:q01",
+    "beam-0020:q11"
+  ],
+  "stop_audit_path_focused_abilities": [
+    "contradiction_resolution",
+    "knowledge_update",
+    "multi_session_reasoning",
+    "temporal_reasoning"
+  ]
+}

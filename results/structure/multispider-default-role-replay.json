@@ -1,0 +1,245 @@
+{
+  "accepted_catalog_receipts_sha256": {
+    "compiled": "8db074ed9fedd2badb289477231d520fc8fe29499648a4af87e556c25b8eaeae",
+    "raw": "50562e7245c383ba159f0a9c5e3304de3658b4041e1b9620baf4198095904885"
+  },
+  "default_paths_for_all_fourteen_counterpart_endpoints": 11,
+  "default_policy": "One eligible route per source table and target attribute. Other semantic references remain visible on their source columns.",
+  "different_result_set_replays": 6,
+  "frozen_compiled_catalog_record_sha256": "5600365e85e7c22345875d96c051fa99e57ba86875a87a287c5978505ca03a22",
+  "native_friend_table_replay": {
+    "compiled": {
+      "friend_column_references": {
+        "friend_id": "main.Highschooler.ID",
+        "student_id": "main.Highschooler.ID"
+      },
+      "routes": [
+        {
+          "join_lines": [
+            "JOIN main.Friend ↔ main.Highschooler: main.Friend.student_id = main.Highschooler.ID"
+          ],
+          "table_order": [
+            "Friend",
+            "Highschooler"
+          ]
+        },
+        {
+          "join_lines": [
+            "JOIN main.Highschooler ↔ main.Friend: main.Highschooler.ID = main.Friend.student_id"
+          ],
+          "table_order": [
+            "Highschooler",
+            "Friend"
+          ]
+        }
+      ],
+      "successful_read_only_queries": 14
+    },
+    "gold_returns_one_friend_other_than_the_named_student": true,
+    "raw": {
+      "friend_column_references": {},
+      "routes": [
+        {
+          "join_lines": [],
+          "table_order": [
+            "Friend",
+            "Highschooler"
+          ]
+        },
+        {
+          "join_lines": [],
+          "table_order": [
+            "Highschooler",
+            "Friend"
+          ]
+        }
+      ],
+      "successful_read_only_queries": 10
+    },
+    "replacement_returns_the_named_student": true,
+    "scope": "Pinned native tools with the same two known tables, then a separate read-only intervention on the public reference query.",
+    "spanish_dev_index": 890
+  },
+  "native_source_revision": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7",
+  "reference_usage_record_sha256": "5e1d7cb225be82b46bdd803697f5ff11f1ef1e789daf2e90552ab38ecdd92a1c",
+  "roles": [
+    {
+      "database": "network_1",
+      "from_declared_and_nondefault": [
+        "Friend",
+        "friend_id",
+        "Highschooler",
+        "ID"
+      ],
+      "one_condition_replays": [
+        {
+          "changed_distinct_result_rows": 1,
+          "changed_numeric_scalar": null,
+          "changed_sql_sha256": "744a4bde0425cf9000dece6082459dd2073767ec0686979ed800d83c6534f9c7",
+          "original_distinct_result_rows": 1,
+          "original_numeric_scalar": null,
+          "original_sql_sha256": "026194b416f9199c0352ad89e7ede2f05457caf2d2a3a2255a498b5d69b37041",
+          "published_dev_index": 890,
+          "replacement_occurrence": 1,
+          "result_rows_in_common": 0,
+          "same_unordered_result_set": false
+        },
+        {
+          "changed_distinct_result_rows": 1,
+          "changed_numeric_scalar": null,
+          "changed_sql_sha256": "744a4bde0425cf9000dece6082459dd2073767ec0686979ed800d83c6534f9c7",
+          "original_distinct_result_rows": 1,
+          "original_numeric_scalar": null,
+          "original_sql_sha256": "026194b416f9199c0352ad89e7ede2f05457caf2d2a3a2255a498b5d69b37041",
+          "published_dev_index": 891,
+          "replacement_occurrence": 1,
+          "result_rows_in_common": 0,
+          "same_unordered_result_set": false
+        }
+      ],
+      "references_with_explicit_nondefault_equality": 2,
+      "to_declared_default": [
+        "Friend",
+        "student_id",
+        "Highschooler",
+        "ID"
+      ]
+    },
+    {
+      "database": "network_1",
+      "from_declared_and_nondefault": [
+        "Likes",
+        "student_id",
+        "Highschooler",
+        "ID"
+      ],
+      "one_condition_replays": [
+        {
+          "changed_distinct_result_rows": 8,
+          "changed_numeric_scalar": null,
+          "changed_sql_sha256": "bac59281a729c5581e78fe1ac7fdba9102e867dd88e9456ad8a81e15634b4a62",
+          "original_distinct_result_rows": 9,
+          "original_numeric_scalar": null,
+          "original_sql_sha256": "0c2ed7c6e613ba1be255233984e466d03fa84f1c1dbdfa146af8a5fb8d818f78",
+          "published_dev_index": 904,
+          "replacement_occurrence": 1,
+          "result_rows_in_common": 5,
+          "same_unordered_result_set": false
+        },
+        {
+          "changed_distinct_result_rows": 8,
+          "changed_numeric_scalar": null,
+          "changed_sql_sha256": "bac59281a729c5581e78fe1ac7fdba9102e867dd88e9456ad8a81e15634b4a62",
+          "original_distinct_result_rows": 9,
+          "original_numeric_scalar": null,
+          "original_sql_sha256": "0c2ed7c6e613ba1be255233984e466d03fa84f1c1dbdfa146af8a5fb8d818f78",
+          "published_dev_index": 905,
+          "replacement_occurrence": 1,
+          "result_rows_in_common": 5,
+          "same_unordered_result_set": false
+        },
+        {
+          "changed_distinct_result_rows": 1,
+          "changed_numeric_scalar": null,
+          "changed_sql_sha256": "74a0a0f574fa052fac82d40ebf179485e82d5a2320be2913f298f1ed2e1439ff",
+          "original_distinct_result_rows": 1,
+          "original_numeric_scalar": null,
+          "original_sql_sha256": "4c50e9a3a5866ad1701ec1712fa70df9f77fd7324385bd7c7d96afbefce5b270",
+          "published_dev_index": 906,
+          "replacement_occurrence": 1,
+          "result_rows_in_common": 0,
+          "same_unordered_result_set": false
+        },
+        {
+          "changed_distinct_result_rows": 1,
+          "changed_numeric_scalar": null,
+          "changed_sql_sha256": "74a0a0f574fa052fac82d40ebf179485e82d5a2320be2913f298f1ed2e1439ff",
+          "original_distinct_result_rows": 1,
+          "original_numeric_scalar": null,
+          "original_sql_sha256": "4c50e9a3a5866ad1701ec1712fa70df9f77fd7324385bd7c7d96afbefce5b270",
+          "published_dev_index": 907,
+          "replacement_occurrence": 1,
+          "result_rows_in_common": 0,
+          "same_unordered_result_set": false
+        },
+        {
+          "changed_distinct_result_rows": 0,
+          "changed_numeric_scalar": null,
+          "changed_sql_sha256": "078acdf9ae512be382e4e8fa6aff2fcece1c1369fc861f9ce9b7bde1962c28b7",
+          "original_distinct_result_rows": 0,
+          "original_numeric_scalar": null,
+          "original_sql_sha256": "6d6c9da94decebbe58dce80350e561c2a88151aab9c476d7225026db8cc5e902",
+          "published_dev_index": 908,
+          "replacement_occurrence": 1,
+          "result_rows_in_common": 0,
+          "same_unordered_result_set": true
+        },
+        {
+          "changed_distinct_result_rows": 0,
+          "changed_numeric_scalar": null,
+          "changed_sql_sha256": "078acdf9ae512be382e4e8fa6aff2fcece1c1369fc861f9ce9b7bde1962c28b7",
+          "original_distinct_result_rows": 0,
+          "original_numeric_scalar": null,
+          "original_sql_sha256": "6d6c9da94decebbe58dce80350e561c2a88151aab9c476d7225026db8cc5e902",
+          "published_dev_index": 909,
+          "replacement_occurrence": 1,
+          "result_rows_in_common": 0,
+          "same_unordered_result_set": true
+        },
+        {
+          "changed_distinct_result_rows": 1,
+          "changed_numeric_scalar": 1,
+          "changed_sql_sha256": "7b4622078b7ef2f2d9c9a636b22281ccb1b46eb875fddbbb05b53088d9734035",
+          "original_distinct_result_rows": 1,
+          "original_numeric_scalar": 1,
+          "original_sql_sha256": "90c29b657633593e65a7a638ede677e43cc0ad65e6d07f1f401a262976f02acb",
+          "published_dev_index": 912,
+          "replacement_occurrence": 1,
+          "result_rows_in_common": 1,
+          "same_unordered_result_set": true
+        },
+        {
+          "changed_distinct_result_rows": 1,
+          "changed_numeric_scalar": 1,
+          "changed_sql_sha256": "7b4622078b7ef2f2d9c9a636b22281ccb1b46eb875fddbbb05b53088d9734035",
+          "original_distinct_result_rows": 1,
+          "original_numeric_scalar": 1,
+          "original_sql_sha256": "90c29b657633593e65a7a638ede677e43cc0ad65e6d07f1f401a262976f02acb",
+          "published_dev_index": 913,
+          "replacement_occurrence": 1,
+          "result_rows_in_common": 1,
+          "same_unordered_result_set": true
+        }
+      ],
+      "references_with_explicit_nondefault_equality": 8,
+      "to_declared_default": [
+        "Likes",
+        "liked_id",
+        "Highschooler",
+        "ID"
+      ]
+    },
+    {
+      "database": "wta_1",
+      "from_declared_and_nondefault": [
+        "matches",
+        "loser_id",
+        "players",
+        "player_id"
+      ],
+      "one_condition_replays": [],
+      "references_with_explicit_nondefault_equality": 0,
+      "to_declared_default": [
+        "matches",
+        "winner_id",
+        "players",
+        "player_id"
+      ]
+    }
+  ],
+  "scope": "Every Spanish reference with a directly bound equality for one of the three named nondefault roles. Each replay changes only the source column of one equality to the catalog default for the same source table and target attribute. Registered immutable SQLite executor and unordered result-set comparison. No generated SQL or model inference.",
+  "semantic_mappings_for_all_fourteen_counterpart_endpoints": 14,
+  "sqlglot_version": "30.17.0",
+  "sqlite_version": "3.53.1",
+  "total_replays": 10
+}

@@ -1,0 +1,120 @@
+{
+  "assigned_pairs": 400,
+  "bindings": {
+    "arms": {
+      "ontology": {
+        "answer_receipts_sha256": "7085d5efa791d0f697b5a8471a19ce607ab6a43913d2044afaded15624730c5a",
+        "embedding_successes": 789,
+        "predictions_bytes": 496947,
+        "predictions_sha256": "3ea350b661ed5799c155a4122b80b7938085dea719821cadd9a7a7b750ff33a9",
+        "reported_input_tokens": 1259648,
+        "reported_output_tokens": 78493,
+        "reported_successful_model_calls": 389,
+        "run_manifest_sha256": "38df1c4aced48e0853a5ec8f1a08c4ad87db38c41a2ae2549680e6aa127e1513"
+      },
+      "raw": {
+        "answer_receipts_sha256": "41855d62032fc295469a72cffe25db311f9f6a979e0f693b24ee0ebb5d641a51",
+        "embedding_successes": 400,
+        "predictions_bytes": 495003,
+        "predictions_sha256": "b95f60d4bb5b7fc602a35df0c1f4f6594934d17b6546deaa6d6b8fb56dd3102f",
+        "reported_input_tokens": 1200764,
+        "reported_output_tokens": 77183,
+        "reported_successful_model_calls": 389,
+        "run_manifest_sha256": "c3e78767bfc973932977c373b1e8d90ae0f492a04d55ed2e7f7fca1a8e7c96a0"
+      }
+    },
+    "cohort_sha256": "1adb5286e012dd4424eea038638e4c195468e7f539aea0426be2a2378be5e0be",
+    "published_receipt_summary_sha256": "b8f2532f4f8db4dcc2ece9eba3711bec9ad2f26cc0d6cd039bd9a894573df66d",
+    "question_grades_sha256": "3e184720291f7a89eb5d2f23605f21a1e24360b8aeb5e5dacff3275102c67849"
+  },
+  "complete_pairs": 388,
+  "histories": 20,
+  "pair_timing_seconds": {
+    "all": {
+      "equal_duration": 0,
+      "graph_faster": 163,
+      "graph_slower": 225,
+      "ontology_seconds": {
+        "mean": 5.224574,
+        "median": 3.850862,
+        "p95_nearest_rank": 12.702956
+      },
+      "pairs": 388,
+      "raw_seconds": {
+        "mean": 5.029406,
+        "median": 3.576999,
+        "p95_nearest_rank": 12.973908
+      },
+      "within_question_ontology_minus_raw_seconds": {
+        "mean": 0.195167,
+        "median": 0.172119,
+        "p95_nearest_rank": 2.669404
+      }
+    },
+    "equal_score": {
+      "equal_duration": 0,
+      "graph_faster": 96,
+      "graph_slower": 134,
+      "ontology_seconds": {
+        "mean": 4.516749,
+        "median": 3.182675,
+        "p95_nearest_rank": 10.944566
+      },
+      "pairs": 230,
+      "raw_seconds": {
+        "mean": 4.383795,
+        "median": 2.986337,
+        "p95_nearest_rank": 10.423361
+      },
+      "within_question_ontology_minus_raw_seconds": {
+        "mean": 0.132954,
+        "median": 0.101443,
+        "p95_nearest_rank": 2.570726
+      }
+    },
+    "graph_score_higher": {
+      "equal_duration": 0,
+      "graph_faster": 37,
+      "graph_slower": 63,
+      "ontology_seconds": {
+        "mean": 5.830663,
+        "median": 4.399192,
+        "p95_nearest_rank": 14.307767
+      },
+      "pairs": 100,
+      "raw_seconds": {
+        "mean": 5.364946,
+        "median": 3.83964,
+        "p95_nearest_rank": 13.704794
+      },
+      "within_question_ontology_minus_raw_seconds": {
+        "mean": 0.465717,
+        "median": 0.531569,
+        "p95_nearest_rank": 2.777931
+      }
+    },
+    "graph_score_lower": {
+      "equal_duration": 0,
+      "graph_faster": 30,
+      "graph_slower": 28,
+      "ontology_seconds": {
+        "mean": 6.986486,
+        "median": 6.192581,
+        "p95_nearest_rank": 16.067475
+      },
+      "pairs": 58,
+      "raw_seconds": {
+        "mean": 7.011073,
+        "median": 5.965559,
+        "p95_nearest_rank": 16.908752
+      },
+      "within_question_ontology_minus_raw_seconds": {
+        "mean": -0.024587,
+        "median": -0.046191,
+        "p95_nearest_rank": 2.455373
+      }
+    }
+  },
+  "schema": "beam-fixed-reader-paired-workload-v1",
+  "scope": "Historical fixed-reader BEAM terminal successful answer-episode timings. Query-to-saved-answer elapsed over 388 paired successes. This is a retrospective description on one recorded schedule. Provider scheduling and cache effects are uncontrolled. Token and embedding totals cover all 400 assignments separately per arm because original receipts have no question identifiers."
+}

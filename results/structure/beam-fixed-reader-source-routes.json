@@ -1,0 +1,240 @@
+{
+  "answer_receipts": {
+    "ontology": {
+      "predictions_bytes": 496947,
+      "predictions_sha256": "3ea350b661ed5799c155a4122b80b7938085dea719821cadd9a7a7b750ff33a9",
+      "run_manifest_sha256": "38df1c4aced48e0853a5ec8f1a08c4ad87db38c41a2ae2549680e6aa127e1513"
+    },
+    "raw": {
+      "predictions_bytes": 495003,
+      "predictions_sha256": "b95f60d4bb5b7fc602a35df0c1f4f6594934d17b6546deaa6d6b8fb56dd3102f",
+      "run_manifest_sha256": "c3e78767bfc973932977c373b1e8d90ae0f492a04d55ed2e7f7fca1a8e7c96a0"
+    }
+  },
+  "blinded_question_grade_export_sha256": "3e184720291f7a89eb5d2f23605f21a1e24360b8aeb5e5dacff3275102c67849",
+  "both_generated_pairs": {
+    "graph_assisted": {
+      "contexts_with_at_least_one_cited_node_packet": 388,
+      "contexts_with_packet_without_node_citation": 333,
+      "link_cited_only": 4,
+      "node_cited": 4034,
+      "packets": 5035,
+      "packets_without_node_citation": 1001,
+      "reader_contexts": 388,
+      "uncited": 997
+    },
+    "graph_assisted_only": {
+      "contexts_with_at_least_one_cited_node_packet": 384,
+      "contexts_with_packet_without_node_citation": 0,
+      "node_cited": 1698,
+      "packets": 1698,
+      "packets_without_node_citation": 0,
+      "reader_contexts": 388
+    },
+    "shared": {
+      "contexts_with_at_least_one_cited_node_packet": 379,
+      "contexts_with_packet_without_node_citation": 333,
+      "link_cited_only": 4,
+      "node_cited": 2336,
+      "packets": 3337,
+      "packets_without_node_citation": 1001,
+      "reader_contexts": 388,
+      "uncited": 997
+    },
+    "vector": {
+      "contexts_with_at_least_one_cited_node_packet": 381,
+      "contexts_with_packet_without_node_citation": 349,
+      "link_cited_only": 4,
+      "node_cited": 2930,
+      "packets": 4234,
+      "packets_without_node_citation": 1304,
+      "reader_contexts": 388,
+      "uncited": 1300
+    },
+    "vector_only": {
+      "contexts_with_at_least_one_cited_node_packet": 264,
+      "contexts_with_packet_without_node_citation": 162,
+      "node_cited": 594,
+      "packets": 897,
+      "packets_without_node_citation": 303,
+      "reader_contexts": 388,
+      "uncited": 303
+    }
+  },
+  "both_generated_pairs_by_score_change": {
+    "gain": {
+      "graph_assisted": {
+        "contexts_with_at_least_one_cited_node_packet": 100,
+        "contexts_with_packet_without_node_citation": 86,
+        "link_cited_only": 1,
+        "node_cited": 1011,
+        "packets": 1285,
+        "packets_without_node_citation": 274,
+        "reader_contexts": 100,
+        "uncited": 273
+      },
+      "graph_assisted_only": {
+        "contexts_with_at_least_one_cited_node_packet": 100,
+        "contexts_with_packet_without_node_citation": 0,
+        "node_cited": 472,
+        "packets": 472,
+        "packets_without_node_citation": 0,
+        "reader_contexts": 100
+      },
+      "shared": {
+        "contexts_with_at_least_one_cited_node_packet": 97,
+        "contexts_with_packet_without_node_citation": 86,
+        "link_cited_only": 1,
+        "node_cited": 539,
+        "packets": 813,
+        "packets_without_node_citation": 274,
+        "reader_contexts": 100,
+        "uncited": 273
+      },
+      "vector": {
+        "contexts_with_at_least_one_cited_node_packet": 97,
+        "contexts_with_packet_without_node_citation": 91,
+        "link_cited_only": 1,
+        "node_cited": 678,
+        "packets": 1045,
+        "packets_without_node_citation": 367,
+        "reader_contexts": 100,
+        "uncited": 366
+      },
+      "vector_only": {
+        "contexts_with_at_least_one_cited_node_packet": 58,
+        "contexts_with_packet_without_node_citation": 43,
+        "node_cited": 139,
+        "packets": 232,
+        "packets_without_node_citation": 93,
+        "reader_contexts": 100,
+        "uncited": 93
+      }
+    },
+    "loss": {
+      "graph_assisted": {
+        "contexts_with_at_least_one_cited_node_packet": 58,
+        "contexts_with_packet_without_node_citation": 54,
+        "node_cited": 596,
+        "packets": 765,
+        "packets_without_node_citation": 169,
+        "reader_contexts": 58,
+        "uncited": 169
+      },
+      "graph_assisted_only": {
+        "contexts_with_at_least_one_cited_node_packet": 58,
+        "contexts_with_packet_without_node_citation": 0,
+        "node_cited": 261,
+        "packets": 261,
+        "packets_without_node_citation": 0,
+        "reader_contexts": 58
+      },
+      "shared": {
+        "contexts_with_at_least_one_cited_node_packet": 57,
+        "contexts_with_packet_without_node_citation": 54,
+        "node_cited": 335,
+        "packets": 504,
+        "packets_without_node_citation": 169,
+        "reader_contexts": 58,
+        "uncited": 169
+      },
+      "vector": {
+        "contexts_with_at_least_one_cited_node_packet": 57,
+        "contexts_with_packet_without_node_citation": 56,
+        "node_cited": 445,
+        "packets": 666,
+        "packets_without_node_citation": 221,
+        "reader_contexts": 58,
+        "uncited": 221
+      },
+      "vector_only": {
+        "contexts_with_at_least_one_cited_node_packet": 50,
+        "contexts_with_packet_without_node_citation": 30,
+        "node_cited": 110,
+        "packets": 162,
+        "packets_without_node_citation": 52,
+        "reader_contexts": 58,
+        "uncited": 52
+      }
+    },
+    "tie": {
+      "graph_assisted": {
+        "contexts_with_at_least_one_cited_node_packet": 230,
+        "contexts_with_packet_without_node_citation": 193,
+        "link_cited_only": 3,
+        "node_cited": 2427,
+        "packets": 2985,
+        "packets_without_node_citation": 558,
+        "reader_contexts": 230,
+        "uncited": 555
+      },
+      "graph_assisted_only": {
+        "contexts_with_at_least_one_cited_node_packet": 226,
+        "contexts_with_packet_without_node_citation": 0,
+        "node_cited": 965,
+        "packets": 965,
+        "packets_without_node_citation": 0,
+        "reader_contexts": 230
+      },
+      "shared": {
+        "contexts_with_at_least_one_cited_node_packet": 225,
+        "contexts_with_packet_without_node_citation": 193,
+        "link_cited_only": 3,
+        "node_cited": 1462,
+        "packets": 2020,
+        "packets_without_node_citation": 558,
+        "reader_contexts": 230,
+        "uncited": 555
+      },
+      "vector": {
+        "contexts_with_at_least_one_cited_node_packet": 227,
+        "contexts_with_packet_without_node_citation": 202,
+        "link_cited_only": 3,
+        "node_cited": 1807,
+        "packets": 2523,
+        "packets_without_node_citation": 716,
+        "reader_contexts": 230,
+        "uncited": 713
+      },
+      "vector_only": {
+        "contexts_with_at_least_one_cited_node_packet": 156,
+        "contexts_with_packet_without_node_citation": 89,
+        "node_cited": 345,
+        "packets": 503,
+        "packets_without_node_citation": 158,
+        "reader_contexts": 230,
+        "uncited": 158
+      }
+    }
+  },
+  "graph_snapshot_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c",
+  "interpretation": "Graph nomination considered citations on matched nodes or path endpoints at widen=0. A passage without a node citation in a graph-assisted input therefore entered via vector fill. A node-cited passage was eligible for either route, and a route is not counted as used just because its citation is available. Packet counts include repeated exposure across questions. The score groups describe frozen matched outputs.",
+  "observed_generated_contexts": {
+    "graph_assisted": {
+      "contexts_with_at_least_one_cited_node_packet": 388,
+      "contexts_with_packet_without_node_citation": 333,
+      "link_cited_only": 4,
+      "node_cited": 4034,
+      "packets": 5035,
+      "packets_without_node_citation": 1001,
+      "reader_contexts": 388,
+      "uncited": 997
+    },
+    "vector": {
+      "contexts_with_at_least_one_cited_node_packet": 382,
+      "contexts_with_packet_without_node_citation": 350,
+      "link_cited_only": 4,
+      "node_cited": 2941,
+      "packets": 4246,
+      "packets_without_node_citation": 1305,
+      "reader_contexts": 389,
+      "uncited": 1301
+    }
+  },
+  "scope": "Selected-passage membership in fixed-reader BEAM inputs from the two frozen historical arms.",
+  "score_change_counts_all_assigned": {
+    "gain": 100,
+    "loss": 58,
+    "tie": 242
+  }
+}

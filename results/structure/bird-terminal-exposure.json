@@ -1,0 +1,90 @@
+{
+  "assigned": 500,
+  "bridge_patterns": {
+    "00": 5,
+    "01": 3,
+    "11": 41
+  },
+  "card_games_assigned": 69,
+  "gold_bridge_questions": 49,
+  "gold_sha256": "5f3aa85f2d5881f3b77de823784a7acaf0b69388c308f2e494298240b8ece7bd",
+  "parser": "SQLGlot 30.17.0, SQLite dialect",
+  "references": {
+    "common_foreign_data": {
+      "n": 15,
+      "patterns": {
+        "00": 4,
+        "11": 11
+      }
+    },
+    "gold": {
+      "external_id_column_references": 0,
+      "external_id_reference_ids": [],
+      "foreign_data_table_references": 14,
+      "submitted": 69
+    },
+    "ontology": {
+      "external_id_column_references": 0,
+      "external_id_reference_ids": [],
+      "foreign_data_table_references": 15,
+      "submitted": 69
+    },
+    "raw": {
+      "external_id_column_references": 0,
+      "external_id_reference_ids": [],
+      "foreign_data_table_references": 15,
+      "submitted": 68
+    },
+    "schema": {
+      "external_id_column_references": 0,
+      "external_id_reference_ids": [],
+      "foreign_data_table_references": 14,
+      "submitted": 69
+    }
+  },
+  "run": {
+    "ontology": {
+      "at_sql_runs_ceiling": {
+        "n": 17,
+        "status": {
+          "correct": 14,
+          "result_mismatch": 3
+        }
+      },
+      "at_tool_calls_ceiling": {
+        "n": 0,
+        "status": {}
+      },
+      "bridge_correct": 44,
+      "public_outcomes_sha256": "8b5a8b8d0a963a06fa24a97bc2934bc426a49a4d08d6e309f46395b90c28e827",
+      "terminal_events_sha256": "2abc26294a56ab4c3ab38baad52382106696fcb185f136b53aff327ac250b3cc"
+    },
+    "raw": {
+      "at_sql_runs_ceiling": {
+        "n": 57,
+        "status": {
+          "correct": 44,
+          "result_mismatch": 11,
+          "timeout": 2
+        }
+      },
+      "at_tool_calls_ceiling": {
+        "n": 4,
+        "status": {
+          "correct": 1,
+          "generation_budget_exhausted": 2,
+          "result_mismatch": 1
+        }
+      },
+      "bridge_correct": 41,
+      "public_outcomes_sha256": "e937b6ca64ed04bcb6ea5658b8d319ea7e8b9096369ca45af3e12f0a2bbb9634",
+      "terminal_events_sha256": "65bad6acfdc940c157cc581f0950ca70e1edbb2d5d98d5ac27354807d84ad5aa"
+    },
+    "schema": {
+      "bridge_correct": 34,
+      "public_outcomes_sha256": "ceaae1c48439428a84f076f5f1ee647ff8c4ecb89248288ed95afeac0dba3dd0",
+      "terminal_events_sha256": "409e426ff96cf0e375d2dbf280ca0d692e9aceb9572e76390d627614e7eabd7c"
+    }
+  },
+  "scope": "Frozen terminal SQL text and terminal usage counters. Intermediate tool SQL and retrieval choices are outside both checks."
+}

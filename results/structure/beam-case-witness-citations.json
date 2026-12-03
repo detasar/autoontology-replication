@@ -1,0 +1,294 @@
+{
+  "cases": {
+    "gain-03": {
+      "ability": "temporal_reasoning",
+      "graph_assisted_score": 1.0,
+      "literal_date_presence_in_saved_inputs": {
+        "March 1": {
+          "citation_counts": [
+            {
+              "citing_links": 10,
+              "citing_nodes": 7,
+              "packet_index": 39
+            }
+          ],
+          "visible_packet_indices": {
+            "graph": [
+              39
+            ],
+            "vector": []
+          }
+        },
+        "March 20": {
+          "citation_counts": [
+            {
+              "citing_links": 0,
+              "citing_nodes": 0,
+              "packet_index": 184
+            },
+            {
+              "citing_links": 0,
+              "citing_nodes": 0,
+              "packet_index": 186
+            },
+            {
+              "citing_links": 0,
+              "citing_nodes": 0,
+              "packet_index": 188
+            }
+          ],
+          "visible_packet_indices": {
+            "graph": [
+              184,
+              186,
+              188
+            ],
+            "vector": [
+              184,
+              186,
+              188
+            ]
+          }
+        }
+      },
+      "vector_score": 0.0,
+      "witnesses": [
+        {
+          "citing_link_relations": {
+            "about": 4,
+            "is_friends_with": 1,
+            "occurred_at": 1,
+            "precedes": 2,
+            "refines": 1,
+            "suggested": 1
+          },
+          "citing_links": 10,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {
+            "Attitude": 1,
+            "Concern": 1,
+            "Location": 1,
+            "Metric": 1,
+            "Person": 1,
+            "Recommendation": 1,
+            "Timestamp": 1
+          },
+          "citing_nodes": 7,
+          "packet_index": 39,
+          "role": "user",
+          "selected_by_fixed_graph_assisted_reader": true,
+          "selected_by_fixed_vector_reader": false,
+          "source_turn": 20
+        },
+        {
+          "citing_link_relations": {},
+          "citing_links": 0,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {},
+          "citing_nodes": 0,
+          "packet_index": 40,
+          "role": "assistant",
+          "selected_by_fixed_graph_assisted_reader": true,
+          "selected_by_fixed_vector_reader": true,
+          "source_turn": 21
+        },
+        {
+          "citing_link_relations": {},
+          "citing_links": 0,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {},
+          "citing_nodes": 0,
+          "packet_index": 184,
+          "role": "assistant",
+          "selected_by_fixed_graph_assisted_reader": true,
+          "selected_by_fixed_vector_reader": true,
+          "source_turn": 83
+        },
+        {
+          "citing_link_relations": {},
+          "citing_links": 0,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {},
+          "citing_nodes": 0,
+          "packet_index": 186,
+          "role": "assistant",
+          "selected_by_fixed_graph_assisted_reader": true,
+          "selected_by_fixed_vector_reader": true,
+          "source_turn": 85
+        }
+      ]
+    },
+    "loss-03": {
+      "ability": "information_extraction",
+      "graph_assisted_score": 0.0,
+      "vector_score": 1.0,
+      "witnesses": [
+        {
+          "citing_link_relations": {
+            "supersedes": 1
+          },
+          "citing_links": 1,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {
+            "Probability": 2
+          },
+          "citing_nodes": 2,
+          "packet_index": 54,
+          "role": "assistant",
+          "selected_by_fixed_graph_assisted_reader": true,
+          "selected_by_fixed_vector_reader": true,
+          "source_turn": 33
+        },
+        {
+          "citing_link_relations": {},
+          "citing_links": 0,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {
+            "Probability": 1
+          },
+          "citing_nodes": 1,
+          "packet_index": 90,
+          "role": "assistant",
+          "selected_by_fixed_graph_assisted_reader": true,
+          "selected_by_fixed_vector_reader": false,
+          "source_turn": 55
+        },
+        {
+          "citing_link_relations": {
+            "about": 2,
+            "refines": 4,
+            "supersedes": 1
+          },
+          "citing_links": 7,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {
+            "Calculation": 1,
+            "Probability": 1,
+            "StatisticalMethod": 1
+          },
+          "citing_nodes": 3,
+          "packet_index": 134,
+          "role": "assistant",
+          "selected_by_fixed_graph_assisted_reader": true,
+          "selected_by_fixed_vector_reader": true,
+          "source_turn": 81
+        },
+        {
+          "citing_link_relations": {
+            "about": 1
+          },
+          "citing_links": 1,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {
+            "LearningResult": 1
+          },
+          "citing_nodes": 1,
+          "packet_index": 243,
+          "role": "user",
+          "selected_by_fixed_graph_assisted_reader": false,
+          "selected_by_fixed_vector_reader": true,
+          "source_turn": 126
+        }
+      ]
+    },
+    "loss-05": {
+      "ability": "contradiction_resolution",
+      "graph_assisted_score": 0.25,
+      "vector_score": 0.875,
+      "witnesses": [
+        {
+          "citing_link_relations": {
+            "about": 4,
+            "implemented_in": 1,
+            "precedes": 2,
+            "refines": 2,
+            "supersedes": 1
+          },
+          "citing_links": 10,
+          "citing_links_whose_endpoints_omit_this_packet": 1,
+          "citing_node_types": {
+            "Concern": 1,
+            "Configuration": 1,
+            "Implementation": 1,
+            "Metric": 1
+          },
+          "citing_nodes": 4,
+          "packet_index": 199,
+          "role": "user",
+          "selected_by_fixed_graph_assisted_reader": true,
+          "selected_by_fixed_vector_reader": false,
+          "source_turn": 92
+        },
+        {
+          "citing_link_relations": {
+            "about": 4,
+            "built_with": 1,
+            "implemented_in": 1,
+            "precedes": 1,
+            "supersedes": 1
+          },
+          "citing_links": 8,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {
+            "Feature": 1,
+            "Implementation": 1,
+            "Issue": 1,
+            "Metric": 2,
+            "Technology": 1
+          },
+          "citing_nodes": 6,
+          "packet_index": 275,
+          "role": "user",
+          "selected_by_fixed_graph_assisted_reader": false,
+          "selected_by_fixed_vector_reader": true,
+          "source_turn": 124
+        },
+        {
+          "citing_link_relations": {
+            "about": 3,
+            "built_with": 2,
+            "refines": 3
+          },
+          "citing_links": 8,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {
+            "Behavior": 1,
+            "Concern": 1,
+            "History": 1,
+            "Technology": 2
+          },
+          "citing_nodes": 5,
+          "packet_index": 294,
+          "role": "user",
+          "selected_by_fixed_graph_assisted_reader": true,
+          "selected_by_fixed_vector_reader": true,
+          "source_turn": 132
+        },
+        {
+          "citing_link_relations": {
+            "about": 2,
+            "implemented_in": 1
+          },
+          "citing_links": 3,
+          "citing_links_whose_endpoints_omit_this_packet": 0,
+          "citing_node_types": {
+            "Concern": 1,
+            "Issue": 1,
+            "Technology": 1
+          },
+          "citing_nodes": 3,
+          "packet_index": 361,
+          "role": "user",
+          "selected_by_fixed_graph_assisted_reader": true,
+          "selected_by_fixed_vector_reader": true,
+          "source_turn": 160
+        }
+      ]
+    }
+  },
+  "native_fixed_graph_source_rule": "Search ranks nodes and path endpoints, then considers node citations. At widen=0 an uncited packet has no route into the graph-selected list. The vector fill is a separate route.",
+  "public_case_witness_sha256": "57b6cdd7ee2ad659d0b7cc7196ec284bb4743fca001fb128da979b54b2b06e2b",
+  "scope": "Citation availability within three previously audited fixed-reader cases.",
+  "sealed_case_bundle_sha256": "248bfc882489bb1e8d8e60fc44f86881259abf42b2cef5fae5ab8cb2f273c340",
+  "source_snapshot_manifest_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c"
+}

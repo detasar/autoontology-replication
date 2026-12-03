@@ -1,0 +1,242 @@
+{
+  "accepted_compiled_events_sha256": "3479bec5d57fb734caf8f85c23bdfc6760009f740c19a469e9d26d1f02b378ac",
+  "accepted_metrics": {
+    "tr-ontology-author": {
+      "exit_code": 0,
+      "metric_status": "PARTIAL",
+      "output_sha256": "0e67fdbcf94bb2bb17e852a80b96bf33858200ff6445d49e8a33d423ae826f0f",
+      "stage_receipt_sha256": "26ccfc1d317243e51ccc18a194d3c0b0af094738c737bc87e902d802f5d1bc76"
+    },
+    "tr-ontology-score": {
+      "exit_code": 2,
+      "metric_status": "PARTIAL",
+      "output_sha256": "6a88a44517b525e5398a5a74a748c01f6fba51263ff3dfd2898f358a1898886f",
+      "stage_receipt_sha256": "1a08c6653706b7f5d07c92e9249100b170e4aeb96596786c829f094cf5923761"
+    },
+    "tr-paired": {
+      "exit_code": 0,
+      "metric_status": "PARTIAL",
+      "output_sha256": "5f2f077bfe32aa00734400dfcb6df8b94adef4afcabd0140c42a148115b61cc0",
+      "stage_receipt_sha256": "a60186a5e3eece99df236ffcd31d28a424ab9ff892f3981125ba5bad179116ef"
+    },
+    "tr-raw-author": {
+      "exit_code": 0,
+      "metric_status": "PARTIAL",
+      "output_sha256": "ac9d30a972400fe308126093707fca6dd40fdf7e6599f7c86724a36b4e23c607",
+      "stage_receipt_sha256": "acd20bfa2fc547c622f8183af9fabb66a6f59f6206273b427fd31d6df646bd7d"
+    },
+    "tr-raw-score": {
+      "exit_code": 2,
+      "metric_status": "PARTIAL",
+      "output_sha256": "15629a660a8027746663d7798618352de723b8b5c094e056b22e9621dfcc7ef1",
+      "stage_receipt_sha256": "c7f04468151e69530683dfaad9db0c6081e69b5e0f514295dabcd465e523b4ab"
+    }
+  },
+  "cases": [
+    {
+      "accepted_author": {
+        "ontology": "generation_failed",
+        "raw": "correct"
+      },
+      "accepted_primary": {
+        "ontology": "generation_budget_exhausted",
+        "raw": "correct"
+      },
+      "compiled": {
+        "native_tool_attempts": 11,
+        "seconds": 224.67348716699053,
+        "sql_runs": 1,
+        "status": "budget_exhausted",
+        "tool_calls": 6
+      },
+      "compiled_counted_repeat_refusals": 5,
+      "id": "TURSpider:211:tr",
+      "raw": {
+        "native_tool_attempts": 4,
+        "seconds": 68.28330695896875,
+        "sql_runs": 3,
+        "status": "ok",
+        "tool_calls": 4
+      },
+      "raw_counted_repeat_refusals": null
+    },
+    {
+      "accepted_author": {
+        "ontology": "generation_failed",
+        "raw": "correct"
+      },
+      "accepted_primary": {
+        "ontology": "generation_budget_exhausted",
+        "raw": "correct"
+      },
+      "compiled": {
+        "native_tool_attempts": 11,
+        "seconds": 218.6952991669532,
+        "sql_runs": 1,
+        "status": "budget_exhausted",
+        "tool_calls": 5
+      },
+      "compiled_counted_repeat_refusals": 6,
+      "id": "TURSpider:212:tr",
+      "raw": {
+        "native_tool_attempts": 4,
+        "seconds": 68.07981033303076,
+        "sql_runs": 3,
+        "status": "ok",
+        "tool_calls": 4
+      },
+      "raw_counted_repeat_refusals": null
+    },
+    {
+      "accepted_author": {
+        "ontology": "generation_failed",
+        "raw": "correct"
+      },
+      "accepted_primary": {
+        "ontology": "generation_budget_exhausted",
+        "raw": "correct"
+      },
+      "compiled": {
+        "native_tool_attempts": 11,
+        "seconds": 221.17471245798515,
+        "sql_runs": 0,
+        "status": "budget_exhausted",
+        "tool_calls": 3
+      },
+      "compiled_counted_repeat_refusals": 8,
+      "id": "TURSpider:219:tr",
+      "raw": {
+        "native_tool_attempts": 6,
+        "seconds": 101.50336849997984,
+        "sql_runs": 4,
+        "status": "ok",
+        "tool_calls": 6
+      },
+      "raw_counted_repeat_refusals": null
+    },
+    {
+      "accepted_author": {
+        "ontology": "generation_failed",
+        "raw": "generation_failed"
+      },
+      "accepted_primary": {
+        "ontology": "generation_budget_exhausted",
+        "raw": "generation_budget_exhausted"
+      },
+      "compiled": {
+        "native_tool_attempts": 11,
+        "seconds": 179.94464558397885,
+        "sql_runs": 0,
+        "status": "budget_exhausted",
+        "tool_calls": 3
+      },
+      "compiled_counted_repeat_refusals": 8,
+      "id": "TURSpider:221:tr",
+      "raw": {
+        "native_tool_attempts": 11,
+        "seconds": 170.86915987503016,
+        "sql_runs": 0,
+        "status": "budget_exhausted",
+        "tool_calls": 3
+      },
+      "raw_counted_repeat_refusals": 8
+    },
+    {
+      "accepted_author": {
+        "ontology": "generation_failed",
+        "raw": "generation_failed"
+      },
+      "accepted_primary": {
+        "ontology": "generation_budget_exhausted",
+        "raw": "generation_budget_exhausted"
+      },
+      "compiled": {
+        "native_tool_attempts": 11,
+        "seconds": 178.49114537495188,
+        "sql_runs": 0,
+        "status": "budget_exhausted",
+        "tool_calls": 3
+      },
+      "compiled_counted_repeat_refusals": 8,
+      "id": "TURSpider:222:tr",
+      "raw": {
+        "native_tool_attempts": 11,
+        "seconds": 180.20728058298118,
+        "sql_runs": 0,
+        "status": "budget_exhausted",
+        "tool_calls": 3
+      },
+      "raw_counted_repeat_refusals": 8
+    },
+    {
+      "accepted_author": {
+        "ontology": "generation_failed",
+        "raw": "generation_failed"
+      },
+      "accepted_primary": {
+        "ontology": "generation_budget_exhausted",
+        "raw": "generation_budget_exhausted"
+      },
+      "compiled": {
+        "native_tool_attempts": 11,
+        "seconds": 183.52407433302142,
+        "sql_runs": 0,
+        "status": "budget_exhausted",
+        "tool_calls": 3
+      },
+      "compiled_counted_repeat_refusals": 8,
+      "id": "TURSpider:223:tr",
+      "raw": {
+        "native_tool_attempts": 11,
+        "seconds": 173.91963833302725,
+        "sql_runs": 0,
+        "status": "budget_exhausted",
+        "tool_calls": 3
+      },
+      "raw_counted_repeat_refusals": 8
+    },
+    {
+      "accepted_author": {
+        "ontology": "generation_failed",
+        "raw": "generation_failed"
+      },
+      "accepted_primary": {
+        "ontology": "generation_budget_exhausted",
+        "raw": "generation_budget_exhausted"
+      },
+      "compiled": {
+        "native_tool_attempts": 11,
+        "seconds": 216.71797266695648,
+        "sql_runs": 0,
+        "status": "budget_exhausted",
+        "tool_calls": 3
+      },
+      "compiled_counted_repeat_refusals": 8,
+      "id": "TURSpider:224:tr",
+      "raw": {
+        "native_tool_attempts": 11,
+        "seconds": 179.1348829169874,
+        "sql_runs": 0,
+        "status": "budget_exhausted",
+        "tool_calls": 3
+      },
+      "raw_counted_repeat_refusals": 8
+    }
+  ],
+  "compiled_event_prefix_bytes": 281802,
+  "compiled_event_prefix_sha256": "c6ff4cd44c96c26523bc23a78965960dfaa367b89ab81f76ac564302b753ae7e",
+  "database": "uçuş_2",
+  "interpretation": "For the stop counters below, dispatch and SQL ceilings are inactive. Under the pinned loop, the difference between counted native attempts and dispatches is the number of counted pre-dispatch duplicate refusals. The archived statuses do not carry the specific tool requests or their order.",
+  "kind": "accepted generation and scoring census for seven flight cases with counted repeated requests",
+  "preacceptance_prefix_witness_sha256": "6e11e644b52ca56771f621bf6684824cf89b76efd8af67c3d02674fb29af9c94",
+  "raw_sql_submitted_on_first_three": true,
+  "raw_terminal_events_sha256": "6b1d006f892f031b2660bd2e277635ed19382d0694d379629f4ebdb2c5b05c74",
+  "registered_commandbook_sha256": "7fdb22c06bfa8666d92fd996fe6c8bb3b74037a3fc7bc987375facf7042869b2",
+  "shared_no_submission_cases": 4,
+  "source_hashes": {
+    "native_loop": "5e5dc55d8f877f7c8920946dfe32943db8b12e9a80a228079c0113dd4c109ae7",
+    "study_wrapper": "a060c7ebd1865a504c33e34c52c77202c6872fdab4e0c8319b115bac70570cdb"
+  },
+  "synthetic_loop_replay_sha256": "5e5545b2d59745f6d19d8b3d274ca8dccc59287167e884f97dc892f3650d6505",
+  "utc": "2026-12-02T20:10:24.844922+00:00"
+}

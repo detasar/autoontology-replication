@@ -1,0 +1,54 @@
+{
+  "cars": {
+    "identical_eligible_key_weight_pairs": 230,
+    "position": 97,
+    "spanish_distinct_outputs": 28,
+    "spanish_projection": "car_names.Model",
+    "turkish_distinct_outputs": 178,
+    "turkish_projection": "araba_isimleri.model_ismi",
+    "turkish_projection_matches_spanish_car_names_Make_by_id": 230
+  },
+  "flight": {
+    "anthony": {
+      "position": 185,
+      "rows_after_padding_only_the_spanish_search_literal": 1,
+      "same_city_bytes_in_both_sources": "416E74686F6E7920",
+      "spanish_rows": 0,
+      "turkish_rows": 1
+    },
+    "apg": {
+      "position": 247,
+      "spanish_rows": 0,
+      "spanish_source_code_hex": "20415047",
+      "spanish_trimmed_copy_rows": 11,
+      "turkish_rows": 11,
+      "turkish_source_code_hex": "415047"
+    },
+    "original_joint_nonempty_state": {
+      "False/False": 6,
+      "False/True": 24,
+      "True/False": 2,
+      "True/True": 48
+    },
+    "original_spanish_empty": 30,
+    "original_turkish_empty": 8,
+    "positions": 80,
+    "spanish_before_after_nonempty_state": {
+      "False/False": 10,
+      "False/True": 20,
+      "True/False": 2,
+      "True/True": 48
+    },
+    "spanish_copy_only_change": "Remove leading ASCII spaces in flights.SourceAirport and flights.DestAirport.",
+    "spanish_flights_with_space_in_both_codes": 1200,
+    "spanish_result_sets_changed_by_trimming": 30,
+    "spanish_route_rows": 1200,
+    "spanish_trimmed_empty": 12,
+    "turkish_flights_with_leading_space_in_either_code": 0,
+    "turkish_route_rows": 1200,
+    "typed_route_rows_match_after_trimming": true
+  },
+  "reference_result_shape_sha256": "9aae02d99b998a106d25ec6f57c9ea13921c386363b417491e882b743d5444f9",
+  "row_positions": "Zero based in the English-value Spanish Dev and Turkish Dev releases.",
+  "scope": "Exact reference-only examples and a source whitespace perturbation on a disposable SQLite memory copy."
+}

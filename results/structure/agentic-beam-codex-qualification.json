@@ -1,0 +1,215 @@
+{
+  "additional_metered_model_api_calls": 0,
+  "assignments": 4,
+  "client_executable_sha256": "e1c3d034b7fd295d160d6ab412357f9c54241c8ed7a2a861f4730b8a4dd88ddb",
+  "decision_model": "gpt-6.1-terra",
+  "decision_model_identity": "explicit Codex profile and verified ChatGPT subscription login",
+  "embedding_digest": "sha256:85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+  "embedding_model": "embeddinggemma:latest",
+  "embedding_transport": "Ollama loopback",
+  "evidence_sha256": "aaa40d3ab2128bc233bca143c11adaa5e2b082fb6d6ff78aa44267e09ee015d0",
+  "installed_client": "0.171.0-alpha.13.2",
+  "median_decision_attempt_seconds": 4.434768709004857,
+  "provider_checkpoint_digest": null,
+  "questions": 2,
+  "reasoning_effort": "low",
+  "results": {
+    "graph": {
+      "correct_answer": true,
+      "decisive_source": "p5",
+      "link_requests": 2,
+      "rank_pages_beyond_first": 0,
+      "route_decisions": 10,
+      "unsupported_abstained": true
+    },
+    "vector": {
+      "correct_answer": true,
+      "decisive_source": "p5",
+      "link_requests": 0,
+      "rank_pages_beyond_first": 1,
+      "route_decisions": 10,
+      "unsupported_abstained": true
+    }
+  },
+  "runtime_route_review": {
+    "candidate_sha256": "85835f8969aa95f492bf878e7b756bebd32dc50ec05d68030dc46a8b08522852",
+    "extra_metered_model_api_calls": 0,
+    "limitation": "The general verifier can reject a genuine zero-credit context overflow. The installed route and fictional controls pass. Frozen source-backed tool results have at most 6,847 characters before the model action and event envelope. If any episode or receipt fails exact whole-cohort reconciliation, preserve this single attempt and withhold the full paired score. No partial score, discarding episodes, model substitution or automatic repair.",
+    "provider_checkpoint": "unknown",
+    "qualification_evidence_sha256": "aaa40d3ab2128bc233bca143c11adaa5e2b082fb6d6ff78aa44267e09ee015d0",
+    "review_route": "Independent GPT-6.2 Astra ultra through ChatGPT subscription",
+    "verdict": "PASS for collection on the frozen 20-history cohort",
+    "whole_cohort_reconciliation_required": true
+  },
+  "source_response_length_envelope": {
+    "by_history": {
+      "beam-0001": {
+        "links": 3398,
+        "node_search": 1834,
+        "nodes_for_passage": 1308,
+        "open": 1267,
+        "search_or_expand": 706
+      },
+      "beam-0002": {
+        "links": 3710,
+        "node_search": 1995,
+        "nodes_for_passage": 1349,
+        "open": 1272,
+        "search_or_expand": 706
+      },
+      "beam-0003": {
+        "links": 3879,
+        "node_search": 2058,
+        "nodes_for_passage": 1221,
+        "open": 1276,
+        "search_or_expand": 706
+      },
+      "beam-0004": {
+        "links": 3127,
+        "node_search": 1796,
+        "nodes_for_passage": 1273,
+        "open": 1337,
+        "search_or_expand": 706
+      },
+      "beam-0005": {
+        "links": 3646,
+        "node_search": 1890,
+        "nodes_for_passage": 1411,
+        "open": 1691,
+        "search_or_expand": 718
+      },
+      "beam-0006": {
+        "links": 3877,
+        "node_search": 2452,
+        "nodes_for_passage": 1344,
+        "open": 1230,
+        "search_or_expand": 722
+      },
+      "beam-0007": {
+        "links": 3823,
+        "node_search": 2038,
+        "nodes_for_passage": 1531,
+        "open": 1236,
+        "search_or_expand": 706
+      },
+      "beam-0008": {
+        "links": 3386,
+        "node_search": 1924,
+        "nodes_for_passage": 1300,
+        "open": 1229,
+        "search_or_expand": 706
+      },
+      "beam-0009": {
+        "links": 4464,
+        "node_search": 2284,
+        "nodes_for_passage": 1624,
+        "open": 1226,
+        "search_or_expand": 710
+      },
+      "beam-0010": {
+        "links": 4096,
+        "node_search": 3025,
+        "nodes_for_passage": 2715,
+        "open": 1238,
+        "search_or_expand": 714
+      },
+      "beam-0011": {
+        "links": 4018,
+        "node_search": 2055,
+        "nodes_for_passage": 1557,
+        "open": 1246,
+        "search_or_expand": 714
+      },
+      "beam-0012": {
+        "links": 4361,
+        "node_search": 2226,
+        "nodes_for_passage": 1642,
+        "open": 1227,
+        "search_or_expand": 714
+      },
+      "beam-0013": {
+        "links": 4357,
+        "node_search": 2345,
+        "nodes_for_passage": 2061,
+        "open": 1252,
+        "search_or_expand": 718
+      },
+      "beam-0014": {
+        "links": 5755,
+        "node_search": 2667,
+        "nodes_for_passage": 2427,
+        "open": 1273,
+        "search_or_expand": 706
+      },
+      "beam-0015": {
+        "links": 4409,
+        "node_search": 2175,
+        "nodes_for_passage": 1923,
+        "open": 1219,
+        "search_or_expand": 710
+      },
+      "beam-0016": {
+        "links": 3143,
+        "node_search": 1959,
+        "nodes_for_passage": 1238,
+        "open": 1244,
+        "search_or_expand": 722
+      },
+      "beam-0017": {
+        "links": 3458,
+        "node_search": 1948,
+        "nodes_for_passage": 1452,
+        "open": 1237,
+        "search_or_expand": 722
+      },
+      "beam-0018": {
+        "links": 3758,
+        "node_search": 2072,
+        "nodes_for_passage": 1545,
+        "open": 1230,
+        "search_or_expand": 722
+      },
+      "beam-0019": {
+        "links": 6847,
+        "node_search": 3578,
+        "nodes_for_passage": 3256,
+        "open": 1242,
+        "search_or_expand": 718
+      },
+      "beam-0020": {
+        "links": 4925,
+        "node_search": 2315,
+        "nodes_for_passage": 1895,
+        "open": 1233,
+        "search_or_expand": 722
+      }
+    },
+    "context_limit_chars": 12000,
+    "frozen_snapshot_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c",
+    "histories": 20,
+    "max_response_chars": {
+      "links": 6847,
+      "node_search": 3578,
+      "nodes_for_passage": 3256,
+      "open": 1691,
+      "search_or_expand": 722
+    },
+    "scope": "Conservative bounds over stored tool-response rows and pages only. The action JSON and enclosing event fields consume further headroom. There is no bound here on the model-generated decision text.",
+    "source_responses_within_8000": true
+  },
+  "source_sha256": {
+    "analysis/agentic_beam_effort.py": "ea439e0cd25dd705bbb79674df3242c41194064e5a2f49ac42190a770cd42740",
+    "aobench/agentic_beam.py": "74474d6fbc156dfc15f0593d6d09fb6943ea70428451694e5515d6c4f8b1d1db",
+    "aobench/agentic_beam_codex.py": "3d88fb48d03d5838940dcae7adac39abd2c7cad439774902dc87907327007e5f",
+    "aobench/agentic_beam_evidence.py": "b37e598c3bb64a09fc4bfdd9dfe2a2e0a2626426f95674c7a0917bb709fe4445",
+    "tests/test_agentic_beam_codex.py": "39ca9a8170c9fe58be846472c7b2edb79e498967795386afdad8219817267db3",
+    "tests/test_agentic_beam_effort.py": "1745b7f9dee2638ddaead2f7161e9ae37f144b06a99e2c2d9823adee32e8e6ed"
+  },
+  "state": "verified as four correctly resolved fictional episodes",
+  "synthetic_only": true,
+  "transport_counts": {
+    "decision": 33,
+    "embedding": 9
+  },
+  "transport_counts_scope": "Completed client invocations and acknowledged local embeddings. The provider does not expose retries inside an invocation."
+}

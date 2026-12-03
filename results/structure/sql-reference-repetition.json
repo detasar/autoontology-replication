@@ -1,0 +1,50 @@
+{
+  "scope": "Group published reference SQL by exact UTF-8 bytes within the same source database and language. This makes no claim that different byte strings represent different SQL semantics.",
+  "source_checks": "Verified exact ordered IDs and both registered SQL cohort projections before grouping.",
+  "cohorts": {
+    "BIRD English": {
+      "assigned": 500,
+      "cohort_manifest_sha256": "2317f05c2667bb2d64d469ef77a34fc147efb355cf2f252b7d916542e47c0a91",
+      "distinct_exact_sql_in_database": 500,
+      "groups_with_multiple_distinct_question_wordings": 0,
+      "questions_sharing_a_reference_with_at_least_one_other_question": 0,
+      "sql_groups_by_size": {
+        "1": 500
+      }
+    },
+    "MultiSpider English anchors": {
+      "assigned": 156,
+      "cohort_manifest_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+      "distinct_exact_sql_in_database": 152,
+      "groups_with_multiple_distinct_question_wordings": 4,
+      "questions_sharing_a_reference_with_at_least_one_other_question": 8,
+      "sql_groups_by_size": {
+        "1": 148,
+        "2": 4
+      }
+    },
+    "MultiSpider Spanish": {
+      "assigned": 1034,
+      "cohort_manifest_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+      "distinct_exact_sql_in_database": 564,
+      "groups_with_multiple_distinct_question_wordings": 466,
+      "questions_sharing_a_reference_with_at_least_one_other_question": 940,
+      "sql_groups_by_size": {
+        "1": 94,
+        "2": 470
+      }
+    },
+    "TURSpider Turkish": {
+      "assigned": 1034,
+      "cohort_manifest_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+      "distinct_exact_sql_in_database": 586,
+      "groups_with_multiple_distinct_question_wordings": 438,
+      "questions_sharing_a_reference_with_at_least_one_other_question": 895,
+      "sql_groups_by_size": {
+        "1": 139,
+        "2": 446,
+        "3": 1
+      }
+    }
+  }
+}

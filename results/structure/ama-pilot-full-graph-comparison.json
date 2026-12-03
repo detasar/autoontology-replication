@@ -1,0 +1,80 @@
+{
+  "full_graph": {
+    "active_edges": 14,
+    "cohort_sha256": "0a5c0d113a9726732c096c97dd8c8f1b977496ec6182652f76d02cbd9d28edd5",
+    "fingerprint": "d56910b3b5e5be23b446a17d40e2bfaeab2a2b2d5f17459fd54238fb7b29b18a",
+    "instrument_sha256": "7a36f467825649ec63f0d7b29e6e5ca22dfbf81df40d18c302b0521f85df2cbb",
+    "known_cap": "64",
+    "node_count": 7,
+    "packet_content_sha256": "8e1b3ef9e669a160f053254f484e3f288f8cedc788611ba31c40a852e5054228",
+    "packets": 205,
+    "roles": [
+      {
+        "count": 10,
+        "derived": false,
+        "role": "refines",
+        "type": "semantic"
+      },
+      {
+        "count": 4,
+        "derived": false,
+        "role": "supersedes",
+        "type": "semantic"
+      }
+    ],
+    "scope": "aobench_m_c84253c624c94665bef1078f",
+    "window_chars": 12000,
+    "workers": 1
+  },
+  "interpretation": "The pilot and full build contain the same indexed source and pinned model. They use different catalog scopes, instrument hashes and operational deadline. The realized graph size differs. This is a two-build repeat observation, not identification of the cause of variation.",
+  "matched_exact_normalized_node_names": 0,
+  "pilot": {
+    "active_edges": 24,
+    "cohort_sha256": "7d22f515fe39d9642e68e8e9b16f65e8fe93cd9fcf7b8dcbda567171d514172a",
+    "fingerprint": "93d5ee6a121f192518e9dea187e4e89799d8b7d0d380f5d2f9be038d819cdfbb",
+    "instrument_sha256": "d2c28c9c945eed6469e619d5285c8fdce6ccce4c6a25ae9c639ee77935ab1331",
+    "known_cap": "64",
+    "node_count": 15,
+    "packet_content_sha256": "8e1b3ef9e669a160f053254f484e3f288f8cedc788611ba31c40a852e5054228",
+    "packets": 205,
+    "roles": [
+      {
+        "count": 4,
+        "derived": false,
+        "role": "about",
+        "type": "knowledge"
+      },
+      {
+        "count": 16,
+        "derived": false,
+        "role": "refines",
+        "type": "semantic"
+      },
+      {
+        "count": 3,
+        "derived": false,
+        "role": "supersedes",
+        "type": "semantic"
+      },
+      {
+        "count": 1,
+        "derived": true,
+        "role": "supersedes",
+        "type": "semantic"
+      }
+    ],
+    "scope": "aobench_m_9166c451697b2ad19fedf28a",
+    "window_chars": 12000,
+    "workers": 1
+  },
+  "same_indexed_input": true,
+  "same_local_profile": {
+    "digest": "sha256:107fa291b399e9d4da203f8e797628cd5b71dc2968ec389fef999d664641cc68",
+    "endpoint": "http://127.0.0.1:11434/v1",
+    "family": "gpt-oss",
+    "model": "aobench-gpt-oss:local-pilot",
+    "reasoning_effort": "low"
+  },
+  "same_name_and_core_attributes": 0,
+  "source_history": "ama-0161"
+}

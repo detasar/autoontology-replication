@@ -1,0 +1,144 @@
+{
+  "author": {
+    "contains_duplicate_rows": {
+      "other_references": {
+        "assigned": 988,
+        "control_scores_one": 659,
+        "difference_percentage_points": -1.7206477732793521,
+        "gain": 43,
+        "loss": 60,
+        "ties": 885,
+        "treatment_scores_one": 642,
+        "valid_reference": 988
+      },
+      "tagged_references": {
+        "assigned": 46,
+        "control_scores_one": 17,
+        "difference_percentage_points": 8.695652173913043,
+        "gain": 4,
+        "loss": 0,
+        "ties": 42,
+        "treatment_scores_one": 21,
+        "valid_reference": 46
+      }
+    },
+    "empty": {
+      "other_references": {
+        "assigned": 1007,
+        "control_scores_one": 655,
+        "difference_percentage_points": -1.0923535253227408,
+        "gain": 45,
+        "loss": 56,
+        "ties": 906,
+        "treatment_scores_one": 644,
+        "valid_reference": 1007
+      },
+      "tagged_references": {
+        "assigned": 27,
+        "control_scores_one": 21,
+        "difference_percentage_points": -7.407407407407407,
+        "gain": 2,
+        "loss": 4,
+        "ties": 21,
+        "treatment_scores_one": 19,
+        "valid_reference": 27
+      }
+    },
+    "explicit_multirow_order": {
+      "other_references": {
+        "assigned": 975,
+        "control_scores_one": 641,
+        "difference_percentage_points": -1.5384615384615385,
+        "gain": 43,
+        "loss": 58,
+        "ties": 874,
+        "treatment_scores_one": 626,
+        "valid_reference": 975
+      },
+      "tagged_references": {
+        "assigned": 59,
+        "control_scores_one": 35,
+        "difference_percentage_points": 3.389830508474576,
+        "gain": 4,
+        "loss": 2,
+        "ties": 53,
+        "treatment_scores_one": 37,
+        "valid_reference": 59
+      }
+    }
+  },
+  "cohort_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+  "paired_audit_sha256": "88aaae319fcfbd3e0698dd53e59f72ef50998a2342bbed0543c6791788b06b06",
+  "primary": {
+    "contains_duplicate_rows": {
+      "other_references": {
+        "assigned": 988,
+        "control_scores_one": 695,
+        "difference_percentage_points": -1.7206477732793521,
+        "gain": 39,
+        "loss": 56,
+        "ties": 893,
+        "treatment_scores_one": 678,
+        "valid_reference": 988
+      },
+      "tagged_references": {
+        "assigned": 46,
+        "control_scores_one": 24,
+        "difference_percentage_points": 10.869565217391305,
+        "gain": 5,
+        "loss": 0,
+        "ties": 41,
+        "treatment_scores_one": 29,
+        "valid_reference": 46
+      }
+    },
+    "empty": {
+      "other_references": {
+        "assigned": 1007,
+        "control_scores_one": 698,
+        "difference_percentage_points": -0.9930486593843099,
+        "gain": 42,
+        "loss": 52,
+        "ties": 913,
+        "treatment_scores_one": 688,
+        "valid_reference": 1007
+      },
+      "tagged_references": {
+        "assigned": 27,
+        "control_scores_one": 21,
+        "difference_percentage_points": -7.407407407407407,
+        "gain": 2,
+        "loss": 4,
+        "ties": 21,
+        "treatment_scores_one": 19,
+        "valid_reference": 27
+      }
+    },
+    "explicit_multirow_order": {
+      "other_references": {
+        "assigned": 975,
+        "control_scores_one": 676,
+        "difference_percentage_points": -1.435897435897436,
+        "gain": 41,
+        "loss": 55,
+        "ties": 879,
+        "treatment_scores_one": 662,
+        "valid_reference": 975
+      },
+      "tagged_references": {
+        "assigned": 59,
+        "control_scores_one": 43,
+        "difference_percentage_points": 3.389830508474576,
+        "gain": 3,
+        "loss": 1,
+        "ties": 55,
+        "treatment_scores_one": 45,
+        "valid_reference": 59
+      }
+    }
+  },
+  "scope": "Descriptive score differences within reference shapes. The original paired totals, registered examples, and scoring procedure are unchanged. Shape groups can overlap.",
+  "shape_tags_sha256": "0186c228cefdab0eddac1a4b3c05cc5d5cb191a9d4dbc12a62a9fd9324fb63e3",
+  "source_sha256": "ef2f35958e6fda764ae14cc9dd7032ff94b0945b82e6f38fb88880625ede8329",
+  "suite": "TURSpider"
+}

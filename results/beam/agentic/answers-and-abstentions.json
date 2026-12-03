@@ -1,0 +1,77 @@
+{
+  "conditional_on_observed_end_status": true,
+  "groups": [
+    {
+      "contribution_to_assigned_mean_rubric_points": 0.0,
+      "graph_gained": 0,
+      "graph_lost": 0,
+      "graph_stop": "abstention",
+      "paired_questions": 13,
+      "score_tied": 13,
+      "vector_stop": "abstention",
+      "within_group_mean_rubric_points": 0.0
+    },
+    {
+      "contribution_to_assigned_mean_rubric_points": 3.1470238095238097,
+      "graph_gained": 16,
+      "graph_lost": 3,
+      "graph_stop": "natural",
+      "paired_questions": 22,
+      "score_tied": 3,
+      "vector_stop": "abstention",
+      "within_group_mean_rubric_points": 28.609307359307362
+    },
+    {
+      "contribution_to_assigned_mean_rubric_points": -0.5,
+      "graph_gained": 0,
+      "graph_lost": 1,
+      "graph_stop": "abstention",
+      "paired_questions": 1,
+      "score_tied": 0,
+      "vector_stop": "natural",
+      "within_group_mean_rubric_points": -100.0
+    },
+    {
+      "contribution_to_assigned_mean_rubric_points": 1.9238095238095239,
+      "graph_gained": 37,
+      "graph_lost": 32,
+      "graph_stop": "natural",
+      "paired_questions": 159,
+      "score_tied": 90,
+      "vector_stop": "natural",
+      "within_group_mean_rubric_points": 2.419886193471099
+    },
+    {
+      "contribution_to_assigned_mean_rubric_points": 0.0,
+      "graph_gained": 0,
+      "graph_lost": 0,
+      "graph_stop": "abstention",
+      "paired_questions": 1,
+      "score_tied": 1,
+      "vector_stop": "operational",
+      "within_group_mean_rubric_points": 0.0
+    },
+    {
+      "contribution_to_assigned_mean_rubric_points": 0.25,
+      "graph_gained": 1,
+      "graph_lost": 0,
+      "graph_stop": "natural",
+      "paired_questions": 1,
+      "score_tied": 0,
+      "vector_stop": "operational",
+      "within_group_mean_rubric_points": 50.0
+    },
+    {
+      "contribution_to_assigned_mean_rubric_points": 0.0,
+      "graph_gained": 0,
+      "graph_lost": 0,
+      "graph_stop": "operational",
+      "paired_questions": 3,
+      "score_tied": 3,
+      "vector_stop": "operational",
+      "within_group_mean_rubric_points": 0.0
+    }
+  ],
+  "population": 200,
+  "scope": "Post-scoring arithmetic grouping of the assigned contrast. End status is an observed outcome."
+}

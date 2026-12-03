@@ -1,0 +1,76 @@
+{
+  "recorded_on": "2026-11-27",
+  "endpoint_scope": "loopback only",
+  "instrument": "local per-condition checklist and deterministic conjunctive rubric credit",
+  "default_candidate": {
+    "tag": "gemma4:12b",
+    "digest": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+    "runner": "Ollama 0.40.18 native MLX, loopback 127.0.0.1:11439, cloud disabled, one slot",
+    "num_ctx": 12288,
+    "num_predict": 448,
+    "temperature": 0,
+    "seed": 20261127,
+    "reasoning": false
+  },
+  "synthetic": {
+    "groups": 4,
+    "atomic_mark_counts": {
+      "N": 4,
+      "P": 4,
+      "F": 4
+    },
+    "pass_minimum": 10,
+    "required_correct_half": 4,
+    "max_zero_full_confusions": 0,
+    "sealed_controls_sha256": "70ce62f3b257fc97d8f868f5b810dc5bf8335b9856e6660b1a46c8cdf64d464a"
+  },
+  "legacy": {
+    "paired": {
+      "grades": 60,
+      "atoms": 30,
+      "questions": 14,
+      "half": 8,
+      "exact_minimum": 45,
+      "half_recall_minimum": 6,
+      "endpoint_false_half_maximum": 8,
+      "absolute_new_minus_legacy_paired_delta_maximum": 0.1
+    },
+    "question_disjoint": {
+      "grades": 41,
+      "half": 3,
+      "exact_minimum": 29,
+      "half_recall_minimum": 2
+    },
+    "all_legacy": 114,
+    "label_source": "pinned GPT-5 interrupted-prefix grades, a reference for concordance"
+  },
+  "grouping_sensitivity": {
+    "sample": "All eight legacy halves plus eight per endpoint selected by seeded hash of neutral arm-atom key from the 60 jointly graded items, restricted only if fewer eligible grouped assignments than required",
+    "grades": 24,
+    "minimum_agreement": 22,
+    "max_endpoint_reversals": 0,
+    "fallback": "Same instrument in singleton mode only if it also passes the prespecified legacy and synthetic checks; preserve and disclose both designs."
+  },
+  "full": {
+    "question_pairs": 400,
+    "histories": 20,
+    "eligible_arm_atoms": 2051,
+    "missing_generation_atoms": 51,
+    "answer_policy": "Keep 11 raw and 12 graph missing-generation questions assigned at zero. All technical judge errors require local recovery or explicit incomplete report.",
+    "aggregation": "Mean of atomic rubric scores per assigned question; original BEAM equal-ability/equal-history estimand (balanced cohort); paired history-cluster interval and half-credit weight sensitivity; legacy GPT-5 labels excluded from local outcomes."
+  },
+  "explanation": {
+    "mode": "diagnostic",
+    "bird": "Local read-only SQLite replay and comparison of timeout effects",
+    "beam": "Frozen packet traces, paired score shifts by ability and evidence turnover, limits on attributing accuracy to individual packets"
+  },
+  "development": {
+    "checklist_candidate_exact": 12,
+    "checklist_candidate_half_exact": 4,
+    "total": 12,
+    "qwen_evidence_holdout_exact": 9,
+    "qwen_evidence_holdout_half_exact": 2,
+    "benchmark_answers_evaluated_to_date": 0
+  },
+  "system_sha256": "b4ce56eb8be16b7e2dd14eece7fb1d4164fcd3a3ff86ec3b074122307d2aded4"
+}

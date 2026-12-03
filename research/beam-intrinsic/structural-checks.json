@@ -1,0 +1,127 @@
+{
+  "all_histories": {
+    "precedes_dated_backward_rows": 0,
+    "reciprocal_pairs_for_antisymmetric_roles": 0,
+    "self_loop_rows": 0
+  },
+  "antisymmetric_roles": [
+    "has_component",
+    "builds",
+    "supersedes",
+    "precedes",
+    "covers"
+  ],
+  "by_history": {
+    "beam-0001": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0002": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0003": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0004": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0005": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0006": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0007": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0008": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0009": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0010": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0011": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0012": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0013": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0014": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0015": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0016": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0017": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0018": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0019": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    },
+    "beam-0020": {
+      "precedes_dated_backward_rows": 0,
+      "reciprocal_pairs_for_antisymmetric_roles": 0,
+      "self_loop_rows": 0
+    }
+  },
+  "frozen_frame": 15638,
+  "histories_with_at_least_one_structural_flag": 0,
+  "method": "pinned native audit_structure executed on edge identities, roles and endpoint dates. Checks do not read transcript or classify textual support.",
+  "mutual_pairs_by_role": {},
+  "precedes_date_coverage": {
+    "all": 3293,
+    "both_endpoints_dated": 2980,
+    "same_day_no_intraday_order_observed": 5
+  },
+  "self_loop_rows_by_role": {},
+  "upstream_revision": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7"
+}

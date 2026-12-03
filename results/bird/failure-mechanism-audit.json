@@ -1,0 +1,194 @@
+{
+  "by_database": {
+    "california_schools": {
+      "assigned": 49,
+      "compiled_only": 5,
+      "compiled_only_generation_failure": 2,
+      "compiled_only_result_mismatch": 3,
+      "net_compiled": 2,
+      "raw_only": 3,
+      "raw_only_result_mismatch": 3
+    },
+    "card_games": {
+      "assigned": 69,
+      "compiled_only": 3,
+      "compiled_only_generation_failure": 1,
+      "compiled_only_result_mismatch": 2,
+      "net_compiled": 2,
+      "raw_only": 1,
+      "raw_only_timeout": 1
+    },
+    "codebase_community": {
+      "assigned": 31,
+      "compiled_only": 2,
+      "compiled_only_result_mismatch": 2,
+      "net_compiled": 0,
+      "raw_only": 2,
+      "raw_only_timeout": 2
+    },
+    "debit_card_specializing": {
+      "assigned": 14,
+      "net_compiled": -1,
+      "raw_only": 1,
+      "raw_only_timeout": 1
+    },
+    "european_football_2": {
+      "assigned": 31,
+      "compiled_only": 1,
+      "compiled_only_timeout": 1,
+      "net_compiled": 1
+    },
+    "financial": {
+      "assigned": 46,
+      "compiled_only": 1,
+      "compiled_only_result_mismatch": 1,
+      "net_compiled": -2,
+      "raw_only": 3,
+      "raw_only_result_mismatch": 3
+    },
+    "formula_1": {
+      "assigned": 55,
+      "compiled_only": 2,
+      "compiled_only_result_mismatch": 2,
+      "net_compiled": 2
+    },
+    "student_club": {
+      "assigned": 37,
+      "compiled_only": 1,
+      "compiled_only_result_mismatch": 1,
+      "net_compiled": 0,
+      "raw_only": 1,
+      "raw_only_result_mismatch": 1
+    },
+    "superhero": {
+      "assigned": 50,
+      "compiled_only": 3,
+      "compiled_only_result_mismatch": 3,
+      "net_compiled": 2,
+      "raw_only": 1,
+      "raw_only_result_mismatch": 1
+    },
+    "thrombosis_prediction": {
+      "assigned": 86,
+      "compiled_only": 3,
+      "compiled_only_result_mismatch": 3,
+      "net_compiled": 2,
+      "raw_only": 1,
+      "raw_only_result_mismatch": 1
+    },
+    "toxicology": {
+      "assigned": 32,
+      "compiled_only": 1,
+      "compiled_only_result_mismatch": 1,
+      "net_compiled": 1
+    }
+  },
+  "dataset": "BIRD SQLite Mini-Dev 1024",
+  "disagreement_failure_channels": {
+    "generation_failure": {
+      "compiled_only": 3,
+      "net_compiled": 3,
+      "raw_only": 0
+    },
+    "result_mismatch": {
+      "compiled_only": 18,
+      "net_compiled": 9,
+      "raw_only": 9
+    },
+    "timeout": {
+      "compiled_only": 1,
+      "net_compiled": -3,
+      "raw_only": 4
+    }
+  },
+  "disagreements": 35,
+  "method": {
+    "case_selection": "Four cases from the earlier 16-case blinded audit selected for isolated executable edits.",
+    "counterfactual": "Targeted edit to recorded failing SQL on the same pinned read-only database, followed by exact unordered-set comparison. Existing outcomes remain historical observations.",
+    "max_rows": 100000,
+    "sqlglot": "30.17.0",
+    "sqlite": "3.53.1",
+    "timeout_seconds": 30
+  },
+  "posthoc_targeted_sql_replays": [
+    {
+      "database_sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+      "db": "card_games",
+      "edited_distinct_rows": 1,
+      "edited_elapsed_seconds": 0.042872,
+      "edited_sql_sha256": "a9c0eae57da65c83256b156f550a877ef2679b881b5179349dc4cacce9d300cb",
+      "edited_status": "correct",
+      "expected_distinct_rows": 1,
+      "failing_arm": "raw",
+      "id": "BIRD:96:en",
+      "original_mismatch_reproduced": true,
+      "original_sql_sha256": "d4b8b42d965fabf22e31ac1a7bd2d6030c35878aa0af4b3e001da349cce0eebb",
+      "other_arm_replayed_correct": true,
+      "recorded_failing_status": "result_mismatch",
+      "targeted_edit": "replace text-presence checks with the catalog Boolean, retaining the frame-version condition"
+    },
+    {
+      "database_sha256": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+      "db": "financial",
+      "edited_distinct_rows": 21,
+      "edited_elapsed_seconds": 0.002983,
+      "edited_sql_sha256": "f5f5b87e6a5ec792ece143f6b101c77209e823ab9d66242625340d18dd6a2655",
+      "edited_status": "correct",
+      "expected_distinct_rows": 21,
+      "failing_arm": "ontology",
+      "id": "BIRD:225:en",
+      "original_mismatch_reproduced": true,
+      "original_sql_sha256": "304ed1b89f686d8dd861b86c88c06e73bcdb4c3f3e57e127a701efda4c2de749",
+      "other_arm_replayed_correct": true,
+      "recorded_failing_status": "result_mismatch",
+      "targeted_edit": "change only the window rank direction from descending to ascending"
+    },
+    {
+      "database_sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+      "db": "superhero",
+      "edited_distinct_rows": 1,
+      "edited_elapsed_seconds": 0.00472,
+      "edited_sql_sha256": "4d28e3701089f3ed5dd3a7bc9d186a574cb6d079501991e3d04d4fb7e8cd000f",
+      "edited_status": "correct",
+      "expected_distinct_rows": 1,
+      "failing_arm": "ontology",
+      "id": "BIRD:348:en",
+      "original_mismatch_reproduced": true,
+      "original_sql_sha256": "d866de944ec9749ba2a1c24f1b979c2a6404a9e9874edbee780c7d5ec6b5e3e5",
+      "other_arm_replayed_correct": true,
+      "recorded_failing_status": "result_mismatch",
+      "targeted_edit": "restore the reference weight eligibility predicate before averaging"
+    },
+    {
+      "correlated_plan_operators_before_after": [
+        1,
+        0
+      ],
+      "database_sha256": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+      "db": "codebase_community",
+      "edited_distinct_rows": 1,
+      "edited_elapsed_seconds": 0.103999,
+      "edited_sql_sha256": "c24ccc9185c4f9c814012bf97d2d609f28eb2d77f1b89d3e4214a1a979dc97af",
+      "edited_status": "correct",
+      "expected_distinct_rows": 1,
+      "failing_arm": "ontology",
+      "id": "BIRD:145:en",
+      "original_mismatch_reproduced": null,
+      "original_sql_sha256": "e0e2073b8edbceb5289abd34a65318de8c9c84995277f15b8db83705a9f217c4",
+      "other_arm_replayed_correct": true,
+      "recorded_failing_status": "timeout",
+      "targeted_edit": "replace the per-user correlated count with grouped owner-ID membership, retaining the outer projection"
+    }
+  ],
+  "source_artifacts": {
+    "ontology": {
+      "events_sha256": "2abc26294a56ab4c3ab38baad52382106696fcb185f136b53aff327ac250b3cc",
+      "score_export_sha256": "8b5a8b8d0a963a06fa24a97bc2934bc426a49a4d08d6e309f46395b90c28e827"
+    },
+    "raw": {
+      "events_sha256": "65bad6acfdc940c157cc581f0950ca70e1edbb2d5d98d5ac27354807d84ad5aa",
+      "score_export_sha256": "e937b6ca64ed04bcb6ea5658b8d319ea7e8b9096369ca45af3e12f0a2bbb9634"
+    }
+  },
+  "valid_pairs": 500
+}

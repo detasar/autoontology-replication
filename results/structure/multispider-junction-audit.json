@@ -1,0 +1,224 @@
+{
+  "reference_source_sha256": {
+    "es": "53e0c45e398be0f6120b32f7b7781b01acc2e062494b976780f340035d35e640",
+    "tr": "ef2f35958e6fda764ae14cc9dd7032ff94b0945b82e6f38fb88880625ede8329"
+  },
+  "same_joined_key_tuple_multisets": true,
+  "scope": "The registered network source pair and both accepted Spanish catalog snapshots. The reference checks use author SQL reads and exact read-only joins. They do not score submitted answers.",
+  "sources": [
+    {
+      "dataset": "MultiSpider Spanish",
+      "db_id": "network_1",
+      "reference_reads": {
+        "Friend": 26,
+        "Highschooler": 50,
+        "Likes": 14
+      },
+      "reference_reads_by_relation_combination": {
+        "friendship": 22,
+        "friendship and likes": 4,
+        "likes": 10,
+        "neither relation": 20
+      },
+      "reference_rows": 56,
+      "relations": {
+        "Friend": {
+          "declared_relationships": 2,
+          "endpoint_columns": [
+            "student_id",
+            "friend_id"
+          ],
+          "link_rows": 20,
+          "reproduced_by_joining_two_student_roles": 20
+        },
+        "Likes": {
+          "declared_relationships": 2,
+          "endpoint_columns": [
+            "student_id",
+            "liked_id"
+          ],
+          "link_rows": 10,
+          "reproduced_by_joining_two_student_roles": 10
+        }
+      },
+      "source_sha256": "bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca",
+      "student_table": "Highschooler"
+    },
+    {
+      "dataset": "TURSpider Turkish",
+      "db_id": "ağ_1",
+      "reference_reads": {
+        "Arkadaş": 26,
+        "Beğeniler": 14,
+        "Lise_öğrencisi": 50
+      },
+      "reference_reads_by_relation_combination": {
+        "friendship": 22,
+        "friendship and likes": 4,
+        "likes": 10,
+        "neither relation": 20
+      },
+      "reference_rows": 56,
+      "relations": {
+        "Arkadaş": {
+          "declared_relationships": 0,
+          "endpoint_columns": [
+            "öğrenci_no",
+            "arkadaş_no"
+          ],
+          "link_rows": 20,
+          "reproduced_by_joining_two_student_roles": 20
+        },
+        "Beğeniler": {
+          "declared_relationships": 0,
+          "endpoint_columns": [
+            "öğrenci_no",
+            "beğeni_no"
+          ],
+          "link_rows": 10,
+          "reproduced_by_joining_two_student_roles": 10
+        }
+      },
+      "source_sha256": "c1249bafd587d5aac5629009c82b05094ef1137aceb064fb11d7593cb532f4a3",
+      "student_table": "Lise_öğrencisi"
+    }
+  ],
+  "spanish_catalogs": {
+    "ontology": {
+      "read_only": "on",
+      "tables": [
+        {
+          "bridge_sql_attributes": [],
+          "column_count": 2,
+          "columns_with_semantic_attributes": 0,
+          "declared_links": [
+            [
+              "friend_id",
+              "ID",
+              "Highschooler"
+            ],
+            [
+              "student_id",
+              "ID",
+              "Highschooler"
+            ]
+          ],
+          "is_junction_table": true,
+          "name": "Friend",
+          "semantic_links": [
+            [
+              "friend_id",
+              "ID",
+              "Highschooler"
+            ],
+            [
+              "student_id",
+              "ID",
+              "Highschooler"
+            ]
+          ],
+          "term_count": 0
+        },
+        {
+          "bridge_sql_attributes": [],
+          "column_count": 3,
+          "columns_with_semantic_attributes": 3,
+          "declared_links": [],
+          "is_junction_table": false,
+          "name": "Highschooler",
+          "semantic_links": [],
+          "term_count": 1
+        },
+        {
+          "bridge_sql_attributes": [],
+          "column_count": 2,
+          "columns_with_semantic_attributes": 0,
+          "declared_links": [
+            [
+              "liked_id",
+              "ID",
+              "Highschooler"
+            ],
+            [
+              "student_id",
+              "ID",
+              "Highschooler"
+            ]
+          ],
+          "is_junction_table": true,
+          "name": "Likes",
+          "semantic_links": [
+            [
+              "liked_id",
+              "ID",
+              "Highschooler"
+            ],
+            [
+              "student_id",
+              "ID",
+              "Highschooler"
+            ]
+          ],
+          "term_count": 0
+        }
+      ]
+    },
+    "raw": {
+      "read_only": "on",
+      "tables": [
+        {
+          "bridge_sql_attributes": [],
+          "column_count": 2,
+          "columns_with_semantic_attributes": 0,
+          "declared_links": [
+            [
+              "friend_id",
+              "ID",
+              "Highschooler"
+            ],
+            [
+              "student_id",
+              "ID",
+              "Highschooler"
+            ]
+          ],
+          "is_junction_table": false,
+          "name": "Friend",
+          "semantic_links": [],
+          "term_count": 0
+        },
+        {
+          "bridge_sql_attributes": [],
+          "column_count": 3,
+          "columns_with_semantic_attributes": 0,
+          "declared_links": [],
+          "is_junction_table": false,
+          "name": "Highschooler",
+          "semantic_links": [],
+          "term_count": 0
+        },
+        {
+          "bridge_sql_attributes": [],
+          "column_count": 2,
+          "columns_with_semantic_attributes": 0,
+          "declared_links": [
+            [
+              "liked_id",
+              "ID",
+              "Highschooler"
+            ],
+            [
+              "student_id",
+              "ID",
+              "Highschooler"
+            ]
+          ],
+          "is_junction_table": false,
+          "name": "Likes",
+          "semantic_links": [],
+          "term_count": 0
+        }
+      ]
+    }
+  }
+}

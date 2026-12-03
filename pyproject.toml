@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aobench"
+version = "0.1.0"
+requires-python = ">=3.12"
+description = "Registered Auto Ontology SQL experiment instrument"
+
+[project.optional-dependencies]
+author-metrics = ["nltk==3.9.2"]
+
+[project.scripts]
+aobench = "aobench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aobench*"]

@@ -1,0 +1,124 @@
+{
+  "verified_source_sha256": "168341abdfcbb935fb099b621c6e438824acf20f13f30a9c83f743bc3a8b8a95",
+  "cohort_sha256": "1adb5286e012dd4424eea038638e4c195468e7f539aea0426be2a2378be5e0be",
+  "source_method_counts": {
+    "prior_maps": 62,
+    "semantic_review": 932,
+    "single_literal": 57
+  },
+  "source_review_counts": {
+    "independent_accept": 478,
+    "independent_repair": 52,
+    "independent_retain": 19,
+    "single_review_retained": 383
+  },
+  "by_ability": {
+    "abstention": {
+      "retained": 40,
+      "conditions": 40,
+      "original_rubrics": 40
+    },
+    "contradiction_resolution": {
+      "retained": 152,
+      "conditions": 168,
+      "original_rubrics": 160,
+      "conjunction": 8
+    },
+    "event_ordering": {
+      "retained": 190,
+      "conditions": 236,
+      "original_rubrics": 213,
+      "conjunction": 23
+    },
+    "information_extraction": {
+      "retained": 69,
+      "conditions": 128,
+      "original_rubrics": 92,
+      "conjunction": 23
+    },
+    "instruction_following": {
+      "retained": 59,
+      "conditions": 59,
+      "original_rubrics": 59
+    },
+    "knowledge_update": {
+      "retained": 42,
+      "conditions": 42,
+      "original_rubrics": 42
+    },
+    "multi_session_reasoning": {
+      "retained": 73,
+      "conditions": 143,
+      "original_rubrics": 101,
+      "conjunction": 28
+    },
+    "preference_following": {
+      "retained": 71,
+      "conditions": 77,
+      "original_rubrics": 74,
+      "conjunction": 3
+    },
+    "summarization": {
+      "conjunction": 135,
+      "conditions": 438,
+      "original_rubrics": 195,
+      "retained": 60
+    },
+    "temporal_reasoning": {
+      "retained": 63,
+      "conditions": 87,
+      "original_rubrics": 75,
+      "conjunction": 12
+    }
+  },
+  "source_batch_digests": {
+    "1": {
+      "audit-01.json": "cc0701ef476fb633e57a4d9e52fc5900e6e59d0d8cdf005d48ef0e76cf233e19",
+      "input-01.json": "29a4b37edccda4124eb70f7b59a775ef3c00df612ff044f838fa0d21b69683be",
+      "proposal-01.json": "b6775b6cce6f24bcb342eafb34608a4eef94242c4ac4399a828198253ab06436",
+      "review-input-01.json": "0b77d4a5742179eff2f31d7c3eae046f2953fcc912837d7bcdb46cf5aa5d1458"
+    },
+    "2": {
+      "audit-02.json": "fd3cb53cd6b606b1f89906aea9180d7f16984cdfb818103af8d216cb9a1184e7",
+      "input-02.json": "c5e65d005b207ccda6a7fd16f1a6cabf7386c1e41984b4b8b02504f8f9ba5df2",
+      "proposal-02.json": "d03305d9902110f471665b8e9dc9f4974f77e9aaec6f445d1d2a8f6d64060cec",
+      "review-input-02.json": "3cc8c2fb8315fa5bd2ba3c5b546fb5e21e283c01d6fa417800ff920d80d3edd1"
+    },
+    "3": {
+      "audit-03.json": "43f9d7d375616c16128b23fd919b58729b73f99a3de6dcffdccbc2f53bd89fe6",
+      "input-03.json": "03806c3a06365a393005315dc9e36939d3b8e3e81ab8e78af9fb57a6496c262e",
+      "proposal-03.json": "9b8d5ce1dddb2bdbc623d2736da768ef0aec8833005ed333dceaf4dbcd42e18a",
+      "review-input-03.json": "732d5cca4125d37a5c0022a031660274bc55c0a09cf60efa9c58178cbd824a90"
+    },
+    "4": {
+      "audit-04.json": "50bdc32d1c432af2a4d3fa022fdea2bcb401a1c21f9ff9ea97df7e92c5b81736",
+      "input-04.json": "475d351adcaba5b152fb825704e6d99c3df41ce0e2675e03df73ebdf69eacd22",
+      "proposal-04.json": "cfe093dec45ad8f01a23259a5704a967e5e2351a080e78375d99bc40bd898ce3",
+      "review-input-04.json": "e0cdc56728530ef682927c8e99b4896e8aed031f681a2265a2cb86a6b18c9b44"
+    },
+    "5": {
+      "audit-05.json": "fd7ec0fc86cd08734e8d3d4e79068b608ddc7179c74fddb6ba95fc5794cb0445",
+      "input-05.json": "a996a9022c420d3a02c214b5e7425808024f002372f17324b6d8396b0e803203",
+      "proposal-05.json": "061836c64bc791bc0526b3052eaa031c587f0f8986082db43f6a130af3bc9d86",
+      "review-input-05.json": "c498842e0e5cde8087e5f0902c2c9e124153bb0bcd0f5fa91e28736a47b3af9e"
+    },
+    "6": {
+      "audit-06.json": "f8abdbec1aa5152f27446d7c4c4c3d7a6374633217393f583e6fdac9aabc7d96",
+      "input-06.json": "b5b90c2a16411d8344945a21c6891f99bfe7e2d3f79fb1e05cf0964179675b8f",
+      "proposal-06.json": "00d9b331bbafd890606e8aaa9599ce22b80599309e52e255ae1e8da9dbd14a9e",
+      "review-input-06.json": "b79f17cc4dffcf6fe8148db07f8a8180d2733398bc7dcdc6a3d4e48bc4f3e521"
+    },
+    "7": {
+      "audit-07.json": "219d86c70454cd13ff366b709924d2a3cd7c5674d76171e77bd7ffa7791f29c2",
+      "input-07.json": "b9bda0d093e84c20b779d915d1882383733d076b671a74ba70d89a9c2a3a7ae8",
+      "proposal-07.json": "633ff9a1c603e3c2f411b40485908811fcd4b1c0d54aef3c278e9b5dcda3f118",
+      "review-input-07.json": "02c9464f5686f9de22c98e17bb8376e8646698cbb6f2fa7b5edabccc81d0b21a"
+    },
+    "8": {
+      "audit-08.json": "4b0bedc11e7100bada3e3f0e464f3415319ad8d2b38faec06aa0cbcd56008333",
+      "input-08.json": "724282c5b47b0a3d6c68183e619abbd0dd69c25d1b3a377f0c5245f7fb579ee3",
+      "proposal-08.json": "c7545208245d6d489e4738199ed4f3b70e37ad270965323f40213f51ab809402",
+      "review-input-08.json": "230b7ba2d67657c65e84fe6f3d8580f0d020f626cb89d8bdb1a0e241a7f695d4"
+    }
+  }
+}

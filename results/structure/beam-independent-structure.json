@@ -1,0 +1,807 @@
+{
+  "active_edges": 15638,
+  "edge_layer_by_endpoint_category": {
+    "knowledge": {
+      "object -> object": 1831,
+      "object -> statement": 5,
+      "statement -> object": 8271
+    },
+    "semantic": {
+      "statement -> statement": 5531
+    }
+  },
+  "history_by_role_directed_components": {
+    "beam-0001": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 6,
+        "incident_nodes": 8,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 17,
+        "incident_nodes": 22,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0002": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 33,
+        "incident_nodes": 20,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 24,
+        "incident_nodes": 34,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0003": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 7,
+        "incident_nodes": 11,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 20,
+        "incident_nodes": 36,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0004": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 0,
+        "incident_nodes": 0,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 25,
+        "incident_nodes": 41,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0005": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 0,
+        "incident_nodes": 0,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 27,
+        "incident_nodes": 49,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0006": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 323,
+        "incident_nodes": 31,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 25,
+        "incident_nodes": 40,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0007": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 197,
+        "incident_nodes": 74,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 14,
+        "incident_nodes": 26,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0008": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 338,
+        "incident_nodes": 41,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 13,
+        "incident_nodes": 21,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0009": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 643,
+        "incident_nodes": 52,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 41,
+        "incident_nodes": 37,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0010": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 49,
+        "incident_nodes": 60,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 83,
+        "incident_nodes": 70,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0011": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 48,
+        "incident_nodes": 59,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 10,
+        "incident_nodes": 20,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0012": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 155,
+        "incident_nodes": 60,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 9,
+        "incident_nodes": 16,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0013": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 494,
+        "incident_nodes": 34,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 29,
+        "incident_nodes": 45,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0014": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 47,
+        "incident_nodes": 27,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 29,
+        "incident_nodes": 43,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0015": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 179,
+        "incident_nodes": 25,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 29,
+        "incident_nodes": 39,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0016": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 32,
+        "incident_nodes": 41,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 178,
+        "incident_nodes": 174,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0017": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 602,
+        "incident_nodes": 52,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 66,
+        "incident_nodes": 72,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0018": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 39,
+        "incident_nodes": 51,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 26,
+        "incident_nodes": 45,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0019": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 49,
+        "incident_nodes": 63,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 27,
+        "incident_nodes": 41,
+        "nodes_in_cyclic_components": 0
+      }
+    },
+    "beam-0020": {
+      "precedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 52,
+        "incident_nodes": 61,
+        "nodes_in_cyclic_components": 0
+      },
+      "supersedes": {
+        "cycle_examples": [],
+        "cyclic_component_sizes": [],
+        "edge_count": 35,
+        "incident_nodes": 52,
+        "nodes_in_cyclic_components": 0
+      }
+    }
+  },
+  "history_count": 20,
+  "invalid_kind_or_mixed_object_nodes": 0,
+  "most_frequent_node_domain_types": [
+    [
+      "Plan",
+      1361
+    ],
+    [
+      "Timestamp",
+      1042
+    ],
+    [
+      "Metric",
+      816
+    ],
+    [
+      "Technology",
+      506
+    ],
+    [
+      "Schedule",
+      412
+    ],
+    [
+      "Concern",
+      365
+    ],
+    [
+      "Configuration",
+      331
+    ],
+    [
+      "Budget",
+      324
+    ],
+    [
+      "Recommendation",
+      240
+    ],
+    [
+      "Person",
+      234
+    ],
+    [
+      "Implementation",
+      210
+    ],
+    [
+      "Feature",
+      199
+    ],
+    [
+      "Constraint",
+      195
+    ],
+    [
+      "Platform",
+      182
+    ],
+    [
+      "Calculation",
+      152
+    ]
+  ],
+  "node_domain_type_count": 667,
+  "node_kind_combinations": {
+    "event": 522,
+    "event + fact": 82,
+    "event + preference": 5,
+    "event + proposed": 4,
+    "event + state": 66,
+    "event + target": 1,
+    "fact": 2372,
+    "fact + preference": 7,
+    "fact + proposed": 3,
+    "fact + state": 5,
+    "object": 3597,
+    "preference": 370,
+    "preference + target": 39,
+    "proposed": 3046,
+    "proposed + target": 107,
+    "request": 365,
+    "state": 753,
+    "target": 257
+  },
+  "nodes": 11601,
+  "provenance": {
+    "all_history_fingerprints_reproduced": 20,
+    "network_mode": "none",
+    "networkx_version": "3.2.1",
+    "recomputed_output_sha256": {
+      "coding-rule.json": "238180c7fd18c80fa3b431d2268ca095cd2927c8efb123df3d43d43089e8a562",
+      "frame-and-sample.json": "3f554badf99cf093953d36b6e5f00d340f0d01ff9f6eb126e0a1d98e57a07322",
+      "private-blinded-cases.json": "2aad9ee012df3237747c3e2c0634b12eb64b44483227789e2e5486b8c0649144",
+      "private-sampling-key.json": "af6a27803bdcdbd2d23bb9ff9c317068c186b93bd3e5d754199a05d2efdcfd3f"
+    },
+    "registered_build_events_sha256": "1d24d65c98aa83a94684ac56308df3dba487e8e9d87672e48bcf71244d0e437c",
+    "script_sha256": "5a1b4bfe724129fa89e4fb16f9f89c47e708519915a5837d687781ef76c118a6",
+    "transaction_read_only": true
+  },
+  "scope": "Within each history, each role uses its native arrow direction. Cyclic SCCs include any self-loop. An edge can have multiple endpoint kinds. Counts for either unrealised endpoint include proposed, target or request and are descriptive. An updated plan can be a genuine revision. Equal calendar dates do not determine intraday order. Neither source entailment nor retrieval causality is inferred from node metadata.",
+  "semantic_role_by_exact_endpoint_kind_combinations": {
+    "contradicts": {
+      "event + state -> state": 1,
+      "event -> event": 1,
+      "fact -> event": 2,
+      "fact -> event + fact": 1,
+      "fact -> event + state": 3,
+      "fact -> fact": 6,
+      "fact -> proposed": 3,
+      "fact -> state": 1,
+      "proposed + target -> proposed + target": 2,
+      "proposed + target -> target": 2,
+      "proposed -> fact": 4,
+      "proposed -> proposed": 11,
+      "proposed -> target": 1,
+      "state -> event + state": 3,
+      "state -> fact": 2,
+      "state -> state": 38,
+      "target -> target": 2
+    },
+    "precedes": {
+      "event + fact -> event": 174,
+      "event + fact -> event + fact": 97,
+      "event + fact -> event + preference": 8,
+      "event + fact -> event + state": 29,
+      "event + preference -> event": 15,
+      "event + preference -> event + preference": 1,
+      "event + preference -> event + state": 4,
+      "event + proposed -> event": 2,
+      "event + state -> event": 202,
+      "event + state -> event + fact": 43,
+      "event + state -> event + preference": 11,
+      "event + state -> event + proposed": 2,
+      "event + state -> event + state": 37,
+      "event + state -> state": 2,
+      "event -> event": 2108,
+      "event -> event + fact": 214,
+      "event -> event + preference": 33,
+      "event -> event + proposed": 6,
+      "event -> event + state": 180,
+      "event -> fact": 8,
+      "event -> proposed": 1,
+      "fact -> event": 4,
+      "fact -> event + fact": 1,
+      "fact -> fact": 29,
+      "fact -> proposed": 1,
+      "fact -> state": 1,
+      "fact -> target": 1,
+      "proposed + target -> proposed + target": 4,
+      "proposed -> fact": 21,
+      "proposed -> proposed": 41,
+      "request -> fact": 2,
+      "state -> event + state": 2,
+      "state -> fact": 2,
+      "target -> fact": 2,
+      "target -> target": 5
+    },
+    "refines": {
+      "event + fact -> event": 3,
+      "event + fact -> event + fact": 1,
+      "event + fact -> fact": 8,
+      "event + fact -> state": 1,
+      "event + fact -> target": 3,
+      "event + state -> event + state": 2,
+      "event + state -> fact": 1,
+      "event + state -> state": 3,
+      "event + state -> target": 2,
+      "event -> event": 30,
+      "event -> event + fact": 4,
+      "event -> fact": 26,
+      "event -> state": 6,
+      "event -> target": 3,
+      "fact + preference -> fact": 3,
+      "fact + preference -> preference": 1,
+      "fact + proposed -> fact": 1,
+      "fact + state -> fact": 2,
+      "fact -> event": 12,
+      "fact -> event + fact": 3,
+      "fact -> fact": 222,
+      "fact -> fact + state": 2,
+      "fact -> preference": 8,
+      "fact -> preference + target": 2,
+      "fact -> proposed": 23,
+      "fact -> request": 5,
+      "fact -> state": 14,
+      "fact -> target": 8,
+      "preference + target -> fact": 1,
+      "preference + target -> preference": 1,
+      "preference + target -> preference + target": 2,
+      "preference + target -> request": 1,
+      "preference -> event": 1,
+      "preference -> fact": 3,
+      "preference -> fact + preference": 1,
+      "preference -> preference": 81,
+      "preference -> proposed": 2,
+      "preference -> request": 8,
+      "preference -> state": 1,
+      "preference -> target": 1,
+      "proposed + target -> proposed": 3,
+      "proposed + target -> proposed + target": 3,
+      "proposed + target -> target": 1,
+      "proposed -> event": 1,
+      "proposed -> fact": 54,
+      "proposed -> preference": 6,
+      "proposed -> proposed": 613,
+      "proposed -> proposed + target": 13,
+      "proposed -> request": 5,
+      "proposed -> state": 2,
+      "proposed -> target": 6,
+      "request -> event + fact": 1,
+      "request -> fact": 7,
+      "request -> preference": 9,
+      "request -> proposed": 8,
+      "request -> request": 120,
+      "request -> state": 1,
+      "request -> target": 1,
+      "state -> event": 4,
+      "state -> event + state": 1,
+      "state -> fact": 21,
+      "state -> preference": 1,
+      "state -> preference + target": 1,
+      "state -> proposed": 2,
+      "state -> proposed + target": 1,
+      "state -> state": 10,
+      "state -> target": 5,
+      "target -> event": 1,
+      "target -> fact": 3,
+      "target -> preference": 3,
+      "target -> preference + target": 1,
+      "target -> proposed": 2,
+      "target -> request": 5,
+      "target -> state": 3,
+      "target -> target": 8
+    },
+    "supersedes": {
+      "event + fact -> fact": 1,
+      "event + state -> event + state": 9,
+      "event + state -> fact": 1,
+      "event + state -> state": 13,
+      "event -> event": 2,
+      "event -> event + state": 2,
+      "event -> fact": 2,
+      "event -> state": 1,
+      "fact + preference -> proposed": 1,
+      "fact -> event + state": 2,
+      "fact -> fact": 64,
+      "fact -> proposed": 6,
+      "fact -> state": 23,
+      "preference + target -> preference + target": 5,
+      "preference -> preference": 1,
+      "preference -> proposed": 1,
+      "proposed + target -> proposed": 12,
+      "proposed + target -> proposed + target": 8,
+      "proposed + target -> target": 2,
+      "proposed -> fact": 2,
+      "proposed -> proposed": 384,
+      "proposed -> proposed + target": 2,
+      "proposed -> request": 1,
+      "request -> request": 2,
+      "state -> event": 2,
+      "state -> event + state": 7,
+      "state -> fact": 12,
+      "state -> fact + state": 2,
+      "state -> state": 125,
+      "state -> target": 1,
+      "target -> fact": 1,
+      "target -> proposed": 5,
+      "target -> proposed + target": 3,
+      "target -> target": 22
+    }
+  },
+  "semantic_role_counts": {
+    "contradicts": {
+      "all": 83,
+      "both_attribute_keys_present": 71,
+      "both_dated": 1,
+      "both_event_kind": 1,
+      "both_values_present": 71,
+      "date_order.equal": 1,
+      "either_unrealised_kind": 25,
+      "endpoint_class.statement -> statement": 83,
+      "same_attribute_key": 69
+    },
+    "contradicts.derived": {
+      "all": 51,
+      "both_attribute_keys_present": 51,
+      "both_values_present": 51,
+      "endpoint_class.statement -> statement": 51,
+      "same_attribute_key": 51
+    },
+    "contradicts.non_derived": {
+      "all": 32,
+      "both_attribute_keys_present": 20,
+      "both_dated": 1,
+      "both_event_kind": 1,
+      "both_values_present": 20,
+      "date_order.equal": 1,
+      "either_unrealised_kind": 25,
+      "endpoint_class.statement -> statement": 32,
+      "same_attribute_key": 18
+    },
+    "precedes": {
+      "all": 3293,
+      "both_attribute_keys_present": 223,
+      "both_dated": 2980,
+      "both_event_kind": 3166,
+      "both_values_present": 223,
+      "date_order.equal": 5,
+      "date_order.increasing": 2975,
+      "either_unrealised_kind": 88,
+      "endpoint_class.statement -> statement": 3293,
+      "equal_value_casefold_trim": 9,
+      "same_attribute_key": 22
+    },
+    "precedes.derived": {
+      "all": 2710,
+      "both_attribute_keys_present": 119,
+      "both_dated": 2710,
+      "both_event_kind": 2710,
+      "both_values_present": 119,
+      "date_order.increasing": 2710,
+      "either_unrealised_kind": 10,
+      "endpoint_class.statement -> statement": 2710,
+      "same_attribute_key": 1
+    },
+    "precedes.non_derived": {
+      "all": 583,
+      "both_attribute_keys_present": 104,
+      "both_dated": 270,
+      "both_event_kind": 456,
+      "both_values_present": 104,
+      "date_order.equal": 5,
+      "date_order.increasing": 265,
+      "either_unrealised_kind": 78,
+      "endpoint_class.statement -> statement": 583,
+      "equal_value_casefold_trim": 9,
+      "same_attribute_key": 21
+    },
+    "refines": {
+      "all": 1428,
+      "both_attribute_keys_present": 215,
+      "both_dated": 29,
+      "both_event_kind": 40,
+      "both_values_present": 215,
+      "date_order.equal": 28,
+      "date_order.increasing": 1,
+      "either_unrealised_kind": 952,
+      "endpoint_class.statement -> statement": 1428,
+      "equal_value_casefold_trim": 118,
+      "same_attribute_key": 166
+    },
+    "refines.non_derived": {
+      "all": 1428,
+      "both_attribute_keys_present": 215,
+      "both_dated": 29,
+      "both_event_kind": 40,
+      "both_values_present": 215,
+      "date_order.equal": 28,
+      "date_order.increasing": 1,
+      "either_unrealised_kind": 952,
+      "endpoint_class.statement -> statement": 1428,
+      "equal_value_casefold_trim": 118,
+      "same_attribute_key": 166
+    },
+    "supersedes": {
+      "all": 727,
+      "both_attribute_keys_present": 563,
+      "both_dated": 10,
+      "both_event_kind": 13,
+      "both_values_present": 563,
+      "date_order.decreasing": 8,
+      "date_order.equal": 1,
+      "date_order.increasing": 1,
+      "either_unrealised_kind": 458,
+      "endpoint_class.statement -> statement": 727,
+      "same_attribute_key": 526
+    },
+    "supersedes.derived": {
+      "all": 220,
+      "both_attribute_keys_present": 220,
+      "both_dated": 10,
+      "both_event_kind": 13,
+      "both_values_present": 220,
+      "date_order.decreasing": 8,
+      "date_order.equal": 1,
+      "date_order.increasing": 1,
+      "endpoint_class.statement -> statement": 220,
+      "same_attribute_key": 220
+    },
+    "supersedes.non_derived": {
+      "all": 507,
+      "both_attribute_keys_present": 343,
+      "both_values_present": 343,
+      "either_unrealised_kind": 458,
+      "endpoint_class.statement -> statement": 507,
+      "same_attribute_key": 306
+    }
+  },
+  "study": "BEAM frozen native endpoint kinds, dates and per-role directed cycles",
+  "type_witnesses_first_three_sorted_by_native_ids": {
+    "precedes_with_endpoint_without_event_kind": [
+      {
+        "derived": false,
+        "edge_packet_indices": [
+          372,
+          373,
+          488,
+          493
+        ],
+        "edge_role": "precedes",
+        "edge_type": "semantic",
+        "history": "beam-0007",
+        "source_date": null,
+        "source_kinds": [
+          "target"
+        ],
+        "source_node": "001d3e07-9098-495d-8294-751c9e296bd9",
+        "source_type": "Deadline",
+        "target_date": null,
+        "target_kinds": [
+          "fact"
+        ],
+        "target_node": "918c04c2-bf6e-48ee-9491-9556045329d0",
+        "target_type": "Schedule"
+      },
+      {
+        "derived": false,
+        "edge_packet_indices": [
+          167,
+          171
+        ],
+        "edge_role": "precedes",
+        "edge_type": "semantic",
+        "history": "beam-0013",
+        "source_date": null,
+        "source_kinds": [
+          "fact"
+        ],
+        "source_node": "00a9abfe-1235-49a0-bc48-7fa7a5fceb7e",
+        "source_type": "PriceComparison",
+        "target_date": null,
+        "target_kinds": [
+          "fact"
+        ],
+        "target_node": "2810033e-4a7d-4d28-a2aa-41520fb29694",
+        "target_type": "PurchaseDecision"
+      },
+      {
+        "derived": false,
+        "edge_packet_indices": [
+          263,
+          312
+        ],
+        "edge_role": "precedes",
+        "edge_type": "semantic",
+        "history": "beam-0003",
+        "source_date": null,
+        "source_kinds": [
+          "fact"
+        ],
+        "source_node": "04d474e9-78f8-4020-b865-009e7aa7dea6",
+        "source_type": "Requirement",
+        "target_date": null,
+        "target_kinds": [
+          "fact"
+        ],
+        "target_node": "647bd71b-cbf3-41db-a523-85d8a142dc7d",
+        "target_type": "Configuration"
+      }
+    ]
+  }
+}

@@ -1,0 +1,575 @@
+{
+  "all_three_correctness_gains": {
+    "cases": [
+      {
+        "compiled": [
+          [
+            7.87,
+            6.87
+          ]
+        ],
+        "compiled_sql_sha256": "d61a7cc375e6825b2ee8cc89400c73559ee1ee77cd4ba3a89202eabc5d7bc363",
+        "database": "superhero",
+        "id": "BIRD:365:en",
+        "minimal_replay": "Remove the two model-added name exclusions. Preserve both joins, per-hero count and mean.",
+        "raw": [
+          [
+            7.9,
+            6.7
+          ]
+        ],
+        "raw_sql_sha256": "9d261e9505074d139f9b8b1224f7e888cce4bdf46839ecf1cb9bd6299d4d6c1a",
+        "reference": [
+          [
+            7.87,
+            6.87
+          ]
+        ],
+        "reference_sql_sha256": "f388e672093563895c68991015388f28ca98c0474349017b015e28d517e50ca5",
+        "repaired_raw": [
+          [
+            7.87,
+            6.87
+          ]
+        ],
+        "repaired_raw_sql_sha256": "c8c6fe503c376fa9c0fbc2bf817aa52d1d40ad169bb54a01efbc5bfe770d2f9f",
+        "sqlite_source_sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+        "support": {}
+      },
+      {
+        "compiled": [
+          [
+            18
+          ]
+        ],
+        "compiled_sql_sha256": "c13c1c5cafd3c739bf43ea19986a18d53a96444266dd50f9c831c6d25d32ed32",
+        "database": "superhero",
+        "id": "BIRD:374:en",
+        "minimal_replay": "Restrict the lightest weight to positive values. Preserve the same three joined tables and count.",
+        "raw": [
+          [
+            49
+          ]
+        ],
+        "raw_sql_sha256": "43c9f8382c30d8b2c7c81030e3f160e128e100329fd3e1d341fd8f96c7b55b5f",
+        "reference": [
+          [
+            18
+          ]
+        ],
+        "reference_sql_sha256": "00072ce3e5265a90a158156b7f1ae06566d12379cf914825ca026ba9966e99e6",
+        "repaired_raw": [
+          [
+            18
+          ]
+        ],
+        "repaired_raw_sql_sha256": "03991ed24d3f117d04c1c4b1b04e97ea56afb5936176cfb332c21ff4f67a38fa",
+        "sqlite_source_sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+        "support": {
+          "minimum_nonnull_weight_kg": 0,
+          "minimum_positive_weight_kg": 14,
+          "zero_weight_records": 172
+        }
+      },
+      {
+        "compiled": [
+          [
+            "-",
+            843
+          ],
+          [
+            "=",
+            478
+          ]
+        ],
+        "compiled_sql_sha256": "218ffd26c3aac2bc2f0fd7782cdad4caff650f765b18aa0227bbb4d62d2fca70",
+        "database": "toxicology",
+        "id": "BIRD:483:en",
+        "minimal_replay": "Keep the raw result's existing joins and counts. Remove only categories with a zero count.",
+        "raw": [
+          [
+            "#",
+            0
+          ],
+          [
+            "-",
+            843
+          ],
+          [
+            "=",
+            478
+          ]
+        ],
+        "raw_sql_sha256": "5e77a3bc90adb7e6ca15bd1b0d01ac5faf3c944afce991ddb1965a0d5a21525b",
+        "reference": [
+          [
+            "-",
+            843
+          ],
+          [
+            "=",
+            478
+          ]
+        ],
+        "reference_sql_sha256": "3f9e9b72817144f569d6d846c8256d3b4b09502298aae7e4b9dd1b51f40ea10a",
+        "repaired_raw": [
+          [
+            "-",
+            843
+          ],
+          [
+            "=",
+            478
+          ]
+        ],
+        "repaired_raw_sql_sha256": "af02f16fb5895012b3177d2227213f02129a2892d477a5bf2728d1b7d2b2c820",
+        "sqlite_source_sha256": "4df4094208e0799d5e5f0e2b5bc5c415cf87b1208ebaf8f4c14c7af445b682c5",
+        "support": {}
+      }
+    ],
+    "cohort_sha256": "2317f05c2667bb2d64d469ef77a34fc147efb355cf2f252b7d916542e47c0a91",
+    "independent_validation": {
+      "all_raw_join_predicates_preserved_in_replays": true,
+      "all_returned_sets_match_primary_replay": true,
+      "cases_verified": 3,
+      "engine_statements": 12,
+      "independent_case_result_sha256": "7f8503d9c41d76f75daf62ed77ccc71d5a1da4e830db45d58f9ac320b782f13c",
+      "main_result_sha256": "6328467e1cbb1c8a56b3f42fd09c8132adbcb0de5ce24a431f0822d9a43cd0a7",
+      "method_detail": "The independent count filter used <> 0 over the unmodified raw result in case 483; the main replay used > 0. Both give the same set of nonzero counts.",
+      "raw_ontology_reference_SQL_digests_match": true,
+      "route": "GPT-6.2 Astra max via existing Codex subscription, independently executed Apple SQLite command-line tool.",
+      "sqlite_version": "3.51.0",
+      "typed_multisets_match_reference_after_edit": true
+    },
+    "role_audit_sha256": "f4b2fe8733e40cfa7308ef43b7e36f85c5ecbc66d91f2311b88bb1467187f7d2",
+    "schema": "bird-bridge-cohort-non-join-replay-v1",
+    "scope": "Read-only replays of the three changed correctness outcomes among 49 questions whose references name a bridge. The edits preserve the original raw joins. Experimental answers and scores remain those stored in the frozen runs.",
+    "sqlite_version": "3.53.1"
+  },
+  "bridge_reference_query_shapes": {
+    "bindings": {
+      "ontology": {
+        "predictions_bytes": 280139,
+        "predictions_sha256": "2abc26294a56ab4c3ab38baad52382106696fcb185f136b53aff327ac250b3cc",
+        "run_manifest_sha256": "e0180048b8f277dbfffa0ee6e97de3e5c432d48eb8b0bbef5347ea7fc8cb51b1",
+        "score": "8b5a8b8d0a963a06fa24a97bc2934bc426a49a4d08d6e309f46395b90c28e827"
+      },
+      "raw": {
+        "predictions_bytes": 280108,
+        "predictions_sha256": "65bad6acfdc940c157cc581f0950ca70e1edbb2d5d98d5ac27354807d84ad5aa",
+        "run_manifest_sha256": "8f4d818780477f33c81a168e000baa3c095318fb06688c263c82631ef24fadc4",
+        "score": "e937b6ca64ed04bcb6ea5658b8d319ea7e8b9096369ca45af3e12f0a2bbb9634"
+      }
+    },
+    "by_database": {
+      "student_club": {
+        "questions": 13,
+        "reference_strata": {
+          "all_stored_roles_distinct_aliases": {
+            "ontology_correct": 1,
+            "ontology_submitted_sql_shapes": {
+              "all_stored_roles_distinct_aliases": 1
+            },
+            "questions": 1,
+            "raw_correct": 1,
+            "raw_submitted_sql_shapes": {
+              "all_stored_roles_distinct_aliases": 1
+            }
+          },
+          "bridge_with_no_counted_role_equality": {
+            "ontology_correct": 3,
+            "ontology_submitted_sql_shapes": {
+              "bridge_with_no_counted_role_equality": 3,
+              "some_roles_or_reused_alias": 1
+            },
+            "questions": 4,
+            "raw_correct": 3,
+            "raw_submitted_sql_shapes": {
+              "bridge_with_no_counted_role_equality": 3,
+              "some_roles_or_reused_alias": 1
+            }
+          },
+          "some_roles_or_reused_alias": {
+            "ontology_correct": 5,
+            "ontology_submitted_sql_shapes": {
+              "bridge_with_no_counted_role_equality": 3,
+              "some_roles_or_reused_alias": 5
+            },
+            "questions": 8,
+            "raw_correct": 5,
+            "raw_submitted_sql_shapes": {
+              "all_stored_roles_distinct_aliases": 1,
+              "bridge_with_no_counted_role_equality": 3,
+              "some_roles_or_reused_alias": 4
+            }
+          }
+        }
+      },
+      "superhero": {
+        "questions": 17,
+        "reference_strata": {
+          "all_stored_roles_distinct_aliases": {
+            "ontology_correct": 4,
+            "ontology_submitted_sql_shapes": {
+              "all_stored_roles_distinct_aliases": 1,
+              "some_roles_or_reused_alias": 3
+            },
+            "questions": 4,
+            "raw_correct": 4,
+            "raw_submitted_sql_shapes": {
+              "all_stored_roles_distinct_aliases": 1,
+              "some_roles_or_reused_alias": 3
+            }
+          },
+          "bridge_with_no_counted_role_equality": {
+            "ontology_correct": 8,
+            "ontology_submitted_sql_shapes": {
+              "bridge_with_no_counted_role_equality": 4,
+              "some_roles_or_reused_alias": 4
+            },
+            "questions": 8,
+            "raw_correct": 7,
+            "raw_submitted_sql_shapes": {
+              "bridge_with_no_counted_role_equality": 4,
+              "some_roles_or_reused_alias": 4
+            }
+          },
+          "some_roles_or_reused_alias": {
+            "ontology_correct": 5,
+            "ontology_submitted_sql_shapes": {
+              "some_roles_or_reused_alias": 5
+            },
+            "questions": 5,
+            "raw_correct": 4,
+            "raw_submitted_sql_shapes": {
+              "some_roles_or_reused_alias": 5
+            }
+          }
+        }
+      },
+      "toxicology": {
+        "questions": 19,
+        "reference_strata": {
+          "all_stored_roles_distinct_aliases": {
+            "ontology_correct": 4,
+            "ontology_submitted_sql_shapes": {
+              "all_stored_roles_distinct_aliases": 3,
+              "some_roles_or_reused_alias": 1
+            },
+            "questions": 4,
+            "raw_correct": 3,
+            "raw_submitted_sql_shapes": {
+              "all_stored_roles_distinct_aliases": 2,
+              "some_roles_or_reused_alias": 2
+            }
+          },
+          "bridge_with_no_counted_role_equality": {
+            "ontology_correct": 6,
+            "ontology_submitted_sql_shapes": {
+              "bridge_absent": 1,
+              "bridge_with_no_counted_role_equality": 4,
+              "some_roles_or_reused_alias": 1
+            },
+            "questions": 6,
+            "raw_correct": 6,
+            "raw_submitted_sql_shapes": {
+              "bridge_with_no_counted_role_equality": 5,
+              "some_roles_or_reused_alias": 1
+            }
+          },
+          "some_roles_or_reused_alias": {
+            "ontology_correct": 8,
+            "ontology_submitted_sql_shapes": {
+              "bridge_with_no_counted_role_equality": 3,
+              "some_roles_or_reused_alias": 6
+            },
+            "questions": 9,
+            "raw_correct": 8,
+            "raw_submitted_sql_shapes": {
+              "bridge_with_no_counted_role_equality": 4,
+              "some_roles_or_reused_alias": 5
+            }
+          }
+        }
+      }
+    },
+    "catalog_bridge_replay_sha256": "323cdb5aaeb8d695d24a299ce6ce654285fb16380c0f8fd759416b6e63169b62",
+    "cohort_sha256": "2317f05c2667bb2d64d469ef77a34fc147efb355cf2f252b7d916542e47c0a91",
+    "gold_sha256": "5f3aa85f2d5881f3b77de823784a7acaf0b69388c308f2e494298240b8ece7bd",
+    "groups": {
+      "all_stored_roles_distinct_aliases": {
+        "assigned": 9,
+        "compiled_correct": 9,
+        "raw_correct": 8
+      },
+      "bridge_with_no_counted_role_equality": {
+        "assigned": 18,
+        "compiled_correct": 17,
+        "raw_correct": 16
+      },
+      "some_roles_or_reused_alias": {
+        "assigned": 22,
+        "compiled_correct": 18,
+        "raw_correct": 17
+      }
+    },
+    "schema": "bird-bridge-role-use-lexical-audit-v1",
+    "scope": "Direct equality predicates joined by AND in one ON or WHERE scope. Distinct target table aliases for all stored roles. Unqualified columns resolve only where one physical source can provide the field. The census does not infer a path from OR, USING, arithmetic or indirect equality. SQL syntax establishes a realized query shape, not the tool response or which feature the agent consulted.",
+    "sqlglot_version": "30.17.0"
+  },
+  "catalog_inventory_sha256": "058232d3a9a6796cd58b3b49e642db2e732cc27785fe96a2d9a218bec31367db",
+  "cohort_sha256": "2317f05c2667bb2d64d469ef77a34fc147efb355cf2f252b7d916542e47c0a91",
+  "independent_validation": {
+    "database_hashes_verified_before_and_after": true,
+    "matched_bridge_rows": 24463,
+    "matched_row_by_endpoint_cases": 67238,
+    "method": "Native SQLite C result streaming, typed-prefix multisets, rowid multiplicities and independent per-edge counts.",
+    "model": "GPT-6.2 Astra via existing Codex subscription",
+    "receipt_sha256": "9a088a36034fc5c98965270a5330b47172980681175a482e3743af870b04100b",
+    "sqlite_version": "3.51.0"
+  },
+  "private_evidence_hashes": {
+    "physical_replay_sha256": "323cdb5aaeb8d695d24a299ce6ce654285fb16380c0f8fd759416b6e63169b62",
+    "terminal_role_scan_sha256": "f4b2fe8733e40cfa7308ef43b7e36f85c5ecbc66d91f2311b88bb1467187f7d2",
+    "three_held_query_replays_sha256": "6328467e1cbb1c8a56b3f42fd09c8132adbcb0de5ce24a431f0822d9a43cd0a7"
+  },
+  "rows": [
+    {
+      "actual_join_rows": 18312,
+      "additional_bridge_row_copies": 0,
+      "attribute": "Connected Atoms And Bonds",
+      "bridge_distinct_typed_rows_after": 18312,
+      "bridge_distinct_typed_rows_before": 18312,
+      "bridge_source_rows": 18312,
+      "bridge_table": "connected",
+      "database": "toxicology",
+      "database_sha256": "4df4094208e0799d5e5f0e2b5bc5c415cf87b1208ebaf8f4c14c7af445b682c5",
+      "distinct_output_names": 6,
+      "endpoint_match_counts": [
+        {
+          "null_source_values": 0,
+          "source_column": "atom_id",
+          "source_rows_with_multiple_targets": 0,
+          "source_rows_with_one_target": 18312,
+          "source_rows_without_target": 0,
+          "target_column": "atom_id",
+          "target_table": "atom"
+        },
+        {
+          "null_source_values": 0,
+          "source_column": "atom_id2",
+          "source_rows_with_multiple_targets": 0,
+          "source_rows_with_one_target": 18312,
+          "source_rows_without_target": 0,
+          "target_column": "atom_id",
+          "target_table": "atom"
+        },
+        {
+          "null_source_values": 0,
+          "source_column": "bond_id",
+          "source_rows_with_multiple_targets": 0,
+          "source_rows_with_one_target": 18312,
+          "source_rows_without_target": 0,
+          "target_column": "bond_id",
+          "target_table": "bond"
+        }
+      ],
+      "expression": "SELECT c.*, a1.*, a2.*, b.* FROM main.connected AS c JOIN main.atom AS a1 ON c.atom_id = a1.atom_id JOIN main.atom AS a2 ON c.atom_id2 = a2.atom_id JOIN main.bond AS b ON c.bond_id = b.bond_id",
+      "omitted_bridge_rows": 0,
+      "raw_output_column_names": [
+        "atom_id",
+        "atom_id2",
+        "bond_id",
+        "atom_id",
+        "molecule_id",
+        "element",
+        "atom_id",
+        "molecule_id",
+        "element",
+        "bond_id",
+        "molecule_id",
+        "bond_type"
+      ],
+      "repeated_output_names": {
+        "atom_id": 3,
+        "bond_id": 2,
+        "element": 2,
+        "molecule_id": 3
+      },
+      "same_bridge_row_multiset": true,
+      "selected_columns": 12,
+      "sqlite_subquery_column_names": [
+        "atom_id",
+        "atom_id2",
+        "bond_id",
+        "atom_id:1",
+        "molecule_id",
+        "element",
+        "atom_id:2",
+        "molecule_id:1",
+        "element:1",
+        "bond_id:1",
+        "molecule_id:2",
+        "bond_type"
+      ],
+      "term": "Chemical Bond"
+    },
+    {
+      "actual_join_rows": 326,
+      "additional_bridge_row_copies": 0,
+      "attribute": "Event Attendance",
+      "bridge_distinct_typed_rows_after": 326,
+      "bridge_distinct_typed_rows_before": 326,
+      "bridge_source_rows": 326,
+      "bridge_table": "attendance",
+      "database": "student_club",
+      "database_sha256": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77",
+      "distinct_output_names": 18,
+      "endpoint_match_counts": [
+        {
+          "null_source_values": 0,
+          "source_column": "link_to_member",
+          "source_rows_with_multiple_targets": 0,
+          "source_rows_with_one_target": 326,
+          "source_rows_without_target": 0,
+          "target_column": "member_id",
+          "target_table": "member"
+        },
+        {
+          "null_source_values": 0,
+          "source_column": "link_to_event",
+          "source_rows_with_multiple_targets": 0,
+          "source_rows_with_one_target": 326,
+          "source_rows_without_target": 0,
+          "target_column": "event_id",
+          "target_table": "event"
+        }
+      ],
+      "expression": "SELECT a.*, m.*, e.* FROM main.attendance AS a JOIN main.member AS m ON a.link_to_member = m.member_id JOIN main.event AS e ON a.link_to_event = e.event_id",
+      "omitted_bridge_rows": 0,
+      "raw_output_column_names": [
+        "link_to_event",
+        "link_to_member",
+        "member_id",
+        "first_name",
+        "last_name",
+        "email",
+        "position",
+        "t_shirt_size",
+        "phone",
+        "zip",
+        "link_to_major",
+        "event_id",
+        "event_name",
+        "event_date",
+        "type",
+        "notes",
+        "location",
+        "status"
+      ],
+      "repeated_output_names": {},
+      "same_bridge_row_multiset": true,
+      "selected_columns": 18,
+      "sqlite_subquery_column_names": [
+        "link_to_event",
+        "link_to_member",
+        "member_id",
+        "first_name",
+        "last_name",
+        "email",
+        "position",
+        "t_shirt_size",
+        "phone",
+        "zip",
+        "link_to_major",
+        "event_id",
+        "event_name",
+        "event_date",
+        "type",
+        "notes",
+        "location",
+        "status"
+      ],
+      "term": "Event"
+    },
+    {
+      "actual_join_rows": 5825,
+      "additional_bridge_row_copies": 0,
+      "attribute": "Hero Powers",
+      "bridge_distinct_typed_rows_after": 5825,
+      "bridge_distinct_typed_rows_before": 5825,
+      "bridge_source_rows": 5825,
+      "bridge_table": "hero_power",
+      "database": "superhero",
+      "database_sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+      "distinct_output_names": 15,
+      "endpoint_match_counts": [
+        {
+          "null_source_values": 0,
+          "source_column": "power_id",
+          "source_rows_with_multiple_targets": 0,
+          "source_rows_with_one_target": 5825,
+          "source_rows_without_target": 0,
+          "target_column": "id",
+          "target_table": "superpower"
+        },
+        {
+          "null_source_values": 0,
+          "source_column": "hero_id",
+          "source_rows_with_multiple_targets": 0,
+          "source_rows_with_one_target": 5825,
+          "source_rows_without_target": 0,
+          "target_column": "id",
+          "target_table": "superhero"
+        }
+      ],
+      "expression": "SELECT * FROM main.hero_power AS hp JOIN main.superpower AS p ON hp.power_id = p.id JOIN main.superhero AS h ON hp.hero_id = h.id",
+      "omitted_bridge_rows": 0,
+      "raw_output_column_names": [
+        "hero_id",
+        "power_id",
+        "id",
+        "power_name",
+        "id",
+        "superhero_name",
+        "full_name",
+        "gender_id",
+        "eye_colour_id",
+        "hair_colour_id",
+        "skin_colour_id",
+        "race_id",
+        "publisher_id",
+        "alignment_id",
+        "height_cm",
+        "weight_kg"
+      ],
+      "repeated_output_names": {
+        "id": 2
+      },
+      "same_bridge_row_multiset": true,
+      "selected_columns": 16,
+      "sqlite_subquery_column_names": [
+        "hero_id",
+        "power_id",
+        "id",
+        "power_name",
+        "id:1",
+        "superhero_name",
+        "full_name",
+        "gender_id",
+        "eye_colour_id",
+        "hair_colour_id",
+        "skin_colour_id",
+        "race_id",
+        "publisher_id",
+        "alignment_id",
+        "height_cm",
+        "weight_kg"
+      ],
+      "term": "Superhero"
+    }
+  ],
+  "schema": "bird-sql-attribute-physical-bridge-replay-v1",
+  "scope": "Actual frozen native SQL expressions and original physical BIRD tables. The bridge multiset compares the output prefix to the original bridge records with exact SQLite types. Endpoint multiplicity is checked separately. No historical generation or score changes.",
+  "sqlite_version": "3.53.1"
+}

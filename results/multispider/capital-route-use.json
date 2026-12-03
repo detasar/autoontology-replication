@@ -1,0 +1,69 @@
+{
+  "bindings": {
+    "ontology": {
+      "predictions_bytes": 375646,
+      "predictions_sha256": "6d0e15a5508549976f6542ca793a399b3bd84107a0b8fcd342e5a29281920542",
+      "run_manifest_sha256": "8296c5b83ba4eb652460f06efaf514527c121b944b5507c1e220336c2d5bc81b"
+    },
+    "raw": {
+      "predictions_bytes": 375621,
+      "predictions_sha256": "f689977304f6114e46b753fb4f0bd677faa9147f347d7ac75e6f1d4f5795de71",
+      "run_manifest_sha256": "69be3130917ced30e7ffbb7d03db115afd7aaefd88f7da2535dd0567df312d84"
+    }
+  },
+  "cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+  "results": {
+    "ontology": {
+      "en": {
+        "assigned": 8,
+        "direct_conjunctive_capital_to_city_equality": 0,
+        "prepared": 8,
+        "reads_capital_field_including_wildcard": 0,
+        "syntax_unavailable": 0
+      },
+      "es": {
+        "assigned": 120,
+        "direct_conjunctive_capital_to_city_equality": 0,
+        "prepared": 120,
+        "reads_capital_field_including_wildcard": 0,
+        "syntax_unavailable": 0
+      }
+    },
+    "raw": {
+      "en": {
+        "assigned": 8,
+        "direct_conjunctive_capital_to_city_equality": 0,
+        "prepared": 8,
+        "reads_capital_field_including_wildcard": 0,
+        "syntax_unavailable": 0
+      },
+      "es": {
+        "assigned": 120,
+        "direct_conjunctive_capital_to_city_equality": 0,
+        "prepared": 120,
+        "reads_capital_field_including_wildcard": 0,
+        "syntax_unavailable": 0
+      }
+    },
+    "reference": {
+      "en": {
+        "assigned": 8,
+        "direct_conjunctive_capital_to_city_equality": 0,
+        "prepared": 8,
+        "reads_capital_field_including_wildcard": 0,
+        "syntax_unavailable": 0
+      },
+      "es": {
+        "assigned": 120,
+        "direct_conjunctive_capital_to_city_equality": 0,
+        "prepared": 120,
+        "reads_capital_field_including_wildcard": 1,
+        "syntax_unavailable": 0
+      }
+    }
+  },
+  "route": "country.Capital = city.ID",
+  "schema": "multispider-capital-route-terminal-use-v1",
+  "scope": "References and every saved submission on world_1. SQLite authorizer sees named and wildcard reads during preparation. The independent SQL structure check counts only direct conjunctive equality in an ON or WHERE clause within one scope.",
+  "world_db_sha256": "17b986695f16786d58d66f85e49dba87bdfe72953207ab9b1b49da9d2301ef65"
+}

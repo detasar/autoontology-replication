@@ -1,0 +1,153 @@
+{
+  "cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+  "method": "Apply independently only two SQLite surface-form edits to the exact saved SQL. Remove a redundant default main qualifier for a registered physical table only if no CTE shadows the name. Make implicit base-table aliases explicit with AS. Also try both. The AST must match after accounting for the removed qualifier. Run the unchanged author evaluator on the edits. The original arms and scoring are preserved.",
+  "original_author_stage_and_generation_fingerprints": {
+    "es-ontology-answer": {
+      "events.jsonl": "6d0e15a5508549976f6542ca793a399b3bd84107a0b8fcd342e5a29281920542",
+      "manifest.json": "8296c5b83ba4eb652460f06efaf514527c121b944b5507c1e220336c2d5bc81b",
+      "receipts.jsonl": "ae0d7a051707445c8b4e348bc8c4e19fab93e7104d100f392c9573fbaf735180"
+    },
+    "es-ontology-author": {
+      "es-ontology-author.json": "46befc73385708840f6be702c846e9a7d87b99f650350392ed4822343de5b9ab"
+    },
+    "es-ontology-score": {
+      "es-ontology-score.json": "ff900198aa93403786aabec10f6d365ad5cdcd8bd9915a422d874a7a71dc08c9"
+    },
+    "es-raw-answer": {
+      "events.jsonl": "f689977304f6114e46b753fb4f0bd677faa9147f347d7ac75e6f1d4f5795de71",
+      "manifest.json": "69be3130917ced30e7ffbb7d03db115afd7aaefd88f7da2535dd0567df312d84",
+      "receipts.jsonl": "fa0ae495f029fa0a29d75fd4538a1a62d6cf8d343a4fdbb27b9322d6a4fe3222"
+    },
+    "es-raw-author": {
+      "es-raw-author.json": "72e8c83ecea719562ad84c8bc0613907a7020d834af11cea18ca27233ce6206c"
+    },
+    "es-raw-score": {
+      "es-raw-score.json": "2f7d4a42b8407174998afaf673a61d5a32bf869a5df0b85b4b6add22679235b3"
+    }
+  },
+  "results": {
+    "ontology": {
+      "original_status": {
+        "correct": 259,
+        "prediction_parse_error": 711,
+        "structural_mismatch": 64
+      },
+      "variants": {
+        "combined": {
+          "changed_original_status": {
+            "prediction_parse_error": 529
+          },
+          "changed_sql": 529,
+          "changed_sql_on_primary_correct": 354,
+          "status": {
+            "correct": 425,
+            "prediction_parse_error": 376,
+            "structural_mismatch": 233
+          },
+          "transitions": {
+            "prediction_parse_error -> correct": 166,
+            "prediction_parse_error -> prediction_parse_error": 194,
+            "prediction_parse_error -> structural_mismatch": 169
+          }
+        },
+        "default_schema_removed": {
+          "changed_original_status": {
+            "prediction_parse_error": 88
+          },
+          "changed_sql": 88,
+          "changed_sql_on_primary_correct": 75,
+          "status": {
+            "correct": 293,
+            "prediction_parse_error": 676,
+            "structural_mismatch": 65
+          },
+          "transitions": {
+            "prediction_parse_error -> correct": 34,
+            "prediction_parse_error -> prediction_parse_error": 53,
+            "prediction_parse_error -> structural_mismatch": 1
+          }
+        },
+        "explicit_base_table_alias": {
+          "changed_original_status": {
+            "prediction_parse_error": 470
+          },
+          "changed_sql": 470,
+          "changed_sql_on_primary_correct": 300,
+          "status": {
+            "correct": 378,
+            "prediction_parse_error": 429,
+            "structural_mismatch": 227
+          },
+          "transitions": {
+            "prediction_parse_error -> correct": 119,
+            "prediction_parse_error -> prediction_parse_error": 188,
+            "prediction_parse_error -> structural_mismatch": 163
+          }
+        }
+      }
+    },
+    "raw": {
+      "original_status": {
+        "correct": 218,
+        "prediction_parse_error": 755,
+        "structural_mismatch": 61
+      },
+      "variants": {
+        "combined": {
+          "changed_original_status": {
+            "prediction_parse_error": 579
+          },
+          "changed_sql": 579,
+          "changed_sql_on_primary_correct": 397,
+          "status": {
+            "correct": 395,
+            "prediction_parse_error": 402,
+            "structural_mismatch": 237
+          },
+          "transitions": {
+            "prediction_parse_error -> correct": 177,
+            "prediction_parse_error -> prediction_parse_error": 226,
+            "prediction_parse_error -> structural_mismatch": 176
+          }
+        },
+        "default_schema_removed": {
+          "changed_original_status": {
+            "prediction_parse_error": 193
+          },
+          "changed_sql": 193,
+          "changed_sql_on_primary_correct": 148,
+          "status": {
+            "correct": 277,
+            "prediction_parse_error": 686,
+            "structural_mismatch": 71
+          },
+          "transitions": {
+            "prediction_parse_error -> correct": 59,
+            "prediction_parse_error -> prediction_parse_error": 124,
+            "prediction_parse_error -> structural_mismatch": 10
+          }
+        },
+        "explicit_base_table_alias": {
+          "changed_original_status": {
+            "prediction_parse_error": 454
+          },
+          "changed_sql": 454,
+          "changed_sql_on_primary_correct": 295,
+          "status": {
+            "correct": 306,
+            "prediction_parse_error": 516,
+            "structural_mismatch": 212
+          },
+          "transitions": {
+            "prediction_parse_error -> correct": 88,
+            "prediction_parse_error -> prediction_parse_error": 215,
+            "prediction_parse_error -> structural_mismatch": 151
+          }
+        }
+      }
+    }
+  },
+  "schema": "multispider-posthoc-author-syntax-replay-v1",
+  "scope": "Read-only, exploratory official-parser replay on frozen submissions after the registered results. Does not rescore execution or rerun the model. The row-by-row AST check concerns the specified source form, not general SQL equivalence.",
+  "sqlglot_version": "30.17.0"
+}

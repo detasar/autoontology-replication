@@ -1,0 +1,166 @@
+{
+  "author_accepts_execution_difference": 6,
+  "author_exact_distinct_sql_pairs": 5,
+  "author_exact_match_count": 10,
+  "author_exact_match_count_with_empty_key_map": 10,
+  "cases": [
+    {
+      "author_exact_match": true,
+      "author_exact_match_with_empty_key_map": true,
+      "official_key_normalization": {
+        "friend_id": "__highschooler.id__",
+        "student_id": "__highschooler.id__"
+      },
+      "published_dev_index": 890,
+      "same_unordered_result_set": false,
+      "swapped_columns": [
+        "Friend.friend_id",
+        "Friend.student_id"
+      ],
+      "unrebuilt_parsed_join_conditions_differ": true
+    },
+    {
+      "author_exact_match": true,
+      "author_exact_match_with_empty_key_map": true,
+      "official_key_normalization": {
+        "friend_id": "__highschooler.id__",
+        "student_id": "__highschooler.id__"
+      },
+      "published_dev_index": 891,
+      "same_unordered_result_set": false,
+      "swapped_columns": [
+        "Friend.friend_id",
+        "Friend.student_id"
+      ],
+      "unrebuilt_parsed_join_conditions_differ": true
+    },
+    {
+      "author_exact_match": true,
+      "author_exact_match_with_empty_key_map": true,
+      "official_key_normalization": {
+        "liked_id": "__highschooler.id__",
+        "student_id": "__highschooler.id__"
+      },
+      "published_dev_index": 904,
+      "same_unordered_result_set": false,
+      "swapped_columns": [
+        "Likes.student_id",
+        "Likes.liked_id"
+      ],
+      "unrebuilt_parsed_join_conditions_differ": true
+    },
+    {
+      "author_exact_match": true,
+      "author_exact_match_with_empty_key_map": true,
+      "official_key_normalization": {
+        "liked_id": "__highschooler.id__",
+        "student_id": "__highschooler.id__"
+      },
+      "published_dev_index": 905,
+      "same_unordered_result_set": false,
+      "swapped_columns": [
+        "Likes.student_id",
+        "Likes.liked_id"
+      ],
+      "unrebuilt_parsed_join_conditions_differ": true
+    },
+    {
+      "author_exact_match": true,
+      "author_exact_match_with_empty_key_map": true,
+      "official_key_normalization": {
+        "liked_id": "__highschooler.id__",
+        "student_id": "__highschooler.id__"
+      },
+      "published_dev_index": 906,
+      "same_unordered_result_set": false,
+      "swapped_columns": [
+        "Likes.student_id",
+        "Likes.liked_id"
+      ],
+      "unrebuilt_parsed_join_conditions_differ": true
+    },
+    {
+      "author_exact_match": true,
+      "author_exact_match_with_empty_key_map": true,
+      "official_key_normalization": {
+        "liked_id": "__highschooler.id__",
+        "student_id": "__highschooler.id__"
+      },
+      "published_dev_index": 907,
+      "same_unordered_result_set": false,
+      "swapped_columns": [
+        "Likes.student_id",
+        "Likes.liked_id"
+      ],
+      "unrebuilt_parsed_join_conditions_differ": true
+    },
+    {
+      "author_exact_match": true,
+      "author_exact_match_with_empty_key_map": true,
+      "official_key_normalization": {
+        "liked_id": "__highschooler.id__",
+        "student_id": "__highschooler.id__"
+      },
+      "published_dev_index": 908,
+      "same_unordered_result_set": true,
+      "swapped_columns": [
+        "Likes.student_id",
+        "Likes.liked_id"
+      ],
+      "unrebuilt_parsed_join_conditions_differ": true
+    },
+    {
+      "author_exact_match": true,
+      "author_exact_match_with_empty_key_map": true,
+      "official_key_normalization": {
+        "liked_id": "__highschooler.id__",
+        "student_id": "__highschooler.id__"
+      },
+      "published_dev_index": 909,
+      "same_unordered_result_set": true,
+      "swapped_columns": [
+        "Likes.student_id",
+        "Likes.liked_id"
+      ],
+      "unrebuilt_parsed_join_conditions_differ": true
+    },
+    {
+      "author_exact_match": true,
+      "author_exact_match_with_empty_key_map": true,
+      "official_key_normalization": {
+        "liked_id": "__highschooler.id__",
+        "student_id": "__highschooler.id__"
+      },
+      "published_dev_index": 912,
+      "same_unordered_result_set": true,
+      "swapped_columns": [
+        "Likes.student_id",
+        "Likes.liked_id"
+      ],
+      "unrebuilt_parsed_join_conditions_differ": true
+    },
+    {
+      "author_exact_match": true,
+      "author_exact_match_with_empty_key_map": true,
+      "official_key_normalization": {
+        "liked_id": "__highschooler.id__",
+        "student_id": "__highschooler.id__"
+      },
+      "published_dev_index": 913,
+      "same_unordered_result_set": true,
+      "swapped_columns": [
+        "Likes.student_id",
+        "Likes.liked_id"
+      ],
+      "unrebuilt_parsed_join_conditions_differ": true
+    }
+  ],
+  "checked_role_replay_sha256": "3d3e3d3716dac2bfe0cea2882aa3b00720840434ff1d6a2b8cb5a43f7e65d665",
+  "distinct_sql_pair_count": 5,
+  "distinct_sql_pairs_with_a_different_execution_result": 3,
+  "execution_result_replay_count": 10,
+  "multispider_author_revision": "312228b68ae6b35a033b5ffc967e3022b6076d16",
+  "role_replay_record_sha256": "73fe9e616ad1db176f7b2367de1e9c3acd0b151495a2a865f9932a32c8b7fed9",
+  "scope": "Source-only replay of the exact ten role swaps. The byte-pinned MultiSpider author scorer sees the original reference as gold, with SQLGlot round-trip controls. No generated SQL is used.",
+  "scorer_interpretation": "The author exact match compares clause partial scores and the sorted FROM table units. It considers selected ON keywords but does not directly compare columns in an ordinary ON equality. The ten variants keep all FROM table units and scored keywords."
+}

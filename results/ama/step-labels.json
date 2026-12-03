@@ -1,0 +1,196 @@
+{
+  "label_binding": "The projection keeps original turn_idx as source_message. Both native packet annotations and the final reader format expose source_turn, the ordinal of the action or observation record.",
+  "method": "Checked frozen source projection, exact packet mappings and saved answer contexts against the authors' convention. Used the editorial metadata `source_message` to link each projected record to original turn_idx.",
+  "numeric_reference_pattern": "\\b(?:step|turn)\\s*#?\\s*(\\d+)\\b",
+  "ordinal_request_pattern": "\\b(?:which|what)\\s+(?:step|turn)\\b|\\b(?:step|turn)\\s+number\\b",
+  "population": {
+    "exact_which_what_question_and_single_numeric_reference": 33,
+    "ontology_exact_ordinal_target_original_step_in_context": 7,
+    "ontology_target_present_but_no_explicit_step_in_fragments": 7,
+    "phrase_which_what_step_turn_or_number": 35,
+    "projected_action_observation_records": 4766,
+    "raw_exact_ordinal_target_original_step_in_context": 3,
+    "raw_target_present_but_no_explicit_step_in_fragments": 3,
+    "reference_mentions_numbered_step": 61,
+    "source_label_different_from_original_turn_index": 4766
+  },
+  "reference_formatter": "https://github.com/AMA-Bench/AMA-Bench/blob/ddfd319e0be33424288c13806f1eafc63e625b59/src/memory_interface.py#L89",
+  "scope": "23 accepted software histories and 276 paired questions. The lexical counts define a diagnostic group for this source audit.",
+  "source_context_observations": [
+    {
+      "answer_bare_number": null,
+      "arm": "ontology",
+      "explicit_step_in_target_text": false,
+      "id": "ama-0141:q01",
+      "numbered_projected_sources_in_answer": [
+        153,
+        156
+      ],
+      "numbered_step_or_turn_labels_in_answer": [],
+      "selected_source_labels": [
+        156
+      ],
+      "target_step": 77
+    },
+    {
+      "answer_bare_number": null,
+      "arm": "ontology",
+      "explicit_step_in_target_text": false,
+      "id": "ama-0146:q09",
+      "numbered_projected_sources_in_answer": [
+        121
+      ],
+      "numbered_step_or_turn_labels_in_answer": [],
+      "selected_source_labels": [
+        109
+      ],
+      "target_step": 54
+    },
+    {
+      "answer_bare_number": null,
+      "arm": "ontology",
+      "explicit_step_in_target_text": false,
+      "id": "ama-0157:q01",
+      "numbered_projected_sources_in_answer": [],
+      "numbered_step_or_turn_labels_in_answer": [
+        107,
+        110
+      ],
+      "selected_source_labels": [
+        84
+      ],
+      "target_step": 41
+    },
+    {
+      "answer_bare_number": null,
+      "arm": "raw",
+      "explicit_step_in_target_text": false,
+      "id": "ama-0162:q01",
+      "numbered_projected_sources_in_answer": [],
+      "numbered_step_or_turn_labels_in_answer": [
+        31
+      ],
+      "selected_source_labels": [
+        72
+      ],
+      "target_step": 35
+    },
+    {
+      "answer_bare_number": null,
+      "arm": "ontology",
+      "explicit_step_in_target_text": false,
+      "id": "ama-0162:q01",
+      "numbered_projected_sources_in_answer": [
+        31
+      ],
+      "numbered_step_or_turn_labels_in_answer": [],
+      "selected_source_labels": [
+        72
+      ],
+      "target_step": 35
+    },
+    {
+      "answer_bare_number": null,
+      "arm": "ontology",
+      "explicit_step_in_target_text": false,
+      "id": "ama-0168:q08",
+      "numbered_projected_sources_in_answer": [],
+      "numbered_step_or_turn_labels_in_answer": [],
+      "selected_source_labels": [
+        173
+      ],
+      "target_step": 86
+    },
+    {
+      "answer_bare_number": null,
+      "arm": "raw",
+      "explicit_step_in_target_text": false,
+      "id": "ama-0169:q09",
+      "numbered_projected_sources_in_answer": [],
+      "numbered_step_or_turn_labels_in_answer": [],
+      "selected_source_labels": [
+        14
+      ],
+      "target_step": 6
+    },
+    {
+      "answer_bare_number": null,
+      "arm": "ontology",
+      "explicit_step_in_target_text": false,
+      "id": "ama-0169:q09",
+      "numbered_projected_sources_in_answer": [
+        14
+      ],
+      "numbered_step_or_turn_labels_in_answer": [],
+      "selected_source_labels": [
+        14
+      ],
+      "target_step": 6
+    },
+    {
+      "answer_bare_number": null,
+      "arm": "raw",
+      "explicit_step_in_target_text": false,
+      "id": "ama-0175:q01",
+      "numbered_projected_sources_in_answer": [
+        155
+      ],
+      "numbered_step_or_turn_labels_in_answer": [],
+      "selected_source_labels": [
+        150
+      ],
+      "target_step": 74
+    },
+    {
+      "answer_bare_number": null,
+      "arm": "ontology",
+      "explicit_step_in_target_text": false,
+      "id": "ama-0175:q01",
+      "numbered_projected_sources_in_answer": [
+        40,
+        60
+      ],
+      "numbered_step_or_turn_labels_in_answer": [],
+      "selected_source_labels": [
+        150
+      ],
+      "target_step": 74
+    }
+  ],
+  "verified_answer_proof_sha256": "416a78b1fa407046230e5a2fe70e96af68d1880eb3501e242f56dea06dcdc69a",
+  "witness": {
+    "caveat": "The saved contexts establish what was available. They leave unresolved whether preserving only the original step labels would have changed either answer.",
+    "question": "At which original step did the debug message first appear in the output?",
+    "question_id": "ama-0141:q01",
+    "recorded_answers": {
+      "graph": {
+        "first_output_label": 156,
+        "insertion_label": 153,
+        "interpretation": "Distinguishes code insertion from the subsequent run and reports the first output by its displayed source label."
+      },
+      "raw": {
+        "insertion_or_occurrence_label": 153,
+        "interpretation": "Names code insertion as the first appearance."
+      }
+    },
+    "reference_step": 77,
+    "rows": [
+      {
+        "description": "The agent adds the debug print to the code.",
+        "original_step": 76,
+        "packet": 235,
+        "reader_source_label": 153,
+        "role": "Action",
+        "shown_to": "Both conditions"
+      },
+      {
+        "description": "Running the code produces the debug message.",
+        "original_step": 77,
+        "packet": 238,
+        "reader_source_label": 156,
+        "role": "Tool output",
+        "shown_to": "Graph + text only"
+      }
+    ]
+  }
+}

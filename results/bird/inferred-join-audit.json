@@ -1,0 +1,111 @@
+{
+  "audit": "finite distinct-value support in SQLite sources",
+  "method": "first 1,024 distinct nonnull source values by SQLite ordering; target membership; 12s query deadline",
+  "inferred_physical_pairs": 9,
+  "sampled_pairs": 9,
+  "counts": {
+    "full_sample_support": 8,
+    "partial_sample_support": 1
+  },
+  "pairs": [
+    {
+      "database": "card_games",
+      "source_table": "cards",
+      "source_column": "multiverseId",
+      "target_table": "foreign_data",
+      "target_column": "id",
+      "default_join_path": true,
+      "source_distinct_examined": 1024,
+      "matching_values": 1024,
+      "status": "full_sample_support"
+    },
+    {
+      "database": "california_schools",
+      "source_table": "frpm",
+      "source_column": "Charter School Number",
+      "target_table": "schools",
+      "target_column": "CharterNum",
+      "default_join_path": true,
+      "source_distinct_examined": 1024,
+      "matching_values": 1023,
+      "status": "partial_sample_support"
+    },
+    {
+      "database": "debit_card_specializing",
+      "source_table": "transactions_1k",
+      "source_column": "ProductID",
+      "target_table": "products",
+      "target_column": "ProductID",
+      "default_join_path": true,
+      "source_distinct_examined": 28,
+      "matching_values": 28,
+      "status": "full_sample_support"
+    },
+    {
+      "database": "debit_card_specializing",
+      "source_table": "transactions_1k",
+      "source_column": "GasStationID",
+      "target_table": "gasstations",
+      "target_column": "GasStationID",
+      "default_join_path": true,
+      "source_distinct_examined": 437,
+      "matching_values": 437,
+      "status": "full_sample_support"
+    },
+    {
+      "database": "card_games",
+      "source_table": "cards",
+      "source_column": "mcmId",
+      "target_table": "foreign_data",
+      "target_column": "id",
+      "default_join_path": false,
+      "source_distinct_examined": 1024,
+      "matching_values": 1024,
+      "status": "full_sample_support"
+    },
+    {
+      "database": "card_games",
+      "source_table": "sets",
+      "source_column": "parentCode",
+      "target_table": "sets",
+      "target_column": "code",
+      "default_join_path": true,
+      "source_distinct_examined": 117,
+      "matching_values": 117,
+      "status": "full_sample_support"
+    },
+    {
+      "database": "card_games",
+      "source_table": "cards",
+      "source_column": "setCode",
+      "target_table": "sets",
+      "target_column": "code",
+      "default_join_path": true,
+      "source_distinct_examined": 536,
+      "matching_values": 536,
+      "status": "full_sample_support"
+    },
+    {
+      "database": "card_games",
+      "source_table": "cards",
+      "source_column": "mcmMetaId",
+      "target_table": "foreign_data",
+      "target_column": "id",
+      "default_join_path": false,
+      "source_distinct_examined": 1024,
+      "matching_values": 1024,
+      "status": "full_sample_support"
+    },
+    {
+      "database": "codebase_community",
+      "source_table": "posts",
+      "source_column": "AcceptedAnswerId",
+      "target_table": "posts",
+      "target_column": "Id",
+      "default_join_path": false,
+      "source_distinct_examined": 1024,
+      "matching_values": 1024,
+      "status": "full_sample_support"
+    }
+  ]
+}

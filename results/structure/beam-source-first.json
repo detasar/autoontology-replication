@@ -1,0 +1,88 @@
+{
+  "binary_equivalence_agreement": 40,
+  "candidate_order_available_from_stored_event_dates": 0,
+  "candidate_precedes_expectations": 4,
+  "chronology_scope": "Both endpoints were represented. Independent directed-path checks on each reviewer’s matched nodes found no forward or reverse precedes path. All four involved a dated act of commitment with incomplete stored event dates.",
+  "claims": 40,
+  "cross_tabulation": [
+    {
+      "astra": "cited_equivalent",
+      "count": 32,
+      "terra": "cited_equivalent"
+    },
+    {
+      "astra": "cited_equivalent",
+      "count": 1,
+      "terra": "other_citation_equivalent"
+    },
+    {
+      "astra": "other_citation_equivalent",
+      "count": 2,
+      "terra": "other_citation_equivalent"
+    },
+    {
+      "astra": "partial_or_mismatch",
+      "count": 4,
+      "terra": "partial_or_mismatch"
+    },
+    {
+      "astra": "unlocated",
+      "count": 1,
+      "terra": "partial_or_mismatch"
+    }
+  ],
+  "design": "Two packets in each history selected from distinct anchored user messages in different sessions. Claims were sealed before independent graph assessments.",
+  "disconnected_in_both_reviews": 4,
+  "exact_code_agreement": 38,
+  "examples": [
+    {
+      "both_coders": "cited_equivalent",
+      "case": "230612785ae0",
+      "graph": "The start of the practice and the date were represented with a citation to the source message.",
+      "packet": 468,
+      "source": "The speaker reported beginning a five-minute breathing practice before meetings on May 10."
+    },
+    {
+      "both_coders": "partial_or_mismatch",
+      "case": "bec8dc47d061",
+      "graph": "The target and deadline were represented. The matching records did not establish that the balance was still below the target when the source statement was made.",
+      "packet": 137,
+      "source": "The speaker remained below a savings target with an end-of-June deadline."
+    }
+  ],
+  "graph_review_routes": [
+    "GPT-6.1 Terra, independent Codex session",
+    "GPT-6.2 Astra, independent Codex session"
+  ],
+  "histories": 20,
+  "interpretation": "Denominator is the fixed sample of source-first claim probes, with only four eligible chronology expectations. The probe does not estimate recall over all transcript facts.",
+  "joint": {
+    "cited_both": 32,
+    "equivalent_both": 35,
+    "partial_or_unlocated_both": 5
+  },
+  "per_coder": {
+    "astra": {
+      "cited_equivalent": 33,
+      "other_citation_equivalent": 2,
+      "partial_or_mismatch": 4,
+      "unlocated": 1
+    },
+    "terra": {
+      "cited_equivalent": 32,
+      "other_citation_equivalent": 3,
+      "partial_or_mismatch": 5
+    }
+  },
+  "scope": "Post hoc independent, source-first coverage audit of the 20 frozen BEAM graphs.",
+  "source_packets": 40,
+  "source_receipts_sha256": {
+    "claim-agreement.private.json": "d7463a7f23021cf8a4f8b1bc5ff307f60fda3c521ef8b48729e432e28fe7a69c",
+    "graph-local-candidates.private.json": "57e3931c7af85d05e13129a96a8336fcb6b76246e2777a09fb18ae0b26f3a616",
+    "graph-review-astra.private.json": "b79a382ea3fa82449c83c743030c69d624bc3a73ccddbdb4fa52a307d7dbe3c8",
+    "graph-review-terra.private.json": "a67c9b865823fce861680f1622b17ad8522642499f13bd99dd1b1a9f7dccdc40",
+    "protocol.md": "b60302aa0300bc0e914f885b5e793745c1691b20abc16412b72226a8add8b24b",
+    "source-claims.private.json": "f22eb5e6972fa961dac6a66adf42dbf3a43e3794bae89c360db23d0339d16a78",
+    "source-packets.private.json": "b45d8c01dbbffde77e3e96d8ff487b02b53ceb24936edb513240fbee72a64c5e"
+  }
+}

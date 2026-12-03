@@ -1,0 +1,548 @@
+{
+  "benchmark_upstream_sha": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7",
+  "comparison_upstream_sha": "1b43eabd9050499b27da5a6553513b0a2fa65524",
+  "connector_change": "https://github.com/NVIDIA/auto-ontology/pull/570",
+  "editions": {
+    "BIRD Mini-Dev SQLite": {
+      "by_database": [
+        {
+          "catalog_columns": 89,
+          "columns_without_declared_type": 0,
+          "db_id": "california_schools",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "c0903eec662e63068fd1d14403d3d6c1d473287fc10c4356333ea58f878db983",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 115,
+          "columns_without_declared_type": 0,
+          "db_id": "card_games",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+          "tables_and_views": 6,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 71,
+          "columns_without_declared_type": 0,
+          "db_id": "codebase_community",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+          "tables_and_views": 8,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 21,
+          "columns_without_declared_type": 0,
+          "db_id": "debit_card_specializing",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691",
+          "tables_and_views": 5,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 199,
+          "columns_without_declared_type": 0,
+          "db_id": "european_football_2",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "f72f5c9b990371417288a67b27a02e601ef904d45525c2c9f7931fb01001c536",
+          "tables_and_views": 7,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 55,
+          "columns_without_declared_type": 0,
+          "db_id": "financial",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+          "tables_and_views": 8,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 94,
+          "columns_without_declared_type": 0,
+          "db_id": "formula_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "79770caf966707e35516fa566e24b40ae515c74ec1ec4631235245645b87b24d",
+          "tables_and_views": 13,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 48,
+          "columns_without_declared_type": 0,
+          "db_id": "student_club",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77",
+          "tables_and_views": 8,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 31,
+          "columns_without_declared_type": 0,
+          "db_id": "superhero",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+          "tables_and_views": 10,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 64,
+          "columns_without_declared_type": 0,
+          "db_id": "thrombosis_prediction",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "87583183c3dc472fba04de702965560a9d7c0a548836613f242317e0eeb83f00",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 13,
+          "columns_without_declared_type": 0,
+          "db_id": "toxicology",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "4df4094208e0799d5e5f0e2b5bc5c415cf87b1208ebaf8f4c14c7af445b682c5",
+          "tables_and_views": 5,
+          "undeclared_columns": []
+        }
+      ],
+      "catalog_columns": 800,
+      "columns_without_declared_type": 0,
+      "database_files": 11,
+      "newly_inferred_nontext_columns": 0,
+      "tables_and_views": 76
+    },
+    "MultiSpider original SQLite": {
+      "by_database": [
+        {
+          "catalog_columns": 18,
+          "columns_without_declared_type": 0,
+          "db_id": "battle_death",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "12569f4493a9655639c4ea86ba4bd8a4ea6411e1b8ae0e1fdf3d6a995344265d",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 23,
+          "columns_without_declared_type": 0,
+          "db_id": "car_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "9d851e396e02997a1de073ae982fe1e4b1769fdffce2fac6e325857a3a938709",
+          "tables_and_views": 6,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 21,
+          "columns_without_declared_type": 0,
+          "db_id": "concert_singer",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d",
+          "tables_and_views": 4,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 10,
+          "columns_without_declared_type": 0,
+          "db_id": "course_teach",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "da45fcdde64ac2b9330146506b7653ad4417489d8e496e509045e1b02245d793",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 17,
+          "columns_without_declared_type": 0,
+          "db_id": "cre_Doc_Template_Mgt",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "9c3fdd03d8795ecde60aae782ce50c4fb1d6c03de1401fcdd6dc177342a53df5",
+          "tables_and_views": 4,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 49,
+          "columns_without_declared_type": 0,
+          "db_id": "dog_kennels",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "ea5fbc6cf6aaf500371c5c121c339d9802ba6f5fbecd948a5274c0b487a9f486",
+          "tables_and_views": 8,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 17,
+          "columns_without_declared_type": 0,
+          "db_id": "employee_hire_evaluation",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "760fec5cc872ef0cdf99242614f05c93dbd00d422ac9da87ea64fcf555be7373",
+          "tables_and_views": 4,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 13,
+          "columns_without_declared_type": 0,
+          "db_id": "flight_2",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 12,
+          "columns_without_declared_type": 0,
+          "db_id": "museum_visit",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "3217aee38d8e3661d374bf025591b7164a1179c568ef5d20f3c338035fc6e1dd",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 7,
+          "columns_without_declared_type": 0,
+          "db_id": "network_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 23,
+          "columns_without_declared_type": 0,
+          "db_id": "orchestra",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "13b64af1cf6fcbd34953a44f951b2bf79bedc000b344549212dac1a9345e2f86",
+          "tables_and_views": 4,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 14,
+          "columns_without_declared_type": 0,
+          "db_id": "pets_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "8ffe0ea9b3b034ca8860a2f18300a98c7583ce2522ea195726a04803f675e5bb",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 11,
+          "columns_without_declared_type": 0,
+          "db_id": "poker_player",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "63fffd7b68524f07a742a74b74b95a4ba178e6419f3574b9ee78b8dda1df46ba",
+          "tables_and_views": 2,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 37,
+          "columns_without_declared_type": 0,
+          "db_id": "real_estate_properties",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "5d0bd83afa93a843e68f892d8430fe625d7ed2508aae00a341926b0b5b478a29",
+          "tables_and_views": 5,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 10,
+          "columns_without_declared_type": 0,
+          "db_id": "singer",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "5c1b72755d148c294b26d7b479307e8799b93485ac918720f953e2ab84d59a0a",
+          "tables_and_views": 2,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 56,
+          "columns_without_declared_type": 0,
+          "db_id": "student_transcripts_tracking",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "5a1f4928a1fd36f6edb31c4f054203b2e2fab6b18e5951c4f5633628f82a8e56",
+          "tables_and_views": 11,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 25,
+          "columns_without_declared_type": 0,
+          "db_id": "tvshow",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "1212c2e75cf1dcf3aeb4055331a85298b073d8a613ead77975b13bd3346b9fc4",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 9,
+          "columns_without_declared_type": 0,
+          "db_id": "voter_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "815bf1611b8a32f649d292a6138562f1761a0c10cb256e20f6561199cff31531",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 24,
+          "columns_without_declared_type": 0,
+          "db_id": "world_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "17b986695f16786d58d66f85e49dba87bdfe72953207ab9b1b49da9d2301ef65",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 43,
+          "columns_without_declared_type": 0,
+          "db_id": "wta_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "8f20747456d7748674b4f05432f3de96446ced95b8bd5a6fd01284f6c28f727c",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        }
+      ],
+      "catalog_columns": 439,
+      "columns_without_declared_type": 0,
+      "database_files": 20,
+      "newly_inferred_nontext_columns": 0,
+      "tables_and_views": 80
+    },
+    "TURSpider localized SQLite": {
+      "by_database": [
+        {
+          "catalog_columns": 23,
+          "columns_without_declared_type": 0,
+          "db_id": "araba_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "cd84c45e0101bcd0eccc1acaddb9ebe6be2896499c647bc6f1e7e43c8b965e16",
+          "tables_and_views": 6,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 7,
+          "columns_without_declared_type": 0,
+          "db_id": "ağ_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "c1249bafd587d5aac5629009c82b05094ef1137aceb064fb11d7593cb532f4a3",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 17,
+          "columns_without_declared_type": 0,
+          "db_id": "cre_Doküman_Şablon_İşletme",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "eeed761822796bb66d85470e30132f57c9ddd9dccf69cbd15143f68dd7cf125e",
+          "tables_and_views": 4,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 10,
+          "columns_without_declared_type": 0,
+          "db_id": "ders_öğret",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "3c9866fab80072b3d25c0608cabcb18cac27afe6987f803a32cbeb2eb0dd3ca2",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 24,
+          "columns_without_declared_type": 0,
+          "db_id": "dünya_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "59f058013535690e4d5f8313ef3f1c23025f0026d03efe3a791575257c20897e",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 17,
+          "columns_without_declared_type": 0,
+          "db_id": "eleman_işe_alım_değerlendirme",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "09cc1e48c70b089db0b992c7241fcbb1b9ec4461b8423976a8e95b46ccd57074",
+          "tables_and_views": 4,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 14,
+          "columns_without_declared_type": 0,
+          "db_id": "evcil_hayvanlar_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "ae22eb93717e20c153db2365bd0332af92f009159d1f7f5fcde177b2a095d2d0",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 37,
+          "columns_without_declared_type": 0,
+          "db_id": "gayrimenkuller",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "ff526a52151aef46ae4bca05f0a4470d529a052ccf0dbb857265389dbbe6855d",
+          "tables_and_views": 5,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 21,
+          "columns_without_declared_type": 0,
+          "db_id": "konser_şarkıcı",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "06eb0e77d2d6721423cdaa898a714f3dd852d13f394087665e79cfa34dece072",
+          "tables_and_views": 4,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 43,
+          "columns_without_declared_type": 0,
+          "db_id": "ktb_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "e0361e930180fe86811e5e984bff967602d2a8b6e666583bb7ac86a82eb600c8",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 49,
+          "columns_without_declared_type": 0,
+          "db_id": "köpek_kulübeleri",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "2dddb2cf4ca0479002517f8a1d00ab4281349196734432ac4fa5f556aaa330e9",
+          "tables_and_views": 8,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 18,
+          "columns_without_declared_type": 0,
+          "db_id": "muharebe_ölüm",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "e4db1950e72b782ff3e77d6d077a6e70cd0cab455d4afd6a8b6373089072c5bf",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 12,
+          "columns_without_declared_type": 0,
+          "db_id": "müze_ziyareti",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "9b4acf8e37cd540b9d7e163efa1a4088696ea3ab7b1d237c2fb58004d164c9f3",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 23,
+          "columns_without_declared_type": 0,
+          "db_id": "orkestra",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "6403812ff6aace1a2751ffde0c2a03ad0811cde73a06ae8a73aa7fb7242693c0",
+          "tables_and_views": 4,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 11,
+          "columns_without_declared_type": 0,
+          "db_id": "poker_oyuncusu",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "72d1c7a5646c03179f7dec37515a50ddb17277bb5a1a9f10ee4f20494d0c81ee",
+          "tables_and_views": 2,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 9,
+          "columns_without_declared_type": 0,
+          "db_id": "seçmen_1",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "daecbd4fb78cf919363f4e35280e7db6c45710848ee54fb352d1fbeea0ae4baf",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 25,
+          "columns_without_declared_type": 0,
+          "db_id": "tvprogramı",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "3e4a8ca324560bab6d07f50dc27a839ceaf33a50f6d086ccccb7cfcb65d4d3fa",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 13,
+          "columns_without_declared_type": 0,
+          "db_id": "uçuş_2",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "48074c278f0888cc60ba1ccfde796040d8eb9cbbbba2c0794882478adcd3f200",
+          "tables_and_views": 3,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 56,
+          "columns_without_declared_type": 0,
+          "db_id": "öğrenci_transkript_takip",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "6889f071a6553b88b7aa726e2fb052392cf1664dbbfcffc3376ca81849c4ec67",
+          "tables_and_views": 11,
+          "undeclared_columns": []
+        },
+        {
+          "catalog_columns": 10,
+          "columns_without_declared_type": 0,
+          "db_id": "şarkıcı",
+          "newly_inferred_nontext_columns": 0,
+          "sqlite_sha256": "77e50b02b1087fd95605a2910ecf777b891d42235c812b5324f4e1d888891185",
+          "tables_and_views": 2,
+          "undeclared_columns": []
+        }
+      ],
+      "catalog_columns": 439,
+      "columns_without_declared_type": 0,
+      "database_files": 20,
+      "newly_inferred_nontext_columns": 0,
+      "tables_and_views": 80
+    }
+  },
+  "scope": "Read-only scan of the same benchmark SQLite editions. It lists the column declarations which the native connector reads and checks where the current storage-class inference would apply.",
+  "term_placeholder_check": {
+    "BIRD frozen compiled catalog": {
+      "all_term_descriptions_starting_with_placeholder_text": 0,
+      "distinct_terms_with_direct_table_link": 73,
+      "distinct_terms_with_exact_placeholder_for_linked_table": 0,
+      "read_only": "on",
+      "tables_without_direct_term_links": [
+        {
+          "database": "student_club",
+          "table_name": "attendance"
+        },
+        {
+          "database": "superhero",
+          "table_name": "hero_power"
+        },
+        {
+          "database": "toxicology",
+          "table_name": "connected"
+        }
+      ],
+      "terms": 73
+    },
+    "MultiSpider accepted compiled catalog": {
+      "all_term_descriptions_starting_with_placeholder_text": 0,
+      "distinct_terms_with_direct_table_link": 75,
+      "distinct_terms_with_exact_placeholder_for_linked_table": 0,
+      "read_only": "on",
+      "tables_without_direct_term_links": [
+        {
+          "database": "concert_singer",
+          "table_name": "singer_in_concert"
+        },
+        {
+          "database": "network_1",
+          "table_name": "Friend"
+        },
+        {
+          "database": "network_1",
+          "table_name": "Likes"
+        },
+        {
+          "database": "pets_1",
+          "table_name": "Has_Pet"
+        },
+        {
+          "database": "student_transcripts_tracking",
+          "table_name": "Transcript_Contents"
+        }
+      ],
+      "terms": 75
+    }
+  },
+  "term_provenance_change": "https://github.com/NVIDIA/auto-ontology/pull/580",
+  "viewed_utc_date": "2026-12-01"
+}

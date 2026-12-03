@@ -1,0 +1,696 @@
+{
+  "assigned_traces": 80,
+  "by_arm": {
+    "graph": {
+      "all_seen": {
+        "disputed": 2,
+        "insufficient": 14,
+        "sufficient": 24
+      },
+      "answer_grades_by_stop_source_sufficiency": {
+        "disputed": {
+          "full_question_rubric": 0,
+          "partial_question_rubric": 2,
+          "submitted_answers": 2,
+          "zero_rubric": 0
+        },
+        "insufficient": {
+          "full_question_rubric": 0,
+          "partial_question_rubric": 9,
+          "submitted_answers": 14,
+          "zero_rubric": 5
+        },
+        "missing": {
+          "full_question_rubric": 0,
+          "partial_question_rubric": 0,
+          "submitted_answers": 0,
+          "zero_rubric": 0
+        },
+        "sufficient": {
+          "full_question_rubric": 17,
+          "partial_question_rubric": 5,
+          "submitted_answers": 23,
+          "zero_rubric": 1
+        },
+        "unresolved": {
+          "full_question_rubric": 0,
+          "partial_question_rubric": 0,
+          "submitted_answers": 0,
+          "zero_rubric": 0
+        }
+      },
+      "any_joint_support": 25,
+      "assigned": 40,
+      "decisions_after_cumulative": {
+        "bound": {
+          "maximum": null,
+          "median": null,
+          "minimum": null,
+          "n": 0,
+          "strictly_positive": 0
+        },
+        "exact": {
+          "maximum": 13,
+          "median": 0,
+          "minimum": 0,
+          "n": 23,
+          "strictly_positive": 11
+        }
+      },
+      "earlier_joint_absent_at_stop": 1,
+      "earlier_joint_with_a_witness_page_absent": 1,
+      "endings": {
+        "answer": 39,
+        "insufficient": 1
+      },
+      "exposure_fully_resolved_insufficient": 13,
+      "no_original_pages": 0,
+      "onset": {
+        "disputed": 3,
+        "exact": 23,
+        "none_established": 14
+      },
+      "stop_cross_tab": {
+        "answer / disputed": 2,
+        "answer / insufficient": 14,
+        "answer / sufficient": 23,
+        "insufficient / sufficient": 1
+      },
+      "stop_visibility": {
+        "disputed": 2,
+        "insufficient": 14,
+        "sufficient": 24
+      },
+      "support_spread_across_inputs": 0
+    },
+    "vector": {
+      "all_seen": {
+        "insufficient": 19,
+        "sufficient": 21
+      },
+      "answer_grades_by_stop_source_sufficiency": {
+        "disputed": {
+          "full_question_rubric": 0,
+          "partial_question_rubric": 0,
+          "submitted_answers": 0,
+          "zero_rubric": 0
+        },
+        "insufficient": {
+          "full_question_rubric": 1,
+          "partial_question_rubric": 13,
+          "submitted_answers": 16,
+          "zero_rubric": 2
+        },
+        "missing": {
+          "full_question_rubric": 0,
+          "partial_question_rubric": 0,
+          "submitted_answers": 0,
+          "zero_rubric": 0
+        },
+        "sufficient": {
+          "full_question_rubric": 15,
+          "partial_question_rubric": 5,
+          "submitted_answers": 20,
+          "zero_rubric": 0
+        },
+        "unresolved": {
+          "full_question_rubric": 0,
+          "partial_question_rubric": 0,
+          "submitted_answers": 0,
+          "zero_rubric": 0
+        }
+      },
+      "any_joint_support": 22,
+      "assigned": 40,
+      "decisions_after_cumulative": {
+        "bound": {
+          "maximum": null,
+          "median": null,
+          "minimum": null,
+          "n": 0,
+          "strictly_positive": 0
+        },
+        "exact": {
+          "maximum": 10,
+          "median": 0.5,
+          "minimum": 0,
+          "n": 20,
+          "strictly_positive": 10
+        }
+      },
+      "earlier_joint_absent_at_stop": 1,
+      "earlier_joint_with_a_witness_page_absent": 0,
+      "endings": {
+        "answer": 36,
+        "insufficient": 4
+      },
+      "exposure_fully_resolved_insufficient": 18,
+      "no_original_pages": 0,
+      "onset": {
+        "disputed": 1,
+        "exact": 20,
+        "none_established": 19
+      },
+      "stop_cross_tab": {
+        "answer / insufficient": 16,
+        "answer / sufficient": 20,
+        "insufficient / insufficient": 3,
+        "insufficient / sufficient": 1
+      },
+      "stop_visibility": {
+        "insufficient": 19,
+        "sufficient": 21
+      },
+      "support_spread_across_inputs": 0
+    }
+  },
+  "by_full_history_reference": {
+    "answerable": {
+      "graph": {
+        "all_seen": {
+          "disputed": 2,
+          "insufficient": 11,
+          "sufficient": 18
+        },
+        "answer_grades_by_stop_source_sufficiency": {
+          "disputed": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 2,
+            "submitted_answers": 2,
+            "zero_rubric": 0
+          },
+          "insufficient": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 7,
+            "submitted_answers": 11,
+            "zero_rubric": 4
+          },
+          "missing": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "sufficient": {
+            "full_question_rubric": 14,
+            "partial_question_rubric": 4,
+            "submitted_answers": 18,
+            "zero_rubric": 0
+          },
+          "unresolved": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          }
+        },
+        "any_joint_support": 18,
+        "assigned": 31,
+        "decisions_after_cumulative": {
+          "bound": {
+            "maximum": null,
+            "median": null,
+            "minimum": null,
+            "n": 0,
+            "strictly_positive": 0
+          },
+          "exact": {
+            "maximum": 4,
+            "median": 0,
+            "minimum": 0,
+            "n": 17,
+            "strictly_positive": 6
+          }
+        },
+        "earlier_joint_absent_at_stop": 0,
+        "earlier_joint_with_a_witness_page_absent": 0,
+        "endings": {
+          "answer": 31
+        },
+        "exposure_fully_resolved_insufficient": 11,
+        "no_original_pages": 0,
+        "onset": {
+          "disputed": 3,
+          "exact": 17,
+          "none_established": 11
+        },
+        "stop_cross_tab": {
+          "answer / disputed": 2,
+          "answer / insufficient": 11,
+          "answer / sufficient": 18
+        },
+        "stop_visibility": {
+          "disputed": 2,
+          "insufficient": 11,
+          "sufficient": 18
+        },
+        "support_spread_across_inputs": 0
+      },
+      "vector": {
+        "all_seen": {
+          "insufficient": 14,
+          "sufficient": 17
+        },
+        "answer_grades_by_stop_source_sufficiency": {
+          "disputed": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "insufficient": {
+            "full_question_rubric": 1,
+            "partial_question_rubric": 10,
+            "submitted_answers": 13,
+            "zero_rubric": 2
+          },
+          "missing": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "sufficient": {
+            "full_question_rubric": 13,
+            "partial_question_rubric": 4,
+            "submitted_answers": 17,
+            "zero_rubric": 0
+          },
+          "unresolved": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          }
+        },
+        "any_joint_support": 17,
+        "assigned": 31,
+        "decisions_after_cumulative": {
+          "bound": {
+            "maximum": null,
+            "median": null,
+            "minimum": null,
+            "n": 0,
+            "strictly_positive": 0
+          },
+          "exact": {
+            "maximum": 7,
+            "median": 0,
+            "minimum": 0,
+            "n": 17,
+            "strictly_positive": 7
+          }
+        },
+        "earlier_joint_absent_at_stop": 0,
+        "earlier_joint_with_a_witness_page_absent": 0,
+        "endings": {
+          "answer": 30,
+          "insufficient": 1
+        },
+        "exposure_fully_resolved_insufficient": 14,
+        "no_original_pages": 0,
+        "onset": {
+          "exact": 17,
+          "none_established": 14
+        },
+        "stop_cross_tab": {
+          "answer / insufficient": 13,
+          "answer / sufficient": 17,
+          "insufficient / insufficient": 1
+        },
+        "stop_visibility": {
+          "insufficient": 14,
+          "sufficient": 17
+        },
+        "support_spread_across_inputs": 0
+      }
+    },
+    "insufficient": {
+      "graph": {
+        "all_seen": {
+          "sufficient": 3
+        },
+        "answer_grades_by_stop_source_sufficiency": {
+          "disputed": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "insufficient": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "missing": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "sufficient": {
+            "full_question_rubric": 2,
+            "partial_question_rubric": 0,
+            "submitted_answers": 2,
+            "zero_rubric": 0
+          },
+          "unresolved": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          }
+        },
+        "any_joint_support": 3,
+        "assigned": 3,
+        "decisions_after_cumulative": {
+          "bound": {
+            "maximum": null,
+            "median": null,
+            "minimum": null,
+            "n": 0,
+            "strictly_positive": 0
+          },
+          "exact": {
+            "maximum": 12,
+            "median": 8,
+            "minimum": 7,
+            "n": 3,
+            "strictly_positive": 3
+          }
+        },
+        "earlier_joint_absent_at_stop": 0,
+        "earlier_joint_with_a_witness_page_absent": 0,
+        "endings": {
+          "answer": 2,
+          "insufficient": 1
+        },
+        "exposure_fully_resolved_insufficient": 0,
+        "no_original_pages": 0,
+        "onset": {
+          "exact": 3
+        },
+        "stop_cross_tab": {
+          "answer / sufficient": 2,
+          "insufficient / sufficient": 1
+        },
+        "stop_visibility": {
+          "sufficient": 3
+        },
+        "support_spread_across_inputs": 0
+      },
+      "vector": {
+        "all_seen": {
+          "sufficient": 3
+        },
+        "answer_grades_by_stop_source_sufficiency": {
+          "disputed": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "insufficient": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "missing": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "sufficient": {
+            "full_question_rubric": 1,
+            "partial_question_rubric": 1,
+            "submitted_answers": 2,
+            "zero_rubric": 0
+          },
+          "unresolved": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          }
+        },
+        "any_joint_support": 3,
+        "assigned": 3,
+        "decisions_after_cumulative": {
+          "bound": {
+            "maximum": null,
+            "median": null,
+            "minimum": null,
+            "n": 0,
+            "strictly_positive": 0
+          },
+          "exact": {
+            "maximum": 10,
+            "median": 9.0,
+            "minimum": 8,
+            "n": 2,
+            "strictly_positive": 2
+          }
+        },
+        "earlier_joint_absent_at_stop": 0,
+        "earlier_joint_with_a_witness_page_absent": 0,
+        "endings": {
+          "answer": 2,
+          "insufficient": 1
+        },
+        "exposure_fully_resolved_insufficient": 0,
+        "no_original_pages": 0,
+        "onset": {
+          "disputed": 1,
+          "exact": 2
+        },
+        "stop_cross_tab": {
+          "answer / sufficient": 2,
+          "insufficient / sufficient": 1
+        },
+        "stop_visibility": {
+          "sufficient": 3
+        },
+        "support_spread_across_inputs": 0
+      }
+    },
+    "unresolved": {
+      "graph": {
+        "all_seen": {
+          "insufficient": 3,
+          "sufficient": 3
+        },
+        "answer_grades_by_stop_source_sufficiency": {
+          "disputed": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "insufficient": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 2,
+            "submitted_answers": 3,
+            "zero_rubric": 1
+          },
+          "missing": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "sufficient": {
+            "full_question_rubric": 1,
+            "partial_question_rubric": 1,
+            "submitted_answers": 3,
+            "zero_rubric": 1
+          },
+          "unresolved": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          }
+        },
+        "any_joint_support": 4,
+        "assigned": 6,
+        "decisions_after_cumulative": {
+          "bound": {
+            "maximum": null,
+            "median": null,
+            "minimum": null,
+            "n": 0,
+            "strictly_positive": 0
+          },
+          "exact": {
+            "maximum": 13,
+            "median": 7,
+            "minimum": 0,
+            "n": 3,
+            "strictly_positive": 2
+          }
+        },
+        "earlier_joint_absent_at_stop": 1,
+        "earlier_joint_with_a_witness_page_absent": 1,
+        "endings": {
+          "answer": 6
+        },
+        "exposure_fully_resolved_insufficient": 2,
+        "no_original_pages": 0,
+        "onset": {
+          "exact": 3,
+          "none_established": 3
+        },
+        "stop_cross_tab": {
+          "answer / insufficient": 3,
+          "answer / sufficient": 3
+        },
+        "stop_visibility": {
+          "insufficient": 3,
+          "sufficient": 3
+        },
+        "support_spread_across_inputs": 0
+      },
+      "vector": {
+        "all_seen": {
+          "insufficient": 5,
+          "sufficient": 1
+        },
+        "answer_grades_by_stop_source_sufficiency": {
+          "disputed": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "insufficient": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 3,
+            "submitted_answers": 3,
+            "zero_rubric": 0
+          },
+          "missing": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          },
+          "sufficient": {
+            "full_question_rubric": 1,
+            "partial_question_rubric": 0,
+            "submitted_answers": 1,
+            "zero_rubric": 0
+          },
+          "unresolved": {
+            "full_question_rubric": 0,
+            "partial_question_rubric": 0,
+            "submitted_answers": 0,
+            "zero_rubric": 0
+          }
+        },
+        "any_joint_support": 2,
+        "assigned": 6,
+        "decisions_after_cumulative": {
+          "bound": {
+            "maximum": null,
+            "median": null,
+            "minimum": null,
+            "n": 0,
+            "strictly_positive": 0
+          },
+          "exact": {
+            "maximum": 9,
+            "median": 9,
+            "minimum": 9,
+            "n": 1,
+            "strictly_positive": 1
+          }
+        },
+        "earlier_joint_absent_at_stop": 1,
+        "earlier_joint_with_a_witness_page_absent": 0,
+        "endings": {
+          "answer": 4,
+          "insufficient": 2
+        },
+        "exposure_fully_resolved_insufficient": 4,
+        "no_original_pages": 0,
+        "onset": {
+          "exact": 1,
+          "none_established": 5
+        },
+        "stop_cross_tab": {
+          "answer / insufficient": 3,
+          "answer / sufficient": 1,
+          "insufficient / insufficient": 2
+        },
+        "stop_visibility": {
+          "insufficient": 5,
+          "sufficient": 1
+        },
+        "support_spread_across_inputs": 0
+      }
+    }
+  },
+  "by_pair_stop_visibility": {
+    "insufficient / disputed": 2,
+    "insufficient / insufficient": 13,
+    "insufficient / sufficient": 4,
+    "sufficient / insufficient": 1,
+    "sufficient / sufficient": 20
+  },
+  "count_interpretation": {
+    "case_candidates": "A link-witness candidate has at least one original page cited by both reviewers that was first listed by a link lookup. A proof may require further text. Selection uses verified score directions. Individual explanations require source-text checks.",
+    "earlier_joint_absent_at_stop": "Both reviewers found sufficient text visible in a previous confirmed input, and insufficient text visible at the stop. This does not distinguish context departure from a later correction.",
+    "earlier_joint_with_a_witness_page_absent": "At least one early witness page cited by each reviewer was absent from the stop input. A case check is needed before attributing the change to removal.",
+    "first_cumulative": "Both reviewers chose the same first qualifying cumulative group. The first observed sufficient point can be a bound when an earlier prefix was unresolved.",
+    "stop": "Only verified voluntary endings count as stops. Source support and answer rubric scores are assessed separately. Grade counts condition on observed answer stops and describe this panel."
+  },
+  "coverage": {
+    "both_review_returns": 80,
+    "voluntary_stop_classifiability_by_pair": {
+      "both": 38,
+      "vector_only": 2
+    }
+  },
+  "full_history_reference": {
+    "answerable": 31,
+    "insufficient": 3,
+    "unresolved": 6
+  },
+  "mechanism_candidate_counts": {
+    "gain_unequal_stop_support_graph_stop_supported": 1,
+    "loss_graph_stop_missing_proof": 1,
+    "loss_with_graph_stop_support": 1
+  },
+  "pairs": 40,
+  "profiles": {
+    "source_astra": {
+      "clarifications_accepted": 1,
+      "model": "gpt-6.2-astra",
+      "original_invalid_labels": 1,
+      "reasoning": "ultra",
+      "transport_recoveries_accepted": 1,
+      "valid": 80
+    },
+    "source_terra": {
+      "clarifications_accepted": 0,
+      "model": "gpt-6.1-terra",
+      "original_invalid_labels": 0,
+      "reasoning": "high",
+      "transport_recoveries_accepted": 0,
+      "valid": 80
+    }
+  },
+  "records": {
+    "additional_model_api_cost_usd": 0,
+    "dispatch_sha256": "3defa1820b1f815f37a54adf8fea07edbd168db5cc8eff7e5e005dbebf6044da",
+    "full_history_reference_ledger_sha256": "a8c972b174f07343b235d5935d6bb130deb33e7c7daad3e1664d8e03b78fa454",
+    "navigation_evidence_sha256": "7a5efa3487eb92938e51829324aa0bdcfa45e5f7d29258814ca88d6ff0647992",
+    "return_validator_sha256": "3744df4a4ea8db8887ca39f8695f90b0dc876d32b18841dfb6802e557c236d3c",
+    "source_packet_manifest_sha256": "54d9b10806bd6cd4459d8c51f45dd30fa2c019a372505d8d153aea1ba7d069e3"
+  },
+  "scope": "Two prespecified questions in each history. Independent source-only labels, linked after assessment.",
+  "status": "complete_reviewed_panel"
+}

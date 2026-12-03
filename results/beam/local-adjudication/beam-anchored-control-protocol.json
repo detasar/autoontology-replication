@@ -1,0 +1,24 @@
+{
+  "method": "Source-defined independent substantial rubric parts and evidence inspection; no new remote scoring",
+  "targeted_question_count": 18,
+  "scope": "Purposive explicit compound criteria in previously ungraded frozen BEAM questions; sample definition uses no answer or local-score observations",
+  "controlled_responses": "First ten preselected questions. Author full responses with every listed part, half responses with a nonempty proper subset, and controls with no listed parts. Grade as 30 independent blinded requests.",
+  "controlled_minima": {
+    "minimum_exact_in_each_of_three_classes": 9,
+    "class_n": 10,
+    "endpoint_reversals_max": 0,
+    "all_tasks_valid": true
+  },
+  "natural_reference_scope": "Inspect both original frozen responses, with arm and previous ratings hidden, against the fixed required parts. Assign supported or unsatisfied only when determinate, and mark ambiguous/contradictory clauses as indeterminate. Natural observations are distinct from edited controls. Natural labels must be fixed before judging those cases locally.",
+  "natural_minima": {
+    "distinct_questions_with_available_halves": 8,
+    "matched_grade_sample_minimum_by_level": 8,
+    "half_and_endpoint_exact_minimum_each": 6,
+    "endpoint_to_half_max_on_16": 2,
+    "paired_directions_separate": true
+  },
+  "model": "gemma4:12b local per-condition Boolean checklist, singleton mode, exact previously sealed settings",
+  "full_run_rule": "Controlled partial scores describe the intended behavior; if the natural panel is inconclusive or calibration fails, do not issue a qualified full-cohort quality result.",
+  "facts_sha256": "67bdc798f87bdca98e3b2724dfd1de1c0024807e964c3dd3652a46abe236eadc",
+  "external_model_api_requests": 0
+}

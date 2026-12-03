@@ -1,0 +1,185 @@
+{
+  "date_utc": "2026-12-03",
+  "scope": "Star-sorted GitHub API results, first ten library forks and first five evaluator forks. Pinned upstream and fork default branch heads verified by official GitHub comparison.",
+  "projects": [
+    {
+      "repository": "NVIDIA/auto-ontology",
+      "stars": 18910,
+      "forks": 1702,
+      "upstream_head": "d5217e0dc3326d1e8cb816068284c2fc561a5d88"
+    },
+    {
+      "repository": "NVIDIA/auto-ontology-eval",
+      "stars": 222,
+      "forks": 47,
+      "upstream_head": "667c4a9fe926f4633637acccc22f88503d8c1327"
+    }
+  ],
+  "entries": [
+    {
+      "project": "NVIDIA/auto-ontology",
+      "rank": 1,
+      "repository": "aa523656718-cloud/auto-ontology",
+      "stars": 81,
+      "default_branch": "main",
+      "head": "2a24f5d34ef6b6e168a7f22d308504d3ab36a198",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 306
+    },
+    {
+      "project": "NVIDIA/auto-ontology",
+      "rank": 2,
+      "repository": "Shards-inc/auto-ontology",
+      "stars": 2,
+      "default_branch": "main",
+      "head": "9fba32446a03a62290a4314a336e409fcfb61c52",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 291
+    },
+    {
+      "project": "NVIDIA/auto-ontology",
+      "rank": 3,
+      "repository": "JaewooShin80/auto-ontology",
+      "stars": 1,
+      "default_branch": "main",
+      "head": "2a24f5d34ef6b6e168a7f22d308504d3ab36a198",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 306
+    },
+    {
+      "project": "NVIDIA/auto-ontology",
+      "rank": 4,
+      "repository": "lee-ji-hoon/auto-ontology",
+      "stars": 1,
+      "default_branch": "main",
+      "head": "caced11e69e19663dfa0f73778dbecbcb71e87a0",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 308
+    },
+    {
+      "project": "NVIDIA/auto-ontology",
+      "rank": 5,
+      "repository": "Sunil56224972/auto-ontology",
+      "stars": 1,
+      "default_branch": "main",
+      "head": "caced11e69e19663dfa0f73778dbecbcb71e87a0",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 308
+    },
+    {
+      "project": "NVIDIA/auto-ontology",
+      "rank": 6,
+      "repository": "neekitalian/auto-ontology",
+      "stars": 1,
+      "default_branch": "main",
+      "head": "086b25ec1dbaa8f5911fb746f691d113654b650c",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 116
+    },
+    {
+      "project": "NVIDIA/auto-ontology",
+      "rank": 7,
+      "repository": "ashkangoleh/auto-ontology",
+      "stars": 1,
+      "default_branch": "main",
+      "head": "fc43a82600e18b19d159c52023f54f5572f537ac",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 303
+    },
+    {
+      "project": "NVIDIA/auto-ontology",
+      "rank": 8,
+      "repository": "jangshikchoi/auto-ontology",
+      "stars": 1,
+      "default_branch": "main",
+      "head": "c447003f72a822301e927196a4ecb5b597c308d5",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 304
+    },
+    {
+      "project": "NVIDIA/auto-ontology",
+      "rank": 9,
+      "repository": "Saif-SW-IA/auto-ontology",
+      "stars": 1,
+      "default_branch": "main",
+      "head": "086b25ec1dbaa8f5911fb746f691d113654b650c",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 116
+    },
+    {
+      "project": "NVIDIA/auto-ontology",
+      "rank": 10,
+      "repository": "valentinshenfeld/auto-ontology",
+      "stars": 1,
+      "default_branch": "main",
+      "head": "f3c310c7a279fcdfadf559d3fd7cd34e976d73e0",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 264
+    },
+    {
+      "project": "NVIDIA/auto-ontology-eval",
+      "rank": 1,
+      "repository": "Shards-inc/auto-ontology-eval",
+      "stars": 2,
+      "default_branch": "main",
+      "head": "0b88bbdf751b1e853cc268567f7f783042538f1b",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 73
+    },
+    {
+      "project": "NVIDIA/auto-ontology-eval",
+      "rank": 2,
+      "repository": "q-qp-p/auto-ontology-eval",
+      "stars": 1,
+      "default_branch": "main",
+      "head": "ec41b2c5b795637759297b90c1d19b42693200f9",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 75
+    },
+    {
+      "project": "NVIDIA/auto-ontology-eval",
+      "rank": 3,
+      "repository": "cafzal/auto-ontology-eval",
+      "stars": 1,
+      "default_branch": "main",
+      "head": "8657bd69551359cee50c4075e2a0a16a3e9bac66",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 80
+    },
+    {
+      "project": "NVIDIA/auto-ontology-eval",
+      "rank": 4,
+      "repository": "vitaly-z/auto-ontology-eval",
+      "stars": 0,
+      "default_branch": "main",
+      "head": "0b88bbdf751b1e853cc268567f7f783042538f1b",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 73
+    },
+    {
+      "project": "NVIDIA/auto-ontology-eval",
+      "rank": 5,
+      "repository": "JoseManu96/auto-ontology-eval",
+      "stars": 0,
+      "default_branch": "main",
+      "head": "7eba11ea9c1986c55be9c9acae12b76d57161e98",
+      "status": "behind",
+      "fork_only_commits": 0,
+      "upstream_commits_missing": 11
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "by_database": {
+    "course_teach": {
+      "lost_distinct_declared_pairs": 2,
+      "lost_pairs": [
+        {
+          "same_pairs_with_pk_locators": true,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "course_arrange",
+            "Course_ID",
+            "course",
+            "Course_ID"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 6,
+            "key_projection_sql": "SELECT typeof(s.\"Course_ID\"),s.\"Course_ID\",typeof(t.\"Course_ID\"),t.\"Course_ID\" FROM \"course_arrange\" AS s LEFT JOIN \"course\" AS t ON s.\"Course_ID\"=t.\"Course_ID\"",
+            "locator_inclusive_multiset_sha256": "c60694056e0966bc924e08534e8b8b859c4c2d0eb95245615888a7b3a809062d",
+            "nonnull_source_rows": 6,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "Course_ID",
+              "Teacher_ID",
+              "Grade"
+            ],
+            "source_rows": 6,
+            "target_rows": 10,
+            "typed_key_pair_multiset_sha256": "04ca231a2b1ce75aa61b70871169045d879d9ddeecbd34c34c02b071df157b4c"
+          },
+          "turkish_endpoint": [
+            "ders_düzenlemesi",
+            "Ders_No",
+            "ders",
+            "Ders_No"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 6,
+            "key_projection_sql": "SELECT typeof(s.\"Ders_No\"),s.\"Ders_No\",typeof(t.\"Ders_No\"),t.\"Ders_No\" FROM \"ders_düzenlemesi\" AS s LEFT JOIN \"ders\" AS t ON s.\"Ders_No\"=t.\"Ders_No\"",
+            "locator_inclusive_multiset_sha256": "c60694056e0966bc924e08534e8b8b859c4c2d0eb95245615888a7b3a809062d",
+            "nonnull_source_rows": 6,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "Ders_No",
+              "Öğretmen_No",
+              "Not"
+            ],
+            "source_rows": 6,
+            "target_rows": 10,
+            "typed_key_pair_multiset_sha256": "04ca231a2b1ce75aa61b70871169045d879d9ddeecbd34c34c02b071df157b4c"
+          }
+        },
+        {
+          "same_pairs_with_pk_locators": true,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "course_arrange",
+            "Teacher_ID",
+            "teacher",
+            "Teacher_ID"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 6,
+            "key_projection_sql": "SELECT typeof(s.\"Teacher_ID\"),s.\"Teacher_ID\",typeof(t.\"Teacher_ID\"),t.\"Teacher_ID\" FROM \"course_arrange\" AS s LEFT JOIN \"teacher\" AS t ON s.\"Teacher_ID\"=t.\"Teacher_ID\"",
+            "locator_inclusive_multiset_sha256": "214c38451bb17fcdb03d405749a924a9ac9f65b60d0671ed63aeac1dbf8c90f0",
+            "nonnull_source_rows": 6,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "Course_ID",
+              "Teacher_ID",
+              "Grade"
+            ],
+            "source_rows": 6,
+            "target_rows": 7,
+            "typed_key_pair_multiset_sha256": "80fa1ba8e62e0c08e8e7356ca013dfb6dbec06d12dcb96ac4c7708a89b89b4a7"
+          },
+          "turkish_endpoint": [
+            "ders_düzenlemesi",
+            "Öğretmen_No",
+            "öğretmen",
+            "Öğretmen_No"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 6,
+            "key_projection_sql": "SELECT typeof(s.\"Öğretmen_No\"),s.\"Öğretmen_No\",typeof(t.\"Öğretmen_No\"),t.\"Öğretmen_No\" FROM \"ders_düzenlemesi\" AS s LEFT JOIN \"öğretmen\" AS t ON s.\"Öğretmen_No\"=t.\"Öğretmen_No\"",
+            "locator_inclusive_multiset_sha256": "214c38451bb17fcdb03d405749a924a9ac9f65b60d0671ed63aeac1dbf8c90f0",
+            "nonnull_source_rows": 6,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "Ders_No",
+              "Öğretmen_No",
+              "Not"
+            ],
+            "source_rows": 6,
+            "target_rows": 7,
+            "typed_key_pair_multiset_sha256": "80fa1ba8e62e0c08e8e7356ca013dfb6dbec06d12dcb96ac4c7708a89b89b4a7"
+          }
+        }
+      ],
+      "sqlite_sha256": {
+        "es": "da45fcdde64ac2b9330146506b7653ad4417489d8e496e509045e1b02245d793",
+        "tr": "3c9866fab80072b3d25c0608cabcb18cac27afe6987f803a32cbeb2eb0dd3ca2"
+      },
+      "still_declared": 0,
+      "turkish_database": "ders_öğret"
+    },
+    "dog_kennels": {
+      "lost_distinct_declared_pairs": 3,
+      "lost_pairs": [
+        {
+          "same_pairs_with_pk_locators": true,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "Treatments",
+            "dog_id",
+            "Dogs",
+            "dog_id"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 15,
+            "key_projection_sql": "SELECT typeof(s.\"dog_id\"),s.\"dog_id\",typeof(t.\"dog_id\"),t.\"dog_id\" FROM \"Treatments\" AS s LEFT JOIN \"Dogs\" AS t ON s.\"dog_id\"=t.\"dog_id\"",
+            "locator_inclusive_multiset_sha256": "a7d048fa52457e1ea8b1570d5954ec7428e35907d579d328b1655c4a725429b3",
+            "nonnull_source_rows": 15,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "treatment_id"
+            ],
+            "source_rows": 15,
+            "target_rows": 15,
+            "typed_key_pair_multiset_sha256": "8b3cdfc0787f1f4b1a88afd025c6d7210b656648531374e0024db19ccade652f"
+          },
+          "turkish_endpoint": [
+            "Tedaviler",
+            "köpek_no",
+            "Köpekler",
+            "köpek_no"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 15,
+            "key_projection_sql": "SELECT typeof(s.\"köpek_no\"),s.\"köpek_no\",typeof(t.\"köpek_no\"),t.\"köpek_no\" FROM \"Tedaviler\" AS s LEFT JOIN \"Köpekler\" AS t ON s.\"köpek_no\"=t.\"köpek_no\"",
+            "locator_inclusive_multiset_sha256": "a7d048fa52457e1ea8b1570d5954ec7428e35907d579d328b1655c4a725429b3",
+            "nonnull_source_rows": 15,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "tedavi_no"
+            ],
+            "source_rows": 15,
+            "target_rows": 15,
+            "typed_key_pair_multiset_sha256": "8b3cdfc0787f1f4b1a88afd025c6d7210b656648531374e0024db19ccade652f"
+          }
+        },
+        {
+          "same_pairs_with_pk_locators": true,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "Treatments",
+            "professional_id",
+            "Professionals",
+            "professional_id"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 15,
+            "key_projection_sql": "SELECT typeof(s.\"professional_id\"),s.\"professional_id\",typeof(t.\"professional_id\"),t.\"professional_id\" FROM \"Treatments\" AS s LEFT JOIN \"Professionals\" AS t ON s.\"professional_id\"=t.\"professional_id\"",
+            "locator_inclusive_multiset_sha256": "2fd9d4b1e6a540e776f763144ed1ccc7074edee373040f95a6a2dabaae63a3cf",
+            "nonnull_source_rows": 15,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "treatment_id"
+            ],
+            "source_rows": 15,
+            "target_rows": 15,
+            "typed_key_pair_multiset_sha256": "af655550f28f7049f0f1bc536e5eea1bf042bb516676a28f39e9f9e1005369c1"
+          },
+          "turkish_endpoint": [
+            "Tedaviler",
+            "profesyonel_no",
+            "Profesyoneller",
+            "profesyonel_no"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 15,
+            "key_projection_sql": "SELECT typeof(s.\"profesyonel_no\"),s.\"profesyonel_no\",typeof(t.\"profesyonel_no\"),t.\"profesyonel_no\" FROM \"Tedaviler\" AS s LEFT JOIN \"Profesyoneller\" AS t ON s.\"profesyonel_no\"=t.\"profesyonel_no\"",
+            "locator_inclusive_multiset_sha256": "2fd9d4b1e6a540e776f763144ed1ccc7074edee373040f95a6a2dabaae63a3cf",
+            "nonnull_source_rows": 15,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "tedavi_no"
+            ],
+            "source_rows": 15,
+            "target_rows": 15,
+            "typed_key_pair_multiset_sha256": "af655550f28f7049f0f1bc536e5eea1bf042bb516676a28f39e9f9e1005369c1"
+          }
+        },
+        {
+          "same_pairs_with_pk_locators": true,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "Treatments",
+            "treatment_type_code",
+            "Treatment_Types",
+            "treatment_type_code"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 15,
+            "key_projection_sql": "SELECT typeof(s.\"treatment_type_code\"),s.\"treatment_type_code\",typeof(t.\"treatment_type_code\"),t.\"treatment_type_code\" FROM \"Treatments\" AS s LEFT JOIN \"Treatment_Types\" AS t ON s.\"treatment_type_code\"=t.\"treatment_type_code\"",
+            "locator_inclusive_multiset_sha256": "1514e0808061b89d304c9887d839b932d6f495705c802596b7f6f8dd328ec8a9",
+            "nonnull_source_rows": 15,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "treatment_id"
+            ],
+            "source_rows": 15,
+            "target_rows": 3,
+            "typed_key_pair_multiset_sha256": "ecef37ecf3cee19e9034b9b7d6e2680f23b9648ef85976803d6ce1c47d152b08"
+          },
+          "turkish_endpoint": [
+            "Tedaviler",
+            "tedavi_tipi_kodu",
+            "Tedavi_Türleri",
+            "tedavi_türü_kodu"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 15,
+            "key_projection_sql": "SELECT typeof(s.\"tedavi_tipi_kodu\"),s.\"tedavi_tipi_kodu\",typeof(t.\"tedavi_türü_kodu\"),t.\"tedavi_türü_kodu\" FROM \"Tedaviler\" AS s LEFT JOIN \"Tedavi_Türleri\" AS t ON s.\"tedavi_tipi_kodu\"=t.\"tedavi_türü_kodu\"",
+            "locator_inclusive_multiset_sha256": "1514e0808061b89d304c9887d839b932d6f495705c802596b7f6f8dd328ec8a9",
+            "nonnull_source_rows": 15,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "tedavi_no"
+            ],
+            "source_rows": 15,
+            "target_rows": 3,
+            "typed_key_pair_multiset_sha256": "ecef37ecf3cee19e9034b9b7d6e2680f23b9648ef85976803d6ce1c47d152b08"
+          }
+        }
+      ],
+      "sqlite_sha256": {
+        "es": "ea5fbc6cf6aaf500371c5c121c339d9802ba6f5fbecd948a5274c0b487a9f486",
+        "tr": "2dddb2cf4ca0479002517f8a1d00ab4281349196734432ac4fa5f556aaa330e9"
+      },
+      "still_declared": 3,
+      "turkish_database": "köpek_kulübeleri"
+    },
+    "network_1": {
+      "lost_distinct_declared_pairs": 4,
+      "lost_pairs": [
+        {
+          "same_pairs_with_pk_locators": true,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "Friend",
+            "friend_id",
+            "Highschooler",
+            "ID"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 20,
+            "key_projection_sql": "SELECT typeof(s.\"friend_id\"),s.\"friend_id\",typeof(t.\"ID\"),t.\"ID\" FROM \"Friend\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"friend_id\"=t.\"ID\"",
+            "locator_inclusive_multiset_sha256": "80fcbb0c735db467ca62ecff1d87f07b8b9ef1c4a6eaf263fd464837411174ed",
+            "nonnull_source_rows": 20,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "student_id",
+              "friend_id"
+            ],
+            "source_rows": 20,
+            "target_rows": 16,
+            "typed_key_pair_multiset_sha256": "bcf7cad2e5efa276906f29b19f841e4b1683d28a8b80410d8b7b56fc9045c529"
+          },
+          "turkish_endpoint": [
+            "Arkadaş",
+            "arkadaş_no",
+            "Lise_öğrencisi",
+            "no"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 20,
+            "key_projection_sql": "SELECT typeof(s.\"arkadaş_no\"),s.\"arkadaş_no\",typeof(t.\"no\"),t.\"no\" FROM \"Arkadaş\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"arkadaş_no\"=t.\"no\"",
+            "locator_inclusive_multiset_sha256": "80fcbb0c735db467ca62ecff1d87f07b8b9ef1c4a6eaf263fd464837411174ed",
+            "nonnull_source_rows": 20,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "öğrenci_no",
+              "arkadaş_no"
+            ],
+            "source_rows": 20,
+            "target_rows": 16,
+            "typed_key_pair_multiset_sha256": "bcf7cad2e5efa276906f29b19f841e4b1683d28a8b80410d8b7b56fc9045c529"
+          }
+        },
+        {
+          "same_pairs_with_pk_locators": true,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "Friend",
+            "student_id",
+            "Highschooler",
+            "ID"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 20,
+            "key_projection_sql": "SELECT typeof(s.\"student_id\"),s.\"student_id\",typeof(t.\"ID\"),t.\"ID\" FROM \"Friend\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"student_id\"=t.\"ID\"",
+            "locator_inclusive_multiset_sha256": "554f9560324bf9566aadd7bbf3c0fd410bd620c6b02236a3bd69ab84af616b2f",
+            "nonnull_source_rows": 20,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "student_id",
+              "friend_id"
+            ],
+            "source_rows": 20,
+            "target_rows": 16,
+            "typed_key_pair_multiset_sha256": "32a3e27f4cf53acae659923b118115cdd94e6c3eef657455d2ec8fd0741e20cf"
+          },
+          "turkish_endpoint": [
+            "Arkadaş",
+            "öğrenci_no",
+            "Lise_öğrencisi",
+            "no"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 20,
+            "key_projection_sql": "SELECT typeof(s.\"öğrenci_no\"),s.\"öğrenci_no\",typeof(t.\"no\"),t.\"no\" FROM \"Arkadaş\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"öğrenci_no\"=t.\"no\"",
+            "locator_inclusive_multiset_sha256": "554f9560324bf9566aadd7bbf3c0fd410bd620c6b02236a3bd69ab84af616b2f",
+            "nonnull_source_rows": 20,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "öğrenci_no",
+              "arkadaş_no"
+            ],
+            "source_rows": 20,
+            "target_rows": 16,
+            "typed_key_pair_multiset_sha256": "32a3e27f4cf53acae659923b118115cdd94e6c3eef657455d2ec8fd0741e20cf"
+          }
+        },
+        {
+          "same_pairs_with_pk_locators": true,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "Likes",
+            "liked_id",
+            "Highschooler",
+            "ID"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 10,
+            "key_projection_sql": "SELECT typeof(s.\"liked_id\"),s.\"liked_id\",typeof(t.\"ID\"),t.\"ID\" FROM \"Likes\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"liked_id\"=t.\"ID\"",
+            "locator_inclusive_multiset_sha256": "8637ed1bf71247a8e2e027a196491fcc50967f7b232c999e62631550d775c1e0",
+            "nonnull_source_rows": 10,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "student_id",
+              "liked_id"
+            ],
+            "source_rows": 10,
+            "target_rows": 16,
+            "typed_key_pair_multiset_sha256": "69acc9c95f80f9ccf08379bd486d90038f1bda6167834408c390fd05329936b2"
+          },
+          "turkish_endpoint": [
+            "Beğeniler",
+            "beğeni_no",
+            "Lise_öğrencisi",
+            "no"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 10,
+            "key_projection_sql": "SELECT typeof(s.\"beğeni_no\"),s.\"beğeni_no\",typeof(t.\"no\"),t.\"no\" FROM \"Beğeniler\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"beğeni_no\"=t.\"no\"",
+            "locator_inclusive_multiset_sha256": "8637ed1bf71247a8e2e027a196491fcc50967f7b232c999e62631550d775c1e0",
+            "nonnull_source_rows": 10,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "öğrenci_no",
+              "beğeni_no"
+            ],
+            "source_rows": 10,
+            "target_rows": 16,
+            "typed_key_pair_multiset_sha256": "69acc9c95f80f9ccf08379bd486d90038f1bda6167834408c390fd05329936b2"
+          }
+        },
+        {
+          "same_pairs_with_pk_locators": true,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "Likes",
+            "student_id",
+            "Highschooler",
+            "ID"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 10,
+            "key_projection_sql": "SELECT typeof(s.\"student_id\"),s.\"student_id\",typeof(t.\"ID\"),t.\"ID\" FROM \"Likes\" AS s LEFT JOIN \"Highschooler\" AS t ON s.\"student_id\"=t.\"ID\"",
+            "locator_inclusive_multiset_sha256": "b0584b0fd9b1754d268e4555876d37dfa57475c418e83b97190e76cd5f1a0d49",
+            "nonnull_source_rows": 10,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "student_id",
+              "liked_id"
+            ],
+            "source_rows": 10,
+            "target_rows": 16,
+            "typed_key_pair_multiset_sha256": "4d248a9677ff09f6680ff051404e62c397849bbad6f30f8ae63fe7f1968ed766"
+          },
+          "turkish_endpoint": [
+            "Beğeniler",
+            "öğrenci_no",
+            "Lise_öğrencisi",
+            "no"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 10,
+            "key_projection_sql": "SELECT typeof(s.\"öğrenci_no\"),s.\"öğrenci_no\",typeof(t.\"no\"),t.\"no\" FROM \"Beğeniler\" AS s LEFT JOIN \"Lise_öğrencisi\" AS t ON s.\"öğrenci_no\"=t.\"no\"",
+            "locator_inclusive_multiset_sha256": "b0584b0fd9b1754d268e4555876d37dfa57475c418e83b97190e76cd5f1a0d49",
+            "nonnull_source_rows": 10,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "öğrenci_no",
+              "beğeni_no"
+            ],
+            "source_rows": 10,
+            "target_rows": 16,
+            "typed_key_pair_multiset_sha256": "4d248a9677ff09f6680ff051404e62c397849bbad6f30f8ae63fe7f1968ed766"
+          }
+        }
+      ],
+      "sqlite_sha256": {
+        "es": "bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca",
+        "tr": "c1249bafd587d5aac5629009c82b05094ef1137aceb064fb11d7593cb532f4a3"
+      },
+      "still_declared": 0,
+      "turkish_database": "ağ_1"
+    },
+    "world_1": {
+      "lost_distinct_declared_pairs": 2,
+      "lost_pairs": [
+        {
+          "same_pairs_with_pk_locators": true,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "city",
+            "CountryCode",
+            "country",
+            "Code"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 4079,
+            "key_projection_sql": "SELECT typeof(s.\"CountryCode\"),s.\"CountryCode\",typeof(t.\"Code\"),t.\"Code\" FROM \"city\" AS s LEFT JOIN \"country\" AS t ON s.\"CountryCode\"=t.\"Code\"",
+            "locator_inclusive_multiset_sha256": "16cf3fc5f10b5b5c2be59ec3f2ff90e8032140c043bd9ce5b7e53153e9166b93",
+            "nonnull_source_rows": 4079,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "ID"
+            ],
+            "source_rows": 4079,
+            "target_rows": 239,
+            "typed_key_pair_multiset_sha256": "2dd76b69fdb27d6eb44fa5eb5314076922315a15b63342ab8297ab8bf6da0bbf"
+          },
+          "turkish_endpoint": [
+            "şehir",
+            "ÜlkeKodu",
+            "ülke",
+            "Kod"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 4079,
+            "key_projection_sql": "SELECT typeof(s.\"ÜlkeKodu\"),s.\"ÜlkeKodu\",typeof(t.\"Kod\"),t.\"Kod\" FROM \"şehir\" AS s LEFT JOIN \"ülke\" AS t ON s.\"ÜlkeKodu\"=t.\"Kod\"",
+            "locator_inclusive_multiset_sha256": "16cf3fc5f10b5b5c2be59ec3f2ff90e8032140c043bd9ce5b7e53153e9166b93",
+            "nonnull_source_rows": 4079,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "No"
+            ],
+            "source_rows": 4079,
+            "target_rows": 239,
+            "typed_key_pair_multiset_sha256": "2dd76b69fdb27d6eb44fa5eb5314076922315a15b63342ab8297ab8bf6da0bbf"
+          }
+        },
+        {
+          "same_pairs_with_pk_locators": false,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "countrylanguage",
+            "CountryCode",
+            "country",
+            "Code"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 984,
+            "key_projection_sql": "SELECT typeof(s.\"CountryCode\"),s.\"CountryCode\",typeof(t.\"Code\"),t.\"Code\" FROM \"countrylanguage\" AS s LEFT JOIN \"country\" AS t ON s.\"CountryCode\"=t.\"Code\"",
+            "locator_inclusive_multiset_sha256": "2c5e726b4ec0abdce3bb6ddb6c69f0c029c9930f29f25629261c55ed8534109a",
+            "nonnull_source_rows": 984,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "CountryCode",
+              "Language"
+            ],
+            "source_rows": 984,
+            "target_rows": 239,
+            "typed_key_pair_multiset_sha256": "385bbe7cb55f815bff36bc74f214a79c28227b096892b804a45ecc43af69aea8"
+          },
+          "turkish_endpoint": [
+            "ülkedili",
+            "ÜlkeKodu",
+            "ülke",
+            "Kod"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 984,
+            "key_projection_sql": "SELECT typeof(s.\"ÜlkeKodu\"),s.\"ÜlkeKodu\",typeof(t.\"Kod\"),t.\"Kod\" FROM \"ülkedili\" AS s LEFT JOIN \"ülke\" AS t ON s.\"ÜlkeKodu\"=t.\"Kod\"",
+            "locator_inclusive_multiset_sha256": "50ab5c4813c5f62949605856aaf887d8dcaf14010cac44ca2139763f118adc11",
+            "nonnull_source_rows": 984,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": [
+              "ÜlkeKodu",
+              "Dil"
+            ],
+            "source_rows": 984,
+            "target_rows": 239,
+            "typed_key_pair_multiset_sha256": "385bbe7cb55f815bff36bc74f214a79c28227b096892b804a45ecc43af69aea8"
+          }
+        }
+      ],
+      "sqlite_sha256": {
+        "es": "17b986695f16786d58d66f85e49dba87bdfe72953207ab9b1b49da9d2301ef65",
+        "tr": "59f058013535690e4d5f8313ef3f1c23025f0026d03efe3a791575257c20897e"
+      },
+      "still_declared": 0,
+      "turkish_database": "dünya_1"
+    },
+    "wta_1": {
+      "lost_distinct_declared_pairs": 3,
+      "lost_pairs": [
+        {
+          "same_pairs_with_pk_locators": null,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "matches",
+            "loser_id",
+            "players",
+            "player_id"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 278,
+            "key_projection_sql": "SELECT typeof(s.\"loser_id\"),s.\"loser_id\",typeof(t.\"player_id\"),t.\"player_id\" FROM \"matches\" AS s LEFT JOIN \"players\" AS t ON s.\"loser_id\"=t.\"player_id\"",
+            "locator_inclusive_multiset_sha256": null,
+            "nonnull_source_rows": 278,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": null,
+            "source_rows": 278,
+            "target_rows": 20662,
+            "typed_key_pair_multiset_sha256": "11fee8019750ffce322849c23f6c355ae09369fec76f9b553e20fe159b9a267a"
+          },
+          "turkish_endpoint": [
+            "maçlar",
+            "kaybeden_no",
+            "oyuncular",
+            "oyuncu_no"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 278,
+            "key_projection_sql": "SELECT typeof(s.\"kaybeden_no\"),s.\"kaybeden_no\",typeof(t.\"oyuncu_no\"),t.\"oyuncu_no\" FROM \"maçlar\" AS s LEFT JOIN \"oyuncular\" AS t ON s.\"kaybeden_no\"=t.\"oyuncu_no\"",
+            "locator_inclusive_multiset_sha256": null,
+            "nonnull_source_rows": 278,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": null,
+            "source_rows": 278,
+            "target_rows": 20660,
+            "typed_key_pair_multiset_sha256": "11fee8019750ffce322849c23f6c355ae09369fec76f9b553e20fe159b9a267a"
+          }
+        },
+        {
+          "same_pairs_with_pk_locators": null,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "matches",
+            "winner_id",
+            "players",
+            "player_id"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 278,
+            "key_projection_sql": "SELECT typeof(s.\"winner_id\"),s.\"winner_id\",typeof(t.\"player_id\"),t.\"player_id\" FROM \"matches\" AS s LEFT JOIN \"players\" AS t ON s.\"winner_id\"=t.\"player_id\"",
+            "locator_inclusive_multiset_sha256": null,
+            "nonnull_source_rows": 278,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": null,
+            "source_rows": 278,
+            "target_rows": 20662,
+            "typed_key_pair_multiset_sha256": "4d679316cc491347ebfb89c9b4e3aafb50ace1b7426c0a2a44dbbe025b030a9e"
+          },
+          "turkish_endpoint": [
+            "maçlar",
+            "kazanan_no",
+            "oyuncular",
+            "oyuncu_no"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 278,
+            "key_projection_sql": "SELECT typeof(s.\"kazanan_no\"),s.\"kazanan_no\",typeof(t.\"oyuncu_no\"),t.\"oyuncu_no\" FROM \"maçlar\" AS s LEFT JOIN \"oyuncular\" AS t ON s.\"kazanan_no\"=t.\"oyuncu_no\"",
+            "locator_inclusive_multiset_sha256": null,
+            "nonnull_source_rows": 278,
+            "nonnull_without_match": 0,
+            "source_declared_pk_locators": null,
+            "source_rows": 278,
+            "target_rows": 20660,
+            "typed_key_pair_multiset_sha256": "4d679316cc491347ebfb89c9b4e3aafb50ace1b7426c0a2a44dbbe025b030a9e"
+          }
+        },
+        {
+          "same_pairs_with_pk_locators": null,
+          "same_typed_key_pairs": true,
+          "spanish_endpoint": [
+            "rankings",
+            "player_id",
+            "players",
+            "player_id"
+          ],
+          "spanish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 510436,
+            "key_projection_sql": "SELECT typeof(s.\"player_id\"),s.\"player_id\",typeof(t.\"player_id\"),t.\"player_id\" FROM \"rankings\" AS s LEFT JOIN \"players\" AS t ON s.\"player_id\"=t.\"player_id\"",
+            "locator_inclusive_multiset_sha256": null,
+            "nonnull_source_rows": 510437,
+            "nonnull_without_match": 1,
+            "source_declared_pk_locators": null,
+            "source_rows": 510437,
+            "target_rows": 20662,
+            "typed_key_pair_multiset_sha256": "6ba69bc1a23f5eabca9f510503c141ccec831af212bf4d4425b6ddab4da18c47"
+          },
+          "turkish_endpoint": [
+            "sıralamalar",
+            "oyuncu_no",
+            "oyuncular",
+            "oyuncu_no"
+          ],
+          "turkish_sqlite": {
+            "duplicate_nonnull_target_key_groups": 0,
+            "joined_row_pairs": 510436,
+            "key_projection_sql": "SELECT typeof(s.\"oyuncu_no\"),s.\"oyuncu_no\",typeof(t.\"oyuncu_no\"),t.\"oyuncu_no\" FROM \"sıralamalar\" AS s LEFT JOIN \"oyuncular\" AS t ON s.\"oyuncu_no\"=t.\"oyuncu_no\"",
+            "locator_inclusive_multiset_sha256": null,
+            "nonnull_source_rows": 510437,
+            "nonnull_without_match": 1,
+            "source_declared_pk_locators": null,
+            "source_rows": 510437,
+            "target_rows": 20660,
+            "typed_key_pair_multiset_sha256": "6ba69bc1a23f5eabca9f510503c141ccec831af212bf4d4425b6ddab4da18c47"
+          }
+        }
+      ],
+      "sqlite_sha256": {
+        "es": "8f20747456d7748674b4f05432f3de96446ced95b8bd5a6fd01284f6c28f727c",
+        "tr": "e0361e930180fe86811e5e984bff967602d2a8b6e666583bb7ac86a82eb600c8"
+      },
+      "still_declared": 0,
+      "turkish_database": "ktb_1"
+    }
+  },
+  "different_pk_locator_multiset": 1,
+  "lost_distinct_endpoint_pairs": 14,
+  "multi_edition_record_sha256": "9b16e7065cc437bc9565f9e5192fee003baf4cd563a514f6c0eca23ef60af1bc",
+  "same_pk_locator_multiset": 10,
+  "same_typed_key_multiset": 14,
+  "scope": "Five bound source database blocks with fewer declared foreign-key endpoint pairs in TURSpider. Source tables are matched by the recorded semantic names, and columns by verified matching positions and primary-key roles. Exact SQLite joins measure each equality on both editions before model inference.",
+  "sqlite_runtime": "3.53.1",
+  "without_declared_source_pk": 3
+}

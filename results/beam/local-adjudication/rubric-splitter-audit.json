@@ -1,0 +1,28 @@
+{
+  "admitted": false,
+  "completed_source_only_decompositions": 27,
+  "configuration": {
+    "private_split_outputs_sha256": "d0400df6badd3850f8609ff71066ecaa9966126749d1ba6e13b42420d067571e",
+    "source_plan_sha256": "e5a36016c9b32960360da57a7e08d4f7103ce143eca6ce548dfab822e3c7c027",
+    "system_text_sha256": "cbaee87f886921d5a4ac2a1021c18b3e55563254ac36cbe188e8915c912c0d8d"
+  },
+  "distinct_rubrics_with_new_or_changed_obligations": 2,
+  "external_model_api_requests_for_experiment": 0,
+  "free_of_all_flagged_issues_upper_bound": 13,
+  "independent_review_route": "GPT-6.2 Astra through the existing ChatGPT subscription",
+  "independently_checked_natural_anchor_rubrics": 18,
+  "legacy_half_rubrics_retained_as_one_check": 5,
+  "legacy_half_unique_rubrics": 9,
+  "preserved_original_meaning_upper_bound": 16,
+  "prespecified_max_new_obligations": 0,
+  "review_scope": "Original rubric, explicit source anchor parts, and automatic split. The audit is independent of any response or grade.",
+  "scoring_structure_examples": [
+    "Two splits used overlapping or repeated tests.",
+    "One compound rubric came back as one condition, leaving only zero or full credit available for that criterion."
+  ],
+  "source_change_examples": [
+    "A meeting organized with the aim of reaching agreement became a requirement to report that agreement was achieved.",
+    "A recollection of the user’s assessment and the advice received became a partner-attributed assessment and a requirement to give that advice."
+  ],
+  "unduplicated_additional_scoring_structure_issues": 3
+}

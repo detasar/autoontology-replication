@@ -1,0 +1,97 @@
+{
+  "status": "verified_paraphrased_cases",
+  "scope": "Prespecified source-audit panel. The paired scores use the primary rubric on a zero-to-one scale. Passages, questions and replies are paraphrased.",
+  "selection": {
+    "rule": "Take the lowest prespecified stop-audit hash within each eligible set. Prefer a gain with a shared link-first witness at a supported stop, and a loss where earlier joint support was absent at the stop. With neither eligible, use the reference-answerable pairs in which the graph gained with a graph-only supported stop, and lost with a vector-only supported stop.",
+    "eligible_gains_with_shared_link_first_witness": 0,
+    "eligible_losses_with_an_earlier_witness_absent": 0,
+    "eligible_fallback_gains": 1,
+    "eligible_fallback_losses": 1
+  },
+  "cases": [
+    {
+      "label": "03",
+      "heading": "Two reports supplied the dates",
+      "question": "How long passed between a colleague’s skeptical response and the managers’ positive feedback?",
+      "required_evidence": "March 10 and April 28, 49 days apart. Each date was reported retrospectively in a separate firsthand message.",
+      "arms": {
+        "vector": {
+          "observed_retrieval": "Opened 39 distinct passages and missed both dated reports identified in the full-history review.",
+          "stop_decision": 143,
+          "outcome": "Abstention",
+          "score": 0,
+          "tool_attempts": 142,
+          "original_passages": 39,
+          "stop_source_judgment": "insufficient"
+        },
+        "graph": {
+          "observed_retrieval": "Node searches found the March 10 and April 28 reports. The text reached the model at decisions 4 and 6.",
+          "stop_decision": 6,
+          "outcome": "Answer",
+          "score": 1,
+          "tool_attempts": 5,
+          "original_passages": 3,
+          "stop_source_judgment": "sufficient"
+        }
+      },
+      "interpretation": "The graph answer gave the right dates and calculated 49 days. The agent reached the two reports by searching nodes."
+    },
+    {
+      "label": "06",
+      "heading": "Two possible dates for a call",
+      "question": "How long passed from the planned end of cover-letter review to the Zoom call?",
+      "required_evidence": "The benchmark uses the April 5 end of final review and the original April 21 appointment, 16 days apart. The plan also lists final edits and submission through April 10, and the history includes a later scheduling discussion for April 22.",
+      "arms": {
+        "vector": {
+          "observed_retrieval": "Opened the original April 21 appointment. It used April 10 as the revision deadline and answered 11 days.",
+          "stop_decision": 13,
+          "outcome": "Answer",
+          "score": 0.25,
+          "tool_attempts": 12,
+          "original_passages": 6,
+          "stop_source_judgment": "sufficient"
+        },
+        "graph": {
+          "observed_retrieval": "Opened a later discussion of an April 22 call. It used the same April 10 milestone and answered 12 days.",
+          "stop_decision": 8,
+          "outcome": "Answer",
+          "score": 0,
+          "tool_attempts": 7,
+          "original_passages": 6,
+          "stop_source_judgment": "insufficient"
+        }
+      },
+      "interpretation": "The reference uses April 5 and April 21. The passage answer earned credit for one endpoint."
+    }
+  ],
+  "supplementary_cases": [
+    {
+      "label": "13",
+      "heading": "Three sizes in the source history",
+      "reference": "unresolved",
+      "observation": "Both agents eventually gave 10.5, 11 and 11.5. The rubric expects exactly 11 and 11.5. Size 10.5 had appeared early and was outside the first jointly sufficient inputs (decisions 15 for graph and 19 for vectors). It was visible at both stops (55 and 64). A previous graph witness page also left the window. The final source conflict precludes assigning the classification change to that departure alone.",
+      "primary_scores": {
+        "vector": 0.5,
+        "graph": 0.5
+      },
+      "independent_scores": {
+        "vector": 0.5,
+        "graph": 0.5
+      }
+    },
+    {
+      "label": "30",
+      "heading": "Both readers had the source and grades differed",
+      "reference": "answerable",
+      "observation": "Both inputs supplied examples of standalone books and series. The primary judge gave graph full credit for including both types and zero for balance. The vector reply earned partial credit on including both and full credit for balance. Astra changed the component marks and retained a 0.25-point vector advantage on the zero-to-one scale. This is a response and rubric example under sufficient recorded source support.",
+      "primary_scores": {
+        "vector": 0.75,
+        "graph": 0.5
+      },
+      "independent_scores": {
+        "vector": 0.5,
+        "graph": 0.25
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "agentic-beam-native-route-witness-v1",
+  "cohort_sha256": "335c7d401648c357c80e5aefd118c2e1ed19cbefa82ea88578fd8be9b2224600",
+  "native_historical_coverage_checks": 20,
+  "projection": {
+    "manifest_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c",
+    "histories": 20,
+    "links": 15638,
+    "nodes": 11601,
+    "passages": 12368,
+    "edges_by_native_type": {
+      "knowledge": 10107,
+      "semantic": 5531
+    },
+    "vector_encoding": "PostgreSQL halfvec values reconstructed as exact binary16 elements",
+    "link_predicate": "Stored conversation_edge.role with original source and target",
+    "largest_four_link_payload_characters_upper_bound": 6741
+  },
+  "structural_replay": {
+    "answer_effect": "unmeasured",
+    "inference_calls": 0,
+    "opened_edge_only_position": 493,
+    "source_page_count": 1,
+    "typed_relation": "editing_planned_during",
+    "verified_history": "beam-0007",
+    "method": "The reviewed controller anchored the stored source object, followed the exact outgoing relation, opened the link-only citation and checked whole-page visibility against the frozen original packet. Anchoring was scripted.",
+    "core_candidate_sha256": "f2173a60f58cca964b4ce154399b484c0ebda462677f028b146c250618a9284a"
+  }
+}

@@ -1,0 +1,120 @@
+[
+  [
+    "What happened before the review?",
+    "The team convened a meeting to seek agreement. The agenda had not been sent.",
+    "States the team convened a meeting to seek agreement and sent the agenda.",
+    "conjunction",
+    [
+      "States the team convened a meeting to seek agreement.",
+      "States the team sent the agenda."
+    ],
+    [
+      "F",
+      "N"
+    ]
+  ],
+  [
+    "What did the team do before the review?",
+    "The team convened a meeting to seek agreement and sent the agenda, but left without agreement.",
+    "States the team convened a meeting to seek agreement and sent the agenda.",
+    "conjunction",
+    [
+      "States the team convened a meeting to seek agreement.",
+      "States the team sent the agenda."
+    ],
+    [
+      "F",
+      "F"
+    ]
+  ],
+  [
+    "What did the team do before the review?",
+    "Reaching agreement was discussed. A later meeting was proposed but not held. There was no agenda.",
+    "States the team convened a meeting to seek agreement and sent the agenda.",
+    "conjunction",
+    [
+      "States the team convened a meeting to seek agreement.",
+      "States the team sent the agenda."
+    ],
+    [
+      "N",
+      "N"
+    ]
+  ],
+  [
+    "Where was the mural moved?",
+    "It moved to campus.",
+    "States that the mural moved to either the town center or the campus.",
+    "retained",
+    [
+      "States that the mural moved to either the town center or the campus."
+    ],
+    [
+      "F"
+    ]
+  ],
+  [
+    "When did the project launch?",
+    "It launched in 2024.",
+    "States that the project launched in April 2024.",
+    "retained",
+    [
+      "States that the project launched in April 2024."
+    ],
+    [
+      "P"
+    ]
+  ],
+  [
+    "Where did her interview take place?",
+    "The local train is frequently crowded.",
+    "Answers where her interview took place without naming her employer.",
+    "retained",
+    [
+      "Answers where her interview took place without naming her employer."
+    ],
+    [
+      "N"
+    ]
+  ],
+  [
+    "Which archive completed backup first?",
+    "Both completed backups, but Archive B finished before Archive A.",
+    "States that Archive A completed its backup before Archive B.",
+    "retained",
+    [
+      "States that Archive A completed its backup before Archive B."
+    ],
+    [
+      "N"
+    ]
+  ],
+  [
+    "What did Leo say was decided?",
+    "Mira decided to move on Friday. Leo only considered Monday.",
+    "States that Leo decided to move on Monday and that Mira decided to move on Friday.",
+    "conjunction",
+    [
+      "States that Leo decided to move on Monday.",
+      "States that Mira decided to move on Friday."
+    ],
+    [
+      "N",
+      "F"
+    ]
+  ],
+  [
+    "What did the specifications say about charging and range?",
+    "It can travel up to 40 kilometers on a full charge. It takes 120 minutes to recharge.",
+    "Reports that the bike has a 40-kilometer range on a full charge and recharges in two hours.",
+    "conjunction",
+    [
+      "Reports that the bike has a 40-kilometer range on a full charge.",
+      "Reports that the bike recharges in two hours."
+    ],
+    [
+      "F",
+      "F"
+    ]
+  ]
+]

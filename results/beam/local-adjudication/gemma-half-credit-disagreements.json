@@ -1,0 +1,51 @@
+{
+  "changed_to_full": 3,
+  "changed_to_zero": 3,
+  "disagreeing_candidate_answers": 5,
+  "disagreements": 6,
+  "event_ordering_among_disagreements": 4,
+  "examples": [
+    {
+      "arm_atom_sha256_prefix": "c30e563cce",
+      "gemma": 1,
+      "legacy": 0.5,
+      "paraphrase": "The answer gave release settings and the circumstances in which deployment could proceed."
+    },
+    {
+      "arm_atom_sha256_prefix": "23e5857f32",
+      "gemma": 0,
+      "legacy": 0.5,
+      "paraphrase": "The answer covered delaying outgoing requests, while the criterion concerned response latency."
+    }
+  ],
+  "historical_half_observations": 11,
+  "independent_read_only_audit": true,
+  "limits": "The observation record retains derived marks. The examples characterize the candidate text and rubric, without establishing which judge was accurate.",
+  "lineage": {
+    "half_credit_prompt_payload_hashes_reconstructed_and_verified": 11,
+    "paired_source": "gemma-grouped-calibration.json",
+    "sealed_answer_and_judge_manifest_and_event_files_verified": 8
+  },
+  "observed_evidence_patterns": [
+    {
+      "description": "Concrete implementation evidence relevant to a broad criterion",
+      "new_full": 1,
+      "new_zero": 0,
+      "observations": 1
+    },
+    {
+      "description": "Related action stated, with the narrower required property or failure condition implicit",
+      "new_full": 2,
+      "new_zero": 1,
+      "observations": 3
+    },
+    {
+      "description": "Timing or attribution implicit across dates or passages",
+      "new_full": 0,
+      "new_zero": 2,
+      "observations": 2
+    }
+  ],
+  "retained_half": 5,
+  "scope": "All 11 historical half-credit observations in the 114 accepted historical arm-specific grades"
+}

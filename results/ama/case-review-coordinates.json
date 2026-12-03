@@ -1,0 +1,971 @@
+{
+  "available_by_direction": {
+    "both_correct": 36,
+    "both_incorrect": 149,
+    "gains": 24,
+    "losses": 17
+  },
+  "cases": [
+    {
+      "case_input_sha256": "5f018077c831cc92e4f6543ec58e48597aed2d1ef202f608a45e88d53d3feea2",
+      "direction": "both_correct",
+      "graph_score": 1,
+      "id": "ama-0141:q04",
+      "review_panel": "review-two",
+      "source_witnesses": [
+        {
+          "author_step": 54,
+          "packet": 179,
+          "part": 0,
+          "reader_source": 110,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 80,
+          "packet": 244,
+          "part": 1,
+          "reader_source": 161,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 81,
+          "packet": 247,
+          "part": 0,
+          "reader_source": 164,
+          "role": "observation",
+          "visible_to": [
+            "graph"
+          ]
+        }
+      ],
+      "vector_score": 1
+    },
+    {
+      "case_input_sha256": "8e56ecd24ce1650e17a14fb13a1ade4c5169b71fa51b706696de855536c1995d",
+      "direction": "losses",
+      "graph_score": 0,
+      "id": "ama-0141:q07",
+      "review_panel": "review-two",
+      "source_witnesses": [
+        {
+          "author_step": 62,
+          "packet": 198,
+          "part": 0,
+          "reader_source": 126,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 68,
+          "packet": 216,
+          "part": 0,
+          "reader_source": 138,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 73,
+          "packet": 229,
+          "part": 0,
+          "reader_source": 148,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 1
+    },
+    {
+      "case_input_sha256": "5fbf0ace291abe6a3538a644a957be1628f3d1111189e1b9674cd15c175b47b6",
+      "direction": "losses",
+      "graph_score": 0,
+      "id": "ama-0141:q10",
+      "review_panel": "review-one",
+      "source_witnesses": [
+        {
+          "author_step": 5,
+          "packet": 18,
+          "part": 0,
+          "reader_source": 12,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 51,
+          "packet": 172,
+          "part": 0,
+          "reader_source": 104,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 67,
+          "packet": 213,
+          "part": 0,
+          "reader_source": 136,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        },
+        {
+          "author_step": 36,
+          "packet": 118,
+          "part": 0,
+          "reader_source": 74,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 1
+    },
+    {
+      "case_input_sha256": "27a71339573d98e49117f5af7c6bb7c14a3ee0924d8a4a360c0a9166efeba71c",
+      "direction": "both_incorrect",
+      "graph_score": 0,
+      "id": "ama-0141:q11",
+      "review_panel": "review-one",
+      "source_witnesses": [
+        {
+          "author_step": 22,
+          "packet": 78,
+          "part": 0,
+          "reader_source": 45,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 51,
+          "packet": 172,
+          "part": 0,
+          "reader_source": 104,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 72,
+          "packet": 226,
+          "part": 0,
+          "reader_source": 146,
+          "role": "observation",
+          "visible_to": [
+            "graph"
+          ]
+        },
+        {
+          "author_step": 77,
+          "packet": 238,
+          "part": 0,
+          "reader_source": 156,
+          "role": "observation",
+          "visible_to": [
+            "graph"
+          ]
+        },
+        {
+          "author_step": 67,
+          "packet": 213,
+          "part": 0,
+          "reader_source": 136,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 0
+    },
+    {
+      "case_input_sha256": "6553526f7dabf98b739d83013e79f7854224234a8347bcad070967aeb1936317",
+      "direction": "gains",
+      "graph_score": 1,
+      "id": "ama-0152:q08",
+      "review_panel": "review-one",
+      "source_witnesses": [
+        {
+          "author_step": 28,
+          "packet": 94,
+          "part": 0,
+          "reader_source": 58,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 66,
+          "packet": 194,
+          "part": 0,
+          "reader_source": 134,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        },
+        {
+          "author_step": 74,
+          "packet": 212,
+          "part": 0,
+          "reader_source": 150,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        },
+        {
+          "author_step": 77,
+          "packet": 217,
+          "part": 0,
+          "reader_source": 155,
+          "role": "action",
+          "visible_to": [
+            "graph"
+          ]
+        },
+        {
+          "author_step": 68,
+          "packet": 200,
+          "part": 0,
+          "reader_source": 138,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 0
+    },
+    {
+      "case_input_sha256": "8030ddaa94e36518e414b6c697371ce99f0b2fb5c527d0a84b031e556c87d84f",
+      "direction": "gains",
+      "graph_score": 1,
+      "id": "ama-0158:q08",
+      "review_panel": "review-two",
+      "source_witnesses": [
+        {
+          "author_step": 41,
+          "packet": 125,
+          "part": 0,
+          "reader_source": 83,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 63,
+          "packet": 182,
+          "part": 0,
+          "reader_source": 127,
+          "role": "action",
+          "visible_to": [
+            "graph"
+          ]
+        },
+        {
+          "author_step": 67,
+          "packet": 191,
+          "part": 0,
+          "reader_source": 135,
+          "role": "action",
+          "visible_to": [
+            "graph"
+          ]
+        }
+      ],
+      "vector_score": 0
+    },
+    {
+      "case_input_sha256": "94a0ee0057e053a1a947e33ddc7d1adb719f6ef8084ab154b55d02f66a59b464",
+      "direction": "losses",
+      "graph_score": 0,
+      "id": "ama-0160:q02",
+      "review_panel": "review-one",
+      "source_witnesses": [
+        {
+          "author_step": 25,
+          "packet": 85,
+          "part": 1,
+          "reader_source": 51,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 34,
+          "packet": 106,
+          "part": 0,
+          "reader_source": 69,
+          "role": "action",
+          "visible_to": [
+            "vector"
+          ]
+        },
+        {
+          "author_step": 40,
+          "packet": 125,
+          "part": 0,
+          "reader_source": 82,
+          "role": "observation",
+          "visible_to": [
+            "graph"
+          ]
+        }
+      ],
+      "vector_score": 1
+    },
+    {
+      "case_input_sha256": "1c0213c3a91b4592af67d17f8a4b40b9fe2493648c76f5254acdbb2bd30bdd76",
+      "direction": "gains",
+      "graph_score": 1,
+      "id": "ama-0160:q08",
+      "review_panel": "review-one",
+      "source_witnesses": [
+        {
+          "author_step": 27,
+          "packet": 89,
+          "part": 0,
+          "reader_source": 55,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 34,
+          "packet": 106,
+          "part": 0,
+          "reader_source": 69,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 0
+    },
+    {
+      "case_input_sha256": "e5f00551edf540aed7dc838e99b6102b82eeb6c6f5d09626944c8578cb65c661",
+      "direction": "both_incorrect",
+      "graph_score": 0,
+      "id": "ama-0161:q06",
+      "review_panel": "review-one",
+      "source_witnesses": [
+        {
+          "author_step": 20,
+          "packet": 91,
+          "part": 0,
+          "reader_source": 41,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 21,
+          "packet": 95,
+          "part": 0,
+          "reader_source": 44,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 20,
+          "packet": 92,
+          "part": 1,
+          "reader_source": 41,
+          "role": "action",
+          "visible_to": [
+            "graph"
+          ]
+        },
+        {
+          "author_step": 41,
+          "packet": 190,
+          "part": 0,
+          "reader_source": 84,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 0
+    },
+    {
+      "case_input_sha256": "7a80c2232d88995b94821d05acac87e81d0e01e7324a6aabd55fdc3b6939564a",
+      "direction": "both_correct",
+      "graph_score": 1,
+      "id": "ama-0162:q03",
+      "review_panel": "review-one",
+      "source_witnesses": [
+        {
+          "author_step": 27,
+          "packet": 119,
+          "part": 0,
+          "reader_source": 56,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 30,
+          "packet": 127,
+          "part": 0,
+          "reader_source": 62,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 43,
+          "packet": 162,
+          "part": 0,
+          "reader_source": 88,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 1
+    },
+    {
+      "case_input_sha256": "02f64531c0daec653b3b6e208a3b2c36baa0a9ad25450d0f51398ccaedaefa4b",
+      "direction": "losses",
+      "graph_score": 0,
+      "id": "ama-0162:q05",
+      "review_panel": "review-two",
+      "source_witnesses": [
+        {
+          "author_step": 21,
+          "packet": 106,
+          "part": 0,
+          "reader_source": 44,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 22,
+          "packet": 107,
+          "part": 0,
+          "reader_source": 45,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 15,
+          "packet": 87,
+          "part": 0,
+          "reader_source": 31,
+          "role": "action",
+          "visible_to": [
+            "graph"
+          ]
+        },
+        {
+          "author_step": 48,
+          "packet": 175,
+          "part": 0,
+          "reader_source": 98,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 60,
+          "packet": 206,
+          "part": 0,
+          "reader_source": 122,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 1
+    },
+    {
+      "case_input_sha256": "e42ebd05e174ace80ab3c646707914cfee4f3025720b99fb98f65a33ece384a2",
+      "direction": "gains",
+      "graph_score": 1,
+      "id": "ama-0162:q10",
+      "review_panel": "review-two",
+      "source_witnesses": [
+        {
+          "author_step": 22,
+          "packet": 107,
+          "part": 0,
+          "reader_source": 45,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 30,
+          "packet": 127,
+          "part": 0,
+          "reader_source": 62,
+          "role": "observation",
+          "visible_to": [
+            "graph"
+          ]
+        },
+        {
+          "author_step": 43,
+          "packet": 162,
+          "part": 0,
+          "reader_source": 88,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 0
+    },
+    {
+      "case_input_sha256": "657591f490223eb429ea1bb3c9c450476e998a7567e02f35c3be2331aa6a1034",
+      "direction": "gains",
+      "graph_score": 1,
+      "id": "ama-0164:q04",
+      "review_panel": "review-two",
+      "source_witnesses": [
+        {
+          "author_step": 26,
+          "packet": 83,
+          "part": 0,
+          "reader_source": 53,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 29,
+          "packet": 93,
+          "part": 0,
+          "reader_source": 59,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 83,
+          "packet": 253,
+          "part": 0,
+          "reader_source": 168,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 0
+    },
+    {
+      "case_input_sha256": "c1c3c947affc9e1673501500832a279b1e1b178fdcc87d8f5a8d55544cc7ba08",
+      "direction": "gains",
+      "graph_score": 1,
+      "id": "ama-0167:q05",
+      "review_panel": "review-two",
+      "source_witnesses": [
+        {
+          "author_step": 32,
+          "packet": 85,
+          "part": 0,
+          "reader_source": 65,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 36,
+          "packet": 97,
+          "part": 0,
+          "reader_source": 74,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 180,
+          "packet": 468,
+          "part": 0,
+          "reader_source": 362,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        },
+        {
+          "author_step": 102,
+          "packet": 293,
+          "part": 0,
+          "reader_source": 206,
+          "role": "observation",
+          "visible_to": [
+            "graph"
+          ]
+        }
+      ],
+      "vector_score": 0
+    },
+    {
+      "case_input_sha256": "168e35177e47d703bd57f925ed24c4db63bd791e50b03791e15877567b4ef25f",
+      "direction": "losses",
+      "graph_score": 0,
+      "id": "ama-0167:q07",
+      "review_panel": "review-one",
+      "source_witnesses": [
+        {
+          "author_step": 85,
+          "packet": 250,
+          "part": 0,
+          "reader_source": 172,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 45,
+          "packet": 118,
+          "part": 0,
+          "reader_source": 92,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 180,
+          "packet": 468,
+          "part": 0,
+          "reader_source": 362,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        },
+        {
+          "author_step": 93,
+          "packet": 269,
+          "part": 0,
+          "reader_source": 188,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 1
+    },
+    {
+      "case_input_sha256": "bb9c94a693ffe4140abf54dfede14f66ab6645e98121e3c4d39f5fdf72ea3515",
+      "direction": "losses",
+      "graph_score": 0,
+      "id": "ama-0168:q08",
+      "review_panel": "review-two",
+      "source_witnesses": [
+        {
+          "author_step": 45,
+          "packet": 154,
+          "part": 0,
+          "reader_source": 91,
+          "role": "action",
+          "visible_to": [
+            "graph"
+          ]
+        },
+        {
+          "author_step": 46,
+          "packet": 158,
+          "part": 0,
+          "reader_source": 93,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 81,
+          "packet": 346,
+          "part": 1,
+          "reader_source": 163,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 82,
+          "packet": 350,
+          "part": 1,
+          "reader_source": 165,
+          "role": "action",
+          "visible_to": [
+            "vector"
+          ]
+        },
+        {
+          "author_step": 86,
+          "packet": 359,
+          "part": 0,
+          "reader_source": 173,
+          "role": "action",
+          "visible_to": [
+            "graph"
+          ]
+        }
+      ],
+      "vector_score": 1
+    },
+    {
+      "case_input_sha256": "caecce2b2dd5a3b6a2327c9c039bcc163d2bd9cc2f50ed0af74079e7ad3e22fc",
+      "direction": "gains",
+      "graph_score": 1,
+      "id": "ama-0168:q09",
+      "review_panel": "review-one",
+      "source_witnesses": [
+        {
+          "author_step": 16,
+          "packet": 79,
+          "part": 1,
+          "reader_source": 34,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 41,
+          "packet": 146,
+          "part": 0,
+          "reader_source": 83,
+          "role": "action",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 44,
+          "packet": 152,
+          "part": 0,
+          "reader_source": 89,
+          "role": "action",
+          "visible_to": [
+            "vector"
+          ]
+        },
+        {
+          "author_step": 52,
+          "packet": 176,
+          "part": 0,
+          "reader_source": 105,
+          "role": "action",
+          "visible_to": [
+            "graph"
+          ]
+        }
+      ],
+      "vector_score": 0
+    },
+    {
+      "case_input_sha256": "b2558b7ab98f1fab0ca30b1fec0264dd5121906fc30766c8c2e7a1b1e8d57cad",
+      "direction": "losses",
+      "graph_score": 0,
+      "id": "ama-0169:q09",
+      "review_panel": "review-two",
+      "source_witnesses": [
+        {
+          "author_step": 6,
+          "packet": 21,
+          "part": 0,
+          "reader_source": 14,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 1
+    },
+    {
+      "case_input_sha256": "badf1a72c73b78d236943c4e683da2874a02f52f1de79b020385d07c90ff8e70",
+      "direction": "losses",
+      "graph_score": 0,
+      "id": "ama-0171:q02",
+      "review_panel": "review-two",
+      "source_witnesses": [
+        {
+          "author_step": 50,
+          "packet": 131,
+          "part": 0,
+          "reader_source": 102,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        },
+        {
+          "author_step": 87,
+          "packet": 240,
+          "part": 3,
+          "reader_source": 176,
+          "role": "observation",
+          "visible_to": [
+            "graph"
+          ]
+        },
+        {
+          "author_step": 89,
+          "packet": 264,
+          "part": 0,
+          "reader_source": 179,
+          "role": "action",
+          "visible_to": [
+            "vector"
+          ]
+        },
+        {
+          "author_step": 89,
+          "packet": 266,
+          "part": 1,
+          "reader_source": 180,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 1
+    },
+    {
+      "case_input_sha256": "ec519368e47071963989412c0eb63946ba4cf8a281b87020e75329d05e23f5f7",
+      "direction": "gains",
+      "graph_score": 1,
+      "id": "ama-0173:q09",
+      "review_panel": "review-one",
+      "source_witnesses": [
+        {
+          "author_step": 93,
+          "packet": 258,
+          "part": 0,
+          "reader_source": 188,
+          "role": "observation",
+          "visible_to": [
+            "vector"
+          ]
+        },
+        {
+          "author_step": 93,
+          "packet": 259,
+          "part": 1,
+          "reader_source": 188,
+          "role": "observation",
+          "visible_to": [
+            "graph"
+          ]
+        },
+        {
+          "author_step": 32,
+          "packet": 101,
+          "part": 0,
+          "reader_source": 66,
+          "role": "observation",
+          "visible_to": [
+            "graph",
+            "vector"
+          ]
+        }
+      ],
+      "vector_score": 0
+    }
+  ],
+  "grade_ledger_sha256": "acdce1d419cedf3a39a55b043af37786ce27ba3807e4116f04cf546953e07fab",
+  "review": "Two disjoint blind panels on frozen answers and their traced packets. Case witnesses are qualitative. The scores are the previously frozen Terra results.",
+  "review_files_sha256": {
+    "review-one": "b6bec0def68da8d8173ba814bbc9b918734f8fb417d96217b2a55944f922c48c",
+    "review-two": "797b8c6b0e66828fa400cbae86dc5cdf5d7e80af88991519d8099af5843707f9"
+  },
+  "selected_by_direction": {
+    "both_correct": 2,
+    "both_incorrect": 2,
+    "gains": 8,
+    "losses": 8
+  },
+  "selection": "SHA-256 order of UTF-8 20261127:ama:<public question ID> within direction. Eligible cases required two nonempty answers and two grades."
+}

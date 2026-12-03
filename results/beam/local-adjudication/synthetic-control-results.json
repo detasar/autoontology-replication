@@ -1,0 +1,47 @@
+{
+  "results": [
+    {
+      "case": 1,
+      "expected": "PFN",
+      "observed": "PFN",
+      "seconds": 5.075,
+      "eval_tokens": 83,
+      "request_sha256": "dfd8430141be58e661fd836df23da21d23381957e1defb068696bcb4558ff84f"
+    },
+    {
+      "case": 2,
+      "expected": "FNP",
+      "observed": "FNP",
+      "seconds": 4.342,
+      "eval_tokens": 83,
+      "request_sha256": "3db335ca464e020836f543b730dabb4c5be4a8d5866671f016bfa27c447eab77"
+    },
+    {
+      "case": 3,
+      "expected": "NPF",
+      "observed": "NPF",
+      "seconds": 3.145,
+      "eval_tokens": 66,
+      "request_sha256": "2aaa44c5ec15dd6c27f496f5c1096ec4b87d130b0738a3067f3c652ccf2e316d"
+    },
+    {
+      "case": 4,
+      "expected": "PFN",
+      "observed": "PFN",
+      "seconds": 4.192,
+      "eval_tokens": 59,
+      "request_sha256": "ec90a3576eb07c95f6f5d5d421d6db408f9602f4d479a85c7458e4fb47c4d3fe"
+    }
+  ],
+  "control_sha256": "70ce62f3b257fc97d8f868f5b810dc5bf8335b9856e6660b1a46c8cdf64d464a",
+  "prompts_sha256": "bcea3fcfd64c9186ccf461c986124707b43e9653b0c7d5c97d2e973fbde10183",
+  "model": "gemma4:12b",
+  "digest": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+  "elapsed_seconds": 16.998,
+  "valid": 12,
+  "exact": 12,
+  "half_exact": 4,
+  "zero_full_confusions": 0,
+  "external_model_calls": 0,
+  "pass": true
+}

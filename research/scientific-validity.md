@@ -1,0 +1,60 @@
+# Scientific validity across the study
+
+The key comparisons hold the answering model and assigned questions fixed. The SQL comparisons change the catalog available to the native agent. The fixed-reader memory comparisons change which original passages can reach the same reader. The evidence below binds the scored outputs to the model, cohort and evaluation used in each comparison. [Registered questions and comparisons](questions.md) · [Native code and measurement paths](native-workflow-audit.md)
+
+The 28 November audit verified the frozen BIRD execution scores and the separately registered Terra score records for BEAM. It also recovered the planned BEAM sensitivity for 16 histories and extended BIRD’s original relationship sample to the full value domains. Both checks used frozen records and local computation. [BIRD and BEAM audit data](../results/validity/audit.json)
+
+## Model and protocol integrity
+
+| Phase | Evidence | Status for the paper |
+| --- | --- | --- |
+| BIRD semantic compilation and generation | Provider metadata identified GPT-6.1 Sol on all 4,992 successful calls across the compiler and three generation arms. Five manifests and three score files matched the recorded hashes. One raw request ended without returned model metadata. | Same model in both native comparison arms. Retain all 500 assigned outcomes. |
+| BEAM graph build and generation | All 8,197 successful build calls and the 389 returned model calls in each answer arm identified GPT-6.1 Sol. The same catalog snapshot and cohort were verified. The answer instrument accepted 389 vector and 388 graph-plus-vector outputs. | Keep the frozen answer corpus. Mark the 23 terminal missing outputs under the prespecified zero rule. |
+| BEAM original judging | Dated GPT-5 returned 57 grades per arm before the quota cutoff. The remaining 1,937 attempted grades had unknown billing status and no accepted verdict. | Preserve the 114-grade historical prefix and its unresolved identification bounds. |
+| BEAM secondary judging | The 34 numbered Codex dispatches all explicitly requested GPT-6.1 Terra, high reasoning and fresh sessions. Each received a matching successful reply. All 2,051 eligible grades bind to sealed returns; 51 rubric slots for missing answers carry assigned zeros. | Use one scoring procedure for both arms. All published real grades come from the Terra batches. |
+| AMA-Bench build and answers | The local graph build produced 23 accepted histories of 24. A retry of the remaining history also failed before graph completion. The accepted answer run used the same GPT-OSS checkpoint on the 276 common assignments. Its prior interrupted sequence is preserved outside the accepted answer set. | The measured effect is conditional on the 23 successful builds. A separate range covers the 12 questions from the unavailable history. |
+| AMA-Bench scoring | The registered local judge stopped after four judgments. A separate blinded Terra assessment grades all 456 nonempty saved replies from the accepted run under the same binary rubric. Two reviewers checked a 40-answer panel. | The paired comparison uses the uniform secondary grades. Missing answers contribute zero on the 276 assigned questions. |
+| MultiSpider | Each complete run binds 1,190 submitted queries to the same local Qwen3.8 checkpoint, with 1,034 Spanish questions and 156 matched English inputs. For the Spanish questions, the author and primary metrics use the same saved SQL. | The native contrast uses the two catalog conditions. The matched language interaction keeps databases, question evidence and reference SQL fixed. |
+| TURSpider | All 20 catalog pairs passed the build gate. The same pinned Qwen3.8 profile served both arms on all 1,034 assignments, with 1,019 raw and 1,023 compiled SQL submissions. Other episodes reached the tool budget and enter the assigned score as zero. | Both metrics use the same frozen SQL. One database accounts for all 12 net losses. The paired complete-submission and repeated-reference results accompany the assigned estimate. |
+| Agent-controlled BEAM | The comparison reuses the frozen graph, holds the decision profile fixed, and begins each pair with the same four candidates. Both search toolsets and the embedding checkpoint run locally. The chosen profile passed the fictional fixture before the first benchmark episode. | All 400 episodes have verified outcomes. The assigned comparison carries eight operational zero scores and reports a separate voluntary-stop sensitivity. Answer judging and source sufficiency use distinct evidence. [Qualification](../results/structure/agentic-beam-codex-qualification.json) · [Outcomes and guardrails](../results/beam/agentic/README.md) |
+
+The BIRD model and cohort amendment preceded the first generative stage. The raw physical catalog had already been ingested. The paired accuracy contrast was registered in advance. The BIRD audit rules were recorded after the raw score file existed and before the compiled score and paired contrast. The 16 audited IDs reproduce from the documented hash ordering. The BEAM screening addendum and frozen generation code precede the graph build. The secondary Terra protocol follows calibration and precedes all 34 full-cohort dispatches. The dispatch journal attests the requested route. Its encrypted message field and the hosted model weights limit the attestation. The sealed input and return hashes are bound separately by batch number. [Initial protocol](protocol.md) · [BIRD timeline and runtime](../results/bird/run.json) · [BEAM source addendum](memory-run-addendum.md) · [Terra protocol](../results/beam/terra-full/protocol.json)
+
+For AMA-Bench, the graph-build failure, conditional continuation and separate assessment are recorded with their accepted inputs. MultiSpider and TURSpider receipts verify local transport. The TURSpider source audit aligns the actual fields and binds the compiled names and joins to the accepted snapshots. The 24-case Turkish panel was blinded before review. An independent held replay reproduced all 96 original metric judgments, then ran the proposed edits. Its isolated changes explain specific disagreements. The panel was selected across score categories and does not estimate mechanism frequency. [AMA-Bench assessments](../results/ama/README.md) · [MultiSpider receipts](../results/multispider/local-workload.json) · [TURSpider receipts](../results/turspider/local-workload.json) · [Turkish case replays](../results/turspider/selected-case-replays.json)
+
+## Recovered checks
+
+| Check on fixed outputs | Questions | Paired difference | Paired 95% interval |
+| --- | ---: | ---: | ---: |
+| BIRD assigned, same agent | 500 | +1.80 pp execution accuracy | 0.00 to +3.07 pp |
+| BIRD where both arms submitted SQL | 497 | +1.21 pp execution accuracy | −0.51 to +2.49 pp |
+| BEAM assigned, Terra | 400 | +5.97 rubric points | +3.43 to +8.82 points |
+| BEAM without whole-message quarantine, predeclared | 320 | +6.34 rubric points | +3.29 to +9.70 points |
+| BEAM with exclusively verbatim rubric criteria, exploratory | 285 | +6.02 rubric points | +2.88 to +9.49 points |
+| BEAM with at least one split criterion, exploratory | 115 | +5.85 rubric points | +2.46 to +8.95 points |
+
+The restored BEAM restriction keeps 16 histories. Some can still contain finer masking. The mode subsets describe different questions. Their comparison cannot identify the effect of splitting a rubric on the same answer. As a separate deterministic check, allowing every missing generated output to take any possible score gives an observed-cohort BIRD envelope of +1.20 to +1.80 percentage points and a BEAM envelope of +3.22 to +8.97 rubric points. The envelopes concern missing outputs and are distinct from uncertainty under database or history resampling. [Sensitivity calculations](../results/validity/audit.json)
+
+The BIRD raw agent outscored the single-call schema prompt by +8.80 percentage points. The compiled agent outscored that prompt by +10.60. Changing from one call to the agent changes the workflow, including access to tools and execution feedback. The matched +1.80 percentage point result keeps that workflow constant. [Schema outcomes](../results/bird/paired-schema.json) · [Raw agent contrast](../results/validity/audit.json)
+
+## What the generated relationships actually linked
+
+The original BIRD check inspected an ordered sample of up to 1,024 distinct nonnull source values per inferred pair. Eight of nine pairs had complete sample overlap. Extending the same check to every distinct value in the verified SQLite seeds gives four complete and five partial matches. For each of the three proposed links from a Card Games external identifier to `foreign_data.id`, the census also checks whether the joined row pairs agree on the declared `foreign_data.uuid → cards.uuid` key.
+
+| Card column joined to `foreign_data.id` | Distinct source values matched | Joined rows with the same card UUID | Enabled in default paths |
+| --- | ---: | ---: | --- |
+| `multiverseId` | 19,526 / 41,871 | 0 / 19,568 | Yes |
+| `mcmId` | 19,233 / 47,971 | 2 / 19,533 | No |
+| `mcmMetaId` | 17,188 / 20,902 | 1 / 33,739 | No |
+
+The UUID witness shows why domain overlap can support the wrong relationship. The proposed joins are properties of the catalog produced by the method. The scored BIRD runs retain that catalog. The audit establishes the structural error and leaves its effect on individual benchmark answers unresolved. [Original sampled check](../results/bird/inferred-join-audit.json) · [Full census and UUID witness](../results/bird/inferred-join-census.json)
+
+## Limits on the publication claims
+
+BIRD reports observed performance on the exact SQLite edition and the fixed workflow. The confidence interval reflects changing database composition under one frozen catalog and one generation run per arm. BEAM reports the matching of frozen answers to original rubric requirements through the prospectively defined Terra procedure. Its uncertainty interval conditions on those saved outputs and grades. Model-assisted calibration, provider updates and alternate generations remain sources of variation. Original GPT-5 cutoff bounds range from −92.55 to +91.35 points. [BIRD accuracy](../results/bird/paired-native.json) · [BEAM agreement diagnostics](../results/beam/terra-full/diagnostics.json) · [Historical GPT-5 bounds](../results/beam/initial-judging/score-bounds.json)
+
+The original BEAM qualitative plan used hash sampling. The secondary Terra protocol specified six extreme gains and six extreme losses alongside tie and identical-context checks. The completed panel includes two changed-context ties and four identical-context cases. Those 18 traces expose concrete mechanisms in the selected records. Their prevalence and the causal effect of an individual packet remain open. [Original audit rules](audit-rules.md) · [Terra case audit](../results/beam/terra-full/case-audit.json)
+
+The AMA-Bench projection assigns separate source positions to an action and its output. The authors give them one common original step number. Both tested readers see the same projected numbering. The comparison measures how graph-assisted selection changes answers under that presentation. Its effect on ordinal questions under the authors' original step labels remains open. [Source step mapping and held-input checks](../results/ama/README.md#one-original-step-two-visible-labels)
+
+MultiSpider execution compares returned result sets on one source database at a time. Its author metric also depends on the parser's table syntax and on scored clauses. The 118-question replay shows how adding explicit table aliases can recover exact structural credit while all rows stay fixed. TURSpider additionally changes the physical schema and some values. Compare each edition's paired effect within that edition, and use the registered English–Spanish anchors for a narrower question about wording. [MultiSpider parser and SQLite replay](../results/multispider/source-key-parser-audit.json) · [Source edition audit](multilingual-metrics.md#source-edition-audit)

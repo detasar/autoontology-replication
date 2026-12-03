@@ -1,0 +1,166 @@
+{
+  "accuracy_pattern_order": [
+    "one_call_schema",
+    "native_raw_catalog",
+    "native_compiled_catalog"
+  ],
+  "accuracy_patterns": {
+    "all_500": {
+      "000": 27,
+      "001": 9,
+      "010": 6,
+      "011": 65,
+      "100": 14,
+      "101": 13,
+      "110": 7,
+      "111": 359
+    },
+    "by_database": {
+      "california_schools": {
+        "000": 5,
+        "001": 3,
+        "010": 2,
+        "011": 15,
+        "101": 2,
+        "110": 1,
+        "111": 21
+      },
+      "card_games": {
+        "000": 2,
+        "001": 1,
+        "011": 10,
+        "100": 3,
+        "101": 2,
+        "110": 1,
+        "111": 50
+      },
+      "codebase_community": {
+        "000": 2,
+        "001": 1,
+        "010": 1,
+        "100": 1,
+        "101": 1,
+        "110": 1,
+        "111": 24
+      },
+      "debit_card_specializing": {
+        "000": 1,
+        "011": 2,
+        "110": 1,
+        "111": 10
+      },
+      "european_football_2": {
+        "000": 2,
+        "011": 2,
+        "100": 2,
+        "101": 1,
+        "111": 24
+      },
+      "financial": {
+        "000": 3,
+        "001": 1,
+        "010": 1,
+        "011": 3,
+        "100": 1,
+        "110": 2,
+        "111": 35
+      },
+      "formula_1": {
+        "000": 2,
+        "011": 4,
+        "100": 1,
+        "101": 2,
+        "111": 46
+      },
+      "student_club": {
+        "000": 4,
+        "001": 1,
+        "010": 1,
+        "011": 5,
+        "100": 2,
+        "111": 24
+      },
+      "superhero": {
+        "000": 1,
+        "011": 5,
+        "100": 1,
+        "101": 3,
+        "110": 1,
+        "111": 39
+      },
+      "thrombosis_prediction": {
+        "000": 4,
+        "001": 1,
+        "010": 1,
+        "011": 4,
+        "100": 3,
+        "101": 2,
+        "111": 71
+      },
+      "toxicology": {
+        "000": 1,
+        "001": 1,
+        "011": 15,
+        "111": 15
+      }
+    }
+  },
+  "bindings": {
+    "native_compiled_catalog": {
+      "cohort_sha256": "2317f05c2667bb2d64d469ef77a34fc147efb355cf2f252b7d916542e47c0a91",
+      "frozen_score_sha256": "8b5a8b8d0a963a06fa24a97bc2934bc426a49a4d08d6e309f46395b90c28e827",
+      "metric": "BIRD_unordered_set_execution_accuracy",
+      "public_file_sha256": "8b5a8b8d0a963a06fa24a97bc2934bc426a49a4d08d6e309f46395b90c28e827"
+    },
+    "native_raw_catalog": {
+      "cohort_sha256": "2317f05c2667bb2d64d469ef77a34fc147efb355cf2f252b7d916542e47c0a91",
+      "frozen_score_sha256": "e937b6ca64ed04bcb6ea5658b8d319ea7e8b9096369ca45af3e12f0a2bbb9634",
+      "metric": "BIRD_unordered_set_execution_accuracy",
+      "public_file_sha256": "e937b6ca64ed04bcb6ea5658b8d319ea7e8b9096369ca45af3e12f0a2bbb9634"
+    },
+    "one_call_schema": {
+      "cohort_sha256": "2317f05c2667bb2d64d469ef77a34fc147efb355cf2f252b7d916542e47c0a91",
+      "frozen_score_sha256": "ceaae1c48439428a84f076f5f1ee647ff8c4ecb89248288ed95afeac0dba3dd0",
+      "metric": "BIRD_unordered_set_execution_accuracy",
+      "public_file_sha256": "ceaae1c48439428a84f076f5f1ee647ff8c4ecb89248288ed95afeac0dba3dd0"
+    }
+  },
+  "scope": "Descriptive alignment of the three original BIRD prediction workflows on all 500 assignments. The two native agents form the controlled contrast for compilation. The one-call schema prompt provides a wider workflow reference.",
+  "selected_existing_case_witnesses": {
+    "BIRD:225:en": {
+      "native_compiled_catalog": "result_mismatch",
+      "native_raw_catalog": "correct",
+      "one_call_schema": "result_mismatch"
+    },
+    "BIRD:348:en": {
+      "native_compiled_catalog": "result_mismatch",
+      "native_raw_catalog": "correct",
+      "one_call_schema": "correct"
+    },
+    "BIRD:96:en": {
+      "native_compiled_catalog": "correct",
+      "native_raw_catalog": "result_mismatch",
+      "one_call_schema": "correct"
+    }
+  },
+  "unsuccessful_slot_status_among_native_changes": {
+    "compiled_gain__schema_correct": {
+      "generation_budget_exhausted": 1,
+      "result_mismatch": 11,
+      "timeout": 1
+    },
+    "compiled_gain__schema_wrong": {
+      "generation_budget_exhausted": 1,
+      "generation_model_error": 1,
+      "result_mismatch": 7
+    },
+    "compiled_loss__schema_correct": {
+      "result_mismatch": 4,
+      "timeout": 3
+    },
+    "compiled_loss__schema_wrong": {
+      "result_mismatch": 5,
+      "timeout": 1
+    }
+  }
+}

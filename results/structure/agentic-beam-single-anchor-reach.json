@@ -1,0 +1,2105 @@
+{
+  "denominator": "All 11,601 stored nodes once as hypothetical starting anchors. Fraction for a node divides its reachable unique passage records by all graph-cited passage records within its own history.",
+  "history_counts": {
+    "beam-0001": {
+      "anchor_incident_link_pages": {
+        "maximum": 15,
+        "median": 1,
+        "minimum": 0,
+        "p10": 0,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 14,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 68,
+          "median": 4,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 9,
+          "q1": 2,
+          "q3": 6
+        },
+        "10": {
+          "maximum": 219,
+          "median": 219,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 219,
+          "q1": 5,
+          "q3": 219
+        },
+        "2": {
+          "maximum": 140,
+          "median": 12,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 68,
+          "q1": 4,
+          "q3": 52
+        },
+        "3": {
+          "maximum": 196,
+          "median": 58,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 140,
+          "q1": 4,
+          "q3": 102
+        },
+        "5": {
+          "maximum": 218,
+          "median": 163,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 213,
+          "q1": 5,
+          "q3": 194
+        },
+        "any_links": {
+          "maximum": 219,
+          "median": 219,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 219,
+          "q1": 5,
+          "q3": 219
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 267,
+          "median": 267,
+          "minimum": 1,
+          "p10": 267,
+          "p90": 267,
+          "q1": 267,
+          "q3": 267
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 509,
+      "graph_cited_passages": 270,
+      "indexed_passages": 364,
+      "largest_component_cited_passages": 219,
+      "largest_component_nodes": 331,
+      "nodes": 511,
+      "nodes_with_no_incident_link": 88,
+      "singleton_components": 88,
+      "stored_links": 484,
+      "weakly_connected_components": 111
+    },
+    "beam-0002": {
+      "anchor_incident_link_pages": {
+        "maximum": 17,
+        "median": 1.0,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 2,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 23,
+          "median": 1.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 89,
+          "median": 6.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 23,
+          "q1": 3,
+          "q3": 12
+        },
+        "10": {
+          "maximum": 320,
+          "median": 320.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 320,
+          "q1": 319,
+          "q3": 320
+        },
+        "2": {
+          "maximum": 245,
+          "median": 52.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 89,
+          "q1": 8,
+          "q3": 63
+        },
+        "3": {
+          "maximum": 286,
+          "median": 94.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 245,
+          "q1": 12,
+          "q3": 146
+        },
+        "5": {
+          "maximum": 318,
+          "median": 289.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 308,
+          "q1": 67,
+          "q3": 293
+        },
+        "any_links": {
+          "maximum": 320,
+          "median": 320.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 320,
+          "q1": 320,
+          "q3": 320
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 341,
+          "median": 341.0,
+          "minimum": 1,
+          "p10": 341,
+          "p90": 341,
+          "q1": 341,
+          "q3": 341
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 458,
+      "graph_cited_passages": 350,
+      "indexed_passages": 448,
+      "largest_component_cited_passages": 320,
+      "largest_component_nodes": 366,
+      "nodes": 470,
+      "nodes_with_no_incident_link": 40,
+      "singleton_components": 40,
+      "stored_links": 634,
+      "weakly_connected_components": 59
+    },
+    "beam-0003": {
+      "anchor_incident_link_pages": {
+        "maximum": 15,
+        "median": 1,
+        "minimum": 0,
+        "p10": 0,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 11,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 76,
+          "median": 4,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 12,
+          "q1": 3,
+          "q3": 7
+        },
+        "10": {
+          "maximum": 273,
+          "median": 270,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 273,
+          "q1": 8,
+          "q3": 273
+        },
+        "2": {
+          "maximum": 159,
+          "median": 13,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 58,
+          "q1": 5,
+          "q3": 37
+        },
+        "3": {
+          "maximum": 206,
+          "median": 34,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 127,
+          "q1": 6,
+          "q3": 119
+        },
+        "5": {
+          "maximum": 267,
+          "median": 126,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 236,
+          "q1": 8,
+          "q3": 219
+        },
+        "any_links": {
+          "maximum": 273,
+          "median": 273,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 273,
+          "q1": 8,
+          "q3": 273
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 352,
+          "median": 352,
+          "minimum": 1,
+          "p10": 352,
+          "p90": 352,
+          "q1": 352,
+          "q3": 352
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 483,
+      "graph_cited_passages": 368,
+      "indexed_passages": 467,
+      "largest_component_cited_passages": 273,
+      "largest_component_nodes": 328,
+      "nodes": 501,
+      "nodes_with_no_incident_link": 54,
+      "singleton_components": 54,
+      "stored_links": 587,
+      "weakly_connected_components": 79
+    },
+    "beam-0004": {
+      "anchor_incident_link_pages": {
+        "maximum": 13,
+        "median": 1,
+        "minimum": 0,
+        "p10": 0,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 17,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 38,
+          "median": 4,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 11,
+          "q1": 2,
+          "q3": 7
+        },
+        "10": {
+          "maximum": 141,
+          "median": 52,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 141,
+          "q1": 4,
+          "q3": 126
+        },
+        "2": {
+          "maximum": 53,
+          "median": 12,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 38,
+          "q1": 4,
+          "q3": 28
+        },
+        "3": {
+          "maximum": 75,
+          "median": 18,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 42,
+          "q1": 4,
+          "q3": 41
+        },
+        "5": {
+          "maximum": 126,
+          "median": 26,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 70,
+          "q1": 4,
+          "q3": 59
+        },
+        "any_links": {
+          "maximum": 141,
+          "median": 52,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 141,
+          "q1": 4,
+          "q3": 141
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 249,
+          "median": 249,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 249,
+          "q1": 249,
+          "q3": 249
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 278,
+      "graph_cited_passages": 279,
+      "indexed_passages": 619,
+      "largest_component_cited_passages": 141,
+      "largest_component_nodes": 137,
+      "nodes": 307,
+      "nodes_with_no_incident_link": 32,
+      "singleton_components": 32,
+      "stored_links": 331,
+      "weakly_connected_components": 59
+    },
+    "beam-0005": {
+      "anchor_incident_link_pages": {
+        "maximum": 26,
+        "median": 1,
+        "minimum": 0,
+        "p10": 0,
+        "p90": 1,
+        "q1": 0,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 17,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 4,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 71,
+          "median": 6,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 15,
+          "q1": 2,
+          "q3": 8
+        },
+        "10": {
+          "maximum": 83,
+          "median": 57,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 83,
+          "q1": 2,
+          "q3": 71
+        },
+        "2": {
+          "maximum": 71,
+          "median": 30,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 71,
+          "q1": 2,
+          "q3": 71
+        },
+        "3": {
+          "maximum": 82,
+          "median": 41,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 71,
+          "q1": 2,
+          "q3": 71
+        },
+        "5": {
+          "maximum": 83,
+          "median": 56,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 71,
+          "q1": 2,
+          "q3": 71
+        },
+        "any_links": {
+          "maximum": 83,
+          "median": 57,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 83,
+          "q1": 2,
+          "q3": 71
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 280,
+          "median": 280,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 280,
+          "q1": 280,
+          "q3": 280
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 341,
+      "graph_cited_passages": 306,
+      "indexed_passages": 436,
+      "largest_component_cited_passages": 71,
+      "largest_component_nodes": 103,
+      "nodes": 361,
+      "nodes_with_no_incident_link": 106,
+      "singleton_components": 106,
+      "stored_links": 288,
+      "weakly_connected_components": 128
+    },
+    "beam-0006": {
+      "anchor_incident_link_pages": {
+        "maximum": 36,
+        "median": 1,
+        "minimum": 0,
+        "p10": 0,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 15,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 149,
+          "median": 4,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 10,
+          "q1": 1,
+          "q3": 6
+        },
+        "10": {
+          "maximum": 325,
+          "median": 325,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 325,
+          "q1": 2,
+          "q3": 325
+        },
+        "2": {
+          "maximum": 277,
+          "median": 13,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 149,
+          "q1": 2,
+          "q3": 149
+        },
+        "3": {
+          "maximum": 302,
+          "median": 68,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 277,
+          "q1": 2,
+          "q3": 277
+        },
+        "5": {
+          "maximum": 324,
+          "median": 299,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 322,
+          "q1": 2,
+          "q3": 318
+        },
+        "any_links": {
+          "maximum": 325,
+          "median": 325,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 325,
+          "q1": 2,
+          "q3": 325
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 372,
+          "median": 372,
+          "minimum": 1,
+          "p10": 372,
+          "p90": 372,
+          "q1": 372,
+          "q3": 372
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 520,
+      "graph_cited_passages": 398,
+      "indexed_passages": 589,
+      "largest_component_cited_passages": 325,
+      "largest_component_nodes": 370,
+      "nodes": 565,
+      "nodes_with_no_incident_link": 130,
+      "singleton_components": 130,
+      "stored_links": 830,
+      "weakly_connected_components": 154
+    },
+    "beam-0007": {
+      "anchor_incident_link_pages": {
+        "maximum": 33,
+        "median": 1.0,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 2,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 28,
+          "median": 1.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 178,
+          "median": 5.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 17,
+          "q1": 2,
+          "q3": 8
+        },
+        "10": {
+          "maximum": 345,
+          "median": 345.0,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 345,
+          "q1": 345,
+          "q3": 345
+        },
+        "2": {
+          "maximum": 233,
+          "median": 43.5,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 178,
+          "q1": 12,
+          "q3": 178
+        },
+        "3": {
+          "maximum": 301,
+          "median": 138.0,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 249,
+          "q1": 40,
+          "q3": 233
+        },
+        "5": {
+          "maximum": 345,
+          "median": 320.0,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 336,
+          "q1": 245,
+          "q3": 331
+        },
+        "any_links": {
+          "maximum": 345,
+          "median": 345.0,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 345,
+          "q1": 345,
+          "q3": 345
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 363,
+          "median": 363.0,
+          "minimum": 1,
+          "p10": 363,
+          "p90": 363,
+          "q1": 363,
+          "q3": 363
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 459,
+      "graph_cited_passages": 371,
+      "indexed_passages": 580,
+      "largest_component_cited_passages": 345,
+      "largest_component_nodes": 407,
+      "nodes": 468,
+      "nodes_with_no_incident_link": 29,
+      "singleton_components": 29,
+      "stored_links": 703,
+      "weakly_connected_components": 44
+    },
+    "beam-0008": {
+      "anchor_incident_link_pages": {
+        "maximum": 29,
+        "median": 1,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 2,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 18,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 110,
+          "median": 4,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 15,
+          "q1": 2,
+          "q3": 6
+        },
+        "10": {
+          "maximum": 236,
+          "median": 235,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 236,
+          "q1": 8,
+          "q3": 236
+        },
+        "2": {
+          "maximum": 135,
+          "median": 23,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 110,
+          "q1": 5,
+          "q3": 68
+        },
+        "3": {
+          "maximum": 200,
+          "median": 42,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 135,
+          "q1": 8,
+          "q3": 135
+        },
+        "5": {
+          "maximum": 234,
+          "median": 176,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 222,
+          "q1": 8,
+          "q3": 221
+        },
+        "any_links": {
+          "maximum": 236,
+          "median": 236,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 236,
+          "q1": 8,
+          "q3": 236
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 291,
+          "median": 289,
+          "minimum": 1,
+          "p10": 289,
+          "p90": 289,
+          "q1": 289,
+          "q3": 289
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 472,
+      "graph_cited_passages": 311,
+      "indexed_passages": 551,
+      "largest_component_cited_passages": 236,
+      "largest_component_nodes": 365,
+      "nodes": 491,
+      "nodes_with_no_incident_link": 39,
+      "singleton_components": 39,
+      "stored_links": 824,
+      "weakly_connected_components": 63
+    },
+    "beam-0009": {
+      "anchor_incident_link_pages": {
+        "maximum": 35,
+        "median": 1.0,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 2,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 16,
+          "median": 1.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 168,
+          "median": 5.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 26,
+          "q1": 2,
+          "q3": 17
+        },
+        "10": {
+          "maximum": 310,
+          "median": 310.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 310,
+          "q1": 309,
+          "q3": 310
+        },
+        "2": {
+          "maximum": 288,
+          "median": 78.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 168,
+          "q1": 7,
+          "q3": 145
+        },
+        "3": {
+          "maximum": 302,
+          "median": 277.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 291,
+          "q1": 15,
+          "q3": 288
+        },
+        "5": {
+          "maximum": 308,
+          "median": 303.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 306,
+          "q1": 42,
+          "q3": 305
+        },
+        "any_links": {
+          "maximum": 310,
+          "median": 310.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 310,
+          "q1": 310,
+          "q3": 310
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 334,
+          "median": 334.0,
+          "minimum": 1,
+          "p10": 334,
+          "p90": 334,
+          "q1": 334,
+          "q3": 334
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 464,
+      "graph_cited_passages": 340,
+      "indexed_passages": 603,
+      "largest_component_cited_passages": 310,
+      "largest_component_nodes": 375,
+      "nodes": 474,
+      "nodes_with_no_incident_link": 29,
+      "singleton_components": 29,
+      "stored_links": 1194,
+      "weakly_connected_components": 44
+    },
+    "beam-0010": {
+      "anchor_incident_link_pages": {
+        "maximum": 45,
+        "median": 1,
+        "minimum": 0,
+        "p10": 0,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 65,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 244,
+          "median": 5,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 10,
+          "q1": 3,
+          "q3": 7
+        },
+        "10": {
+          "maximum": 425,
+          "median": 425,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 425,
+          "q1": 425,
+          "q3": 425
+        },
+        "2": {
+          "maximum": 275,
+          "median": 42,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 244,
+          "q1": 7,
+          "q3": 244
+        },
+        "3": {
+          "maximum": 331,
+          "median": 83,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 275,
+          "q1": 16,
+          "q3": 275
+        },
+        "5": {
+          "maximum": 423,
+          "median": 317,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 398,
+          "q1": 122,
+          "q3": 398
+        },
+        "any_links": {
+          "maximum": 425,
+          "median": 425,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 425,
+          "q1": 425,
+          "q3": 425
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 458,
+          "median": 458,
+          "minimum": 1,
+          "p10": 458,
+          "p90": 458,
+          "q1": 458,
+          "q3": 458
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 597,
+      "graph_cited_passages": 471,
+      "indexed_passages": 712,
+      "largest_component_cited_passages": 425,
+      "largest_component_nodes": 489,
+      "nodes": 611,
+      "nodes_with_no_incident_link": 71,
+      "singleton_components": 71,
+      "stored_links": 730,
+      "weakly_connected_components": 87
+    },
+    "beam-0011": {
+      "anchor_incident_link_pages": {
+        "maximum": 28,
+        "median": 1,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 34,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 154,
+          "median": 5,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 21,
+          "q1": 3,
+          "q3": 7
+        },
+        "10": {
+          "maximum": 548,
+          "median": 541,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 548,
+          "q1": 462,
+          "q3": 548
+        },
+        "2": {
+          "maximum": 247,
+          "median": 28,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 154,
+          "q1": 8,
+          "q3": 64
+        },
+        "3": {
+          "maximum": 364,
+          "median": 61,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 221,
+          "q1": 13,
+          "q3": 153
+        },
+        "5": {
+          "maximum": 503,
+          "median": 259,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 440,
+          "q1": 45,
+          "q3": 402
+        },
+        "any_links": {
+          "maximum": 548,
+          "median": 548,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 548,
+          "q1": 548,
+          "q3": 548
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 606,
+          "median": 606,
+          "minimum": 1,
+          "p10": 606,
+          "p90": 606,
+          "q1": 606,
+          "q3": 606
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 890,
+      "graph_cited_passages": 626,
+      "indexed_passages": 908,
+      "largest_component_cited_passages": 548,
+      "largest_component_nodes": 713,
+      "nodes": 911,
+      "nodes_with_no_incident_link": 79,
+      "singleton_components": 79,
+      "stored_links": 1049,
+      "weakly_connected_components": 104
+    },
+    "beam-0012": {
+      "anchor_incident_link_pages": {
+        "maximum": 59,
+        "median": 1.0,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 2,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 55,
+          "median": 1.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 222,
+          "median": 3.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 11,
+          "q1": 2,
+          "q3": 5
+        },
+        "10": {
+          "maximum": 381,
+          "median": 381.0,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 381,
+          "q1": 381,
+          "q3": 381
+        },
+        "2": {
+          "maximum": 294,
+          "median": 39.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 222,
+          "q1": 7,
+          "q3": 222
+        },
+        "3": {
+          "maximum": 340,
+          "median": 229.5,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 294,
+          "q1": 17,
+          "q3": 294
+        },
+        "5": {
+          "maximum": 380,
+          "median": 350.5,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 378,
+          "q1": 260,
+          "q3": 378
+        },
+        "any_links": {
+          "maximum": 381,
+          "median": 381.0,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 381,
+          "q1": 381,
+          "q3": 381
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 414,
+          "median": 414.0,
+          "minimum": 1,
+          "p10": 414,
+          "p90": 414,
+          "q1": 414,
+          "q3": 414
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 538,
+      "graph_cited_passages": 440,
+      "indexed_passages": 902,
+      "largest_component_cited_passages": 381,
+      "largest_component_nodes": 449,
+      "nodes": 566,
+      "nodes_with_no_incident_link": 33,
+      "singleton_components": 33,
+      "stored_links": 787,
+      "weakly_connected_components": 57
+    },
+    "beam-0013": {
+      "anchor_incident_link_pages": {
+        "maximum": 9,
+        "median": 1,
+        "minimum": 0,
+        "p10": 0,
+        "p90": 2,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 42,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 80,
+          "median": 3,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 37,
+          "q1": 1,
+          "q3": 15
+        },
+        "10": {
+          "maximum": 314,
+          "median": 13,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 314,
+          "q1": 2,
+          "q3": 314
+        },
+        "2": {
+          "maximum": 200,
+          "median": 9,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 77,
+          "q1": 2,
+          "q3": 37
+        },
+        "3": {
+          "maximum": 276,
+          "median": 11,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 190,
+          "q1": 2,
+          "q3": 66
+        },
+        "5": {
+          "maximum": 305,
+          "median": 13,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 292,
+          "q1": 2,
+          "q3": 263
+        },
+        "any_links": {
+          "maximum": 314,
+          "median": 13,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 314,
+          "q1": 2,
+          "q3": 314
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 400,
+          "median": 400,
+          "minimum": 1,
+          "p10": 400,
+          "p90": 400,
+          "q1": 400,
+          "q3": 400
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 615,
+      "graph_cited_passages": 427,
+      "indexed_passages": 581,
+      "largest_component_cited_passages": 314,
+      "largest_component_nodes": 305,
+      "nodes": 655,
+      "nodes_with_no_incident_link": 105,
+      "singleton_components": 105,
+      "stored_links": 1065,
+      "weakly_connected_components": 172
+    },
+    "beam-0014": {
+      "anchor_incident_link_pages": {
+        "maximum": 25,
+        "median": 1.0,
+        "minimum": 0,
+        "p10": 0,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 54,
+          "median": 1.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 5,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 191,
+          "median": 5.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 48,
+          "q1": 2,
+          "q3": 17
+        },
+        "10": {
+          "maximum": 378,
+          "median": 377.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 378,
+          "q1": 369,
+          "q3": 378
+        },
+        "2": {
+          "maximum": 318,
+          "median": 69.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 186,
+          "q1": 7,
+          "q3": 149
+        },
+        "3": {
+          "maximum": 356,
+          "median": 202.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 318,
+          "q1": 15,
+          "q3": 287
+        },
+        "5": {
+          "maximum": 375,
+          "median": 356.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 366,
+          "q1": 38,
+          "q3": 366
+        },
+        "any_links": {
+          "maximum": 378,
+          "median": 378.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 378,
+          "q1": 378,
+          "q3": 378
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 392,
+          "median": 392.0,
+          "minimum": 1,
+          "p10": 392,
+          "p90": 392,
+          "q1": 392,
+          "q3": 392
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 629,
+      "graph_cited_passages": 409,
+      "indexed_passages": 496,
+      "largest_component_cited_passages": 378,
+      "largest_component_nodes": 499,
+      "nodes": 646,
+      "nodes_with_no_incident_link": 97,
+      "singleton_components": 97,
+      "stored_links": 705,
+      "weakly_connected_components": 113
+    },
+    "beam-0015": {
+      "anchor_incident_link_pages": {
+        "maximum": 33,
+        "median": 1,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 2,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 47,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 4,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 148,
+          "median": 5,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 27,
+          "q1": 2,
+          "q3": 14
+        },
+        "10": {
+          "maximum": 319,
+          "median": 319,
+          "minimum": 1,
+          "p10": 5,
+          "p90": 319,
+          "q1": 319,
+          "q3": 319
+        },
+        "2": {
+          "maximum": 208,
+          "median": 34,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 148,
+          "q1": 11,
+          "q3": 148
+        },
+        "3": {
+          "maximum": 286,
+          "median": 100,
+          "minimum": 1,
+          "p10": 5,
+          "p90": 208,
+          "q1": 17,
+          "q3": 208
+        },
+        "5": {
+          "maximum": 319,
+          "median": 272,
+          "minimum": 1,
+          "p10": 5,
+          "p90": 307,
+          "q1": 49,
+          "q3": 300
+        },
+        "any_links": {
+          "maximum": 319,
+          "median": 319,
+          "minimum": 1,
+          "p10": 5,
+          "p90": 319,
+          "q1": 319,
+          "q3": 319
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 352,
+          "median": 352,
+          "minimum": 1,
+          "p10": 352,
+          "p90": 352,
+          "q1": 352,
+          "q3": 352
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 466,
+      "graph_cited_passages": 359,
+      "indexed_passages": 497,
+      "largest_component_cited_passages": 319,
+      "largest_component_nodes": 357,
+      "nodes": 471,
+      "nodes_with_no_incident_link": 29,
+      "singleton_components": 29,
+      "stored_links": 725,
+      "weakly_connected_components": 51
+    },
+    "beam-0016": {
+      "anchor_incident_link_pages": {
+        "maximum": 80,
+        "median": 1.0,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 22,
+          "median": 1.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 256,
+          "median": 4.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 12,
+          "q1": 2,
+          "q3": 6
+        },
+        "10": {
+          "maximum": 410,
+          "median": 410.0,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 410,
+          "q1": 405,
+          "q3": 410
+        },
+        "2": {
+          "maximum": 299,
+          "median": 76.0,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 256,
+          "q1": 10,
+          "q3": 256
+        },
+        "3": {
+          "maximum": 336,
+          "median": 261.5,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 299,
+          "q1": 24,
+          "q3": 299
+        },
+        "5": {
+          "maximum": 400,
+          "median": 336.0,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 393,
+          "q1": 303,
+          "q3": 393
+        },
+        "any_links": {
+          "maximum": 410,
+          "median": 410.0,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 410,
+          "q1": 410,
+          "q3": 410
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 435,
+          "median": 435.0,
+          "minimum": 1,
+          "p10": 435,
+          "p90": 435,
+          "q1": 435,
+          "q3": 435
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 724,
+      "graph_cited_passages": 446,
+      "indexed_passages": 655,
+      "largest_component_cited_passages": 410,
+      "largest_component_nodes": 617,
+      "nodes": 738,
+      "nodes_with_no_incident_link": 43,
+      "singleton_components": 43,
+      "stored_links": 934,
+      "weakly_connected_components": 62
+    },
+    "beam-0017": {
+      "anchor_incident_link_pages": {
+        "maximum": 31,
+        "median": 1,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 2,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 20,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 2,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 139,
+          "median": 3,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 19,
+          "q1": 2,
+          "q3": 9
+        },
+        "10": {
+          "maximum": 329,
+          "median": 329,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 329,
+          "q1": 325,
+          "q3": 329
+        },
+        "2": {
+          "maximum": 195,
+          "median": 20,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 139,
+          "q1": 4,
+          "q3": 74
+        },
+        "3": {
+          "maximum": 299,
+          "median": 58,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 187,
+          "q1": 8,
+          "q3": 183
+        },
+        "5": {
+          "maximum": 327,
+          "median": 289,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 313,
+          "q1": 29,
+          "q3": 306
+        },
+        "any_links": {
+          "maximum": 329,
+          "median": 329,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 329,
+          "q1": 329,
+          "q3": 329
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 349,
+          "median": 349,
+          "minimum": 1,
+          "p10": 349,
+          "p90": 349,
+          "q1": 349,
+          "q3": 349
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 632,
+      "graph_cited_passages": 375,
+      "indexed_passages": 576,
+      "largest_component_cited_passages": 329,
+      "largest_component_nodes": 500,
+      "nodes": 661,
+      "nodes_with_no_incident_link": 65,
+      "singleton_components": 65,
+      "stored_links": 1300,
+      "weakly_connected_components": 89
+    },
+    "beam-0018": {
+      "anchor_incident_link_pages": {
+        "maximum": 60,
+        "median": 1.0,
+        "minimum": 0,
+        "p10": 0,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 34,
+          "median": 1.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 256,
+          "median": 3.0,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 10,
+          "q1": 2,
+          "q3": 5
+        },
+        "10": {
+          "maximum": 384,
+          "median": 383.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 384,
+          "q1": 16,
+          "q3": 384
+        },
+        "2": {
+          "maximum": 291,
+          "median": 14.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 256,
+          "q1": 5,
+          "q3": 256
+        },
+        "3": {
+          "maximum": 332,
+          "median": 35.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 291,
+          "q1": 8,
+          "q3": 291
+        },
+        "5": {
+          "maximum": 375,
+          "median": 302.5,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 367,
+          "q1": 12,
+          "q3": 367
+        },
+        "any_links": {
+          "maximum": 384,
+          "median": 384.0,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 384,
+          "q1": 16,
+          "q3": 384
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 484,
+          "median": 484.0,
+          "minimum": 1,
+          "p10": 484,
+          "p90": 484,
+          "q1": 484,
+          "q3": 484
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 695,
+      "graph_cited_passages": 512,
+      "indexed_passages": 795,
+      "largest_component_cited_passages": 384,
+      "largest_component_nodes": 510,
+      "nodes": 718,
+      "nodes_with_no_incident_link": 77,
+      "singleton_components": 77,
+      "stored_links": 763,
+      "weakly_connected_components": 110
+    },
+    "beam-0019": {
+      "anchor_incident_link_pages": {
+        "maximum": 24,
+        "median": 1,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 115,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 286,
+          "median": 6,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 16,
+          "q1": 3,
+          "q3": 9
+        },
+        "10": {
+          "maximum": 506,
+          "median": 506,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 506,
+          "q1": 501,
+          "q3": 506
+        },
+        "2": {
+          "maximum": 393,
+          "median": 27,
+          "minimum": 1,
+          "p10": 3,
+          "p90": 286,
+          "q1": 10,
+          "q3": 205
+        },
+        "3": {
+          "maximum": 443,
+          "median": 292,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 393,
+          "q1": 18,
+          "q3": 358
+        },
+        "5": {
+          "maximum": 493,
+          "median": 445,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 482,
+          "q1": 311,
+          "q3": 461
+        },
+        "any_links": {
+          "maximum": 506,
+          "median": 506,
+          "minimum": 1,
+          "p10": 4,
+          "p90": 506,
+          "q1": 506,
+          "q3": 506
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 520,
+          "median": 520,
+          "minimum": 1,
+          "p10": 520,
+          "p90": 520,
+          "q1": 520,
+          "q3": 520
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 640,
+      "graph_cited_passages": 532,
+      "indexed_passages": 752,
+      "largest_component_cited_passages": 506,
+      "largest_component_nodes": 575,
+      "nodes": 653,
+      "nodes_with_no_incident_link": 36,
+      "singleton_components": 36,
+      "stored_links": 817,
+      "weakly_connected_components": 52
+    },
+    "beam-0020": {
+      "anchor_incident_link_pages": {
+        "maximum": 42,
+        "median": 1,
+        "minimum": 0,
+        "p10": 1,
+        "p90": 1,
+        "q1": 1,
+        "q3": 1
+      },
+      "anchor_source_count_by_radius": {
+        "0": {
+          "maximum": 67,
+          "median": 1,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 3,
+          "q1": 1,
+          "q3": 2
+        },
+        "1": {
+          "maximum": 162,
+          "median": 4,
+          "minimum": 1,
+          "p10": 1,
+          "p90": 17,
+          "q1": 3,
+          "q3": 8
+        },
+        "10": {
+          "maximum": 471,
+          "median": 464,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 471,
+          "q1": 10,
+          "q3": 471
+        },
+        "2": {
+          "maximum": 221,
+          "median": 20,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 162,
+          "q1": 6,
+          "q3": 121
+        },
+        "3": {
+          "maximum": 333,
+          "median": 45,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 217,
+          "q1": 9,
+          "q3": 179
+        },
+        "5": {
+          "maximum": 452,
+          "median": 271,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 418,
+          "q1": 10,
+          "q3": 372
+        },
+        "any_links": {
+          "maximum": 471,
+          "median": 471,
+          "minimum": 1,
+          "p10": 2,
+          "p90": 471,
+          "q1": 10,
+          "q3": 471
+        },
+        "any_links_and_source_lookup": {
+          "maximum": 536,
+          "median": 536,
+          "minimum": 1,
+          "p10": 536,
+          "p90": 536,
+          "q1": 536,
+          "q3": 536
+        }
+      },
+      "anchors_benefiting_from_passage_lookup": 798,
+      "graph_cited_passages": 554,
+      "indexed_passages": 837,
+      "largest_component_cited_passages": 471,
+      "largest_component_nodes": 605,
+      "nodes": 823,
+      "nodes_with_no_incident_link": 79,
+      "singleton_components": 79,
+      "stored_links": 888,
+      "weakly_connected_components": 112
+    }
+  },
+  "link_observation_page_size": 4,
+  "n_anchors_citing_none": 0,
+  "n_anchors_reaching_all_after_any_number_of_links": 0,
+  "n_anchors_reaching_all_after_links_and_source_lookup": 0,
+  "n_anchors_reaching_at_least_half_after_any_number_of_links": 8298,
+  "n_anchors_reaching_at_least_half_after_two_links": 1150,
+  "pooled_incident_link_pages_by_anchor": {
+    "maximum": 80,
+    "median": 1,
+    "minimum": 0,
+    "p10": 0,
+    "p90": 1,
+    "q1": 1,
+    "q3": 1
+  },
+  "pooled_percent_of_graph_cited_passages_by_radius": {
+    "0": {
+      "maximum": 21.61654,
+      "median": 0.27855,
+      "minimum": 0.15974,
+      "p10": 0.18797,
+      "p90": 0.8,
+      "q1": 0.22727,
+      "q3": 0.47923
+    },
+    "1": {
+      "maximum": 57.3991,
+      "median": 0.97656,
+      "minimum": 0.15974,
+      "p10": 0.26954,
+      "p90": 4.57516,
+      "q1": 0.53333,
+      "q3": 1.91083
+    },
+    "10": {
+      "maximum": 95.11278,
+      "median": 83.22684,
+      "minimum": 0.15974,
+      "p10": 0.46838,
+      "p90": 92.42054,
+      "q1": 3.59477,
+      "q3": 90.23355
+    },
+    "2": {
+      "maximum": 84.70588,
+      "median": 5.68182,
+      "minimum": 0.15974,
+      "p10": 0.42463,
+      "p90": 49.59569,
+      "q1": 1.33333,
+      "q3": 23.68421
+    },
+    "3": {
+      "maximum": 88.82353,
+      "median": 16.98514,
+      "minimum": 0.15974,
+      "p10": 0.46838,
+      "p90": 67.04036,
+      "q1": 2.07668,
+      "q3": 51.59091
+    },
+    "5": {
+      "maximum": 92.99191,
+      "median": 62.42038,
+      "minimum": 0.15974,
+      "p10": 0.46838,
+      "p90": 88.11659,
+      "q1": 3.33333,
+      "q3": 81.6
+    },
+    "any_links": {
+      "maximum": 95.11278,
+      "median": 85.01805,
+      "minimum": 0.15974,
+      "p10": 0.46838,
+      "p90": 92.42054,
+      "q1": 3.59477,
+      "q3": 90.23355
+    },
+    "any_links_and_source_lookup": {
+      "maximum": 98.88889,
+      "median": 96.7509,
+      "minimum": 0.15974,
+      "p10": 92.92605,
+      "p90": 98.05014,
+      "q1": 93.67681,
+      "q3": 97.53363
+    }
+  },
+  "pooled_unique_passages_by_radius": {
+    "0": {
+      "maximum": 115,
+      "median": 1,
+      "minimum": 1,
+      "p10": 1,
+      "p90": 3,
+      "q1": 1,
+      "q3": 2
+    },
+    "1": {
+      "maximum": 286,
+      "median": 4,
+      "minimum": 1,
+      "p10": 1,
+      "p90": 18,
+      "q1": 2,
+      "q3": 8
+    },
+    "10": {
+      "maximum": 548,
+      "median": 320,
+      "minimum": 1,
+      "p10": 2,
+      "p90": 500,
+      "q1": 15,
+      "q3": 406
+    },
+    "2": {
+      "maximum": 393,
+      "median": 24,
+      "minimum": 1,
+      "p10": 2,
+      "p90": 205,
+      "q1": 6,
+      "q3": 104
+    },
+    "3": {
+      "maximum": 443,
+      "median": 66,
+      "minimum": 1,
+      "p10": 2,
+      "p90": 293,
+      "q1": 9,
+      "q3": 217
+    },
+    "5": {
+      "maximum": 503,
+      "median": 264,
+      "minimum": 1,
+      "p10": 2,
+      "p90": 393,
+      "q1": 13,
+      "q3": 335
+    },
+    "any_links": {
+      "maximum": 548,
+      "median": 320,
+      "minimum": 1,
+      "p10": 2,
+      "p90": 506,
+      "q1": 15,
+      "q3": 410
+    },
+    "any_links_and_source_lookup": {
+      "maximum": 606,
+      "median": 392,
+      "minimum": 1,
+      "p10": 267,
+      "p90": 536,
+      "q1": 341,
+      "q3": 484
+    }
+  },
+  "radius_edges": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "scope": "Offline reachability from one graph node on each frozen BEAM history. One-hop follows every stored incident link in either direction and includes citations on the link and returned endpoints. Open is needed to read the text. No query ranking, model, observed trajectories, answer or grade.",
+  "scope_of_source_lookup": "Repeat native nodes-for-passage lookup from known node or link citations, without starting new node searches or using the four common candidates.",
+  "snapshot_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c",
+  "source_coverage_record_sha256": "c37331744b1a73b5a9ad43aea760bf271693180cdc0145cc744575fedf465995",
+  "tool_page_verification": {
+    "event_char_budget": 12000,
+    "isolated_without_link": 1261,
+    "largest_event_chars": 6779,
+    "max_pages_for_one_anchor": 80,
+    "maximum_link_rows_per_observation": 4,
+    "native_replayed_high_degree_nodes": 20,
+    "native_replayed_nonempty_pages": 655,
+    "nonempty_unfiltered_link_events": 13816,
+    "over_individual_event_char_budget": 0,
+    "scope": "All nonempty unfiltered links pages, both directions, on each frozen node. Event sizes assume six-digit trace indices and a 20-character representative episode ID. The exact serialized action replay was also executed from each history's highest-degree node.",
+    "snapshot_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c"
+  },
+  "totals": {
+    "anchors_benefiting_from_passage_lookup": 11208,
+    "graph_cited_passages": 8144,
+    "indexed_passages": 12368,
+    "largest_component_cited_passages": 6705,
+    "largest_component_nodes": 8401,
+    "nodes": 11601,
+    "nodes_with_no_incident_link": 1261,
+    "singleton_components": 1261,
+    "stored_links": 15638,
+    "weakly_connected_components": 1750
+  }
+}

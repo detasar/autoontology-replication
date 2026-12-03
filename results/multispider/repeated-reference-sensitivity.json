@@ -1,0 +1,111 @@
+{
+  "by_language": {
+    "en": {
+      "equal_exact_reference_weight": {
+        "bootstrap_95": [
+          -0.0070921985815602835,
+          0.08610706401765983
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 20,
+        "control": 0.75,
+        "delta": 0.039473684210526314,
+        "leave_one_cluster_out": [
+          0.027777777777777776,
+          0.05555555555555555
+        ],
+        "n": 152,
+        "seed": 20261127,
+        "treatment": 0.7894736842105263
+      },
+      "question_weighted": {
+        "bootstrap_95": [
+          -0.006944444444444444,
+          0.08333333333333333
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 20,
+        "control": 0.7564102564102564,
+        "delta": 0.038461538461538464,
+        "leave_one_cluster_out": [
+          0.02702702702702703,
+          0.05405405405405406
+        ],
+        "n": 156,
+        "seed": 20261127,
+        "treatment": 0.7948717948717948
+      },
+      "repeated_exact_reference_groups": {
+        "compiled": {
+          "all_items_correct": 4,
+          "all_items_incorrect": 0,
+          "groups": 4,
+          "mixed_correctness": 0
+        },
+        "raw": {
+          "all_items_correct": 4,
+          "all_items_incorrect": 0,
+          "groups": 4,
+          "mixed_correctness": 0
+        }
+      }
+    },
+    "es": {
+      "equal_exact_reference_weight": {
+        "bootstrap_95": [
+          -0.04014764684381334,
+          0.03382118458852799
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 20,
+        "control": 0.7101063829787234,
+        "delta": 0.0035460992907801418,
+        "leave_one_cluster_out": [
+          -0.002004008016032064,
+          0.02194656488549618
+        ],
+        "n": 564,
+        "seed": 20261127,
+        "treatment": 0.7136524822695035
+      },
+      "question_weighted": {
+        "bootstrap_95": [
+          -0.04520865277678669,
+          0.03333333333333333
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 20,
+        "control": 0.7147001934235977,
+        "delta": 0.0009671179883945841,
+        "leave_one_cluster_out": [
+          -0.005470459518599562,
+          0.020964360587002098
+        ],
+        "n": 1034,
+        "seed": 20261127,
+        "treatment": 0.7156673114119922
+      },
+      "repeated_exact_reference_groups": {
+        "compiled": {
+          "all_items_correct": 309,
+          "all_items_incorrect": 104,
+          "groups": 470,
+          "mixed_correctness": 57
+        },
+        "raw": {
+          "all_items_correct": 310,
+          "all_items_incorrect": 103,
+          "groups": 470,
+          "mixed_correctness": 57
+        }
+      }
+    }
+  },
+  "inputs_sha256": {
+    "cohort": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+    "compiled": "ff900198aa93403786aabec10f6d365ad5cdcd8bd9915a422d874a7a71dc08c9",
+    "control": "2f7d4a42b8407174998afaf673a61d5a32bf869a5df0b85b4b6add22679235b3",
+    "official_paired": "80592b61687c779b8700fbf0eb3feb25fd72bad17fde779f3a58f14af3492983"
+  },
+  "scope": "Secondary sensitivity only. Within a database and language, give each exact reference SQL group equal weight by averaging question scores inside it. The original effect weights each assigned question equally and uses the frozen source-validity exclusions. Resample whole databases for both analyses."
+}

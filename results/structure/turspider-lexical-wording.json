@@ -1,0 +1,390 @@
+{
+  "description_match_isolation": {
+    "accepted_attribute_rows": [
+      {
+        "attribute_description": "Text field specifying the musical theme or song title associated with the concert.",
+        "attribute_name": "Theme",
+        "physical_field": "tema",
+        "table_name": "konser"
+      },
+      {
+        "attribute_description": "Contains the title of the specific song linked to the artist.",
+        "attribute_name": "Song Title",
+        "physical_field": "şarkı_ismi",
+        "table_name": "şarkıcı"
+      }
+    ],
+    "name_only": {
+      "compiled": {
+        "full_observation_sha256": "cf2911e85900a9453de8055b9350a8a194e266af17392dc18f64502712e9e58e",
+        "matched_field_paths_in_rendered_tables": [
+          [
+            "konser_şarkıcı",
+            "main",
+            "şarkıcı",
+            "şarkı_ismi"
+          ]
+        ],
+        "status": "found"
+      },
+      "raw": {
+        "full_observation_sha256": "3c6355a3bd8bd9053e0cd6d0a71ccbb85932a80997e9b3b8b18745ba5034a598",
+        "matched_field_paths_in_rendered_tables": [],
+        "status": "no_matches"
+      }
+    },
+    "names_and_descriptions": {
+      "compiled": {
+        "full_observation_sha256": "60b7549d26f5aeff80a7e6458d606b970de727668a6bf33c9d89292f5282c872",
+        "matched_field_paths_in_rendered_tables": [
+          [
+            "konser_şarkıcı",
+            "main",
+            "konser",
+            "tema"
+          ],
+          [
+            "konser_şarkıcı",
+            "main",
+            "şarkıcı",
+            "şarkı_ismi"
+          ]
+        ],
+        "status": "found"
+      },
+      "raw": {
+        "full_observation_sha256": "3c6355a3bd8bd9053e0cd6d0a71ccbb85932a80997e9b3b8b18745ba5034a598",
+        "matched_field_paths_in_rendered_tables": [],
+        "status": "no_matches"
+      }
+    },
+    "proof_hashes": {
+      "attribute_rows": "0025f97ad3d86e3d9abf3d51a6a8a0dc44915ec584aa7443d46f90d0cc86850a",
+      "names_only": "9f5af73a440294c717c0a5a3585a8502643cc11a3675eefc86e47047911b61df"
+    },
+    "scope": "Repeat the exact English query, disabling description matches in the already isolated name search. The native SQL tool and renderer keep the original catalog. Both embedding branches remain disabled."
+  },
+  "distinct_queries_by_database": [
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "cf2911e85900a9453de8055b9350a8a194e266af17392dc18f64502712e9e58e",
+          "matched_field_paths_in_rendered_tables": [
+            [
+              "konser_şarkıcı",
+              "main",
+              "şarkıcı",
+              "şarkı_ismi"
+            ]
+          ],
+          "status": "found"
+        },
+        "raw": {
+          "full_observation_sha256": "d6b8b8f80243c66b9bd8b614ff71f0ecdcb505357ddc7ec1528089f67b0e47b5",
+          "matched_field_paths_in_rendered_tables": [
+            [
+              "konser_şarkıcı",
+              "main",
+              "şarkıcı",
+              "şarkı_ismi"
+            ]
+          ],
+          "status": "found"
+        }
+      },
+      "database": "konser_şarkıcı",
+      "individual_identifier_words": [
+        "şarkı_ismi"
+      ],
+      "query": "şarkı_ismi",
+      "whole_search_tokens": [
+        "şarkı_ismi"
+      ]
+    },
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "60b7549d26f5aeff80a7e6458d606b970de727668a6bf33c9d89292f5282c872",
+          "matched_field_paths_in_rendered_tables": [
+            [
+              "konser_şarkıcı",
+              "main",
+              "konser",
+              "tema"
+            ],
+            [
+              "konser_şarkıcı",
+              "main",
+              "şarkıcı",
+              "şarkı_ismi"
+            ]
+          ],
+          "status": "found"
+        },
+        "raw": {
+          "full_observation_sha256": "3c6355a3bd8bd9053e0cd6d0a71ccbb85932a80997e9b3b8b18745ba5034a598",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        }
+      },
+      "database": "konser_şarkıcı",
+      "individual_identifier_words": [],
+      "query": "Song Title",
+      "whole_search_tokens": [
+        "song",
+        "title"
+      ]
+    },
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "a047efc09b05df50276f24df771c6d939e5d3f3aac80cdc7a8ce96d7b2e3d4dc",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        },
+        "raw": {
+          "full_observation_sha256": "a047efc09b05df50276f24df771c6d939e5d3f3aac80cdc7a8ce96d7b2e3d4dc",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        }
+      },
+      "database": "konser_şarkıcı",
+      "individual_identifier_words": [],
+      "query": "şarkı ismi",
+      "whole_search_tokens": [
+        "şarkı",
+        "ismi"
+      ]
+    },
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "f12c30faae34e680541d86a774a282df606b3f41aa369496744c627f4980b3f5",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        },
+        "raw": {
+          "full_observation_sha256": "f12c30faae34e680541d86a774a282df606b3f41aa369496744c627f4980b3f5",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        }
+      },
+      "database": "konser_şarkıcı",
+      "individual_identifier_words": [],
+      "query": "şarkı adı",
+      "whole_search_tokens": [
+        "şarkı",
+        "adı"
+      ]
+    },
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "8f3248fde8ca694718ad7cc3884b45fd4338cae91d9b6125e31b191a7fdc6d42",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        },
+        "raw": {
+          "full_observation_sha256": "8f3248fde8ca694718ad7cc3884b45fd4338cae91d9b6125e31b191a7fdc6d42",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        }
+      },
+      "database": "konser_şarkıcı",
+      "individual_identifier_words": [],
+      "query": "Song Name",
+      "whole_search_tokens": [
+        "song",
+        "name"
+      ]
+    },
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "742951930471b3bd62133a3de3d32ed0fa189dc00b3432fa3b407fe169c3cc40",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        },
+        "raw": {
+          "full_observation_sha256": "742951930471b3bd62133a3de3d32ed0fa189dc00b3432fa3b407fe169c3cc40",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        }
+      },
+      "database": "konser_şarkıcı",
+      "individual_identifier_words": [
+        "şarkıcı.şarkı_ismi"
+      ],
+      "query": "şarkıcı.şarkı_ismi",
+      "whole_search_tokens": [
+        "şarkıcı.şarkı_ismi"
+      ]
+    },
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "0abf840f358fde51090f457389c00e8d1a29bb85d96e52811c03eb6bc5039da8",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        },
+        "raw": {
+          "full_observation_sha256": "0abf840f358fde51090f457389c00e8d1a29bb85d96e52811c03eb6bc5039da8",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        }
+      },
+      "database": "konser_şarkıcı",
+      "individual_identifier_words": [
+        "ŞARKI_İSMİ"
+      ],
+      "query": "ŞARKI_İSMİ",
+      "whole_search_tokens": [
+        "şarki_i̇smi̇"
+      ]
+    },
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "1583425d3bd654b40969a99666e5b90de582aaebbbf5f0af1fad9cbd0d2e4083",
+          "matched_field_paths_in_rendered_tables": [
+            [
+              "şarkıcı",
+              "main",
+              "şarkı",
+              "şarkı_isim"
+            ]
+          ],
+          "status": "found"
+        },
+        "raw": {
+          "full_observation_sha256": "3c6355a3bd8bd9053e0cd6d0a71ccbb85932a80997e9b3b8b18745ba5034a598",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        }
+      },
+      "database": "şarkıcı",
+      "individual_identifier_words": [],
+      "query": "Song Title",
+      "whole_search_tokens": [
+        "song",
+        "title"
+      ]
+    },
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "1583425d3bd654b40969a99666e5b90de582aaebbbf5f0af1fad9cbd0d2e4083",
+          "matched_field_paths_in_rendered_tables": [
+            [
+              "şarkıcı",
+              "main",
+              "şarkı",
+              "şarkı_isim"
+            ]
+          ],
+          "status": "found"
+        },
+        "raw": {
+          "full_observation_sha256": "5d85574453953cbe718de6445ee822df1273ee9736c159a05a78775d338c4db9",
+          "matched_field_paths_in_rendered_tables": [
+            [
+              "şarkıcı",
+              "main",
+              "şarkı",
+              "şarkı_isim"
+            ]
+          ],
+          "status": "found"
+        }
+      },
+      "database": "şarkıcı",
+      "individual_identifier_words": [
+        "şarkı_isim"
+      ],
+      "query": "şarkı_isim",
+      "whole_search_tokens": [
+        "şarkı_isim"
+      ]
+    },
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "f12c30faae34e680541d86a774a282df606b3f41aa369496744c627f4980b3f5",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        },
+        "raw": {
+          "full_observation_sha256": "f12c30faae34e680541d86a774a282df606b3f41aa369496744c627f4980b3f5",
+          "matched_field_paths_in_rendered_tables": [],
+          "status": "no_matches"
+        }
+      },
+      "database": "şarkıcı",
+      "individual_identifier_words": [],
+      "query": "şarkı adı",
+      "whole_search_tokens": [
+        "şarkı",
+        "adı"
+      ]
+    },
+    {
+      "arms": {
+        "compiled": {
+          "full_observation_sha256": "cf2911e85900a9453de8055b9350a8a194e266af17392dc18f64502712e9e58e",
+          "matched_field_paths_in_rendered_tables": [
+            [
+              "konser_şarkıcı",
+              "main",
+              "şarkıcı",
+              "şarkı_ismi"
+            ]
+          ],
+          "status": "found"
+        },
+        "raw": {
+          "full_observation_sha256": "d6b8b8f80243c66b9bd8b614ff71f0ecdcb505357ddc7ec1528089f67b0e47b5",
+          "matched_field_paths_in_rendered_tables": [
+            [
+              "konser_şarkıcı",
+              "main",
+              "şarkıcı",
+              "şarkı_ismi"
+            ]
+          ],
+          "status": "found"
+        }
+      },
+      "database": "konser_şarkıcı",
+      "individual_identifier_words": [
+        "şarkı_ismi"
+      ],
+      "query": "şarkıcı şarkı_ismi",
+      "whole_search_tokens": [
+        "şarkıcı",
+        "şarkı_ismi"
+      ]
+    }
+  ],
+  "metered_or_local_model_requests": 0,
+  "prior_native_lexical_probe_sha256": "1083dda87156f249d413b36c37a34d1f8be268af887077067da7c89038dbf6f9",
+  "proof": {
+    "identifier-separation-control": {
+      "code_sha256": "4f99230e5e3816e044bf3c6b989d681936eb7cabe688af75ae768376a1c10de1",
+      "original_source_db_sha256": {
+        "konser_şarkıcı": "06eb0e77d2d6721423cdaa898a714f3dd852d13f394087665e79cfa34dece072",
+        "şarkıcı": "77e50b02b1087fd95605a2910ecf777b891d42235c812b5324f4e1d888891185"
+      },
+      "sha256": "f38e7030395d145697069fc25465ca41cf05f4bb72e3e6705ef935bc36f65ca5"
+    },
+    "localized-lexical-probes": {
+      "code_sha256": "1de95752b64d5aae76ff755200bac89ae984cc7c7c98e08ab6ff86b314b54124",
+      "original_source_db_sha256": {
+        "konser_şarkıcı": "06eb0e77d2d6721423cdaa898a714f3dd852d13f394087665e79cfa34dece072",
+        "şarkıcı": "77e50b02b1087fd95605a2910ecf777b891d42235c812b5324f4e1d888891185"
+      },
+      "sha256": "7aaacdc587d105d17ccf737a42e8c9311909662a7812c4b393c34a62ca25465c"
+    }
+  },
+  "runtime_revision": "e83ea37c74408bf1babdc6a2f75a0abd9f85f7a7",
+  "scope": "Twenty-four read-only lexical dispatches, including a repeated qualified control. Both embedding branches returned empty. Native compiler labels and original physical names retain their accepted settings."
+}

@@ -1,0 +1,34 @@
+{
+  "change_rubric_points": 5.974007936507936,
+  "control_rubric_points": 57.46547619047618,
+  "generation_and_judgment_calls": 0,
+  "histories": 20,
+  "ontology_rubric_points": 63.43948412698413,
+  "order_invariant_diagnostic": {
+    "interval_rubric_points": [
+      3.405704365079365,
+      8.787648809523809
+    ],
+    "maximum_per_history_delta_rounding_error_0_to_1": 2.7755575615628914e-17,
+    "method": "Count all ordered resamples of 20 equal-weight history effects with replacement by integer convolution. Quantile is the smallest score with cumulative probability at least the specified percentile.",
+    "rational_grid_denominator": 100800,
+    "total_ordered_resamples": "104857600000000000000000000"
+  },
+  "primary_95_interval_rubric_points": [
+    3.4295461309523807,
+    8.815926339285713
+  ],
+  "public_95_interval_rubric_points": [
+    3.4476649305555567,
+    8.757511160714285
+  ],
+  "public_has_historical_cluster_order": false,
+  "public_summary_sha256": "b183693f504ed5f4031d5fa2f8db654122ea2f269e3de1f195733064c8ae2836",
+  "questions": 400,
+  "registered_summary_private_leaf_sha256": "3e184720291f7a89eb5d2f23605f21a1e24360b8aeb5e5dacff3275102c67849",
+  "replicates": 10000,
+  "reproduces_original_interval_privately": true,
+  "scenario": "The primary calculation sorts original history identifiers. The public calculation sorts labels assigned by effect rank. Under the same pseudorandom seed, the two orderings assign identical drawn positions to different histories.",
+  "scope": "Fixed-reader BEAM assigned 400-question estimate. Recomputed from the sealed paired scores and the public anonymous history aggregates, without inference.",
+  "seed": 20261127
+}

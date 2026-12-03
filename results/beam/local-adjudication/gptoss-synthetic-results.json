@@ -1,0 +1,136 @@
+{
+  "model": "gpt-oss:20b",
+  "model_digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+  "runtime": "ollama 0.40.18",
+  "number_valid": 12,
+  "number_exact": 11,
+  "half_exact": 3,
+  "endpoint_reversals": 0,
+  "controls_sha256": "616eaee93a77f77e152b061cf9b761d444a43678b405ec72e16f8a2a12fd2ca2",
+  "configuration_sha256": "aea9a0551e19395c24071ba9f59e0d8921df3aaf55933e087ad7b611ae6ae186",
+  "elapsed_seconds": 60.9,
+  "external_model_api_requests": 0,
+  "observations": [
+    {
+      "case": 1,
+      "criterion": 1,
+      "expected": "P",
+      "observed": "P",
+      "tokens": 91,
+      "seconds": 17.027,
+      "termination": "stop",
+      "payload_sha256": "5e0c1669199c6756624f5952b0401b63c9823f58ece30d19e3e37233d678eda0"
+    },
+    {
+      "case": 1,
+      "criterion": 2,
+      "expected": "F",
+      "observed": "F",
+      "tokens": 57,
+      "seconds": 2.752,
+      "termination": "stop",
+      "payload_sha256": "050476c499d486446d4825cb2025f17acdea928b1e15ad949c6d57a4f554abed"
+    },
+    {
+      "case": 1,
+      "criterion": 3,
+      "expected": "N",
+      "observed": "N",
+      "tokens": 64,
+      "seconds": 3.185,
+      "termination": "stop",
+      "payload_sha256": "2a713f6378480415f596abeefce769de135960f14f83b01bc0c204e0913b4e9d"
+    },
+    {
+      "case": 2,
+      "criterion": 1,
+      "expected": "N",
+      "observed": "N",
+      "tokens": 59,
+      "seconds": 2.997,
+      "termination": "stop",
+      "payload_sha256": "6aaca661233a861acb68df865d590c0fd7bf644467e1ad5fc9abf8c8db2183cb"
+    },
+    {
+      "case": 2,
+      "criterion": 2,
+      "expected": "F",
+      "observed": "F",
+      "tokens": 89,
+      "seconds": 4.513,
+      "termination": "stop",
+      "payload_sha256": "2d8591ea0f9433841032ff5d399503ed2907a9a2807ea5f34846d3d9f5275770"
+    },
+    {
+      "case": 2,
+      "criterion": 3,
+      "expected": "P",
+      "observed": "P",
+      "tokens": 121,
+      "seconds": 6.006,
+      "termination": "stop",
+      "payload_sha256": "e26b6aa633b32aac5097b896476c50a603d3a22d20139799d2c38af74b1efc87"
+    },
+    {
+      "case": 3,
+      "criterion": 1,
+      "expected": "F",
+      "observed": "F",
+      "tokens": 66,
+      "seconds": 3.498,
+      "termination": "stop",
+      "payload_sha256": "417d811f0fba42bc5b63085c9d6527df3f56fe069a2ec92bf2963abef33fb03a"
+    },
+    {
+      "case": 3,
+      "criterion": 2,
+      "expected": "N",
+      "observed": "N",
+      "tokens": 65,
+      "seconds": 3.369,
+      "termination": "stop",
+      "payload_sha256": "3d3f688791df6c22bb1b529aba475d12541d1d42689825eb21a6cd6fca24d8ce"
+    },
+    {
+      "case": 3,
+      "criterion": 3,
+      "expected": "P",
+      "observed": "P",
+      "tokens": 125,
+      "seconds": 6.207,
+      "termination": "stop",
+      "payload_sha256": "420d57ac0eabca1f7dae6591df44fe5569ce610df33e8fabda8012efe6724fab"
+    },
+    {
+      "case": 4,
+      "criterion": 1,
+      "expected": "N",
+      "observed": "N",
+      "tokens": 59,
+      "seconds": 3.018,
+      "termination": "stop",
+      "payload_sha256": "6ef3e1ca6bd61eeb9c63e18e0a80e7a4c48856c43f4050d6980010815cf666f5"
+    },
+    {
+      "case": 4,
+      "criterion": 2,
+      "expected": "P",
+      "observed": "N",
+      "tokens": 65,
+      "seconds": 3.22,
+      "termination": "stop",
+      "payload_sha256": "32b40dc0bbeebb1b9aef92684e039b97205c8928a1a50d093524398ff9cfab29"
+    },
+    {
+      "case": 4,
+      "criterion": 3,
+      "expected": "F",
+      "observed": "F",
+      "tokens": 90,
+      "seconds": 4.62,
+      "termination": "stop",
+      "payload_sha256": "afdc567344d1b8d5421f0e4e687499bf4131465758aa434753ede77794472882"
+    }
+  ],
+  "pass": false
+}

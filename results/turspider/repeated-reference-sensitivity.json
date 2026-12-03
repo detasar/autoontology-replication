@@ -1,0 +1,61 @@
+{
+  "by_language": {
+    "tr": {
+      "equal_exact_reference_weight": {
+        "bootstrap_95": [
+          -0.03405739843217744,
+          0.030335908443747076
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 20,
+        "control": 0.6996587030716723,
+        "delta": -0.004266211604095563,
+        "leave_one_cluster_out": [
+          -0.013157894736842105,
+          0.006445672191528545
+        ],
+        "n": 586,
+        "seed": 20261127,
+        "treatment": 0.6953924914675768
+      },
+      "question_weighted": {
+        "bootstrap_95": [
+          -0.040747374880047246,
+          0.018018256857069155
+        ],
+        "bootstrap_replicates": 10000,
+        "clusters": 20,
+        "control": 0.695357833655706,
+        "delta": -0.01160541586073501,
+        "leave_one_cluster_out": [
+          -0.01669941060903733,
+          0.0
+        ],
+        "n": 1034,
+        "seed": 20261127,
+        "treatment": 0.683752417794971
+      },
+      "repeated_exact_reference_groups": {
+        "compiled": {
+          "all_items_correct": 263,
+          "all_items_incorrect": 111,
+          "groups": 447,
+          "mixed_correctness": 73
+        },
+        "raw": {
+          "all_items_correct": 273,
+          "all_items_incorrect": 104,
+          "groups": 447,
+          "mixed_correctness": 70
+        }
+      }
+    }
+  },
+  "inputs_sha256": {
+    "cohort": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+    "compiled": "6a88a44517b525e5398a5a74a748c01f6fba51263ff3dfd2898f358a1898886f",
+    "control": "15629a660a8027746663d7798618352de723b8b5c094e056b22e9621dfcc7ef1",
+    "official_paired": "5f2f077bfe32aa00734400dfcb6df8b94adef4afcabd0140c42a148115b61cc0"
+  },
+  "scope": "Secondary sensitivity only. Within a database and language, give each exact reference SQL group equal weight by averaging question scores inside it. The original effect weights each assigned question equally and uses the frozen source-validity exclusions. Resample whole databases for both analyses."
+}

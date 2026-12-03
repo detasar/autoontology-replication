@@ -1,0 +1,86 @@
+{
+  "both_reader_called": 230,
+  "conditional_question_pairs": 276,
+  "context_comparison": {
+    "context_chars": {
+      "graph": {
+        "median": 15157.5,
+        "p95": 15923
+      },
+      "raw": {
+        "median": 14456.5,
+        "p95": 15810
+      }
+    },
+    "latency_scope": "Recorded time for retrieval and answer generation together. Summaries are descriptive across serial phases.",
+    "only_graph_original_turns": {
+      "median": 5.0,
+      "p95": 6
+    },
+    "original_turns": {
+      "graph": {
+        "median": 11.0,
+        "p95": 12
+      },
+      "raw": {
+        "median": 10.0,
+        "p95": 12
+      }
+    },
+    "paired_context_chars_change": {
+      "median": 967.0,
+      "shorter_for_graph": 49
+    },
+    "paired_model_calls": 230,
+    "paired_packet_additions": {
+      "median": 5.0,
+      "p95": 6
+    },
+    "paired_packet_removals": {
+      "median": 3.0,
+      "p95": 6
+    },
+    "pairs_adding_and_removing_packets": 179,
+    "pairs_adding_packets": 230,
+    "pairs_removing_packets": 179,
+    "pairs_with_graph_only_turn": 230,
+    "pairs_without_returned_graph_turn": 0,
+    "same_ordered_packets": 0,
+    "successful_answer_episode_seconds": {
+      "graph": {
+        "median": 19.929066938006144,
+        "p95": 36.035457500009215
+      },
+      "raw": {
+        "median": 18.021250062505715,
+        "p95": 33.84417450000183
+      }
+    }
+  },
+  "enrolled_question_pairs": 288,
+  "inference_receipts": {
+    "graph": {
+      "query_embeddings": 506,
+      "reader_completions": 230
+    },
+    "raw": {
+      "query_embeddings": 276,
+      "reader_completions": 230
+    }
+  },
+  "meaning": "A shared RuntimeError has no reader start in the frozen ledger. The journal omits the underlying exception, so a repeat probe is needed to separate an empty native lookup from a caught retrieval exception.",
+  "saved_nonblank_by_arm": {
+    "graph": 229,
+    "raw": 227
+  },
+  "saved_nonblank_pairs": {
+    "both": 226,
+    "neither": 46,
+    "only_graph": 3,
+    "only_raw": 1
+  },
+  "scope": "No reference answer, grade, or replacement answer used. Records are the accepted two-arm conditional AMA answer run.",
+  "shared_logged_runtime_errors_before_reader": 46,
+  "unavailable_build_question_pairs": 12,
+  "verified_answer_proof_sha256": "416a78b1fa407046230e5a2fe70e96af68d1880eb3501e242f56dea06dcdc69a"
+}

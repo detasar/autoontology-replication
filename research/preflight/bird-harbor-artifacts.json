@@ -1,0 +1,120 @@
+{
+  "images": [
+    {
+      "db_id": "california_schools",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-california_schools-c0903eec662e-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:89d24441aa7c58f5668fbb7259886b9f5de4226504ae9dd90eeebe84ddc59c1c",
+      "layer_digest": "sha256:47ddaaf11cf716413a48d74b4aaa07c83c5ae942be2f3d0ab1ac6eedb620ad21",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "c0903eec662e63068fd1d14403d3d6c1d473287fc10c4356333ea58f878db983",
+      "size": 11116544
+    },
+    {
+      "db_id": "card_games",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-card_games-c98bdb57fe74-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:87279f2258d44263c1e58a9e5fd14c59316af500fbf7c4e1d57b4b5bbdcffdba",
+      "layer_digest": "sha256:47c67bb49be0617092f98a2a1e03ddf495ff107ca10ba41fa7a59ae1dfe3f979",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+      "size": 261820416
+    },
+    {
+      "db_id": "codebase_community",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-codebase_community-92101be6d2a9-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:efe903d16cba6164dc6b1324a442290f23cb366144caacbe5068c8aa6908acbd",
+      "layer_digest": "sha256:d6acae2fda50a77f27b3b8bef190af338928862f199a6201d2ee481aac6ff8cc",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+      "size": 481419264
+    },
+    {
+      "db_id": "debit_card_specializing",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-debit_card_specializing-b3d149ad0574-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:017ee97eab927342b1937f456a5945e99f46a6c1fcdbe977221ffb08b00b6a13",
+      "layer_digest": "sha256:18da32c5673156a295aab771e5125b073c12ddd8ad50cac3e20f4a12dad8ec8e",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691",
+      "size": 34635776
+    },
+    {
+      "db_id": "european_football_2",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-european_football_2-f72f5c9b9903-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:b1a187d7491e4cd5ef1f0f428b2d9e88b69d8662fd11627f79f7583ff200d2be",
+      "layer_digest": "sha256:1001a51e0dd6701b329f9161b65dc7e23537aff67f1f6f596d634bbcc169f4d5",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "f72f5c9b990371417288a67b27a02e601ef904d45525c2c9f7931fb01001c536",
+      "size": 597754880
+    },
+    {
+      "db_id": "financial",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-financial-d15d89cdb068-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:4d1afd322a12c5455452f014f51e8a184d6caa5e0178feaa349775bcb7f366d2",
+      "layer_digest": "sha256:2e2a5d3104182d7bc2e20440db6b05f16444d1483d933265dde629905188e7df",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+      "size": 71294976
+    },
+    {
+      "db_id": "formula_1",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-formula_1-79770caf9667-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:f7e03a95d74096f127c931645cd4988a1ddbe2de3f4b772d74a30b6df4d496f9",
+      "layer_digest": "sha256:67c5058c0fe3f62e3bb51968bdf60e7801270241d94adeed4d46f61d518891a6",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "79770caf966707e35516fa566e24b40ae515c74ec1ec4631235245645b87b24d",
+      "size": 22360064
+    },
+    {
+      "db_id": "student_club",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-student_club-eb89bcfe97ee-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:899494ce775e8a4e547ff005e2c2aa126da0152e8272e864d92dd65b0c2e7ad8",
+      "layer_digest": "sha256:81f8874ee6d00791217056c3157794740e3c3ffda581b866a1c2089c8dff3b6f",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77",
+      "size": 2641920
+    },
+    {
+      "db_id": "superhero",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-superhero-75e94a2c3236-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:ca4a6df83866ab8e03111a7c16d06f2b6f653df788a3bdb8755c5de002e011be",
+      "layer_digest": "sha256:bf11d2ad5ab8d00e1c111bd2239f180e9e22472709870e580f6a8840513f55d8",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+      "size": 237568
+    },
+    {
+      "db_id": "thrombosis_prediction",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-thrombosis_prediction-87583183c3dc-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:fe7374bcc52aa57868f4ab6616b0438d0a8caf0b0c2ad30f5fdea7e5f0bc35c8",
+      "layer_digest": "sha256:c9007761505cc68325aec6a284e7faa90c4d9d146a24c258044110476b973ea8",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "87583183c3dc472fba04de702965560a9d7c0a548836613f242317e0eeb83f00",
+      "size": 7327744
+    },
+    {
+      "db_id": "toxicology",
+      "image": "3036197201/bird-mini-dev-sqlite:harbor-minidev1024-r1-toxicology-4df4094208e0-1e876b3a",
+      "platform": "linux/arm64",
+      "image_digest": "sha256:e20f6303e7cac2b67b3762f2bbb67ba0db84231cea4e513306a19fa957187944",
+      "layer_digest": "sha256:dfa769ba787e8003e444ba2019bcbfa097c78d83aaaefcf55edd08f0a50819d0",
+      "seed_path": "/opt/dii/seed.sqlite",
+      "sqlite_sha256": "4df4094208e0799d5e5f0e2b5bc5c415cf87b1208ebaf8f4c14c7af445b682c5",
+      "size": 2678784
+    }
+  ],
+  "reference_check": {
+    "total": 500,
+    "empty_ids": [],
+    "error_ids": [],
+    "sqlite_version": "3.53.1"
+  }
+}

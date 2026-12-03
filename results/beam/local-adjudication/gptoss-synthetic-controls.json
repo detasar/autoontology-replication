@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What did the crew do before the broadcast?",
+    "answer": "They tested the speakers before the broadcast. They tested the cameras after it ended. They also set the schedule.",
+    "criteria": [
+      "Reports that the speakers and the cameras were both tested before broadcast.",
+      "Reports that the speakers were tested before broadcast.",
+      "Reports that the crew replaced a microphone before broadcast."
+    ],
+    "marks": "PFN"
+  },
+  {
+    "question": "What decisions did the pantry coordinator record?",
+    "answer": "On Monday the coordinator approved 30 jars of honey and five boxes of tea. No flour order was made.",
+    "criteria": [
+      "Reports that ten boxes of tea were approved.",
+      "Reports that 30 jars of honey were approved and the flour was not ordered.",
+      "Reports that 30 jars of honey and ten boxes of tea were approved."
+    ],
+    "marks": "NFP"
+  },
+  {
+    "question": "When did I do the backup, cleanup, and validation?",
+    "answer": "At 14:00 I made the backup. I validated the files at 15:00. I cleaned up at 16:00.",
+    "criteria": [
+      "Reports a backup at 14:00 and validation at 15:00.",
+      "Reports that the cleanup occurred before 14:00.",
+      "Reports that the backup was done at 14:00 and the cleanup preceded validation."
+    ],
+    "marks": "FNP"
+  },
+  {
+    "question": "What did I decide about the trail and equipment?",
+    "answer": "The western trail is approved. Four radios were allocated. Navigation training is still pending. I cannot find a helmet inventory.",
+    "criteria": [
+      "States that the eastern trail was approved.",
+      "States that four radios were allocated and navigation training was finished.",
+      "States that the western trail was approved and the helmet inventory could not be found."
+    ],
+    "marks": "NPF"
+  }
+]

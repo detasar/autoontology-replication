@@ -1,0 +1,1519 @@
+{
+  "cases": [
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 2,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,text": 1
+            },
+            "unordered_multiset_sha256": "25fd575f560f3e9f7eed8ac861ef87d80662923f1e5d5fc4efbd9be5e65050e0"
+          },
+          "registered_status": "correct"
+        },
+        "raw": {
+          "output": {
+            "column_count": 2,
+            "result_kind": "zero_rows",
+            "row_count": 0,
+            "typed_row_counts": {},
+            "unordered_multiset_sha256": "effc2e59da94fea1a7582e16385b43566c21333e57705b32bd4b96ca32406226"
+          },
+          "registered_status": "result_mismatch"
+        }
+      },
+      "category": "city_predicate",
+      "disposition": "gain",
+      "id": "TURSpider:186:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Add one U+0020 to the city literal.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 2,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,text": 1
+            },
+            "unordered_multiset_sha256": "25fd575f560f3e9f7eed8ac861ef87d80662923f1e5d5fc4efbd9be5e65050e0"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 2,
+        "result_kind": "rows",
+        "row_count": 1,
+        "typed_row_counts": {
+          "text,text": 1
+        },
+        "unordered_multiset_sha256": "25fd575f560f3e9f7eed8ac861ef87d80662923f1e5d5fc4efbd9be5e65050e0"
+      },
+      "tags": [
+        "terminal_space_literal",
+        "padded_reference_literal",
+        "zero_rows_with_unpadded_predicate"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 1,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text": 1
+            },
+            "unordered_multiset_sha256": "d14bdc93c7739199a9a9986593c49042983d604a343037138c39119a84dbbc3c"
+          },
+          "registered_status": "correct"
+        },
+        "raw": {
+          "output": {
+            "column_count": 4,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  1
+                ]
+              }
+            ],
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "integer,text,text,text": 1
+            },
+            "unordered_multiset_sha256": "7e473b22c50c226c9cfe7c342243307df7a81b37160c10867e1a32d6d5680c9a"
+          },
+          "registered_status": "result_mismatch"
+        }
+      },
+      "category": "projection",
+      "disposition": "gain",
+      "id": "TURSpider:194:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Project only the carrier name.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text": 1
+            },
+            "unordered_multiset_sha256": "d14bdc93c7739199a9a9986593c49042983d604a343037138c39119a84dbbc3c"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "result_kind": "rows",
+        "row_count": 1,
+        "typed_row_counts": {
+          "text": 1
+        },
+        "unordered_multiset_sha256": "d14bdc93c7739199a9a9986593c49042983d604a343037138c39119a84dbbc3c"
+      },
+      "tags": [
+        "extra_entity_columns",
+        "implicit_question_projection"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 1,
+            "result_kind": "rows",
+            "row_count": 2,
+            "typed_row_counts": {
+              "text": 2
+            },
+            "unordered_multiset_sha256": "3f5feecb0cdb5690e8f00998c8c2398228d8f409cd3736712ea9eeb2195a4bca"
+          },
+          "registered_status": "correct"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "result_kind": "zero_rows",
+            "row_count": 0,
+            "typed_row_counts": {},
+            "unordered_multiset_sha256": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9"
+          },
+          "registered_status": "result_mismatch"
+        }
+      },
+      "category": "city_predicate",
+      "disposition": "gain",
+      "id": "TURSpider:202:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Add one U+0020 to the city literal.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "result_kind": "rows",
+            "row_count": 2,
+            "typed_row_counts": {
+              "text": 2
+            },
+            "unordered_multiset_sha256": "3f5feecb0cdb5690e8f00998c8c2398228d8f409cd3736712ea9eeb2195a4bca"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "result_kind": "rows",
+        "row_count": 2,
+        "typed_row_counts": {
+          "text": 2
+        },
+        "unordered_multiset_sha256": "3f5feecb0cdb5690e8f00998c8c2398228d8f409cd3736712ea9eeb2195a4bca"
+      },
+      "tags": [
+        "terminal_space_literal",
+        "padded_reference_literal",
+        "zero_rows_with_unpadded_predicate"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  21
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 21,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "16a3b1f0d47fefe62373ee3e8605aea35edf25de8d9070c9427df5f7122b97ff"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "city_predicate",
+      "disposition": "loss",
+      "id": "TURSpider:207:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Remove one U+0020 from the city literal.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "numeric_columns": [
+          {
+            "column_1_based": 1,
+            "values_sorted_preserving_multiplicity": [
+              0
+            ]
+          }
+        ],
+        "result_kind": "integer_scalar",
+        "row_count": 1,
+        "scalar": 0,
+        "typed_row_counts": {
+          "integer": 1
+        },
+        "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+      },
+      "tags": [
+        "terminal_space_literal",
+        "unpadded_reference_literal",
+        "scalar_zero_reference"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  21
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 21,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "16a3b1f0d47fefe62373ee3e8605aea35edf25de8d9070c9427df5f7122b97ff"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "city_predicate",
+      "disposition": "loss",
+      "id": "TURSpider:208:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Remove one U+0020 from the city literal.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "numeric_columns": [
+          {
+            "column_1_based": 1,
+            "values_sorted_preserving_multiplicity": [
+              0
+            ]
+          }
+        ],
+        "result_kind": "integer_scalar",
+        "row_count": 1,
+        "scalar": 0,
+        "typed_row_counts": {
+          "integer": 1
+        },
+        "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+      },
+      "tags": [
+        "terminal_space_literal",
+        "unpadded_reference_literal",
+        "scalar_zero_reference"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  21
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 21,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "16a3b1f0d47fefe62373ee3e8605aea35edf25de8d9070c9427df5f7122b97ff"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "city_predicate",
+      "disposition": "loss",
+      "id": "TURSpider:209:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Remove one U+0020 from the city literal.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          }
+        },
+        {
+          "change": "Use the departure endpoint with the padded literal.",
+          "from_prior_variant": null,
+          "matches_original_reference": false,
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  21
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 21,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "16a3b1f0d47fefe62373ee3e8605aea35edf25de8d9070c9427df5f7122b97ff"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "numeric_columns": [
+          {
+            "column_1_based": 1,
+            "values_sorted_preserving_multiplicity": [
+              0
+            ]
+          }
+        ],
+        "result_kind": "integer_scalar",
+        "row_count": 1,
+        "scalar": 0,
+        "typed_row_counts": {
+          "integer": 1
+        },
+        "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+      },
+      "tags": [
+        "terminal_space_literal",
+        "unpadded_reference_literal",
+        "scalar_zero_reference",
+        "reference_arrival_departure_disagrees_with_question",
+        "direction_masked_by_equal_counts"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  21
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 21,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "16a3b1f0d47fefe62373ee3e8605aea35edf25de8d9070c9427df5f7122b97ff"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "city_predicate",
+      "disposition": "loss",
+      "id": "TURSpider:210:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Remove one U+0020 from the city literal.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "numeric_columns": [
+          {
+            "column_1_based": 1,
+            "values_sorted_preserving_multiplicity": [
+              0
+            ]
+          }
+        ],
+        "result_kind": "integer_scalar",
+        "row_count": 1,
+        "scalar": 0,
+        "typed_row_counts": {
+          "integer": 1
+        },
+        "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+      },
+      "tags": [
+        "terminal_space_literal",
+        "unpadded_reference_literal",
+        "scalar_zero_reference"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": null,
+          "registered_status": "generation_budget_exhausted"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "missing_submission",
+      "disposition": "loss",
+      "id": "TURSpider:211:tr",
+      "nonmatching_arm_edits": [],
+      "reference_output": {
+        "column_count": 1,
+        "numeric_columns": [
+          {
+            "column_1_based": 1,
+            "values_sorted_preserving_multiplicity": [
+              0
+            ]
+          }
+        ],
+        "result_kind": "integer_scalar",
+        "row_count": 1,
+        "scalar": 0,
+        "typed_row_counts": {
+          "integer": 1
+        },
+        "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+      },
+      "tags": [
+        "null_submission",
+        "two_unpadded_reference_literals",
+        "scalar_zero_reference"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": null,
+          "registered_status": "generation_budget_exhausted"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "missing_submission",
+      "disposition": "loss",
+      "id": "TURSpider:212:tr",
+      "nonmatching_arm_edits": [],
+      "reference_output": {
+        "column_count": 1,
+        "numeric_columns": [
+          {
+            "column_1_based": 1,
+            "values_sorted_preserving_multiplicity": [
+              0
+            ]
+          }
+        ],
+        "result_kind": "integer_scalar",
+        "row_count": 1,
+        "scalar": 0,
+        "typed_row_counts": {
+          "integer": 1
+        },
+        "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+      },
+      "tags": [
+        "null_submission",
+        "two_unpadded_reference_literals",
+        "scalar_zero_reference"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": null,
+          "registered_status": "generation_budget_exhausted"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "missing_submission",
+      "disposition": "loss",
+      "id": "TURSpider:219:tr",
+      "nonmatching_arm_edits": [],
+      "reference_output": {
+        "column_count": 1,
+        "numeric_columns": [
+          {
+            "column_1_based": 1,
+            "values_sorted_preserving_multiplicity": [
+              0
+            ]
+          }
+        ],
+        "result_kind": "integer_scalar",
+        "row_count": 1,
+        "scalar": 0,
+        "typed_row_counts": {
+          "integer": 1
+        },
+        "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+      },
+      "tags": [
+        "null_submission",
+        "unpadded_reference_literal",
+        "scalar_zero_reference"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  3
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 3,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "def530c92a8a39b4b5d5b9b89a32e0e42d0c9ae4cee2d405e81774c98a5b93bd"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "city_predicate",
+      "disposition": "loss",
+      "id": "TURSpider:220:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Use exact unpadded city equality.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  0
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 0,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+          }
+        },
+        {
+          "change": "Use exact padded city equality.",
+          "from_prior_variant": null,
+          "matches_original_reference": false,
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  3
+                ]
+              }
+            ],
+            "result_kind": "integer_scalar",
+            "row_count": 1,
+            "scalar": 3,
+            "typed_row_counts": {
+              "integer": 1
+            },
+            "unordered_multiset_sha256": "def530c92a8a39b4b5d5b9b89a32e0e42d0c9ae4cee2d405e81774c98a5b93bd"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "numeric_columns": [
+          {
+            "column_1_based": 1,
+            "values_sorted_preserving_multiplicity": [
+              0
+            ]
+          }
+        ],
+        "result_kind": "integer_scalar",
+        "row_count": 1,
+        "scalar": 0,
+        "typed_row_counts": {
+          "integer": 1
+        },
+        "unordered_multiset_sha256": "ca6633b35c926d33e876c523d26af5aa4c8385c8869f056429ef8ebb5006db70"
+      },
+      "tags": [
+        "substring_vs_exact",
+        "unpadded_reference_literal",
+        "scalar_zero_reference"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 2,
+            "numeric_columns": [
+              {
+                "column_1_based": 2,
+                "values_sorted_preserving_multiplicity": [
+                  100
+                ]
+              }
+            ],
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,integer": 1
+            },
+            "unordered_multiset_sha256": "3ea2ea3941ec6a65a3afc49e6e66dee99b097fd29ded13cd71f2d629a30f9adc"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text": 1
+            },
+            "unordered_multiset_sha256": "65d7f127c99e149e9d7f080ef7eafeafaf3f8a826574ec80c4bf7bf72f8fb31a"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "projection",
+      "disposition": "loss",
+      "id": "TURSpider:230:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Retain the same ranking and project only the carrier name.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text": 1
+            },
+            "unordered_multiset_sha256": "65d7f127c99e149e9d7f080ef7eafeafaf3f8a826574ec80c4bf7bf72f8fb31a"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "result_kind": "rows",
+        "row_count": 1,
+        "typed_row_counts": {
+          "text": 1
+        },
+        "unordered_multiset_sha256": "65d7f127c99e149e9d7f080ef7eafeafaf3f8a826574ec80c4bf7bf72f8fb31a"
+      },
+      "tags": [
+        "extra_count_column",
+        "maximum_tie",
+        "unspecified_reference_tiebreak"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 2,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,text": 1
+            },
+            "unordered_multiset_sha256": "0ed34b5c816146129588c6276d1645b59831a70195b54a7dfa478096a6052789"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 2,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,text": 1
+            },
+            "unordered_multiset_sha256": "be01f400549fc7540fccd7dd7c0639cb6d9e7320349f8a41a1eea16198e30365"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "tied_extremum",
+      "disposition": "loss",
+      "id": "TURSpider:231:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Order tied counts by abbreviation.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 2,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,text": 1
+            },
+            "unordered_multiset_sha256": "be01f400549fc7540fccd7dd7c0639cb6d9e7320349f8a41a1eea16198e30365"
+          }
+        },
+        {
+          "change": "Limit the join to carriers with flights.",
+          "from_prior_variant": null,
+          "matches_original_reference": false,
+          "output": {
+            "column_count": 2,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,text": 1
+            },
+            "unordered_multiset_sha256": "0ed34b5c816146129588c6276d1645b59831a70195b54a7dfa478096a6052789"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 2,
+        "result_kind": "rows",
+        "row_count": 1,
+        "typed_row_counts": {
+          "text,text": 1
+        },
+        "unordered_multiset_sha256": "be01f400549fc7540fccd7dd7c0639cb6d9e7320349f8a41a1eea16198e30365"
+      },
+      "tags": [
+        "minimum_tie",
+        "unspecified_reference_tiebreak",
+        "join_type_not_decisive_on_snapshot"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 2,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,text": 1
+            },
+            "unordered_multiset_sha256": "0ed34b5c816146129588c6276d1645b59831a70195b54a7dfa478096a6052789"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 2,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,text": 1
+            },
+            "unordered_multiset_sha256": "be01f400549fc7540fccd7dd7c0639cb6d9e7320349f8a41a1eea16198e30365"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "tied_extremum",
+      "disposition": "loss",
+      "id": "TURSpider:232:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Order tied counts by abbreviation.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 2,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,text": 1
+            },
+            "unordered_multiset_sha256": "be01f400549fc7540fccd7dd7c0639cb6d9e7320349f8a41a1eea16198e30365"
+          }
+        },
+        {
+          "change": "Limit the join to carriers with flights.",
+          "from_prior_variant": null,
+          "matches_original_reference": false,
+          "output": {
+            "column_count": 2,
+            "result_kind": "rows",
+            "row_count": 1,
+            "typed_row_counts": {
+              "text,text": 1
+            },
+            "unordered_multiset_sha256": "0ed34b5c816146129588c6276d1645b59831a70195b54a7dfa478096a6052789"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 2,
+        "result_kind": "rows",
+        "row_count": 1,
+        "typed_row_counts": {
+          "text,text": 1
+        },
+        "unordered_multiset_sha256": "be01f400549fc7540fccd7dd7c0639cb6d9e7320349f8a41a1eea16198e30365"
+      },
+      "tags": [
+        "minimum_tie",
+        "unspecified_reference_tiebreak",
+        "join_type_not_decisive_on_snapshot"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 2,
+            "numeric_columns": [
+              {
+                "column_1_based": 2,
+                "values_sorted_preserving_multiplicity": [
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100
+                ]
+              }
+            ],
+            "result_kind": "rows",
+            "row_count": 12,
+            "typed_row_counts": {
+              "text,integer": 12
+            },
+            "unordered_multiset_sha256": "90b45eef528becd2c486b61ece1b5a50595c584c382b0a8da511da7572bc32b1"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "result_kind": "rows",
+            "row_count": 12,
+            "typed_row_counts": {
+              "text": 12
+            },
+            "unordered_multiset_sha256": "41549c1bef7a0e7cb9c822c0a1662184c1602cabc5e4947391efe66731c27e7d"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "projection",
+      "disposition": "loss",
+      "id": "TURSpider:242:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Project only carrier name.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "result_kind": "rows",
+            "row_count": 12,
+            "typed_row_counts": {
+              "text": 12
+            },
+            "unordered_multiset_sha256": "41549c1bef7a0e7cb9c822c0a1662184c1602cabc5e4947391efe66731c27e7d"
+          }
+        },
+        {
+          "change": "Use the strict reference boundary without changing projection.",
+          "from_prior_variant": null,
+          "matches_original_reference": false,
+          "output": {
+            "column_count": 2,
+            "numeric_columns": [
+              {
+                "column_1_based": 2,
+                "values_sorted_preserving_multiplicity": [
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100,
+                  100
+                ]
+              }
+            ],
+            "result_kind": "rows",
+            "row_count": 12,
+            "typed_row_counts": {
+              "text,integer": 12
+            },
+            "unordered_multiset_sha256": "90b45eef528becd2c486b61ece1b5a50595c584c382b0a8da511da7572bc32b1"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "result_kind": "rows",
+        "row_count": 12,
+        "typed_row_counts": {
+          "text": 12
+        },
+        "unordered_multiset_sha256": "41549c1bef7a0e7cb9c822c0a1662184c1602cabc5e4947391efe66731c27e7d"
+      },
+      "tags": [
+        "extra_count_column",
+        "reference_threshold_disagrees_with_question",
+        "boundary_unoccupied"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  28,
+                  29,
+                  45,
+                  91,
+                  101,
+                  143,
+                  382,
+                  401,
+                  478,
+                  489,
+                  513,
+                  743,
+                  754,
+                  842,
+                  909,
+                  1071,
+                  1138,
+                  1172,
+                  1248,
+                  1275,
+                  1377
+                ]
+              }
+            ],
+            "result_kind": "rows",
+            "row_count": 21,
+            "typed_row_counts": {
+              "integer": 21
+            },
+            "unordered_multiset_sha256": "ede385e4b0962ea2ba5ebc2452c80a7a031d971e79d2ea0f0b646f22c552a97f"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "result_kind": "zero_rows",
+            "row_count": 0,
+            "typed_row_counts": {},
+            "unordered_multiset_sha256": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "city_predicate",
+      "disposition": "loss",
+      "id": "TURSpider:252:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Remove one U+0020 from the city literal.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "result_kind": "zero_rows",
+            "row_count": 0,
+            "typed_row_counts": {},
+            "unordered_multiset_sha256": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "result_kind": "zero_rows",
+        "row_count": 0,
+        "typed_row_counts": {},
+        "unordered_multiset_sha256": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9"
+      },
+      "tags": [
+        "terminal_space_literal",
+        "unpadded_reference_literal",
+        "zero_rows_reference"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  28,
+                  29,
+                  44,
+                  90,
+                  100,
+                  142,
+                  383,
+                  400,
+                  479,
+                  488,
+                  512,
+                  742,
+                  755,
+                  843,
+                  908,
+                  1070,
+                  1139,
+                  1173,
+                  1249,
+                  1274,
+                  1376
+                ]
+              }
+            ],
+            "result_kind": "rows",
+            "row_count": 21,
+            "typed_row_counts": {
+              "integer": 21
+            },
+            "unordered_multiset_sha256": "06d394a9b6ba6932fdc136e94e97512c7e8bdf0266c7af688b528d342c45bba2"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "result_kind": "zero_rows",
+            "row_count": 0,
+            "typed_row_counts": {},
+            "unordered_multiset_sha256": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "city_predicate",
+      "disposition": "loss",
+      "id": "TURSpider:253:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Remove one U+0020 from the city literal.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "result_kind": "zero_rows",
+            "row_count": 0,
+            "typed_row_counts": {},
+            "unordered_multiset_sha256": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "result_kind": "zero_rows",
+        "row_count": 0,
+        "typed_row_counts": {},
+        "unordered_multiset_sha256": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9"
+      },
+      "tags": [
+        "terminal_space_literal",
+        "unpadded_reference_literal",
+        "zero_rows_reference"
+      ]
+    },
+    {
+      "arms": {
+        "ontology": {
+          "output": {
+            "column_count": 1,
+            "numeric_columns": [
+              {
+                "column_1_based": 1,
+                "values_sorted_preserving_multiplicity": [
+                  28,
+                  29,
+                  44,
+                  90,
+                  100,
+                  142,
+                  383,
+                  400,
+                  479,
+                  488,
+                  512,
+                  742,
+                  755,
+                  843,
+                  908,
+                  1070,
+                  1139,
+                  1173,
+                  1249,
+                  1274,
+                  1376
+                ]
+              }
+            ],
+            "result_kind": "rows",
+            "row_count": 21,
+            "typed_row_counts": {
+              "integer": 21
+            },
+            "unordered_multiset_sha256": "06d394a9b6ba6932fdc136e94e97512c7e8bdf0266c7af688b528d342c45bba2"
+          },
+          "registered_status": "result_mismatch"
+        },
+        "raw": {
+          "output": {
+            "column_count": 1,
+            "result_kind": "zero_rows",
+            "row_count": 0,
+            "typed_row_counts": {},
+            "unordered_multiset_sha256": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9"
+          },
+          "registered_status": "correct"
+        }
+      },
+      "category": "city_predicate",
+      "disposition": "loss",
+      "id": "TURSpider:254:tr",
+      "nonmatching_arm_edits": [
+        {
+          "change": "Remove one U+0020 from the city literal.",
+          "from_prior_variant": null,
+          "matches_original_reference": true,
+          "output": {
+            "column_count": 1,
+            "result_kind": "zero_rows",
+            "row_count": 0,
+            "typed_row_counts": {},
+            "unordered_multiset_sha256": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9"
+          }
+        }
+      ],
+      "reference_output": {
+        "column_count": 1,
+        "result_kind": "zero_rows",
+        "row_count": 0,
+        "typed_row_counts": {},
+        "unordered_multiset_sha256": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9"
+      },
+      "tags": [
+        "terminal_space_literal",
+        "unpadded_reference_literal",
+        "zero_rows_reference",
+        "distinct_order_observationally_inactive"
+      ]
+    }
+  ],
+  "categories": {
+    "city_predicate": {
+      "gains": 2,
+      "losses": 8
+    },
+    "missing_submission": {
+      "gains": 0,
+      "losses": 3
+    },
+    "projection": {
+      "gains": 1,
+      "losses": 2
+    },
+    "tied_extremum": {
+      "gains": 0,
+      "losses": 2
+    }
+  },
+  "database": "uçuş_2",
+  "execution_counts": {
+    "budget_stops": 3,
+    "edits": 40,
+    "references": 18,
+    "source_checks": 6,
+    "submitted_sql": 33
+  },
+  "frozen_inputs_sha256": {
+    "accepted_paired": "88aaae319fcfbd3e0698dd53e59f72ef50998a2342bbed0543c6791788b06b06",
+    "blind_review": "32c3318655adb75308d4888e6c4411c18bca06e2fca7eb9d3db7643fe0aacd93",
+    "deck": "5c73194c60e58bf5935e883d6da983b1b39af8fa9b92013a8e3d6418b9e1d487",
+    "sqlite": "48074c278f0888cc60ba1ccfde796040d8eb9cbbbba2c0794882478adcd3f200",
+    "unblinding": "2823f7ec2934266504cdc194a6a2b22662bd2f4d49e8b69b1417b8267a873653"
+  },
+  "paired_disagreements": 18,
+  "questions": 80,
+  "reviewer": "GPT-6.2 Astra ultra through ChatGPT subscription",
+  "scope": "Post-outcome census of all binary execution disagreements in this database. An arm-blind independent source review proposed changes. Separate execution through the registered SQLite result-set path checked the typed rows and matched the accepted binary statuses. An edit that repairs a score is local evidence about the saved query on this database.",
+  "source_profile": {
+    "aberdeen_arrivals": 21,
+    "aberdeen_departures": 21,
+    "carriers_with_exactly_10": 0,
+    "distinct_carriers": 12,
+    "flights_per_carrier": 100
+  },
+  "sqlite_version": "3.53.1",
+  "typed_output_fingerprint": "SHA-256 of compact UTF-8 JSON [column_count, sorted_typed_row_strings], retaining duplicates and type tags. The registered comparison separately checks unordered row-set equality."
+}

@@ -1,0 +1,71 @@
+{
+  "all": {
+    "categories": {
+      "A": 212,
+      "B": 75,
+      "C": 73,
+      "D": 72
+    },
+    "episodes": 36,
+    "questions": 432,
+    "recorded_turns": {
+      "max": 211,
+      "mean": 103.22,
+      "median": 92.0,
+      "min": 47
+    },
+    "source_reported_tokens": {
+      "max": 85328,
+      "mean": 58373.25,
+      "median": 58685.5,
+      "min": 25645
+    }
+  },
+  "eligible": {
+    "categories": {
+      "A": 141,
+      "B": 51,
+      "C": 48,
+      "D": 48
+    },
+    "episodes": 24,
+    "questions": 288,
+    "recorded_turns": {
+      "max": 208,
+      "mean": 101.92,
+      "median": 90.0,
+      "min": 47
+    },
+    "source_reported_tokens": {
+      "max": 82960,
+      "mean": 57398.62,
+      "median": 58685.5,
+      "min": 25645
+    }
+  },
+  "excluded": {
+    "categories": {
+      "A": 71,
+      "B": 24,
+      "C": 25,
+      "D": 24
+    },
+    "episodes": 12,
+    "questions": 144,
+    "recorded_turns": {
+      "max": 211,
+      "mean": 105.83,
+      "median": 101.5,
+      "min": 62
+    },
+    "source_reported_tokens": {
+      "max": 85328,
+      "mean": 60322.5,
+      "median": 56740.0,
+      "min": 33437
+    }
+  },
+  "note": "Source token statistics copy the release total_tokens field for descriptive comparison. Study API usage comes from provider receipts.",
+  "scope": "software",
+  "source_sha256": "45c36052e1520d87ad9de4114f71c9df42d4aac9cf158c0c353e800b653d65ff"
+}

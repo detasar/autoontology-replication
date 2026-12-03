@@ -1,0 +1,584 @@
+{
+  "cohort_sha256": "c2db397337c76173f4924df53b7106d72beae11acf5c2cf1deccc1efa1b50b7d",
+  "database": {
+    "araba_1": {
+      "author_ordered_execution": {
+        "correct_compiled": 44,
+        "correct_raw": 49,
+        "n": 92,
+        "net_correct": -5,
+        "transitions": {
+          "0->0": 40,
+          "0->1": 3,
+          "1->0": 8,
+          "1->1": 41
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 48,
+        "correct_raw": 53,
+        "n": 92,
+        "net_correct": -5,
+        "transitions": {
+          "0->0": 37,
+          "0->1": 2,
+          "1->0": 7,
+          "1->1": 46
+        }
+      }
+    },
+    "ağ_1": {
+      "author_ordered_execution": {
+        "correct_compiled": 37,
+        "correct_raw": 37,
+        "n": 56,
+        "net_correct": 0,
+        "transitions": {
+          "0->0": 16,
+          "0->1": 3,
+          "1->0": 3,
+          "1->1": 34
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 38,
+        "correct_raw": 40,
+        "n": 56,
+        "net_correct": -2,
+        "transitions": {
+          "0->0": 13,
+          "0->1": 3,
+          "1->0": 5,
+          "1->1": 35
+        }
+      }
+    },
+    "cre_Doküman_Şablon_İşletme": {
+      "author_ordered_execution": {
+        "correct_compiled": 68,
+        "correct_raw": 64,
+        "n": 84,
+        "net_correct": 4,
+        "transitions": {
+          "0->0": 15,
+          "0->1": 5,
+          "1->0": 1,
+          "1->1": 63
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 69,
+        "correct_raw": 66,
+        "n": 84,
+        "net_correct": 3,
+        "transitions": {
+          "0->0": 14,
+          "0->1": 4,
+          "1->0": 1,
+          "1->1": 65
+        }
+      }
+    },
+    "ders_öğret": {
+      "author_ordered_execution": {
+        "correct_compiled": 24,
+        "correct_raw": 25,
+        "n": 30,
+        "net_correct": -1,
+        "transitions": {
+          "0->0": 4,
+          "0->1": 1,
+          "1->0": 2,
+          "1->1": 23
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 26,
+        "correct_raw": 25,
+        "n": 30,
+        "net_correct": 1,
+        "transitions": {
+          "0->0": 3,
+          "0->1": 2,
+          "1->0": 1,
+          "1->1": 24
+        }
+      }
+    },
+    "dünya_1": {
+      "author_ordered_execution": {
+        "correct_compiled": 72,
+        "correct_raw": 73,
+        "n": 120,
+        "net_correct": -1,
+        "transitions": {
+          "0->0": 44,
+          "0->1": 3,
+          "1->0": 4,
+          "1->1": 69
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 77,
+        "correct_raw": 77,
+        "n": 120,
+        "net_correct": 0,
+        "transitions": {
+          "0->0": 40,
+          "0->1": 3,
+          "1->0": 3,
+          "1->1": 74
+        }
+      }
+    },
+    "eleman_işe_alım_değerlendirme": {
+      "author_ordered_execution": {
+        "correct_compiled": 26,
+        "correct_raw": 27,
+        "n": 38,
+        "net_correct": -1,
+        "transitions": {
+          "0->0": 11,
+          "0->1": 0,
+          "1->0": 1,
+          "1->1": 26
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 28,
+        "correct_raw": 29,
+        "n": 38,
+        "net_correct": -1,
+        "transitions": {
+          "0->0": 9,
+          "0->1": 0,
+          "1->0": 1,
+          "1->1": 28
+        }
+      }
+    },
+    "evcil_hayvanlar_1": {
+      "author_ordered_execution": {
+        "correct_compiled": 25,
+        "correct_raw": 27,
+        "n": 42,
+        "net_correct": -2,
+        "transitions": {
+          "0->0": 15,
+          "0->1": 0,
+          "1->0": 2,
+          "1->1": 25
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 29,
+        "correct_raw": 29,
+        "n": 42,
+        "net_correct": 0,
+        "transitions": {
+          "0->0": 13,
+          "0->1": 0,
+          "1->0": 0,
+          "1->1": 29
+        }
+      }
+    },
+    "gayrimenkuller": {
+      "author_ordered_execution": {
+        "correct_compiled": 1,
+        "correct_raw": 1,
+        "n": 4,
+        "net_correct": 0,
+        "transitions": {
+          "0->0": 3,
+          "0->1": 0,
+          "1->0": 0,
+          "1->1": 1
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 1,
+        "correct_raw": 1,
+        "n": 4,
+        "net_correct": 0,
+        "transitions": {
+          "0->0": 3,
+          "0->1": 0,
+          "1->0": 0,
+          "1->1": 1
+        }
+      }
+    },
+    "konser_şarkıcı": {
+      "author_ordered_execution": {
+        "correct_compiled": 32,
+        "correct_raw": 30,
+        "n": 45,
+        "net_correct": 2,
+        "transitions": {
+          "0->0": 13,
+          "0->1": 2,
+          "1->0": 0,
+          "1->1": 30
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 35,
+        "correct_raw": 34,
+        "n": 45,
+        "net_correct": 1,
+        "transitions": {
+          "0->0": 10,
+          "0->1": 1,
+          "1->0": 0,
+          "1->1": 34
+        }
+      }
+    },
+    "ktb_1": {
+      "author_ordered_execution": {
+        "correct_compiled": 32,
+        "correct_raw": 30,
+        "n": 62,
+        "net_correct": 2,
+        "transitions": {
+          "0->0": 29,
+          "0->1": 3,
+          "1->0": 1,
+          "1->1": 29
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 35,
+        "correct_raw": 32,
+        "n": 62,
+        "net_correct": 3,
+        "transitions": {
+          "0->0": 25,
+          "0->1": 5,
+          "1->0": 2,
+          "1->1": 30
+        }
+      }
+    },
+    "köpek_kulübeleri": {
+      "author_ordered_execution": {
+        "correct_compiled": 55,
+        "correct_raw": 53,
+        "n": 82,
+        "net_correct": 2,
+        "transitions": {
+          "0->0": 24,
+          "0->1": 5,
+          "1->0": 3,
+          "1->1": 50
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 55,
+        "correct_raw": 58,
+        "n": 82,
+        "net_correct": -3,
+        "transitions": {
+          "0->0": 22,
+          "0->1": 2,
+          "1->0": 5,
+          "1->1": 53
+        }
+      }
+    },
+    "muharebe_ölüm": {
+      "author_ordered_execution": {
+        "correct_compiled": 12,
+        "correct_raw": 7,
+        "n": 16,
+        "net_correct": 5,
+        "transitions": {
+          "0->0": 4,
+          "0->1": 5,
+          "1->0": 0,
+          "1->1": 7
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 14,
+        "correct_raw": 9,
+        "n": 16,
+        "net_correct": 5,
+        "transitions": {
+          "0->0": 2,
+          "0->1": 5,
+          "1->0": 0,
+          "1->1": 9
+        }
+      }
+    },
+    "müze_ziyareti": {
+      "author_ordered_execution": {
+        "correct_compiled": 14,
+        "correct_raw": 13,
+        "n": 18,
+        "net_correct": 1,
+        "transitions": {
+          "0->0": 4,
+          "0->1": 1,
+          "1->0": 0,
+          "1->1": 13
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 14,
+        "correct_raw": 13,
+        "n": 18,
+        "net_correct": 1,
+        "transitions": {
+          "0->0": 4,
+          "0->1": 1,
+          "1->0": 0,
+          "1->1": 13
+        }
+      }
+    },
+    "orkestra": {
+      "author_ordered_execution": {
+        "correct_compiled": 30,
+        "correct_raw": 29,
+        "n": 40,
+        "net_correct": 1,
+        "transitions": {
+          "0->0": 9,
+          "0->1": 2,
+          "1->0": 1,
+          "1->1": 28
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 31,
+        "correct_raw": 30,
+        "n": 40,
+        "net_correct": 1,
+        "transitions": {
+          "0->0": 8,
+          "0->1": 2,
+          "1->0": 1,
+          "1->1": 29
+        }
+      }
+    },
+    "poker_oyuncusu": {
+      "author_ordered_execution": {
+        "correct_compiled": 32,
+        "correct_raw": 33,
+        "n": 40,
+        "net_correct": -1,
+        "transitions": {
+          "0->0": 6,
+          "0->1": 1,
+          "1->0": 2,
+          "1->1": 31
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 33,
+        "correct_raw": 33,
+        "n": 40,
+        "net_correct": 0,
+        "transitions": {
+          "0->0": 6,
+          "0->1": 1,
+          "1->0": 1,
+          "1->1": 32
+        }
+      }
+    },
+    "seçmen_1": {
+      "author_ordered_execution": {
+        "correct_compiled": 12,
+        "correct_raw": 13,
+        "n": 15,
+        "net_correct": -1,
+        "transitions": {
+          "0->0": 2,
+          "0->1": 0,
+          "1->0": 1,
+          "1->1": 12
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 12,
+        "correct_raw": 13,
+        "n": 15,
+        "net_correct": -1,
+        "transitions": {
+          "0->0": 2,
+          "0->1": 0,
+          "1->0": 1,
+          "1->1": 12
+        }
+      }
+    },
+    "tvprogramı": {
+      "author_ordered_execution": {
+        "correct_compiled": 41,
+        "correct_raw": 44,
+        "n": 62,
+        "net_correct": -3,
+        "transitions": {
+          "0->0": 15,
+          "0->1": 3,
+          "1->0": 6,
+          "1->1": 38
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 41,
+        "correct_raw": 46,
+        "n": 62,
+        "net_correct": -5,
+        "transitions": {
+          "0->0": 15,
+          "0->1": 1,
+          "1->0": 6,
+          "1->1": 40
+        }
+      }
+    },
+    "uçuş_2": {
+      "author_ordered_execution": {
+        "correct_compiled": 40,
+        "correct_raw": 53,
+        "n": 80,
+        "net_correct": -13,
+        "transitions": {
+          "0->0": 23,
+          "0->1": 4,
+          "1->0": 17,
+          "1->1": 36
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 47,
+        "correct_raw": 59,
+        "n": 80,
+        "net_correct": -12,
+        "transitions": {
+          "0->0": 18,
+          "0->1": 3,
+          "1->0": 15,
+          "1->1": 44
+        }
+      }
+    },
+    "öğrenci_transkript_takip": {
+      "author_ordered_execution": {
+        "correct_compiled": 46,
+        "correct_raw": 48,
+        "n": 78,
+        "net_correct": -2,
+        "transitions": {
+          "0->0": 25,
+          "0->1": 5,
+          "1->0": 7,
+          "1->1": 41
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 50,
+        "correct_raw": 49,
+        "n": 78,
+        "net_correct": 1,
+        "transitions": {
+          "0->0": 21,
+          "0->1": 8,
+          "1->0": 7,
+          "1->1": 42
+        }
+      }
+    },
+    "şarkıcı": {
+      "author_ordered_execution": {
+        "correct_compiled": 20,
+        "correct_raw": 20,
+        "n": 30,
+        "net_correct": 0,
+        "transitions": {
+          "0->0": 9,
+          "0->1": 1,
+          "1->0": 1,
+          "1->1": 19
+        }
+      },
+      "unordered_execution": {
+        "correct_compiled": 24,
+        "correct_raw": 23,
+        "n": 30,
+        "net_correct": 1,
+        "transitions": {
+          "0->0": 6,
+          "0->1": 1,
+          "1->0": 0,
+          "1->1": 23
+        }
+      }
+    }
+  },
+  "leaving_out_flight_database": {
+    "author_ordered_execution": {
+      "correct_compiled": 623,
+      "correct_raw": 623,
+      "n": 954,
+      "net_correct": 0,
+      "transitions": {
+        "0->0": 288,
+        "0->1": 43,
+        "1->0": 43,
+        "1->1": 580
+      }
+    },
+    "unordered_execution": {
+      "correct_compiled": 660,
+      "correct_raw": 660,
+      "n": 954,
+      "net_correct": 0,
+      "transitions": {
+        "0->0": 253,
+        "0->1": 41,
+        "1->0": 41,
+        "1->1": 619
+      }
+    }
+  },
+  "schema": "aobench.turspider-db-outcomes.v1",
+  "source_scores": {
+    "tr-ontology-author": {
+      "exit_code": 0,
+      "metric_status": "PARTIAL",
+      "output_sha256": "0e67fdbcf94bb2bb17e852a80b96bf33858200ff6445d49e8a33d423ae826f0f",
+      "stage_receipt_sha256": "26ccfc1d317243e51ccc18a194d3c0b0af094738c737bc87e902d802f5d1bc76"
+    },
+    "tr-ontology-score": {
+      "exit_code": 2,
+      "metric_status": "PARTIAL",
+      "output_sha256": "6a88a44517b525e5398a5a74a748c01f6fba51263ff3dfd2898f358a1898886f",
+      "stage_receipt_sha256": "1a08c6653706b7f5d07c92e9249100b170e4aeb96596786c829f094cf5923761"
+    },
+    "tr-paired": {
+      "exit_code": 0,
+      "metric_status": "PARTIAL",
+      "output_sha256": "5f2f077bfe32aa00734400dfcb6df8b94adef4afcabd0140c42a148115b61cc0",
+      "stage_receipt_sha256": "a60186a5e3eece99df236ffcd31d28a424ab9ff892f3981125ba5bad179116ef"
+    },
+    "tr-raw-author": {
+      "exit_code": 0,
+      "metric_status": "PARTIAL",
+      "output_sha256": "ac9d30a972400fe308126093707fca6dd40fdf7e6599f7c86724a36b4e23c607",
+      "stage_receipt_sha256": "acd20bfa2fc547c622f8183af9fabb66a6f59f6206273b427fd31d6df646bd7d"
+    },
+    "tr-raw-score": {
+      "exit_code": 2,
+      "metric_status": "PARTIAL",
+      "output_sha256": "15629a660a8027746663d7798618352de723b8b5c094e056b22e9621dfcc7ef1",
+      "stage_receipt_sha256": "c7f04468151e69530683dfaad9db0c6081e69b5e0f514295dabcd465e523b4ab"
+    }
+  }
+}

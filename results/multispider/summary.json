@@ -1,0 +1,131 @@
+{
+  "cohort_sha256": "74d27bfb15ee94c62ada63c0c2ba39189abaeb65adfba4055f4a83943dea13ba",
+  "matched_english": {
+    "bootstrap_95": [
+      -0.00694444,
+      0.08333333
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.75641026,
+    "delta": 0.03846154,
+    "leave_one_cluster_out": [
+      0.02702703,
+      0.05405405
+    ],
+    "n": 156,
+    "seed": 20261127,
+    "treatment": 0.79487179
+  },
+  "matched_spanish_minus_english_intervention": {
+    "bootstrap_95": [
+      -0.04605263,
+      0.00657895
+    ],
+    "bootstrap_replicates": 10000,
+    "clusters": 20,
+    "control": 0.03846154,
+    "delta": -0.01923077,
+    "leave_one_cluster_out": [
+      -0.02702703,
+      -0.01351351
+    ],
+    "n": 156,
+    "seed": 20261127,
+    "treatment": 0.01923077
+  },
+  "primary_assigned_spanish": {
+    "binary_transitions": {
+      "0->0": 244,
+      "0->1": 51,
+      "1->0": 50,
+      "1->1": 689
+    },
+    "comparison": {
+      "bootstrap_95": [
+        -0.04520865277678669,
+        0.03333333333333333
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 20,
+      "control": 0.7147001934235977,
+      "delta": 0.0009671179883945841,
+      "leave_one_cluster_out": [
+        -0.005470459518599562,
+        0.020964360587002098
+      ],
+      "n": 1034,
+      "seed": 20261127,
+      "treatment": 0.7156673114119922
+    },
+    "reference_invalid": [],
+    "successful_sql_submissions_each_arm": 1034
+  },
+  "provenance": {
+    "accepted_operator_stage_receipts_sha256": {
+      "es-ontology-author": "c3448ecd81d837bfc555916192a3745de421aa26f09fd7864e69583199840b2e",
+      "es-ontology-score": "bd4e97bb64e350a6e85d71aad6fa312c12f6206f9f6cd12f50e8f897858310ed",
+      "es-paired": "1bfadbfeb0cc09af0a886ceee58d66ff36033b9bc13d3e14ff3a4db6fe2e199b",
+      "es-raw-author": "92836466e39ee72ab1452af76aa851cf4efd99d75a121372597c0f99388b83e0",
+      "es-raw-score": "93442ca61d95c79bd1e4e8a77e80eb1beac6040d913debff0a15a2308482542c"
+    },
+    "artifacts_sha256": {
+      "author-compiled.json": "46befc73385708840f6be702c846e9a7d87b99f650350392ed4822343de5b9ab",
+      "author-parser-coverage.json": "e169bf251d4ecb98747b8457c9df83888ff262e7c41c62f3022904c2e5930121",
+      "author-raw.json": "72e8c83ecea719562ad84c8bc0613907a7020d834af11cea18ca27233ce6206c",
+      "execution-compiled.json": "ff900198aa93403786aabec10f6d365ad5cdcd8bd9915a422d874a7a71dc08c9",
+      "execution-raw.json": "2f7d4a42b8407174998afaf673a61d5a32bf869a5df0b85b4b6add22679235b3",
+      "field-coverage-strata.json": "766ce91eebca9d31ed4780a68ed0f7ba70b3c82dc9799c1632b4599de6234a00",
+      "local-workload.json": "40638387d0b2f58c60d9c343ce216823bea900ff39489e64a8fea12f64818bb0",
+      "matched-language.json": "8e552dc40b31bac5bbd7e4990a7af099ce054c747bde0b3114e90ef7dd12817f",
+      "paired-execution.json": "80592b61687c779b8700fbf0eb3feb25fd72bad17fde779f3a58f14af3492983",
+      "reference-shape-strata.json": "a47039af695f7c3296b1f735c852e036de6326c706f07e5dc92717aa301cfc23",
+      "repeated-reference-sensitivity.json": "8a7bafac53e688f73640d05cb1c64bd5f60a08a5b222a8ab6e0ae990085d5103"
+    },
+    "input_commandbook_sha256": "7fdb22c06bfa8666d92fd996fe6c8bb3b74037a3fc7bc987375facf7042869b2",
+    "paired_case_audit_sha256": "b45dfd9c57df7878885e252a435dda6c64255e7b1df3ac012d6097f468a9919c",
+    "workload_report_derivation": {
+      "accepted_journal_report_sha256": "a20f77608ce234f93e4b76f3666825c93c72dafa4670b62b59013d9a9707b06b",
+      "description": "The public workload report preserves the journal totals and adds the verified local transport and wrapper measurements.",
+      "receipt_layers_audit_sha256": "2a92aced4eab9c8c3b2a19d5570f44b16d63f413d7b643d5da6ec7c8abb2eecb"
+    }
+  },
+  "registered_pair_status": "COMPLETE",
+  "role": "Paired catalog comparison in a fixed local SQL agent, original MultiSpider Spanish and matched English wordings.",
+  "schema": "multispider-complete-study-v1",
+  "secondary_author_assigned_spanish": {
+    "comparison": {
+      "bootstrap_95": [
+        0.014031711692796257,
+        0.06500124035281145
+      ],
+      "bootstrap_replicates": 10000,
+      "clusters": 20,
+      "control": 0.21083172147001933,
+      "delta": 0.039651837524177946,
+      "leave_one_cluster_out": [
+        0.03420523138832998,
+        0.046511627906976744
+      ],
+      "n": 1034,
+      "seed": 20261127,
+      "treatment": 0.2504835589941973
+    },
+    "compiled_statuses": {
+      "correct": 259,
+      "prediction_parse_error": 711,
+      "structural_mismatch": 64
+    },
+    "metric": "MultiSpider_official_structural_exact_match",
+    "raw_statuses": {
+      "correct": 218,
+      "prediction_parse_error": 755,
+      "structural_mismatch": 61
+    },
+    "transitions": {
+      "gain": 77,
+      "loss": 36,
+      "tie": 921
+    }
+  }
+}

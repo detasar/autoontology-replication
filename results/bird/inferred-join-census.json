@@ -1,0 +1,171 @@
+{
+  "examination": "Post hoc calculation over the exact nine captured inferred column pairs on immutable SQLite seeds.",
+  "matching_rule": "All distinct nonnull source values, tested for membership in nonnull target values with SQLite IN.",
+  "pairs": [
+    {
+      "all_distinct_nonnull_source_values": 41871,
+      "all_matching_values": 19526,
+      "database": "card_games",
+      "default_join_path": true,
+      "full_domain_status": "partial_support",
+      "matching_values": 1024,
+      "source_column": "multiverseId",
+      "source_distinct_examined": 1024,
+      "source_table": "cards",
+      "status": "full_sample_support",
+      "target_column": "id",
+      "target_table": "foreign_data"
+    },
+    {
+      "all_distinct_nonnull_source_values": 1152,
+      "all_matching_values": 1151,
+      "database": "california_schools",
+      "default_join_path": true,
+      "full_domain_status": "partial_support",
+      "matching_values": 1023,
+      "source_column": "Charter School Number",
+      "source_distinct_examined": 1024,
+      "source_table": "frpm",
+      "status": "partial_sample_support",
+      "target_column": "CharterNum",
+      "target_table": "schools"
+    },
+    {
+      "all_distinct_nonnull_source_values": 28,
+      "all_matching_values": 28,
+      "database": "debit_card_specializing",
+      "default_join_path": true,
+      "full_domain_status": "full_support",
+      "matching_values": 28,
+      "source_column": "ProductID",
+      "source_distinct_examined": 28,
+      "source_table": "transactions_1k",
+      "status": "full_sample_support",
+      "target_column": "ProductID",
+      "target_table": "products"
+    },
+    {
+      "all_distinct_nonnull_source_values": 437,
+      "all_matching_values": 437,
+      "database": "debit_card_specializing",
+      "default_join_path": true,
+      "full_domain_status": "full_support",
+      "matching_values": 437,
+      "source_column": "GasStationID",
+      "source_distinct_examined": 437,
+      "source_table": "transactions_1k",
+      "status": "full_sample_support",
+      "target_column": "GasStationID",
+      "target_table": "gasstations"
+    },
+    {
+      "all_distinct_nonnull_source_values": 47971,
+      "all_matching_values": 19233,
+      "database": "card_games",
+      "default_join_path": false,
+      "full_domain_status": "partial_support",
+      "matching_values": 1024,
+      "source_column": "mcmId",
+      "source_distinct_examined": 1024,
+      "source_table": "cards",
+      "status": "full_sample_support",
+      "target_column": "id",
+      "target_table": "foreign_data"
+    },
+    {
+      "all_distinct_nonnull_source_values": 117,
+      "all_matching_values": 117,
+      "database": "card_games",
+      "default_join_path": true,
+      "full_domain_status": "full_support",
+      "matching_values": 117,
+      "source_column": "parentCode",
+      "source_distinct_examined": 117,
+      "source_table": "sets",
+      "status": "full_sample_support",
+      "target_column": "code",
+      "target_table": "sets"
+    },
+    {
+      "all_distinct_nonnull_source_values": 536,
+      "all_matching_values": 536,
+      "database": "card_games",
+      "default_join_path": true,
+      "full_domain_status": "full_support",
+      "matching_values": 536,
+      "source_column": "setCode",
+      "source_distinct_examined": 536,
+      "source_table": "cards",
+      "status": "full_sample_support",
+      "target_column": "code",
+      "target_table": "sets"
+    },
+    {
+      "all_distinct_nonnull_source_values": 20902,
+      "all_matching_values": 17188,
+      "database": "card_games",
+      "default_join_path": false,
+      "full_domain_status": "partial_support",
+      "matching_values": 1024,
+      "source_column": "mcmMetaId",
+      "source_distinct_examined": 1024,
+      "source_table": "cards",
+      "status": "full_sample_support",
+      "target_column": "id",
+      "target_table": "foreign_data"
+    },
+    {
+      "all_distinct_nonnull_source_values": 14697,
+      "all_matching_values": 14696,
+      "database": "codebase_community",
+      "default_join_path": false,
+      "full_domain_status": "partial_support",
+      "matching_values": 1024,
+      "source_column": "AcceptedAnswerId",
+      "source_distinct_examined": 1024,
+      "source_table": "posts",
+      "status": "full_sample_support",
+      "target_column": "Id",
+      "target_table": "posts"
+    }
+  ],
+  "same_entity_witness": {
+    "database": "card_games",
+    "declared_relationship": "foreign_data.uuid REFERENCES cards.uuid",
+    "matches": [
+      {
+        "enabled_for_default_join_paths": true,
+        "inferred_source_column": "multiverseId",
+        "join_rows": 19568,
+        "same_card_uuid_rows": 0
+      },
+      {
+        "enabled_for_default_join_paths": false,
+        "inferred_source_column": "mcmId",
+        "join_rows": 19533,
+        "same_card_uuid_rows": 2
+      },
+      {
+        "enabled_for_default_join_paths": false,
+        "inferred_source_column": "mcmMetaId",
+        "join_rows": 33739,
+        "same_card_uuid_rows": 1
+      }
+    ],
+    "method": "For each proposed identifiers-to-id equality join, count rows agreeing on the declared card UUID.",
+    "unique_nonnull_card_uuids": 56822
+  },
+  "seed_manifest_sha256": "08f8e2a0faa1b9eb00e8ba9d51c30bd29c3fa1fab364c6b37fa83dc09b04fae9",
+  "source_sample_sha256": "1aa5f38ccb83dfab249a0a32fb8b8f4b14c42a7023fb15aefd07659c942adef2",
+  "sqlite_version": "3.51.1",
+  "status_counts": {
+    "full_support": 4,
+    "partial_support": 5
+  },
+  "verified_seed_sha256": {
+    "california_schools": "c0903eec662e63068fd1d14403d3d6c1d473287fc10c4356333ea58f878db983",
+    "card_games": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+    "codebase_community": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+    "debit_card_specializing": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "answerable_cases_with_a_single_anchor_covering_the_reviewed_bundle": {
+    "anchors_covering_cited_bundle_with_any_links": 25,
+    "anchors_covering_cited_bundle_with_links_and_lookup": 27,
+    "anchors_covering_cited_bundle_within_two_links": 21
+  },
+  "answerable_cases_with_all_reviewed_witness_passages_graph_cited": 28,
+  "private_source_review_sha256": "1d6e229e155893e01004fe1ef21fe1303da3fee0db6c8dd4aefe73f7b5f02139",
+  "qualifying_anchors_by_case": {
+    "anchors_covering_cited_bundle_with_any_links": {
+      "cases_with_at_least_one_qualifying_anchor": 25,
+      "max_percent_of_nodes_within_case": 88.05513,
+      "median_percent_of_nodes_within_case": 74.33809,
+      "min_percent_of_nodes_within_case": 28.53186
+    },
+    "anchors_covering_cited_bundle_with_links_and_lookup": {
+      "cases_with_at_least_one_qualifying_anchor": 27,
+      "max_percent_of_nodes_within_case": 98.93843,
+      "median_percent_of_nodes_within_case": 96.3548,
+      "min_percent_of_nodes_within_case": 87.62215
+    },
+    "anchors_covering_cited_bundle_within_two_links": {
+      "cases_with_at_least_one_qualifying_anchor": 21,
+      "max_percent_of_nodes_within_case": 37.74373,
+      "median_percent_of_nodes_within_case": 3.82979,
+      "min_percent_of_nodes_within_case": 0.12151
+    }
+  },
+  "queries_reviewed": 40,
+  "reference_judgements": {
+    "answerable": 31,
+    "insufficient": 3,
+    "unresolved": 6
+  },
+  "review_route": "Two independent GPT-6.2 Astra sessions on the existing Codex subscription, with disjoint history assignments.",
+  "scope": "Independent source-only assessment of the 40 preselected questions, before seeing either trajectory, submitted answer or score. One reviewer assessed each reference. Graph counts use all passages cited in that recorded proof bundle. Alternative proofs and the four common starting candidates are outside those counts.",
+  "scope_of_anchor_percentages": "Only reference cases where at least one node can reach every cited witness passage under the stated operations. The denominator for each case is all stored nodes in its own history.",
+  "selection_sha256": "335c7d401648c357c80e5aefd118c2e1ed19cbefa82ea88578fd8be9b2224600",
+  "single_anchor_reach_sha256": "bb7191ccb68756f8a58844ef461f0e21a6c08b31fe282460e3c3409b78104092",
+  "snapshot_sha256": "9577238a7b50ae86e83b6bf77066d103a9688f3717e83211e5586531f6c9a82c"
+}
